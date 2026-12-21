@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Play the recorded motion of a mission in MuJoCo's own viewer.
 
-    uv run python scripts/replay_mission.py runs/<name>              Linux, Windows
+    uv run python scripts/replay_mission.py runs/<name>              Linux
     uv run mjpython scripts/replay_mission.py runs/<name>            macOS
     uv run python scripts/replay_mission.py runs/<name> --picture 170 can.png       one picture, without a window
 
@@ -37,6 +37,11 @@ def main():
     motion = np.load(a.run / "motion.npz")
     times, positions = motion["time"], motion["qpos"]
     model = build_scene(a.run / "layout.json")
+    # MuJoCo hides the group of the cans, because the invisible collision shapes of the robot are in it too.
+    for g in range(model.ngeom):
+        if model.geom(g).name.startswith("can_"):
+            model.geom_group[g] = 1
+    model.site_group[:] = 5  # no markers
     data = mujoco.MjData(model)
 
     def show(second):
