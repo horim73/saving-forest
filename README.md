@@ -1,8 +1,8 @@
 # Saving Forest
 
-Saving Forest is a simulated four-legged robot that finds cans in a forest, picks them up with an arm and carries them back to a cabin.
+I'm a college student studying math. Forests give us so much, and I think they're beautiful. After watching a news story about how much trash people leave behind in forests, I started wondering, what if I made a robot that could help clean them up?
 
-I’m an Applied Mathematics undergraduate at UC Berkeley. I love forests, and after watching a news story about all the trash people leave behind, I thought, what if I made a robot that could clean it up? This project gave me a way to explore how walking, perception, manipulation and decision-making fit together.
+This was my first simulation-based robotics project, and I wanted to use it as an opportunity to learn how different parts of robotics work together, from walking and perception to manipulation and decision-making.
 
 ![The robot in the forest after delivering seven of seven cans](docs/images/poster.jpg)
 
@@ -10,9 +10,9 @@ I’m an Applied Mathematics undergraduate at UC Berkeley. I love forests, and a
 |---|---|
 | **What the robot does** | It walks through a simulated forest, finds cans with its depth cameras, picks them up with its arm, carries up to four at a time and empties its bin at a cabin. In the mission shown here it brought home seven of seven cans in two trips. |
 | **Built for this project** | The forest and its physics, finding the cans, the map and the routes, picking up, storing and unloading, the decision rules and the safety checks. |
-| **Adapted from others** | The robot model and its walking controller come from [BinWalker](https://github.com/iit-DLSLab/trash-collection-isaaclab) (IIT). A second walking controller is included for faster travel; its reported training history and remaining provenance limits are explained in [Walking](docs/walking.md). [Graph-as-Policy](https://github.com/graph-robots/graph-as-policy) (UC Berkeley) runs the decision graph. |
-| **What it shows, and what it doesn't** | One complete mission in [MuJoCo](https://mujoco.org/), without a restart or a human helping, and the same mission run again from this repository. It is not a success rate, nothing ran on a real robot, and the simulator tells the robot where it is. More under [Limitations](#11-limitations). |
-| **How it was made** | I directed the project. AI coding assistants wrote most of the code. More in [How AI was used](docs/ai_assistance.md). |
+| **Adapted from others** | The robot model and its walking controller come from [BinWalker](https://github.com/iit-DLSLab/trash-collection-isaaclab) (IIT). A second walking controller is included for faster travel; [Walking](docs/walking.md) explains what the records say about its training and what remains unverified. [Graph-as-Policy](https://github.com/graph-robots/graph-as-policy) (UC Berkeley) runs the decision graph. |
+| **What it shows, and what it doesn't** | A complete mission in [MuJoCo](https://mujoco.org/) without a restart or human intervention, followed by a rerun from this repository. These two runs do not give a success rate. Everything happened in simulation, which supplies the robot’s position and other information. More under [Limitations](#11-limitations). |
+| **How it was made** | I stayed involved throughout the project, with substantial help from AI assistants in writing code and running experiments. More in [How AI was used](docs/ai_assistance.md). |
 
 [Run it](#quick-start) · [How the systems fit together](#the-pieces-in-one-picture) · [Results](#8-how-it-ended) · [Limitations](#11-limitations) · [Technical documentation](docs/README.md)
 
@@ -28,7 +28,7 @@ uv run python scripts/build_physics.py   # compute the forest, about a minute
 uv run python scripts/run_mission.py     # run the whole mission with physics
 ```
 
-The mission takes about 12 minutes on an Apple M5 laptop. [Running it](docs/running.md) explains shorter runs, the output files, the tests and how to play a run back.
+The recorded rerun took about 12 minutes on an Apple M5 laptop. [Running it](docs/running.md) explains shorter runs, the output files, the tests and how to play a run back.
 
 ## The mission
 
@@ -74,7 +74,7 @@ MuJoCo calculates how the robot and the can move as the gripper closes. Nothing 
 
 ### How a replay works
 
-During a mission, the simulation saves the motion of the robot and the cans in a file called `motion.npz`. [`scripts/replay_mission.py`](scripts/replay_mission.py) plays it back in MuJoCo’s viewer, so I can move the camera around and watch the same pickup from another angle without running the whole mission again.
+During a mission with physics, the simulation saves the motion of the robot and the cans in a file called `motion.npz`. [`scripts/replay_mission.py`](scripts/replay_mission.py) plays it back in MuJoCo’s viewer, so I can move the camera around and watch the same pickup from another angle without running the whole mission again.
 
 The pictures of the robot in the detailed forest were made the same way, from recorded motion. I used a browser viewer for them that isn’t part of this repository yet.
 
@@ -96,16 +96,18 @@ One thing that confused me was seeing a can right in front of our robot and watc
 
 ![How a depth image becomes a can on the map, in five steps](docs/images/seeing_steps.jpg)
 
-MuJoCo gives our robot its own position. Its can map comes from depth images, though later checks also use the cans’ true positions from the simulator. Its depth camera measures how far away each visible surface is. The code turns those measurements into points in 3D, removes the ground and groups the remaining points.
+MuJoCo gives our robot its own position. Its depth camera measures how far away each visible surface is. The code turns those measurements into points in 3D, removes the ground and groups the remaining points.
 
-If a group looks like a cylinder the size of a can, the robot estimates where the center is and which way the can is lying. It saves that on its map and takes another look before reaching.
+If a group looks like a cylinder the size of a can, the robot estimates where the center is and which way the can is lying. It saves that on its map and takes another look before reaching. That map comes from the camera estimates, though later checks also use the cans’ true positions from the simulator.
 
 ## 5. Walking and finding the way
 
 Two neural networks move the legs, and they take turns:
 
-- **BinWalker’s original controller** runs whenever our robot stands, turns on the spot or creeps into position. Every pickup was worked out on the way this controller stands.
-- **A second controller**, described in the development records as further training from BinWalker’s, runs when our robot walks faster. It takes over when the commanded speed reaches 0.30 m/s and gives back once the speed has stayed below 0.27 m/s for 0.3 seconds. The commanded cruising speed on flat ground is 0.75 m/s when the bin is empty. This is a target, not a measured speed limit. [Walking](docs/walking.md) separates the runtime settings from the reported training history.
+- **BinWalker’s original controller** runs whenever our robot stands, turns on the spot or creeps into position. The grasps were developed for the posture this controller holds.
+- **A second controller**, described in the development records as further training from BinWalker’s, runs when our robot walks faster. It takes over when the commanded speed reaches 0.30 m/s and switches back once the speed has stayed below 0.27 m/s for 0.3 seconds.
+
+With an empty bin on flat ground, the robot is commanded to cruise at 0.75 m/s. That is a target speed, not a measured maximum. [Walking](docs/walking.md) explains the settings and what remains uncertain about the second controller’s training.
 
 The rest was figuring out where to send our robot, how fast it should walk with cans on its back and, surprisingly, where it should stop.
 
@@ -115,7 +117,7 @@ Getting as close as possible to a can sounds like a good idea until it’s under
 
 *The dashed line shows the plan. The solid green line shows where the robot actually walked.*
 
-The simulator supplies a map of the ground, the trees and everything else that is solid; the robot does not build this map from its cameras. It blocks obstacles and steep ground on that map and leaves some room around them. It plans a route through the remaining space, follows it one point at a time and turns to line up with the can. The two networks take care of moving the legs.
+The simulator supplies the ground and obstacle map; the robot does not build it from its cameras. The planner marks obstacles and steep ground as off-limits and leaves room around them. It plans a route through the remaining space. The robot follows that route one point at a time, then turns to line up with the can. The two networks take care of moving the legs.
 
 ## 6. Picking up a can and storing it
 
@@ -145,15 +147,17 @@ The checks continue through the whole pickup. If the can slips too far or the ar
 
 ## 7. How does the robot decide what to do next?
 
-Say our robot already has three cans on its back. There’s room for one more, but the next can is all the way across the forest. Is it even worth walking over there? This kind of question actually excited me the most when working on this project. At first, I thought it would make sense to always fill up the bin before returning home. However, what if there are three more cans near that fourth can? Our robot would have to walk all the way across the forest, pick up one can, return home, and walk all the way back to the same area again. Wouldn't it make more sense to empty the bin first and collect all four cans in a single trip?
+Say our robot already has three cans on its back. There’s room for one more, but the next can is all the way across the forest. Is it even worth walking over there? This kind of question excited me the most while working on the project.
 
-This made me realize that even something as simple as picking up trash becomes an interesting optimization problem when you start accounting for distance, energy, carrying capacity, and the risk of failure. When I searched for it, I found that it is close to a well-known problem called the **Capacitated Vehicle Routing Problem (CVRP)**.
+At first, I thought it would make sense to always fill up the bin before returning home. But what if there are three more cans near that fourth can? Our robot would have to walk all the way across the forest, pick up one can, return home, and walk all the way back to the same area again. Wouldn't it make more sense to empty the bin first and collect all four cans in a single trip?
+
+Once I started thinking about distance, energy, carrying capacity and the risk of failure, choosing the next can became an optimization problem. When I looked into it, I found that it is close to the **Capacitated Vehicle Routing Problem (CVRP)**.
 
 Our robot does not solve that problem. It follows a rule of thumb: with cans on its back, anything more than 30 m away waits for the next trip. That limits long detours while carrying cans, but it only looks at the next step. It can miss a better plan for the whole mission.
 
-For our robot’s high-level decision-making policy, I decided to use Graph-as-Policy (GaP), developed at UC Berkeley. One of the main reasons I chose this approach was that I wanted to understand exactly why our robot made certain decisions. For example, if our robot decided to return home with three cans despite having room for another one, I wanted to be able to trace back its reasoning and determine whether that decision actually made sense.
+I chose Graph-as-Policy (GaP), developed at UC Berkeley, because I wanted to follow how our robot made a decision. If it went home with three cans and room for another, I wanted to see which rule sent it home and whether that made sense.
 
-With GaP, I was able to represent the robot’s decision-making process as a graph, where each node represents a task and each arrow determines what happens next based on the outcome of that task.
+The decision process is a graph: each node is a task, and each arrow leads to the next step based on how that task ended.
 
 GaP is the framework: it defines what a graph looks like and runs it. The graph itself, its rules and the tools it calls were written for this project and live in [`deciding/`](deciding/). GaP can also let a language model generate graphs. That isn’t used here, and no language model runs during a mission.
 
@@ -169,7 +173,7 @@ GaP is the framework: it defines what a graph looks like and runs it. The graph 
 
 The rules stay fixed throughout the run. The graph picks the next task and never moves a joint. The walking, grasping and unloading code handles the movement and checks whether it’s safe to continue. A safety stop ends the mission. The graph can’t override it.
 
-The project also explored reinforcement learning for this step. In fast tests without physics, it didn’t beat a planner that looks ahead, so the mission uses fixed rules. [Deciding](docs/deciding.md) has more on that.
+The project also explored reinforcement learning for this step. The development records describe fast tests without physics where it didn’t beat a planner that looks ahead. [Deciding](docs/deciding.md) has more on that.
 
 ## 8. How it ended
 
@@ -186,7 +190,7 @@ The mission was run again from a fresh copy of this repository, on a different k
 | Simulated time | 1,093.6 s | 1,136.0 s |
 | Computer | x86 Linux server, 50 minutes | Apple M5 laptop, 12 minutes |
 
-Both runs use the same forest with the cans in the same places, so the second one shows that the code here does what the first run did. Two runs don’t show how often it works.
+Both runs use the same forest with the cans in the same places. The rerun shows that the code here completed that mission again, with one extra pickup attempt. Two runs don’t show how often it works.
 
 ## 9. See it yourself
 
@@ -217,41 +221,41 @@ If you’re curious about why the robot went home with three cans, I’d start w
 
 **Simulation to reality (Sim-to-Real)**
 
-Saving Forest was my first simulation-based robotics project, and my main purpose was to learn and familiarize myself with the different components of robotics. Everything in this project happened in simulation, so I cannot guarantee how well our robot would perform in a real-world environment.
+Everything here happened in simulation. I haven’t tested this robot on hardware, so I don’t yet know how well it would work in a real forest.
 
-Although I am personally more interested in the software side of robotics, particularly agentic robotics, reinforcement learning, robot learning, motion planning, and autonomous decision-making, I really want to work with actual hardware in my future projects and explore both Sim-to-Real and Real-to-Sim-to-Real approaches.
+I’m especially interested in the software side: agentic robotics, reinforcement learning, robot learning, motion planning and autonomous decision-making. I also want to work with hardware. I’d like to explore how a system developed in simulation transfers to a real robot, and how measurements from that robot can improve the simulation before trying again (real-to-sim-to-real).
 
 **Grasping and manipulation efficiency**
 
-One thing you might have noticed is how long it takes our robot to pick up a single can: more than a minute. The manipulation code uses inverse kinematics, feedback control, and a programmed sequence of movements.
+Picking up a single can takes more than a minute. The manipulation code uses inverse kinematics, feedback control, and a programmed sequence of movements.
 
-Much of that time goes into carrying the can to the bin on the robot’s back. The current controller limits slip during that movement; simply speeding it up can make the grasp fail.
+Much of that time goes into carrying the can to the bin on the robot’s back. If the arm moves too fast, the can can slip far enough to fail a check.
 
-I am still curious about how much further I could improve this process through better trajectory planning, controller design, or even learning-based manipulation. I would also like to study how other researchers have approached similar problems and achieved faster and more reliable grasping.
+I’m still curious how much faster the arm could move before the can starts slipping. Better trajectories, different controllers or learned manipulation might help. I’d like to study how other researchers handle that tradeoff between speed and a reliable grasp.
 
 **Partial autonomy**
 
-Although our robot can independently search for cans, decide which ones to collect, plan its route, and return home, there are still some aspects of its autonomy that rely on information provided by the simulator.
+Our robot searches for cans, chooses which ones to collect, plans routes and returns home. It does all of that with help from information the simulator supplies.
 
-For example, MuJoCo provides our robot with its exact position and orientation, which simplifies navigation considerably. In a real forest, the robot would have to estimate its own position using sensor measurements while accounting for uncertainty and accumulated errors. This is a separate robotics problem known as localization.
+MuJoCo tells it exactly where it is and which way it faces. In a real forest, it would have to estimate that from sensors and account for errors that build up as it moves. That problem is called localization.
 
 The robot also starts with a finished map of the ground and the trees, its depth images have no noise, and some safety checks read the true position of a can. [Limits](docs/limits.md) lists everything our robot is given.
 
 **Generalizability**
 
-Lastly, this page shows one successful mission in one simulated forest. While our robot successfully collected all seven cans in this particular mission, this alone does not guarantee the same performance across different environments, terrain conditions, and litter distributions. This mission was selected because it was fast, complete and had no safety stops. In other runs the robot stopped at a safety check or brought home fewer cans.
+The mission shown here was selected because it was fast, complete and had no safety stops. In other runs the robot stopped at a safety check or brought home fewer cans. Collecting all seven cans in this layout, even with the successful rerun, doesn’t tell us how it would do in another forest, on different ground or with the cans scattered elsewhere.
 
 ---
 
 ## 12. How AI was used
 
-I directed this project: I chose what to build, decided which experiments to run and judged the results. AI coding assistants, mainly Claude, wrote most of the code and ran most of the experiments under my direction. No AI language model runs inside the robot. [How AI was used](docs/ai_assistance.md) says who did what.
+AI assistants contributed substantially to writing code and running experiments. I stayed involved from the original idea onward, exploring approaches, making technical decisions, evaluating results and choosing which problems to investigate next. [How AI was used](docs/ai_assistance.md) gives a little more context.
 
 ## 13. Thanks and credits
 
 I’m especially grateful to the Dynamic Legged Systems lab at the Italian Institute of Technology for sharing BinWalker. Being able to start with a robot that could already walk meant I could spend my time figuring out how to get it to clean up the forest.
 
-- [BinWalker](https://github.com/iit-DLSLab/trash-collection-isaaclab) provided the robot model, the bin and the walking controller that both of our robot’s controllers come from. The AlienGo and the Z1 arm were designed by [Unitree Robotics](https://www.unitree.com/). See Giulio Turrisi and coauthors, [BinWalker: Development and Field Evaluation of a Quadruped Manipulator Platform for Sustainable Litter Collection](https://doi.org/10.1109/AIM65483.2026.11658311), AIM 2026.
+- [BinWalker](https://github.com/iit-DLSLab/trash-collection-isaaclab) provided the robot model, the bin and the original walking controller. The AlienGo and the Z1 arm were designed by [Unitree Robotics](https://www.unitree.com/). See Giulio Turrisi and coauthors, [BinWalker: Development and Field Evaluation of a Quadruped Manipulator Platform for Sustainable Litter Collection](https://doi.org/10.1109/AIM65483.2026.11658311), AIM 2026.
 - [Graph-as-Policy](https://github.com/graph-robots/graph-as-policy) from UC Berkeley runs the decision graph. See Kaiyuan Chen and coauthors, [GaP: A Graph-as-Policy Multi-Agent Self-Learning Harness for Variational Automation (VA) Tasks](https://arxiv.org/abs/2607.05369), CoRL 2026.
 - I used [MuJoCo](https://mujoco.org/) for physics, [Blender](https://www.blender.org/) to build the visual forest and [Three.js](https://threejs.org/) to play recorded motion back for the pictures.
 - Thanks to the artists who shared the tree and texture assets under CC0. Their credits are in [`forest/assets/LICENSES.md`](forest/assets/LICENSES.md).

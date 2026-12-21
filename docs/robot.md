@@ -2,7 +2,9 @@
 
 ![The robot with its parts labelled](images/robot_sheet.jpg)
 
-The robot is [BinWalker](https://github.com/iit-DLSLab/trash-collection-isaaclab), developed by the Dynamic Legged Systems lab at the Italian Institute of Technology: a Unitree AlienGo with a Unitree Z1 arm, a gripper and a bin. The hinge and motor that tip the bin were added for Saving Forest. The files from BinWalker and their license are in [`robot/third_party/binwalker/`](../robot/third_party/binwalker/). That folder also lists the changes made for this project.
+The robot model comes from [BinWalker](https://github.com/iit-DLSLab/trash-collection-isaaclab), developed by the Dynamic Legged Systems lab at the Italian Institute of Technology: a Unitree AlienGo with a Unitree Z1 arm, a gripper and a bin. The hinge and motor that tip the bin were added for Saving Forest.
+
+The files from BinWalker and their license are in [`robot/third_party/binwalker/`](../robot/third_party/binwalker/). That folder also lists the changes made for this project.
 
 | File | What it does |
 |---|---|
@@ -14,8 +16,8 @@ The robot is [BinWalker](https://github.com/iit-DLSLab/trash-collection-isaaclab
 
 ## What the robot knows, and what it is given
 
-It finds the cans with its own depth cameras. Its own position and heading, a map of the ground and everything solid, and the place of the box at the cabin are given to it. Some checks during a grasp also read exact values from the simulator. A physical robot would need sensors and estimation methods for these inputs. [Limits](limits.md) has the full list.
+It finds cans with its depth cameras. The simulator supplies the robot’s position and heading, the ground and obstacle map, and the box’s location at the cabin. Some grasp checks also read exact values from the simulator. A physical robot would have to measure or estimate those values. [Limits](limits.md) has the full list.
 
 ## The bin
 
-The robot carries at most four cans. Where it lets go of a can comes from a table that was computed beforehand, and the place is checked again before every use with the cans that are already inside ([Grasping](grasping.md)). A can falls the last bit and may end up on top of the others. At the cabin the robot stops next to the blue box and the bin tips over its edge.
+The robot carries at most four cans. Before releasing one, it chooses a position from a precomputed table and checks that there is room among the cans already inside ([Grasping](grasping.md)). The can falls the last bit, so it may land on top of another can rather than exactly where it was released. At the cabin, the robot stops beside the blue box and tips the bin over its edge.

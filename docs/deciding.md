@@ -2,12 +2,12 @@
 
 ![The decision graph and its rules](images/decisions.png)
 
-After every finished piece of work the robot asks one question: what next? The answer comes from a small graph that runs on [Graph-as-Policy](https://github.com/graph-robots/graph-as-policy) (GaP).
+After finishing a task, the robot has to choose what to do next. The answer comes from a small graph that runs on [Graph-as-Policy](https://github.com/graph-robots/graph-as-policy) (GaP).
 
 GaP is the framework. It defines what a graph looks like, checks it and runs it. The graph, the rules and the tools below were written for this project. GaP can also let a language model write a graph and improve it in simulation. That part is not used here.
 
 - [`deciding/graph/workflow.json`](../deciding/graph/workflow.json) is the graph: which step follows which outcome.
-- [`deciding/graph/scripts/choose.py`](../deciding/graph/scripts/choose.py) is the decision, about eighty lines of Python with fixed rules. No learning, no language model.
+- [`deciding/graph/scripts/choose.py`](../deciding/graph/scripts/choose.py) contains about eighty lines of fixed decision rules. It uses neither learning nor a language model during the mission.
 - [`deciding/tools.py`](../deciding/tools.py) has the seven tools the graph may call.
 - [`deciding/mission.py`](../deciding/mission.py) carries them out.
 
@@ -24,26 +24,28 @@ GaP is the framework. It defines what a graph looks like, checks it and runs it.
 ## The rules, in order
 
 1. The bin is full: go home.
-2. The nearest can on gentle ground (up to 1.85°). A can that blocks the way to another one counts as a little closer.
-3. The nearest can on steeper ground (up to 4°).
-4. The nearest place that would show new ground.
-5. A can on very steep ground, only with an empty bin.
+2. Collect the nearest can on gentle ground (up to 1.85°). A can that blocks the way to another one counts as a little closer.
+3. Collect the nearest can on steeper ground (up to 4°).
+4. Visit the nearest place that would show new ground.
+5. Try a can on very steep ground, only with an empty bin.
 6. Nothing left: go home, unload, finish.
 
 Only options that fit the remaining time are considered. Within each slope band, confirmed cans are preferred over cans that need another look. With cans on board, routes longer than 30 m wait for the next trip; this also applies to exploration viewpoints.
 
-These are rules of thumb. They pick one next step at a time and never plan all the trips together. Collecting everything on the shortest way with a bin of limited size is a hard problem of its own (the capacitated vehicle routing problem), and this code does not solve it.
+These are rules of thumb. They pick one next step at a time and never plan all the trips together. Finding the shortest set of trips with limited carrying capacity leads to the capacitated vehicle routing problem. The code here uses the rules above rather than solving that problem.
 
-If the robot goes home although something is still on its list, the log says why: `bin_full`, `too_far_with_a_load`, `too_steep_with_a_load` or `not_enough_time`. `nothing_left_to_do` means that the list was empty.
+If the robot goes home with work still on its list, the log says why: `bin_full`, `too_far_with_a_load`, `too_steep_with_a_load` or `not_enough_time`. `nothing_left_to_do` means that the list was empty.
 
 ## Who is in charge
 
-The graph picks the task. It never moves a joint. Each tool runs a complete, guarded piece of work and answers with one word. After a safety stop every tool refuses to do more, so the graph cannot continue.
+The graph chooses tasks; the walking, grasping and unloading tools control the movements and check their safety. Each tool returns an outcome that determines the next step in the graph. After a safety stop, the tools refuse further work, so the graph cannot continue.
 
 ## Why a graph
 
-Every decision is written down with the rule that made it. When the robot goes home with three cans, `decisions.jsonl` says why. That makes it possible to inspect a decision without inferring the rule from the robot’s movements.
+Each decision is logged with the rule behind it. If the robot heads home with three cans, `decisions.jsonl` shows why it returned without filling the bin. You can check the rule directly instead of guessing from the route it took.
 
 ## Learning the decisions
 
-Development records describe reinforcement learning (PPO) experiments for this step, in fast models without physics that only counted time, distance and risk. In the test closest to the real robot, one can per trip, the learned policy was not better than a planner that looks ahead with the same model. Learning helped only when the model of the walking times was wrong, and correcting the model helped more. So the mission uses fixed rules. The learned policies and evaluation records are not part of this repository, so those comparisons cannot be reproduced here.
+Development records describe reinforcement learning (PPO) experiments for choosing tasks. These used fast models that tracked time, distance and risk without simulating physics.
+
+In the reported test closest to the robot’s behavior, with one can per trip, the learned policy did not beat a planner that looked ahead using the same model. In those tests, learning helped only when the walking-time model was wrong, but correcting that model helped more. The mission uses fixed rules. The learned policies and evaluation records are not included, so those comparisons cannot be reproduced from this repository.
