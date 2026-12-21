@@ -29,7 +29,6 @@ import numpy as np
 
 REPO = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(REPO))
-sys.path.insert(0, str(REPO / "."))
 
 from forest.blender.common.impostor import bake_impostor, impostor_mesh  # noqa: E402
 from forest.blender.common.tree_materials import bark_material, leaf_material, shoot_material  # noqa: E402

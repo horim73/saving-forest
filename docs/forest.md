@@ -26,9 +26,21 @@ Everything starts from one file, [`forest/config/world.toml`](../forest/config/w
 
 The Blender scripts read the layout and build the scene. Grass, ferns, leaves and moss exist only in Blender. The robot walks through them as if they were not there.
 
-Run them in this order with `blender -b --factory-startup --python forest/blender/<script>`:
+To build it yourself you need [Blender](https://www.blender.org/) (made with 5.3) and about 2 GB of free space:
 
-`build_tree_library.py`, `build_obstacle_library.py`, `build_vegetation_library.py`, `build_vegetation_procedural.py`, `build_cabin_library.py`, then `build_world.py`, `build_forest.py`, `build_vegetation.py`, `build_backdrop_vegetation.py`, `build_cabin.py`, `build_litter.py`. `render_views.py` renders pictures.
+```bash
+uv run python scripts/fetch_assets.py --all     # textures and plant models, 1.2 GB
+uv run python scripts/build_physics.py
+uv run python scripts/build_pictures.py         # about 5 minutes on an Apple M5 laptop
+```
+
+The first command also compares every file with a list of checksums. The result is `forest/blender/saving_forest_world.blend`. This renders the forest picture from the README in about 5 minutes more, a little smaller (1280 x 720):
+
+```bash
+blender -b --factory-startup --python forest/blender/render_forest.py
+```
+
+On 21 December 2026 the forest was built this way from an empty folder. The picture shows the same scene as the one in the README, apart from small differences in render noise. The mission doesn't need any of this.
 
 The textures, plant models and sky are CC0. [`forest/assets/LICENSES.md`](../forest/assets/LICENSES.md) names every author.
 

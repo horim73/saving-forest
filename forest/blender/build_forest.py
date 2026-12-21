@@ -7,8 +7,7 @@ Opens forest/blender/saving_forest_world.blend (the base scene world: terrain, b
 replaces the contents of 20_Trees with one collection-instance empty per placement (20_Trees_Canopy,
 20_Trees_Young) and, from obstacle, the contents of 30_Obstacles with rock / log / stump instances linked from
 forest/assets/library/obstacles.blend (30_Obstacles_Rocks/_Logs/_Stumps), and saves it back. Nothing else in the scene is modified; the canonical terrain is verified
-before saving (vertex z == heightfield). The base scene file is copied once to
-forest/exports/archive/before_forest/saving_forest_world.blend before the first placement save.
+before saving (vertex z == heightfield).
 
 Outputs:
     forest/blender/saving_forest_world.blend         (populated)
@@ -18,7 +17,6 @@ Outputs:
 from __future__ import annotations
 
 import json
-import shutil
 import sys
 import time
 from pathlib import Path
@@ -28,7 +26,6 @@ import numpy as np
 
 REPO = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(REPO))
-sys.path.insert(0, str(REPO / "."))
 
 from forest.blender.common.collections import scaffold_all  # noqa: E402
 from forest.blender.common.forest import (  # noqa: E402
@@ -47,16 +44,11 @@ from forest.worldgen.io import heightfield_hash  # noqa: E402
 
 LAYOUT = REPO / "forest" / "exports" / "layout"
 WORLD = REPO / "forest" / "blender" / "saving_forest_world.blend"
-BACKUP = REPO / "forest" / "exports" / "archive" / "before_forest" / "saving_forest_world.blend"
 REPORT = REPO / "forest" / "exports" / "validation" / "forest_report.json"
 
 
 def main() -> int:
     t0 = time.perf_counter()
-    if not BACKUP.exists():
-        BACKUP.parent.mkdir(parents=True, exist_ok=True)
-        shutil.copy2(WORLD, BACKUP)
-        print(f"  backed up the base scene world to {BACKUP.relative_to(REPO)}")
     bpy.ops.wm.open_mainfile(filepath=str(WORLD))
     H = np.load(LAYOUT / "heightfield.npy")
     meta = json.loads((LAYOUT / "heightfield.json").read_text())

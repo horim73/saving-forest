@@ -6,15 +6,14 @@ Run (headless, after scripts/generate_vegetation.py and the two vegetation libra
 Opens forest/blender/saving_forest_world.blend, verifies that the existing content is untouched (terrain vertex z,
 482 trees, 83 obstacles: names and matrices), replaces 40_Vegetation_Visual with one point-cloud object per layer
 (SF_VegInstancer Geometry Nodes, cinematic tier, no culling in the saved file) and the variant wrapper collections under
-99_Asset_Sources, checks instance parity against the vegetation-placement arrays, and saves. The world without vegetation is copied once to
-forest/exports/archive/before_vegetation/. Report: forest/exports/validation/vegetation_report.json
+99_Asset_Sources, checks instance parity against the vegetation-placement arrays, and saves.
+Report: forest/exports/validation/vegetation_report.json
 """
 
 from __future__ import annotations
 
 import hashlib
 import json
-import shutil
 import sys
 import time
 from pathlib import Path
@@ -24,7 +23,6 @@ import numpy as np
 
 REPO = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(REPO))
-sys.path.insert(0, str(REPO / "."))
 
 from forest.blender.common.collections import get_or_create, scaffold_all  # noqa: E402
 from forest.blender.common.forest import clear_trees, obstacle_objects, tree_objects  # noqa: E402
@@ -32,7 +30,6 @@ from forest.blender.common.terrain import measure_vertex_z  # noqa: E402
 from forest.blender.common.vegetation import LAYERS, VEG_DIR, build_layer_object, link_variants, load_layer, node_group, parity  # noqa: E402
 
 WORLD = REPO / "forest" / "blender" / "saving_forest_world.blend"
-BACKUP = REPO / "forest" / "exports" / "archive" / "before_vegetation" / "saving_forest_world.blend"
 REPORT = REPO / "forest" / "exports" / "validation" / "vegetation_report.json"
 LAYOUT = REPO / "forest" / "exports" / "layout"
 
@@ -51,9 +48,6 @@ def forest_signature() -> dict:
 
 def main() -> int:
     t0 = time.perf_counter()
-    if not BACKUP.exists():
-        BACKUP.parent.mkdir(parents=True, exist_ok=True)
-        shutil.copy2(WORLD, BACKUP)
     bpy.ops.wm.open_mainfile(filepath=str(WORLD))
     manifest = json.loads((VEG_DIR / "vegetation_manifest.json").read_text())
     report: dict = {"step": "ground-cover/shrub", "pass": True, "issues": []}

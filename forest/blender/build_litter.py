@@ -6,7 +6,7 @@
 2. World: 50_Litter/50_Litter_Items (one empty per item, LITTER_<type>_<NNNN>, instancing the linked variant; transform
    verbatim from litter_manifest.json) and 50_Litter/50_Litter_Zones (one empty per zone with radius / density /
    type-mix / randomisation properties). The existing content (terrain, forest, vegetation, backdrop, cabin) is verified
-   unchanged; the world without them is archived once to forest/exports/archive/before_litter/.
+   unchanged.
 Report: forest/exports/validation/litter_report.json
 """
 
@@ -14,7 +14,6 @@ from __future__ import annotations
 
 import hashlib
 import json
-import shutil
 import sys
 import time
 from pathlib import Path
@@ -25,19 +24,16 @@ from mathutils import Quaternion, Vector
 
 REPO = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(REPO))
-sys.path.insert(0, str(REPO / "."))
 
-from build_backdrop_vegetation import mesh_sig, veg_sig  # noqa: E402
-from build_cabin import backdrop_sig  # noqa: E402
-from build_vegetation import forest_signature  # noqa: E402
-
+from forest.blender.build_backdrop_vegetation import mesh_sig, veg_sig  # noqa: E402
+from forest.blender.build_cabin import backdrop_sig  # noqa: E402
+from forest.blender.build_vegetation import forest_signature  # noqa: E402
 from forest.blender.common.collections import get_or_create, scaffold_all  # noqa: E402
 from forest.blender.common.litter import build_variants, mesh_bounds, tri_count  # noqa: E402
 
 WORLD = REPO / "forest" / "blender" / "saving_forest_world.blend"
 LIB = REPO / "forest" / "assets" / "library" / "litter.blend"
 MAN = REPO / "forest" / "exports" / "litter" / "litter_manifest.json"
-BACKUP = REPO / "forest" / "exports" / "archive" / "before_litter" / "saving_forest_world.blend"
 REPORT = REPO / "forest" / "exports" / "validation" / "litter_report.json"
 
 
@@ -66,9 +62,6 @@ def build_library() -> dict:
 def main() -> int:
     t0 = time.perf_counter()
     lib = build_library()
-    if not BACKUP.exists():
-        BACKUP.parent.mkdir(parents=True, exist_ok=True)
-        shutil.copy2(WORLD, BACKUP)
     bpy.ops.wm.open_mainfile(filepath=str(WORLD))
     man = json.loads(MAN.read_text())
     rep: dict = {"step": "litter", "pass": True, "issues": [], "library": lib}

@@ -6,7 +6,7 @@ Run (headless, after scripts/generate_backdrop.py):
 Opens forest/blender/saving_forest_world.blend, verifies the existing content (terrain vertex z; 482 trees and 83
 obstacles: names, matrices, LOD sources; the vegetation objects; the Backdrop_Ring mesh), replaces
 60_Backdrop/61_Backdrop_Vegetation (L8 trees, L8u understory, L9 shell), checks parity / opacity / azimuth coverage,
-and saves. The world without them is copied once to forest/exports/archive/before_backdrop/.
+and saves.
 Report: forest/exports/validation/restrained_backdrop_report.json
 """
 
@@ -14,7 +14,6 @@ from __future__ import annotations
 
 import hashlib
 import json
-import shutil
 import sys
 import time
 from pathlib import Path
@@ -24,10 +23,8 @@ import numpy as np
 
 REPO = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(REPO))
-sys.path.insert(0, str(REPO / "."))
 
-from build_vegetation import forest_signature  # noqa: E402
-
+from forest.blender.build_vegetation import forest_signature  # noqa: E402
 from forest.blender.common.backdrop_veg import (
     BD_DIR,
     ROOT,
@@ -52,7 +49,6 @@ from forest.blender.common.terrain import measure_vertex_z  # noqa: E402
 from forest.blender.common.vegetation import LAYERS, build_layer_object  # noqa: E402
 
 WORLD = REPO / "forest" / "blender" / "saving_forest_world.blend"
-BACKUP = REPO / "forest" / "exports" / "archive" / "before_backdrop" / "saving_forest_world.blend"
 REPORT = REPO / "forest" / "exports" / "validation" / "restrained_backdrop_report.json"
 LAYOUT = REPO / "forest" / "exports" / "layout"
 VEG_DIR = REPO / "forest" / "exports" / "vegetation"
@@ -78,9 +74,6 @@ def veg_sig() -> str:
 
 def main() -> int:
     t0 = time.perf_counter()
-    if not BACKUP.exists():
-        BACKUP.parent.mkdir(parents=True, exist_ok=True)
-        shutil.copy2(WORLD, BACKUP)
     bpy.ops.wm.open_mainfile(filepath=str(WORLD))
     report: dict = {"step": "backdrop", "pass": True, "issues": []}
     before = {"forest": forest_signature(), "vegetation": veg_sig(), "backdrop_ring": mesh_sig(bpy.data.objects["Backdrop_Ring"]),

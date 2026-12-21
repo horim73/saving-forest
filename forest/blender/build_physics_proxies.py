@@ -4,8 +4,8 @@
 
 Reads physics/exports/world/physics_manifest.json (the exported shapes) and writes two joined, wire-displayed, never
 rendered meshes: COL_BOUNDARY_WALLS (4 boxes) and COL_CABIN_COLLIDERS (130 boxes / cylinders / ramp wedge), plus
-COL_LITTER_ITEMS (40 collider sets at their litter poses). The existing scene content is verified unchanged; the world without them
-is archived once to forest/exports/archive/before_proxies/. Report: forest/exports/validation/proxy_report.json
+COL_LITTER_ITEMS (40 collider sets at their litter poses). The existing scene content is verified unchanged.
+Report: forest/exports/validation/proxy_report.json
 """
 
 from __future__ import annotations
@@ -13,7 +13,6 @@ from __future__ import annotations
 import hashlib
 import json
 import math
-import shutil
 import sys
 from pathlib import Path
 
@@ -23,18 +22,15 @@ from mathutils import Quaternion
 
 REPO = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(REPO))
-sys.path.insert(0, str(REPO / "."))
 
-from build_backdrop_vegetation import mesh_sig, veg_sig  # noqa: E402
-from build_cabin import backdrop_sig  # noqa: E402
-from build_litter import cabin_sig  # noqa: E402
-from build_vegetation import forest_signature  # noqa: E402
-
+from forest.blender.build_backdrop_vegetation import mesh_sig, veg_sig  # noqa: E402
+from forest.blender.build_cabin import backdrop_sig  # noqa: E402
+from forest.blender.build_litter import cabin_sig  # noqa: E402
+from forest.blender.build_vegetation import forest_signature  # noqa: E402
 from forest.blender.common.collections import scaffold_all  # noqa: E402
 
 WORLD = REPO / "forest" / "blender" / "saving_forest_world.blend"
 MAN = REPO / "physics" / "exports" / "world" / "physics_manifest.json"
-BACKUP = REPO / "forest" / "exports" / "archive" / "before_proxies" / "saving_forest_world.blend"
 REPORT = REPO / "forest" / "exports" / "validation" / "proxy_report.json"
 
 
@@ -74,9 +70,6 @@ def joined(name, pieces, col):
 
 
 def main() -> int:
-    if not BACKUP.exists():
-        BACKUP.parent.mkdir(parents=True, exist_ok=True)
-        shutil.copy2(WORLD, BACKUP)
     bpy.ops.wm.open_mainfile(filepath=str(WORLD))
     man = json.loads(MAN.read_text())
 

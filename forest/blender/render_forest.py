@@ -1,8 +1,7 @@
-"""Early visual step renders of the populated forest (reads the world .blend; never saves it).
+"""Pictures of the finished forest (reads the world .blend, never saves it). The default is the first forest picture of the README.
 
-Run (headless, after build_forest.py):
     "$BLENDER" -b --factory-startup --python forest/blender/render_forest.py -- \
-        [--views aerial_top oblique trail_a trail_c_se walk] [--quality draft|preview] [--res-scale 1.0] [--samples N]
+        [--views trail_a aerial_top oblique trail_b_nw walk] [--quality draft|preview] [--res-scale 1.0] [--samples N]
 
 Per view: LODs are assigned by the distance from the camera to each tree's vertical axis (trees.toml [lod]
 bands; render-only — transforms, colliders and placements never change), the base scene lighting preset is applied,
@@ -10,8 +9,8 @@ transparent bounces are raised to 32 (trees.toml [render]), the default season a
 (SF_InstanceVar = 1) are set. Cameras for the placement views are created in memory from the trail polylines.
 
 Outputs:
-    forest/exports/renders/c3b/<view>.png, walk/walk_<NN>.png
-    forest/exports/renders/c3b/render_log.json    (time, Cycles peak, process RSS, LOD counts, triangles)
+    forest/exports/renders/forest/<view>.png, walk/walk_<NN>.png
+    forest/exports/renders/forest/render_log.json    (time, Cycles peak, process RSS, LOD counts, triangles)
 """
 
 from __future__ import annotations
@@ -31,7 +30,7 @@ from mathutils import Vector
 
 REPO = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(REPO))
-sys.path.insert(0, str(REPO / "."))
+sys.path.insert(0, str(REPO))
 
 from forest.blender.common.backdrop_veg import apply_haze, backdrop_understory_objects, set_backdrop_view  # noqa: E402
 from forest.blender.common.cameras import _ground_z, _trail_pose  # noqa: E402
@@ -40,7 +39,7 @@ from forest.blender.common.lighting import set_view_mode, setup_cycles, setup_li
 from forest.blender.common.tree_materials import set_season  # noqa: E402
 
 WORLD = REPO / "forest" / "blender" / "saving_forest_world.blend"
-OUT = REPO / "forest" / "exports" / "renders" / "c3b"
+OUT = REPO / "forest" / "exports" / "renders" / "forest"
 TREES_CFG = tomllib.loads((REPO / "forest" / "config" / "trees.toml").read_text())
 BANDS = TREES_CFG["lod"]["bands_m"]
 TRANSPARENT = int(TREES_CFG["render"]["transparent_max_bounces"])
@@ -52,7 +51,7 @@ LOD_TRIS = {k: [int(v["lods"][f"LOD{i}"]["tris"]) for i in range(4)]
 def parse():
     argv = sys.argv[sys.argv.index("--") + 1 :] if "--" in sys.argv else []
     ap = argparse.ArgumentParser()
-    ap.add_argument("--views", nargs="*", default=["aerial_top", "oblique", "trail_a", "trail_b_nw", "walk"])
+    ap.add_argument("--views", nargs="*", default=["trail_a"], help="aerial_top, oblique, trail_a, trail_b_nw, walk, ...")
     ap.add_argument("--quality", default="preview", choices=["draft", "preview"])
     ap.add_argument("--res-scale", type=float, default=1.0)
     ap.add_argument("--samples", type=int, default=0)
@@ -62,21 +61,21 @@ def parse():
     ap.add_argument("--tag", default="", help="suffix for output names / log keys (diagnostic variants)")
     ap.add_argument("--hide-obstacles", action="store_true", help="render-only: hide 30_Obstacles (obstacle before/after)")
     ap.add_argument("--hide-trees", action="store_true", help="render-only: hide 20_Trees (obstacle distribution view)")
-    ap.add_argument("--veg", default="off", choices=["off", "ground", "all"], help="vegetation layers (render-only switch)")
+    ap.add_argument("--veg", default="all", choices=["off", "ground", "all"], help="vegetation layers (render-only switch)")
     ap.add_argument("--veg-tier", default="cinematic", choices=["cinematic", "preview", "interactive"])
     ap.add_argument("--no-veg-cull", action="store_true", help="disable the render-only distance / view-cone culling")
     ap.add_argument("--engine", default="cycles", choices=["cycles", "eevee"], help="eevee = the interactive preset")
     ap.add_argument("--obstacle-placements", default=None,
                     help="render-only: re-pose obstacles in memory from another placements.json (matched 'before' views)")
-    ap.add_argument("--backdrop", default="off", choices=["off", "on"],
+    ap.add_argument("--backdrop", default="on", choices=["off", "on"],
                     help="backdrop visual-only edge / background (61_Backdrop_Vegetation); off = without it")
     ap.add_argument("--backdrop-parts", nargs="*", default=["trees", "understory", "shell"],
                     help="diagnostics: which backdrop parts to show with --backdrop on")
-    ap.add_argument("--haze", default="standard", choices=["standard", "restrained"], help="restrained = restrained world.toml [backdrop.haze] override")
+    ap.add_argument("--haze", default="restrained", choices=["standard", "restrained"], help="restrained = restrained world.toml [backdrop.haze] override")
     ap.add_argument("--litter", default="on", choices=["on", "off"], help="litter items (50_Litter); off = without them")
     ap.add_argument("--cabin", default="on", choices=["on", "off"], help="cabin (10_Cabin); off = without it")
-    ap.add_argument("--lighting-profile", default=None,
-                    help="lighting-profile render-time lighting / exposure / atmosphere profile (TOML); none = the default look")
+    ap.add_argument("--lighting-profile", default=str(REPO / "forest" / "config" / "lighting.toml"),
+                    help="light, exposure and haze of the pictures (TOML)")
     ap.add_argument("--out", default=str(OUT))
     return ap.parse_args(argv)
 
@@ -460,7 +459,7 @@ def main() -> int:
         path = out / f"{view_key}.png"
         path.parent.mkdir(parents=True, exist_ok=True)
         scene.render.filepath = str(path)
-        print(f"C3B_VIEW_START {view_key}", flush=True)
+        print(f"VIEW_START {view_key}", flush=True)
         load_start = machine_load()
         t0 = time.perf_counter()
         bpy.ops.render.render(write_still=True)
@@ -499,7 +498,7 @@ def main() -> int:
             **lods,
         }
         print(f"  {view_key}: {elapsed}s  LOD {lods['lod_counts']}  tris {lods['instanced_tris'] / 1e6:.1f}M", flush=True)
-        print(f"C3B_VIEW_DONE {view_key}", flush=True)
+        print(f"VIEW_DONE {view_key}", flush=True)
         log_path.parent.mkdir(parents=True, exist_ok=True)
         log_path.write_text(json.dumps(log, indent=2, sort_keys=True) + "\n")
     return 0

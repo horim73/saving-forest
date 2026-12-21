@@ -1,6 +1,6 @@
 """Isolated, optimized vegetation asset library from the pinned Poly Haven downloads.
 
-Run (headless, after fetch_assets.py --group vegetation and scripts/build_vegetation_asset_manifest.py):
+Run (headless, after fetch_assets.py --group vegetation):
     "$BLENDER" -b --factory-startup --disable-autoexec --python forest/blender/build_vegetation_library.py
 
 The originals in forest/assets/downloads/poly_haven/<slug>/ are never modified. Mesh objects are *appended*
@@ -38,7 +38,7 @@ REPO = Path(__file__).resolve().parents[2]
 DL = REPO / "forest" / "assets" / "downloads" / "poly_haven"
 LIB = REPO / "forest" / "assets" / "library" / "vegetation.blend"
 CATALOG = REPO / "forest" / "assets" / "vegetation_catalog.json"
-MANIFEST = REPO / "forest" / "assets" / "provenance" / "vegetation_asset_manifest.json"
+CHECKSUMS = REPO / "forest" / "assets" / "asset_checksums.json"
 STEP_HEIGHT = 0.15  # world.toml [robot_envelope] step_height_m
 
 # slug -> (layer, per-part L0 triangle cap, parts: list of (part id, L0 source object, L1 source object or None))
@@ -244,7 +244,7 @@ def main() -> int:
     bpy.ops.wm.read_factory_settings(use_empty=True)
     root = bpy.data.collections.new("99_Asset_Sources")
     bpy.context.scene.collection.children.link(root)
-    manifest = json.loads(MANIFEST.read_text())["assets"]
+    checksums = json.loads(CHECKSUMS.read_text())
     parts_out, assets_out = {}, {}
     for slug, (layer, cap, parts) in ASSETS.items():
         src = DL / slug / f"{slug}_2k.blend"
@@ -302,7 +302,7 @@ def main() -> int:
             bpy.data.objects.remove(o, do_unlink=True)
         assets_out[slug] = {"layer": layer, "parts": [p[0] for p in parts], "l0_cap_tris": cap,
                             "source_blend_sha256": sha256(src),
-                            "manifest_blend_sha256": manifest[slug]["files"][f"{slug}_2k.blend"]["sha256"],
+                            "expected_blend_sha256": checksums[f"poly_haven/{slug}"]["files"][f"{slug}_2k.blend"]["sha256"],
                             "source_tris_parts": a_src_tris, "l0_tris_parts": a_out_tris}
     # clean up: no worlds, texts or orphan data in the library
     for t in list(bpy.data.texts):
@@ -346,7 +346,7 @@ def main() -> int:
     budget["unique_tris_all_levels"] = budget["unique_tris_L0"] + budget["unique_tris_L1"]
     cat = {
         "schema": "saving_forest.vegetation_catalog/1", "step": "plant-library",
-        "library_blend": str(LIB.relative_to(REPO)), "manifest": str(MANIFEST.relative_to(REPO)),
+        "library_blend": str(LIB.relative_to(REPO)), "checksums": str(CHECKSUMS.relative_to(REPO)),
         "conventions": {"units": "m", "up": "+Z", "origin": "XY = bounding-box centre of L0; z = 0 = the scan's ground plane",
                         "levels": "L0 near / L1 far (render-only choice)", "physics": "none (visual only; soft obstacles tracked in vegetation-placement)",
                         "instancing": "link SRC_VEG_<part>_L<k> from the library"},

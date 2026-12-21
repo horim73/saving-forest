@@ -108,7 +108,7 @@ def contact_error(H, grid, center, axis, n, r, h, pose) -> dict:
 
 
 def conservative_reach(cfg: dict, layout_dir: Path):
-    """steps-from-dock grid in the most conservative vegetation route mode (as scripts/check_vegetation_sensitivity.py)."""
+    """steps-from-dock grid in the most conservative vegetation route mode."""
     from .routes import route_check
     from .vegetation import VEG_DIR, VegContext, _base_soft_extra, soft_raster
 

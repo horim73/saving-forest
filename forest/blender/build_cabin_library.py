@@ -18,7 +18,7 @@ from pathlib import Path
 import bpy
 
 REPO = Path(__file__).resolve().parents[2]
-sys.path.insert(0, str(REPO / "."))
+sys.path.insert(0, str(REPO))
 
 from forest.blender.common.cabin import build  # noqa: E402
 

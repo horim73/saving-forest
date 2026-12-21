@@ -1,6 +1,4 @@
-# Lighting / exposure / atmosphere profile. Render-time only, opt-in:
-#   render_forest.py --lighting-profile forest/config/lighting.toml
-# Without the flag every render is the default look (forest/blender/common/lighting.py presets are unchanged).
+# Light, exposure and haze of the pictures. forest/blender/render_forest.py uses it by default. The .blend file is not changed.
 #
 # Diagnosis (single-factor draft tests): the near-black enclosed forest came from the display
 # tone curve, not from missing light paths.

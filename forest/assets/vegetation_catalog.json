@@ -1,10 +1,10 @@
 {
  "assets": {
   "dandelion_01": {
+   "expected_blend_sha256": "73465cc57f6ab116beef77b003842a8bd4b82eafa4e73564533a24077ec67e36",
    "l0_cap_tris": 12000,
    "l0_tris_parts": 31863,
    "layer": "L4_forb",
-   "manifest_blend_sha256": "73465cc57f6ab116beef77b003842a8bd4b82eafa4e73564533a24077ec67e36",
    "parts": [
     "dandelion_01_a",
     "dandelion_01_b",
@@ -16,10 +16,10 @@
    "source_tris_parts": 54764
   },
   "dry_branches_medium_01": {
+   "expected_blend_sha256": "0cb5b0623501dfbc3158db391574cf720815b40608d557922654ef19527359d2",
    "l0_cap_tris": 30000,
    "l0_tris_parts": 16803,
    "layer": "L2_debris",
-   "manifest_blend_sha256": "0cb5b0623501dfbc3158db391574cf720815b40608d557922654ef19527359d2",
    "parts": [
     "dry_branches_a",
     "dry_branches_b",
@@ -29,10 +29,10 @@
    "source_tris_parts": 16803
   },
   "fern_02": {
+   "expected_blend_sha256": "cf721e00ed5bb72f0b9c3fb59b8febc7b2b9b2082f162d5a80ba3a11e4e7028d",
    "l0_cap_tris": 30000,
    "l0_tris_parts": 6232,
    "layer": "L5_fern",
-   "manifest_blend_sha256": "cf721e00ed5bb72f0b9c3fb59b8febc7b2b9b2082f162d5a80ba3a11e4e7028d",
    "parts": [
     "fern_02_a",
     "fern_02_b",
@@ -43,10 +43,10 @@
    "source_tris_parts": 6232
   },
   "fir_sapling": {
+   "expected_blend_sha256": "80e41096cffc50caf229e6f1bb7d35cc3de82c9b026945b52f7c5cebe6451985",
    "l0_cap_tris": 30000,
    "l0_tris_parts": 90000,
    "layer": "L7_sapling",
-   "manifest_blend_sha256": "80e41096cffc50caf229e6f1bb7d35cc3de82c9b026945b52f7c5cebe6451985",
    "parts": [
     "fir_sapling_a",
     "fir_sapling_b",
@@ -56,10 +56,10 @@
    "source_tris_parts": 433021
   },
   "moss_01": {
+   "expected_blend_sha256": "a4a81da265df7285997a84be09b93ff9db404ab33e32a3e76764ec184a3920a8",
    "l0_cap_tris": 200,
    "l0_tris_parts": 204,
    "layer": "L3_moss",
-   "manifest_blend_sha256": "a4a81da265df7285997a84be09b93ff9db404ab33e32a3e76764ec184a3920a8",
    "parts": [
     "moss_strand_a",
     "moss_strand_b",
@@ -78,10 +78,10 @@
    "source_tris_parts": 204
   },
   "nettle_plant": {
+   "expected_blend_sha256": "879fbd37718fce5fd33183e236e9482c3e48428517a43b565188103808f6028c",
    "l0_cap_tris": 12000,
    "l0_tris_parts": 31304,
    "layer": "L4_forb",
-   "manifest_blend_sha256": "879fbd37718fce5fd33183e236e9482c3e48428517a43b565188103808f6028c",
    "parts": [
     "nettle_medium_a",
     "nettle_medium_b",
@@ -94,10 +94,10 @@
    "source_tris_parts": 31304
   },
   "pine_sapling_small": {
+   "expected_blend_sha256": "be93e781626ac672e8e5c8b52953dd41db7c135cdec85abd5a8b2d9cae02966a",
    "l0_cap_tris": 30000,
    "l0_tris_parts": 90000,
    "layer": "L7_sapling",
-   "manifest_blend_sha256": "be93e781626ac672e8e5c8b52953dd41db7c135cdec85abd5a8b2d9cae02966a",
    "parts": [
     "pine_sapling_small_a",
     "pine_sapling_small_b",
@@ -107,10 +107,10 @@
    "source_tris_parts": 398144
   },
   "root_cluster_02": {
+   "expected_blend_sha256": "4f298dd65899622724eb74deecaf283eddf5e6cbd2929345de96dd7548a806ea",
    "l0_cap_tris": 20000,
    "l0_tris_parts": 97469,
    "layer": "L2_roots",
-   "manifest_blend_sha256": "4f298dd65899622724eb74deecaf283eddf5e6cbd2929345de96dd7548a806ea",
    "parts": [
     "root_cluster_02_b",
     "root_cluster_02_c",
@@ -124,10 +124,10 @@
    "source_tris_parts": 125702
   },
   "shrub_02": {
+   "expected_blend_sha256": "e6e06c7bb4e867c4b025dd0961d087425acfc257716b9a1031a41081615b1f15",
    "l0_cap_tris": 30000,
    "l0_tris_parts": 27254,
    "layer": "L6_shrub",
-   "manifest_blend_sha256": "e6e06c7bb4e867c4b025dd0961d087425acfc257716b9a1031a41081615b1f15",
    "parts": [
     "shrub_02_a",
     "shrub_02_b",
@@ -138,10 +138,10 @@
    "source_tris_parts": 27254
   },
   "shrub_03": {
+   "expected_blend_sha256": "23b5e7f9b6c6312930b474bc5e5c4b76b0c589a08a414c03001d480820cdfc37",
    "l0_cap_tris": 12000,
    "l0_tris_parts": 8287,
    "layer": "L4_forb",
-   "manifest_blend_sha256": "23b5e7f9b6c6312930b474bc5e5c4b76b0c589a08a414c03001d480820cdfc37",
    "parts": [
     "shrub_03_a",
     "shrub_03_b",
@@ -152,10 +152,10 @@
    "source_tris_parts": 8287
   },
   "shrub_04": {
+   "expected_blend_sha256": "89469bce9d46beabcadcd41a6296ab38f79be864d8328ded0384e14de70d297c",
    "l0_cap_tris": 12000,
    "l0_tris_parts": 27327,
    "layer": "L4_forb",
-   "manifest_blend_sha256": "89469bce9d46beabcadcd41a6296ab38f79be864d8328ded0384e14de70d297c",
    "parts": [
     "shrub_04_a",
     "shrub_04_b",
@@ -166,10 +166,10 @@
    "source_tris_parts": 27327
   },
   "weed_plant_02": {
+   "expected_blend_sha256": "a958ea51f16cf5e3cd69fe8e7e62cff2d098e2599f55aed597b171c4853250cd",
    "l0_cap_tris": 12000,
    "l0_tris_parts": 11116,
    "layer": "L4_forb",
-   "manifest_blend_sha256": "a958ea51f16cf5e3cd69fe8e7e62cff2d098e2599f55aed597b171c4853250cd",
    "parts": [
     "weed_02_a",
     "weed_02_b",
@@ -182,7 +182,7 @@
   }
  },
  "budget": {
-  "build_s": 17.5,
+  "build_s": 18.1,
   "library_mb": 22.44,
   "parts": 60,
   "source_tris_evaluated": 1140158,
@@ -196,7 +196,7 @@
   "unique_tris_L1": 101300,
   "unique_tris_all_levels": 539159
  },
- "step": "plant-library",
+ "checksums": "forest/assets/asset_checksums.json",
  "conventions": {
   "instancing": "link SRC_VEG_<part>_L<k> from the library",
   "levels": "L0 near / L1 far (render-only choice)",
@@ -868,7 +868,6 @@
   }
  },
  "library_blend": "forest/assets/library/vegetation.blend",
- "manifest": "forest/assets/provenance/vegetation_asset_manifest.json",
  "parts": {
   "dandelion_01_a": {
    "above_step_height": true,
@@ -3774,6 +3773,7 @@
   }
  },
  "schema": "saving_forest.vegetation_catalog/1",
+ "step": "plant-library",
  "textures": {
   "dandelion_01_alpha_1024.png": {
    "asset": "dandelion_01",

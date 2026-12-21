@@ -33,7 +33,6 @@ from mathutils.bvhtree import BVHTree
 
 REPO = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(REPO))
-sys.path.insert(0, str(REPO / "."))
 
 from forest.blender.common.backdrop import build_backdrop_ring, build_diorama_skirt  # noqa: E402
 from forest.blender.common.cameras import RENDER_PRESETS, setup_cameras  # noqa: E402

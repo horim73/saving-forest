@@ -4,8 +4,7 @@
 
 10_Cabin/{10_Cabin_Exterior, 10_Cabin_Interior, 10_Cabin_Utility} each hold one empty instancing the linked
 SRC_CABIN_<group> collection at the identity transform (the parts are built in world coordinates). Verifies that the
-existing content is untouched (terrain, 565 trees/obstacles, vegetation, Backdrop_Ring, backdrop vegetation) and
-archives the world without it once to forest/exports/archive/before_cabin/. Report:
+existing content is untouched (terrain, 565 trees/obstacles, vegetation, Backdrop_Ring, backdrop vegetation). Report:
 forest/exports/validation/cabin_report.json
 """
 
@@ -13,7 +12,6 @@ from __future__ import annotations
 
 import hashlib
 import json
-import shutil
 import sys
 import time
 from pathlib import Path
@@ -23,16 +21,13 @@ import numpy as np
 
 REPO = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(REPO))
-sys.path.insert(0, str(REPO / "."))
 
-from build_backdrop_vegetation import mesh_sig, veg_sig  # noqa: E402
-from build_vegetation import forest_signature  # noqa: E402
-
+from forest.blender.build_backdrop_vegetation import mesh_sig, veg_sig  # noqa: E402
+from forest.blender.build_vegetation import forest_signature  # noqa: E402
 from forest.blender.common.collections import get_or_create, scaffold_all  # noqa: E402
 
 WORLD = REPO / "forest" / "blender" / "saving_forest_world.blend"
 LIB = REPO / "forest" / "assets" / "library" / "cabin.blend"
-BACKUP = REPO / "forest" / "exports" / "archive" / "before_cabin" / "saving_forest_world.blend"
 REPORT = REPO / "forest" / "exports" / "validation" / "cabin_report.json"
 GROUPS = ("Exterior", "Interior", "Utility")
 
@@ -48,9 +43,6 @@ def backdrop_sig() -> str:
 
 def main() -> int:
     t0 = time.perf_counter()
-    if not BACKUP.exists():
-        BACKUP.parent.mkdir(parents=True, exist_ok=True)
-        shutil.copy2(WORLD, BACKUP)
     bpy.ops.wm.open_mainfile(filepath=str(WORLD))
     rep: dict = {"step": "cabin", "pass": True, "issues": []}
 

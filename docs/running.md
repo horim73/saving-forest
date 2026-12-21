@@ -15,7 +15,7 @@ uv run python scripts/build_physics.py
 uv run python scripts/run_mission.py
 ```
 
-This is the mission from the film: seven cans, full physics, both walking networks and the simulated cameras. It covers about 18 minutes of simulated time and took 12 minutes on an Apple M5 laptop and 50 minutes on a cluster node with x86 processors.
+This is the mission in the pictures: seven cans, full physics, both walking networks and the simulated cameras. It covers about 18 minutes of simulated time and took 12 minutes on an Apple M5 laptop and 50 minutes on a cluster node with x86 processors.
 
 Every run writes a new folder in `runs/`:
 
@@ -75,23 +75,17 @@ The pictures show a run from 10 December 2026 on a Linux cluster, made with an e
 | Largest slip of a can in the gripper | 1.16 mm | 1.17 mm |
 | Distance walked | 127.1 m | 127.2 m |
 | Simulated time | 1,093.6 s | 1,136.0 s |
-| Real time | 50 min | 12 min |
+| Real time | 50 min, saving much more data | 12 min |
 | Computer | x86-64, Linux | Apple M5, macOS 27.2 |
 | Python, MuJoCo, NumPy | 3.11.18, 4.0.1, 2.4.6 | the same |
 
 The two runs don't match to the last digit, and they can't: the two processors round differently, and small differences grow in a simulation with contacts. The robots were less than 1 mm apart for the first 38 seconds and never more than 4 cm away from each other's path.
 
-The difference in time comes from two pickups. The fourth can was put away 6 seconds faster. At the fifth can, the check before closing the gripper refused, so the arm went back, the robot stepped closer and the second try worked. That cost 49 seconds. The check allows for an error of 5 mm in the camera's estimate, and at this can an estimate that is 1 or 2 mm off can be enough to make it refuse.
+The difference in time comes from two pickups. The fourth can was put away 6 seconds faster. At the fifth can, the check before closing the gripper refused, so the arm went back, the robot stepped closer and the second try worked. That cost 49 seconds. The run doesn't record which part of that check failed. Repeating the check afterwards gives a likely reason: at the can's true position the grasp is fine, but if the camera's estimate is 1 or 2 mm off in the wrong direction, the check refuses. That is true at the other cans too, so a second try can happen at any of them.
 
 ## Build the forest you see
 
-The Blender scene needs [Blender](https://www.blender.org/) 5.3 and the CC0 textures and models, which are downloaded and not stored here:
-
-```bash
-uv run python scripts/fetch_assets.py
-```
-
-The scripts in `forest/blender/` then build the scene step by step. [Forest](forest.md) lists the order.
+The detailed forest in the pictures is made with [Blender](https://www.blender.org/). [Forest](forest.md#how-the-picture-is-made) has the commands. The mission doesn't need it.
 
 ## Change something
 
