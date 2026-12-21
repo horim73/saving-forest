@@ -95,27 +95,34 @@ def _unzip(zip_path: Path, out_dir: Path) -> None:
 CHECKSUMS = REPO / "forest" / "assets" / "asset_checksums.json"
 
 
-def record_checksums(assets: list[dict], out_dir: Path) -> None:
-    """Record SHA-256 + size of every downloaded file (provenance; re-run is idempotent)."""
-    book = json.loads(CHECKSUMS.read_text()) if CHECKSUMS.exists() else {}
+def file_checksums(folder: Path) -> dict:
+    files = {}
+    for f in sorted(folder.rglob("*")):
+        if f.is_file() and f.name not in (".done", ".DS_Store") and not f.name.endswith(".tmp"):
+            with open(f, "rb") as fh:
+                files[str(f.relative_to(folder))] = {"sha256": hashlib.file_digest(fh, "sha256").hexdigest(), "bytes": f.stat().st_size}
+    return files
+
+
+def check_downloads(assets: list[dict], out_dir: Path, list_file: Path = CHECKSUMS, update: bool = False) -> list[str]:
+    """Compare the downloaded files with the published checksums and return what differs. Assets that are not in the list yet are
+    added; `update` replaces the entries of the others too."""
+    book = json.loads(list_file.read_text()) if list_file.exists() else {}
+    changed, new = [], False
     for a in assets:
-        d = out_dir / a["source"] / a["slug"]
-        if not d.is_dir():
+        key, folder = f"{a['source']}/{a['slug']}", out_dir / a["source"] / a["slug"]
+        if not folder.is_dir():
             continue
-        files = {}
-        for f in sorted(d.rglob("*")):
-            if f.is_file() and f.name != ".done" and not f.name.endswith(".tmp") and f.name != ".DS_Store":
-                h = hashlib.sha256()
-                with open(f, "rb") as fh:
-                    for chunk in iter(lambda: fh.read(1 << 20), b""):
-                        h.update(chunk)
-                files[str(f.relative_to(d))] = {"sha256": h.hexdigest(), "bytes": f.stat().st_size}
-        book[f"{a['source']}/{a['slug']}"] = {
-            "group": a.get("group"), "resolution": a.get("resolution"),
-            "license": a.get("license"), "author": a.get("author"), "files": files,
-        }
-    CHECKSUMS.write_text(json.dumps(book, indent=1, sort_keys=True) + "\n")
-    print(f"Checksums recorded in {CHECKSUMS.relative_to(REPO)}")
+        files = file_checksums(folder)
+        if key in book and not update:
+            changed += [f"{key}/{name}" for name, want in book[key]["files"].items() if files.get(name) != want]
+            continue
+        book[key] = {k: a.get(k) for k in ("group", "resolution", "license", "author")} | {"files": files}
+        new = True
+    if new:
+        list_file.write_text(json.dumps(book, indent=1, sort_keys=True) + "\n")
+        print(f"Checksums added to {list_file.name}")
+    return changed
 
 
 # ---------------------------------------------------------------------------
@@ -314,6 +321,7 @@ def main() -> int:
     ap.add_argument("--all", action="store_true", help="Fetch all groups")
     ap.add_argument("--force", action="store_true", help="Re-download even if .done marker exists")
     ap.add_argument("--dry-run", action="store_true", help="Print what would be downloaded, do nothing")
+    ap.add_argument("--update-checksums", action="store_true", help="Replace the published checksums by those of the downloads")
     ap.add_argument("--sources", default=str(ASSET_SOURCES), metavar="FILE", help="asset_sources.toml path")
     args = ap.parse_args()
 
@@ -362,16 +370,22 @@ def main() -> int:
         if not ok:
             failures.append(f"{source}/{slug}")
 
-    if not args.dry_run:
-        record_checksums(to_fetch, DOWNLOADS)
+    changed = [] if args.dry_run else check_downloads(to_fetch, DOWNLOADS, update=args.update_checksums)
+    if changed:
+        print(f"\nNOT THE SAME FILES as in {CHECKSUMS.name} ({len(changed)}):")
+        for f in changed:
+            print(f"  {f}")
+        print("Delete the folder and download again. If the source has a new version, look at it first, then use --update-checksums.")
 
     if failures:
         print(f"\nFAILED ({len(failures)}):")
         for f in failures:
             print(f"  {f}")
+    if failures or changed:
         return 1
 
-    print(f"\nAll downloads complete.  ({len(to_fetch) - len(failures)}/{len(to_fetch)} ok)")
+    if not args.dry_run:
+        print(f"\nAll downloads complete, checksums match.  ({len(to_fetch)} assets)")
     return 0
 
 

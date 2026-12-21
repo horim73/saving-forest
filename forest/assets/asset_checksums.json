@@ -1,7 +1,6 @@
 {
  "ambientcg/Bark001": {
   "author": "ambientCG",
-  "group": "trees",
   "files": {
    "Bark001.png": {
     "bytes": 448809,
@@ -48,12 +47,12 @@
     "sha256": "23424fa512fe6bdf111a6db925fa51604b01a52cf1f4e5cfc77a3a45771530bc"
    }
   },
+  "group": "trees",
   "license": "CC0",
   "resolution": "2K-JPG"
  },
  "ambientcg/Bark005": {
   "author": "ambientCG",
-  "group": "trees",
   "files": {
    "Bark005.png": {
     "bytes": 266580,
@@ -104,12 +103,12 @@
     "sha256": "779d047503511e832cc5447131a63842de09ed0b254102c75fffe43353c9f64b"
    }
   },
+  "group": "trees",
   "license": "CC0",
   "resolution": "2K-JPG"
  },
  "ambientcg/Bark014": {
   "author": "ambientCG",
-  "group": "trees",
   "files": {
    "Bark014.png": {
     "bytes": 471925,
@@ -160,12 +159,12 @@
     "sha256": "397cfd3e56b427f1176be6eac3db9ee412cc32c1afeba5a0b3441bd30c31e3f2"
    }
   },
+  "group": "trees",
   "license": "CC0",
   "resolution": "2K-JPG"
  },
  "ambientcg/LeafSet004": {
   "author": "ambientCG",
-  "group": "trees",
   "files": {
    "LeafSet004.png": {
     "bytes": 105667,
@@ -220,12 +219,12 @@
     "sha256": "93fab0aa1995f50c17b938d76358f25c450b3e579f83973f51ad719362516321"
    }
   },
+  "group": "trees",
   "license": "CC0",
   "resolution": "2K-JPG"
  },
  "ambientcg/LeafSet006": {
   "author": "ambientCG",
-  "group": "trees",
   "files": {
    "LeafSet006.png": {
     "bytes": 151441,
@@ -276,12 +275,12 @@
     "sha256": "308621ee17a4f0e75642d27df749b723820fe9ef7674c43c48417fe027caeede"
    }
   },
+  "group": "trees",
   "license": "CC0",
   "resolution": "2K-JPG"
  },
  "ambientcg/LeafSet007": {
   "author": "ambientCG",
-  "group": "trees",
   "files": {
    "LeafSet007.png": {
     "bytes": 84689,
@@ -332,12 +331,12 @@
     "sha256": "a45670346dd3faa4438a4d0521bc827f161ac63a984602645e15e6f6ae8fa297"
    }
   },
+  "group": "trees",
   "license": "CC0",
   "resolution": "2K-JPG"
  },
  "ambientcg/LeafSet019": {
   "author": "ambientCG",
-  "group": "trees",
   "files": {
    "LeafSet019.png": {
     "bytes": 247224,
@@ -388,12 +387,12 @@
     "sha256": "a008faecd8f0810b3581efa8f99b074bf89c9be540eb6ddab5cc1ece90b43528"
    }
   },
+  "group": "trees",
   "license": "CC0",
   "resolution": "2K-JPG"
  },
  "ambientcg/LeafSet024": {
   "author": "ambientCG",
-  "group": "trees",
   "files": {
    "LeafSet024.png": {
     "bytes": 195145,
@@ -444,12 +443,12 @@
     "sha256": "b7352826886f45cc50e9823bf9c81effd58aa4dea06bd0f86d7e509876879062"
    }
   },
+  "group": "trees",
   "license": "CC0",
   "resolution": "2K-JPG"
  },
  "poly_haven/ArmChair_01": {
   "author": "Kirill Sannikov",
-  "group": "cabin",
   "files": {
    "ArmChair_01_2k.blend": {
     "bytes": 344664,
@@ -472,12 +471,12 @@
     "sha256": "08ed960815c0292e086b5dd240c5c27fcd95df1185be02128292d44367d22f31"
    }
   },
+  "group": "cabin",
   "license": "CC0",
   "resolution": "2k"
  },
  "poly_haven/Lantern_01": {
   "author": "Rajil Jose Macatangay",
-  "group": "cabin",
   "files": {
    "Lantern_01_2k.blend": {
     "bytes": 940114,
@@ -504,12 +503,12 @@
     "sha256": "430857f788bf06a0740117942f28085af2838f2e36c760192a4ce45c729c0f33"
    }
   },
+  "group": "cabin",
   "license": "CC0",
   "resolution": "2k"
  },
  "poly_haven/Rockingchair_01": {
   "author": "Jorge Camacho",
-  "group": "cabin",
   "files": {
    "Rockingchair_01_2k.blend": {
     "bytes": 443318,
@@ -532,12 +531,12 @@
     "sha256": "bcd2bc3c77bb7874a0561f5237003f4157d0fe7e9183f35a5e5796778eb2e3e2"
    }
   },
+  "group": "cabin",
   "license": "CC0",
   "resolution": "2k"
  },
  "poly_haven/Shelf_01": {
-  "author": "Gabriel Radić",
-  "group": "cabin",
+  "author": "Gabriel Radi\u0107",
   "files": {
    "Shelf_01_2k.blend": {
     "bytes": 125360,
@@ -560,12 +559,12 @@
     "sha256": "0b4da45170f964fe2b67759d2f8418800907c95babb8bfec583e99d162d17df8"
    }
   },
+  "group": "cabin",
   "license": "CC0",
   "resolution": "2k"
  },
  "poly_haven/Sofa_01": {
   "author": "Kirill Sannikov",
-  "group": "cabin",
   "files": {
    "Sofa_01_2k.blend": {
     "bytes": 275611,
@@ -588,12 +587,12 @@
     "sha256": "cf184b932c51f2212678e205429c3a1987a312eee4d5878914733ef4722769f5"
    }
   },
+  "group": "cabin",
   "license": "CC0",
   "resolution": "2k"
  },
  "poly_haven/WoodenTable_01": {
   "author": "Ethan Place",
-  "group": "cabin",
   "files": {
    "WoodenTable_01_2k.blend": {
     "bytes": 147801,
@@ -616,12 +615,12 @@
     "sha256": "2b58a4581cbca727308ec34721d282943a36b71b3f8cf0a3f47094c8aeb1c2e2"
    }
   },
+  "group": "cabin",
   "license": "CC0",
   "resolution": "2k"
  },
  "poly_haven/book_encyclopedia_set_01": {
   "author": "John Malcolm",
-  "group": "cabin",
   "files": {
    "book_encyclopedia_set_01_2k.blend": {
     "bytes": 1619208,
@@ -656,12 +655,12 @@
     "sha256": "034cb60d6a3b75a9ffafd12522837ada345f3a5c9eb189b7414819a6be088982"
    }
   },
+  "group": "cabin",
   "license": "CC0",
   "resolution": "2k"
  },
  "poly_haven/boulder_01": {
   "author": "Rico Cilliers",
-  "group": "obstacles",
   "files": {
    "boulder_01_2k.blend": {
     "bytes": 5370331,
@@ -680,12 +679,44 @@
     "sha256": "8d295ee0bcbebecfc1c92ab159828a33a69095fada961a7d6ae46df3cc986aca"
    }
   },
+  "group": "obstacles",
+  "license": "CC0",
+  "resolution": "2k"
+ },
+ "poly_haven/brown_mud_leaves_01": {
+  "author": "Rob Tuytel",
+  "files": {
+   "brown_mud_leaves_01_2k.blend": {
+    "bytes": 213185,
+    "sha256": "81e6a85e34788d9f8e673928766a67ddeca409d92183ebe47f9db57fcdea72c3"
+   },
+   "brown_mud_leaves_01_arm_2k.jpg": {
+    "bytes": 3697743,
+    "sha256": "a80135a30b7ea0f29f093269acae10f83d327dcc0a20bc10083da59843988c15"
+   },
+   "brown_mud_leaves_01_diff_2k.jpg": {
+    "bytes": 4539452,
+    "sha256": "29c997d77f56e4ea16d3e998a306be0c17fddb28ab4822657c7cd8249040ffda"
+   },
+   "brown_mud_leaves_01_disp_2k.png": {
+    "bytes": 6888729,
+    "sha256": "a6d41eee4c01717b7b0b71e6fbd9a46b903312ee440c3ada3d3c013cafc65263"
+   },
+   "brown_mud_leaves_01_nor_gl_2k.jpg": {
+    "bytes": 5688696,
+    "sha256": "b6ec386e00d9d2a1c3a1da6a98a67066b0dfaa88ddb779341df29700cf081bdf"
+   },
+   "brown_mud_leaves_01_rough_2k.jpg": {
+    "bytes": 2421908,
+    "sha256": "9556215f5fef905c37cdf19c77aef7822f124890f8fb7dcce65d57c5eafc0ca5"
+   }
+  },
+  "group": "ground",
   "license": "CC0",
   "resolution": "2k"
  },
  "poly_haven/chinese_hackberry_bark": {
   "author": "Charlotte Baglioni",
-  "group": "trees",
   "files": {
    "chinese_hackberry_bark_arm_2k.jpg": {
     "bytes": 4265720,
@@ -708,12 +739,12 @@
     "sha256": "a1e0cc8bee597c4f4e3577804d2489aca7ec312a0be1322fe37f8177ab5a1208"
    }
   },
+  "group": "trees",
   "license": "CC0",
   "resolution": "2k"
  },
  "poly_haven/dandelion_01": {
   "author": "Rob Tuytel (photography), Rico Cilliers (modeling)",
-  "group": "vegetation",
   "files": {
    "dandelion_01_2k.blend": {
     "bytes": 1416013,
@@ -740,12 +771,12 @@
     "sha256": "8550f55713ecf756ece5009e3aba10e2b0a39a92839d196c59973d985fe150c5"
    }
   },
+  "group": "vegetation",
   "license": "CC0",
   "resolution": "2k"
  },
  "poly_haven/dead_tree_trunk": {
   "author": "Rob Tuytel",
-  "group": "obstacles",
   "files": {
    "dead_tree_trunk_2k.blend": {
     "bytes": 4790671,
@@ -764,12 +795,12 @@
     "sha256": "f72ac7b64b3c2c5fc82aabace676fd328e05d2902f9e3e8602821b67a4dd6b66"
    }
   },
+  "group": "obstacles",
   "license": "CC0",
   "resolution": "2k"
  },
  "poly_haven/dead_tree_trunk_02": {
   "author": "Jenelle van Heerden (photography), Rico Cilliers (processing)",
-  "group": "obstacles",
   "files": {
    "dead_tree_trunk_02_2k.blend": {
     "bytes": 5754548,
@@ -788,12 +819,12 @@
     "sha256": "f26ea9ee02227c0c58c0508979554d245d9a0503e185cc42a2e8b97c40ee3451"
    }
   },
+  "group": "obstacles",
   "license": "CC0",
   "resolution": "2k"
  },
  "poly_haven/dry_branches_medium_01": {
   "author": "Rico Cilliers",
-  "group": "vegetation",
   "files": {
    "dry_branches_medium_01_2k.blend": {
     "bytes": 768242,
@@ -812,12 +843,44 @@
     "sha256": "f7bfa4b67e9102435002f26b3d567112c68fc7291e193874e955b00bfeb022f5"
    }
   },
+  "group": "vegetation",
+  "license": "CC0",
+  "resolution": "2k"
+ },
+ "poly_haven/excavated_soil_wall": {
+  "author": "Amal Kumar",
+  "files": {
+   "excavated_soil_wall_2k.blend": {
+    "bytes": 238846,
+    "sha256": "7bc952ff773af7872242e9e220bddf6a24151051a8771519f54bdaed461243a5"
+   },
+   "excavated_soil_wall_arm_2k.jpg": {
+    "bytes": 3058402,
+    "sha256": "155d7c514946da3513bdb7f531c745bca1d658acdba223d155486b777faa5bb8"
+   },
+   "excavated_soil_wall_diff_2k.jpg": {
+    "bytes": 2659985,
+    "sha256": "228effbe6848a4c95ac18030ea9a5de59a2fdd98f1ffb00ff16ac8e49920df9b"
+   },
+   "excavated_soil_wall_disp_2k.png": {
+    "bytes": 6097177,
+    "sha256": "9e032ddb5ad5e37f756f72d453d76982cf129c093a63789517cdd8edcb384c9a"
+   },
+   "excavated_soil_wall_nor_gl_2k.jpg": {
+    "bytes": 4892651,
+    "sha256": "95aec73af2943290156d352044e8d1daff40b99512948232ab46096e6d37b56d"
+   },
+   "excavated_soil_wall_rough_2k.jpg": {
+    "bytes": 1268781,
+    "sha256": "da6ce26f820e43ff41aee784868b66e4ef5febcb96437f28abbd2048fc7cfe70"
+   }
+  },
+  "group": "ground",
   "license": "CC0",
   "resolution": "2k"
  },
  "poly_haven/fern_02": {
   "author": "Rob Tuytel (scanning), Rico Cilliers (modeling)",
-  "group": "vegetation",
   "files": {
    "fern_02_2k.blend": {
     "bytes": 262018,
@@ -840,12 +903,12 @@
     "sha256": "877fd64af4d815a2522700c676b2c32c6f075ce8bca59c6a2d267309b2fca550"
    }
   },
+  "group": "vegetation",
   "license": "CC0",
   "resolution": "2k"
  },
  "poly_haven/fir_sapling": {
   "author": "Rob Tuytel (photography), Rico Cilliers (modeling)",
-  "group": "vegetation",
   "files": {
    "fir_sapling_2k.blend": {
     "bytes": 12383763,
@@ -888,12 +951,140 @@
     "sha256": "10e867fc55e3a7bd1d1985e401c756ccbd09a90279ef4971694bd18b9dee11f6"
    }
   },
+  "group": "vegetation",
+  "license": "CC0",
+  "resolution": "2k"
+ },
+ "poly_haven/forest_floor": {
+  "author": "eye-candy.xyz",
+  "files": {
+   "forest_floor_2k.blend": {
+    "bytes": 225923,
+    "sha256": "d91f7478f5530077151f18cdd3e472aeea644279794c6e9c9675ef44f27d9bd2"
+   },
+   "forest_floor_arm_2k.jpg": {
+    "bytes": 3926636,
+    "sha256": "c5d7ae6d2f6a5b801235b0592e62e67c05f25d41d3f5abd8a68565fdec52fbe9"
+   },
+   "forest_floor_diff_2k.jpg": {
+    "bytes": 5452936,
+    "sha256": "308bc5f916dcc113bf276cbfdc411bed48b6a9ce5e3bc0c228faa3d54acf125d"
+   },
+   "forest_floor_disp_2k.png": {
+    "bytes": 9688528,
+    "sha256": "29210ea1d71937d4e7054db9a9e3b7f9606786c9ca37b4645d9715b5ecd88259"
+   },
+   "forest_floor_nor_gl_2k.jpg": {
+    "bytes": 5367757,
+    "sha256": "27ea9cf7778fd3f5eacc24159d2cfc040878125c2289c3bccc49be5806e87bd1"
+   },
+   "forest_floor_rough_2k.jpg": {
+    "bytes": 3242269,
+    "sha256": "fcc6b3ed06b2b60912c626554f5738417f8ac129ddfae8e0610d47c82a899d7f"
+   }
+  },
+  "group": "ground",
+  "license": "CC0",
+  "resolution": "2k"
+ },
+ "poly_haven/forest_leaves_02": {
+  "author": "Rob Tuytel",
+  "files": {
+   "forest_leaves_02_2k.blend": {
+    "bytes": 279640,
+    "sha256": "c15bf0ddcb9a9108b48d6fa131a26307c1881c80d6506666e877e3f8e99267a6"
+   },
+   "forest_leaves_02_arm_2k.jpg": {
+    "bytes": 1066850,
+    "sha256": "d8423b522d86285e26036d27fc51f4db7b8c6716b1558deb4575b288e14c28b7"
+   },
+   "forest_leaves_02_diffuse_2k.jpg": {
+    "bytes": 1668009,
+    "sha256": "9c38b2b151a0415457a6914966422cfca5a546c94674442e5395e0b1e908a196"
+   },
+   "forest_leaves_02_disp_2k.png": {
+    "bytes": 6503840,
+    "sha256": "97a110abde191c2cf1dd30cf93c169c9e4395792568a4a7dd3757571f5a704bd"
+   },
+   "forest_leaves_02_nor_gl_2k.jpg": {
+    "bytes": 2323898,
+    "sha256": "af0346114834c347a8d6a138f6ea16a97b0bec8d6e4db32c24f1c7e482163235"
+   },
+   "forest_leaves_02_rough_2k.jpg": {
+    "bytes": 723748,
+    "sha256": "ed2dd60a10242640b1738760015cfae85c8526a79dbf5da563fdffdf30828eae"
+   }
+  },
+  "group": "ground",
+  "license": "CC0",
+  "resolution": "2k"
+ },
+ "poly_haven/forrest_ground_01": {
+  "author": "Rob Tuytel",
+  "files": {
+   "forrest_ground_01_2k.blend": {
+    "bytes": 275809,
+    "sha256": "11058cf1bf5bb476877896ff9d7c2069fb2aadf134e8a8f3d49da2d6b95807f0"
+   },
+   "forrest_ground_01_arm_2k.jpg": {
+    "bytes": 1160819,
+    "sha256": "abc91717bc60c831f2cd86ad06a5c575ac0e5bd11870b1e7b6dcefc122fc64db"
+   },
+   "forrest_ground_01_diff_2k.jpg": {
+    "bytes": 3077552,
+    "sha256": "e4d557ff61a0b42712a58e8a2e91c6010738977d4e172b7af47abd7d406ae735"
+   },
+   "forrest_ground_01_disp_2k.png": {
+    "bytes": 8254943,
+    "sha256": "1d8cb8bbe9039ee2cd22068d457617a1748170405aacd49d33fcf637e08bb12b"
+   },
+   "forrest_ground_01_nor_gl_2k.jpg": {
+    "bytes": 5551101,
+    "sha256": "aa23fa930c6303490f842f7c016c19d838263e8e4538d42508a9332e3fd76b69"
+   },
+   "forrest_ground_01_rough_2k.jpg": {
+    "bytes": 920422,
+    "sha256": "e09258c7f055156a7607f1b21dccf38c7efd847e7d030271d5ffcc4a722df37d"
+   }
+  },
+  "group": "ground",
+  "license": "CC0",
+  "resolution": "2k"
+ },
+ "poly_haven/gravel_floor": {
+  "author": "Jenelle van Heerden (processing), Matterfield (photography)",
+  "files": {
+   "gravel_floor_2k.blend": {
+    "bytes": 233443,
+    "sha256": "076d247d0df888b4348ffb4bc72cce4be7e23710b24e688f04bbb4f384f53952"
+   },
+   "gravel_floor_arm_2k.jpg": {
+    "bytes": 4154631,
+    "sha256": "317660ec744ea2598fba1522771659b1fb3592d1b740be05de09a4bfa7b82a98"
+   },
+   "gravel_floor_diff_2k.jpg": {
+    "bytes": 4986779,
+    "sha256": "98d19a873c896682fa1c2d5257262fde7630c8e0b5079485c7ca0a4e8738c42b"
+   },
+   "gravel_floor_disp_2k.png": {
+    "bytes": 7131478,
+    "sha256": "d91056912e9abfcc80fbed1340f870a126a1b1a66ddc4e1a244e20a940b4c2ec"
+   },
+   "gravel_floor_nor_gl_2k.jpg": {
+    "bytes": 6139007,
+    "sha256": "a0de44a5600edf5ede9efdef18c996a1c4c4a2326842ef9cd6a3e19356fa6af7"
+   },
+   "gravel_floor_rough_2k.jpg": {
+    "bytes": 2840343,
+    "sha256": "696b03f23ff3e3cdee5f48fa16b1ab15ab03df1f8f19a5e661445a054d2a1fb1"
+   }
+  },
+  "group": "ground",
   "license": "CC0",
   "resolution": "2k"
  },
  "poly_haven/hatchet": {
   "author": "James Ray Cock (texturing), Ulan Cabanilla (modeling)",
-  "group": "cabin",
   "files": {
    "hatchet_2k.blend": {
     "bytes": 1746109,
@@ -916,12 +1107,100 @@
     "sha256": "2a6bfb33c71e00daa93f247d717860f13af7ecb388956e8392ee6836298a1bb8"
    }
   },
+  "group": "cabin",
+  "license": "CC0",
+  "resolution": "2k"
+ },
+ "poly_haven/kloofendal_48d_partly_cloudy_puresky": {
+  "author": "Greg Zaal (original), Jarod Guest (sky edits)",
+  "files": {
+   "kloofendal_48d_partly_cloudy_puresky_4k.hdr": {
+    "bytes": 20674857,
+    "sha256": "3061c00a16ecae748e84fd6c44c04804f539c118bb66325db858bad87b11bf88"
+   }
+  },
+  "group": "ground",
+  "license": "CC0",
+  "resolution": "4k"
+ },
+ "poly_haven/kloofendal_misty_morning_puresky": {
+  "author": "Greg Zaal",
+  "files": {
+   "kloofendal_misty_morning_puresky_4k.hdr": {
+    "bytes": 12659983,
+    "sha256": "604aa1d0db357a0a786b85047f0e29f73e262afc9da13b79262d9ab5e71e7307"
+   }
+  },
+  "group": "ground",
+  "license": "CC0",
+  "resolution": "4k"
+ },
+ "poly_haven/leaf_scattered_gravel": {
+  "author": "Dimitrios Savva",
+  "files": {
+   "leaf_scattered_gravel_2k.blend": {
+    "bytes": 211961,
+    "sha256": "0cdbef0b1a0a06d4bb9d5a414c8666a52c0ef964134a5ba964caf540b9c1015f"
+   },
+   "leaf_scattered_gravel_arm_2k.jpg": {
+    "bytes": 3920551,
+    "sha256": "b560f973bf8c9b17e2a976c4ce3bb554c5062462c531d0a89713a746551a09d1"
+   },
+   "leaf_scattered_gravel_diff_2k.jpg": {
+    "bytes": 3713229,
+    "sha256": "f81bd1e3b2395ea7c08c7afaf8646d98b6dd1eed588fe0569230f37da69fbd36"
+   },
+   "leaf_scattered_gravel_disp_2k.png": {
+    "bytes": 6714090,
+    "sha256": "715868825e498518c60d4bf0334c70a1adfea4572c67d093da7a71b825ec3bf5"
+   },
+   "leaf_scattered_gravel_nor_gl_2k.jpg": {
+    "bytes": 5327258,
+    "sha256": "68e43b0a8a09aa9f55b0786255d5757e4a843d04955f4fe4b9fcedc5066392c8"
+   },
+   "leaf_scattered_gravel_rough_2k.jpg": {
+    "bytes": 2438034,
+    "sha256": "f2ef61e44cc32583d3e5d4b8e23a48c50caa851206d6f28a05201606027a0496"
+   }
+  },
+  "group": "ground",
+  "license": "CC0",
+  "resolution": "2k"
+ },
+ "poly_haven/leaves_forest_ground": {
+  "author": "Dario Barresi (processing), Dimitrios Savva (photography)",
+  "files": {
+   "leaves_forest_ground_2k.blend": {
+    "bytes": 226853,
+    "sha256": "c10bee5836ca00be1961c68fab3348b0089d62ba4947ae057d7d7b2dad620cb7"
+   },
+   "leaves_forest_ground_arm_2k.jpg": {
+    "bytes": 3601680,
+    "sha256": "95a3652c4af181225d90f9c22f6bc1e8401073f41cf8ae42c7f929802ce64f5f"
+   },
+   "leaves_forest_ground_diff_2k.jpg": {
+    "bytes": 4253470,
+    "sha256": "bda0ffc30570af7c067a3d6922cb1c7f31ada4fcece24b8f2cc4c5dde742e22c"
+   },
+   "leaves_forest_ground_disp_2k.png": {
+    "bytes": 6626263,
+    "sha256": "38294b4ce4c1f6c99611876cb972f7973ecf65ae5be0ed406a11b705699411bd"
+   },
+   "leaves_forest_ground_nor_gl_2k.jpg": {
+    "bytes": 5273836,
+    "sha256": "2713002b4a75b8b47b983c75d3f388d79f0775f305ca14884eae6a277b8f48bd"
+   },
+   "leaves_forest_ground_rough_2k.jpg": {
+    "bytes": 2096339,
+    "sha256": "a08b1aaba9ca87924abfbe65a1c6be03c6cc7fcfcf140dc784ccf35205c307f0"
+   }
+  },
+  "group": "ground",
   "license": "CC0",
   "resolution": "2k"
  },
  "poly_haven/moss_01": {
   "author": "Rob Tuytel",
-  "group": "vegetation",
   "files": {
    "moss_01_2k.blend": {
     "bytes": 174175,
@@ -944,12 +1223,12 @@
     "sha256": "8a89a210140aeeddd71d25646f09fdb7e96566a5cc14dd959c7abd1d54c7dc6a"
    }
   },
+  "group": "vegetation",
   "license": "CC0",
   "resolution": "2k"
  },
  "poly_haven/nettle_plant": {
   "author": "Rob Tuytel (photography), Rico Cilliers (modeling)",
-  "group": "vegetation",
   "files": {
    "nettle_plant_2k.blend": {
     "bytes": 1074340,
@@ -976,12 +1255,12 @@
     "sha256": "f662d74222338320c6863b04e54b3e808bf367cb837c9b94594f8cff57e78409"
    }
   },
+  "group": "vegetation",
   "license": "CC0",
   "resolution": "2k"
  },
  "poly_haven/old_wood_floor": {
   "author": "Guillaume Monsergent",
-  "group": "cabin",
   "files": {
    "old_wood_floor_arm_2k.jpg": {
     "bytes": 2766097,
@@ -1004,12 +1283,12 @@
     "sha256": "74f3301d7788f943af5209164a5bfdf1722f7beaac68a34ee6041e7bd0ffd0db"
    }
   },
+  "group": "cabin",
   "license": "CC0",
   "resolution": "2k"
  },
  "poly_haven/pine_bark": {
   "author": "Dimitrios Savva",
-  "group": "trees",
   "files": {
    "pine_bark_arm_2k.jpg": {
     "bytes": 3084928,
@@ -1032,12 +1311,12 @@
     "sha256": "a86618f6358a97410b15d226d0b3d52bb203aed8d9a29cfa355769b95df94d03"
    }
   },
+  "group": "trees",
   "license": "CC0",
   "resolution": "2k"
  },
  "poly_haven/pine_sapling_small": {
   "author": "Rob Tuytel (photography), Rico Cilliers (modeling)",
-  "group": "vegetation",
   "files": {
    "pine_sapling_small_2k.blend": {
     "bytes": 11966664,
@@ -1080,12 +1359,12 @@
     "sha256": "e389042d1afa490e264012f6e07ad09c91664039d2fac3baf82cc540dfe9a53d"
    }
   },
+  "group": "vegetation",
   "license": "CC0",
   "resolution": "2k"
  },
  "poly_haven/potted_plant_01": {
   "author": "Rico Cilliers",
-  "group": "cabin",
   "files": {
    "potted_plant_01_2k.blend": {
     "bytes": 2784329,
@@ -1120,12 +1399,12 @@
     "sha256": "5198ca9cc09898c86c00af23d54ea331480bf1c4cfc19f4a92821fb96a2bd96d"
    }
   },
+  "group": "cabin",
   "license": "CC0",
   "resolution": "2k"
  },
  "poly_haven/raw_plank_wall": {
   "author": "Dimitrios Savva",
-  "group": "cabin",
   "files": {
    "raw_plank_wall_arm_2k.jpg": {
     "bytes": 2432109,
@@ -1148,12 +1427,12 @@
     "sha256": "145b98ae61d992dc9cc76a5348c49f9180611a96cb5384d99ab1839626838ccc"
    }
   },
+  "group": "cabin",
   "license": "CC0",
   "resolution": "2k"
  },
  "poly_haven/rock_moss_set_01": {
   "author": "Kless Gyzen",
-  "group": "obstacles",
   "files": {
    "rock_moss_set_01_2k.blend": {
     "bytes": 2698020,
@@ -1172,12 +1451,12 @@
     "sha256": "a05a8bd9f2563cf55b738484b894671df7b2391aa02d66451366c5ad38077cd2"
    }
   },
+  "group": "obstacles",
   "license": "CC0",
   "resolution": "2k"
  },
  "poly_haven/rock_moss_set_02": {
   "author": "Kless Gyzen",
-  "group": "obstacles",
   "files": {
    "rock_moss_set_02_2k.blend": {
     "bytes": 2470587,
@@ -1196,12 +1475,12 @@
     "sha256": "89a178fc23de0c3df2f316a869bcd74a3c17bc646405a3ba66e4c6c51230a9e6"
    }
   },
+  "group": "obstacles",
   "license": "CC0",
   "resolution": "2k"
  },
  "poly_haven/roof_slates_02": {
   "author": "Rob Tuytel",
-  "group": "cabin",
   "files": {
    "roof_slates_02_arm_2k.jpg": {
     "bytes": 788012,
@@ -1224,12 +1503,12 @@
     "sha256": "641b51370745e7e990c93542716bf46219e7415808a4cea999bb3f0683ec01bf"
    }
   },
+  "group": "cabin",
   "license": "CC0",
   "resolution": "2k"
  },
  "poly_haven/root_cluster_02": {
   "author": "Jenelle van Heerden",
-  "group": "vegetation",
   "files": {
    "root_cluster_02_2k.blend": {
     "bytes": 13183373,
@@ -1248,12 +1527,12 @@
     "sha256": "980c4deb1122284d0029907968fb0a4a0bff9f9bf9ad246532991d1de8b75bd3"
    }
   },
+  "group": "vegetation",
   "license": "CC0",
   "resolution": "2k"
  },
  "poly_haven/rustic_stone_wall": {
   "author": "Dimitrios Savva",
-  "group": "cabin",
   "files": {
    "rustic_stone_wall_arm_2k.jpg": {
     "bytes": 3108662,
@@ -1276,12 +1555,12 @@
     "sha256": "517a3d1bc589313b849e8ddf46c0256f17edde11f81d553bbd46f8bbd345b3c7"
    }
   },
+  "group": "cabin",
   "license": "CC0",
   "resolution": "2k"
  },
  "poly_haven/shrub_02": {
   "author": "Rico Cilliers",
-  "group": "vegetation",
   "files": {
    "shrub_02_2k.blend": {
     "bytes": 1096232,
@@ -1308,12 +1587,12 @@
     "sha256": "3d063014b5b52fb242bb55bc5f3521e3f36a0cadb7b887d24c9f596dcdfb5eef"
    }
   },
+  "group": "vegetation",
   "license": "CC0",
   "resolution": "2k"
  },
  "poly_haven/shrub_03": {
   "author": "Rico Cilliers",
-  "group": "vegetation",
   "files": {
    "shrub_03_2k.blend": {
     "bytes": 346512,
@@ -1336,12 +1615,12 @@
     "sha256": "c35c354227c7cc367f758eb9f6fac29b3ed500eb9be14c3cec3417e5be796f54"
    }
   },
+  "group": "vegetation",
   "license": "CC0",
   "resolution": "2k"
  },
  "poly_haven/shrub_04": {
   "author": "Rico Cilliers",
-  "group": "vegetation",
   "files": {
    "shrub_04_2k.blend": {
     "bytes": 1547935,
@@ -1368,12 +1647,44 @@
     "sha256": "7926caa1d9b61ac8ac9ad4a6561684f9ddb29b081f2dcd7b0bd3defb106b481a"
    }
   },
+  "group": "vegetation",
+  "license": "CC0",
+  "resolution": "2k"
+ },
+ "poly_haven/stony_dirt_path": {
+  "author": "eye-candy.xyz",
+  "files": {
+   "stony_dirt_path_2k.blend": {
+    "bytes": 225935,
+    "sha256": "0c30ed746827b9ca784f2063d1cdc3409c175e5f0d3c40d51812ecbcb15d5ce1"
+   },
+   "stony_dirt_path_arm_2k.jpg": {
+    "bytes": 3472069,
+    "sha256": "6b8dcf5c01623d83a0e4902e398367c0cd37193aba4593007d7201606959bd00"
+   },
+   "stony_dirt_path_diff_2k.jpg": {
+    "bytes": 4722246,
+    "sha256": "9c35b98628c17382b3a494ae15f17f95410edcaaac2e5922e50e5878f98d4a20"
+   },
+   "stony_dirt_path_disp_2k.png": {
+    "bytes": 9759062,
+    "sha256": "2cd5ce3501247b4e775ee1b23233156dc1ccb8366269cdc95d8e50aafb442b90"
+   },
+   "stony_dirt_path_nor_gl_2k.jpg": {
+    "bytes": 5855159,
+    "sha256": "6e0ee32808d6ae091cbfb23f6024ab4c7148495d23ae0baf39d0e7ee1f3269d9"
+   },
+   "stony_dirt_path_rough_2k.jpg": {
+    "bytes": 1876917,
+    "sha256": "2b9507b060ef9031bd94e97efc6bf876d88583d31bc0a25cb3d16aa8c4bd31c9"
+   }
+  },
+  "group": "ground",
   "license": "CC0",
   "resolution": "2k"
  },
  "poly_haven/tree_stump_01": {
   "author": "Rob Tuytel",
-  "group": "obstacles",
   "files": {
    "textures/tree_stump_01_diff_2k.jpg": {
     "bytes": 3189746,
@@ -1392,12 +1703,12 @@
     "sha256": "145c562079226ab56314b34c32fe5e6a205f28f4727d5f4b7fc9e7639e812bcd"
    }
   },
+  "group": "obstacles",
   "license": "CC0",
   "resolution": "2k"
  },
  "poly_haven/tree_stump_02": {
   "author": "Rob Tuytel",
-  "group": "obstacles",
   "files": {
    "textures/tree_stump_02_diff_2k.jpg": {
     "bytes": 3435356,
@@ -1416,12 +1727,12 @@
     "sha256": "48bb58c5e5c15c688e4f8be86272fcd5cb122347e960698c0a6a58887f84afe1"
    }
   },
+  "group": "obstacles",
   "license": "CC0",
   "resolution": "2k"
  },
  "poly_haven/vintage_oil_lamp": {
   "author": "Monsta3D",
-  "group": "cabin",
   "files": {
    "textures/vintage_oil_lamp_diff_2k.jpg": {
     "bytes": 1882113,
@@ -1472,12 +1783,12 @@
     "sha256": "fd4dc854e9b416fa784b9befadaf78480d1962a0c927c5b5e9fc41eca47f6f67"
    }
   },
+  "group": "cabin",
   "license": "CC0",
   "resolution": "2k"
  },
  "poly_haven/weed_plant_02": {
   "author": "Rob Tuytel (photography), Rico Cilliers (modeling)",
-  "group": "vegetation",
   "files": {
    "textures/weed_plant_02_alpha_2k.png": {
     "bytes": 420666,
@@ -1500,12 +1811,12 @@
     "sha256": "a958ea51f16cf5e3cd69fe8e7e62cff2d098e2599f55aed597b171c4853250cd"
    }
   },
+  "group": "vegetation",
   "license": "CC0",
   "resolution": "2k"
  },
  "poly_haven/wood_floor_deck": {
   "author": "Dimitrios Savva",
-  "group": "cabin",
   "files": {
    "wood_floor_deck_arm_2k.jpg": {
     "bytes": 3185193,
@@ -1528,12 +1839,12 @@
     "sha256": "c82ee0705926f7d0a235bb5d6a5879a666040a4d1438980f4ed5387935cba786"
    }
   },
+  "group": "cabin",
   "license": "CC0",
   "resolution": "2k"
  },
  "poly_haven/wood_trunk_wall": {
   "author": "Amal Kumar",
-  "group": "cabin",
   "files": {
    "wood_trunk_wall_arm_2k.jpg": {
     "bytes": 1903207,
@@ -1556,6 +1867,7 @@
     "sha256": "5cc0d9519b1a2ce7c1c4f8678f8b4187203a9a6532431bf19500f4d2bffae335"
    }
   },
+  "group": "cabin",
   "license": "CC0",
   "resolution": "2k"
  }
