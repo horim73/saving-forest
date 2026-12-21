@@ -11,7 +11,7 @@ from robot.paths import GRAPH, ROOT
 
 @pytest.fixture
 def short_mission(tmp_path, monkeypatch):
-    """Runs the mission of the film, but goes home after three decisions. -> (calls of the graph, summary)"""
+    """Runs the seven-can mission, but goes home after three decisions. -> (calls of the graph, summary)"""
 
     def run(dry):
         graph = tmp_path / "graph"

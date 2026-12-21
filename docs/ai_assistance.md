@@ -4,14 +4,14 @@ I directed this project, and AI coding assistants wrote most of its code. This p
 
 | | |
 |---|---|
-| **Me (Edward Song)** | Chose the goal, the kind of robot, BinWalker as the starting point and Graph-as-Policy for the decisions. Set the rules for the work, approved every experiment and its budget, judged the results, and decided what to try next and when to stop. Wrote the text of the main README. |
+| **Me (Edward Song)** | Chose the goal, the kind of robot, BinWalker as the starting point and Graph-as-Policy for the decisions. Set the rules for the work, approved the experiments and their budgets, judged the results, and decided what to try next and when to stop. Wrote the main README. Claude drafted its technical corrections. |
 | **Claude (Anthropic)** | The main developer and research assistant. Wrote most of the code, the tests and the pages in this folder, ran most of the simulations and the training, looked for the causes of failures, and reorganized and checked the code for this repository. |
 | **ChatGPT and Codex (OpenAI)** | Helped with strategy and planning, with early robot simulation work, and with reviews of single steps. |
 | **IBM Bob** | Independent read-only audits of the early forest work. |
 
 ## How the work was organized
 
-Every larger step started with a written request: what would be tested, how many simulated runs it needed and what would count as a success. Nothing ran before I approved it. Each result and each decision went into a log, failures included. That log and the recorded runs are kept outside this repository.
+Every larger step started with a written request: what would be tested, how many simulated runs it needed and what would count as a success. Experiments ran only inside a request I had approved. Each result and each decision went into a log, failures included. That log and the recorded runs are kept outside this repository.
 
 ## What it means for you
 

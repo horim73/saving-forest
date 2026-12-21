@@ -1,5 +1,5 @@
 {
- "about": "Seven cans scattered over zone 8, as in the film. pos in metres, quat w x y z; the ground slope is only for information.",
+ "about": "Seven cans scattered over zone 8, the mission in the README. pos in metres, quat w x y z; the ground slope is only for information.",
  "seed": 2324,
  "cans": [
   {"name": "can_0", "pos": [13.75694, 20.321789, 1.15214], "quat": [0.552477819964, -0.45808705114, -0.547237193579, -0.430645986849], "slope_deg": 2.26},

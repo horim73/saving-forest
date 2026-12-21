@@ -2,7 +2,7 @@
 
 ## What the results show
 
-**It is one mission.** The film and the pictures show one run, picked because it was fast, complete and had no problems. In other runs the robot stopped at a safety check, lost a can or brought home fewer cans. I did not finish a statistical evaluation, so there is no success rate here.
+**It is one mission.** The pictures show one run, picked because it was fast, complete and had no problems. In other runs the robot stopped at a safety check, lost a can or brought home fewer cans. I did not finish a statistical evaluation, so there is no success rate here.
 
 **It is a simulation.** Nothing here was tested on a real robot. Contacts, friction, motors and cameras are models, and I did not vary them to see how much the result depends on them.
 
@@ -46,6 +46,6 @@ The robot does find the cans itself. No true position is used to put a can on th
 
 **The viewer behind the pictures.** The pictures of the robot in the detailed forest were made with a browser viewer that is not included. `scripts/replay_mission.py` plays a mission back in MuJoCo's viewer.
 
-**The recorded runs from the development.** Only the settings and the can layout of the mission in the film are here.
+**The recorded runs from the development.** Only the settings and the can layout of the mission in the pictures are here.
 
 **Plants are only visible.** Grass, ferns and leaves exist in Blender, not in the physics, and the robot's simulated cameras don't see them.

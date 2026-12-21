@@ -1,4 +1,4 @@
-"""The start of the mission in the film with everything real: walking networks, contacts, grip, cans that can slip and fall.
+"""The start of the mission with everything real: walking networks, contacts, grip, cans that can slip and fall.
 
 Tiny differences between processors grow in a simulation with contacts, so the test does not ask for the same numbers. It asks that
 the robot finds a can, picks it up, brings it home and empties the bin, without a safety stop.

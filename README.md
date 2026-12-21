@@ -9,7 +9,7 @@ I love forests, and after watching a news story about all the trash people leave
 | **What the robot does** | It walks through a simulated forest, finds cans with its depth cameras, picks them up with its arm, carries up to four at a time and empties its bin at a cabin. In the mission shown here it brought home seven of seven cans in two trips. |
 | **Built for this project** | The forest and its physics, finding the cans, the map and the routes, picking up, storing and unloading, the decision rules and the safety checks. |
 | **Adapted from others** | The robot model and its walking controller come from [BinWalker](https://github.com/iit-DLSLab/trash-collection-isaaclab) (IIT). I trained a copy of that controller further so the robot walks faster. [Graph-as-Policy](https://github.com/graph-robots/graph-as-policy) (UC Berkeley) runs the decision graph. |
-| **What it shows, and what it doesn't** | One complete mission in [MuJoCo](https://mujoco.org/), without a restart or a human helping. It is not a success rate, nothing ran on a real robot, and the simulator tells the robot where it is. More under [Limitations](#11-limitations). |
+| **What it shows, and what it doesn't** | One complete mission in [MuJoCo](https://mujoco.org/), without a restart or a human helping, and the same mission run again from this repository. It is not a success rate, nothing ran on a real robot, and the simulator tells the robot where it is. More under [Limitations](#11-limitations). |
 | **How it was made** | I directed the project. AI coding assistants wrote most of the code. More in [How AI was used](docs/ai_assistance.md). |
 
 ## Quick start
@@ -82,7 +82,7 @@ At first, I wanted to use a humanoid. Then I pictured trying to get it to walk u
 
 I used the robot model and trained walking controller from [BinWalker](https://github.com/iit-DLSLab/trash-collection-isaaclab), a project by the Dynamic Legged Systems lab at the Italian Institute of Technology. The Unitree AlienGo carries a six-joint Unitree Z1 arm, a gripper and a bin. For this project the bin got a hinge and a motor, so it can tip and empty itself. Two simulated depth cameras sit at the front.
 
-I also put the bin on its back since trivially walking all the way back to the cabin every time you picked up one can sounded horrible for our robot.
+The bin rides on its back, since walking all the way back to the cabin every time you picked up one can sounded horrible for our robot.
 
 ![The robot from three sides](docs/images/robot_views.jpg)
 
@@ -218,7 +218,7 @@ Although I am personally more interested in the software side of robotics, parti
 
 **Grasping and manipulation efficiency**
 
-One thing you might have noticed while watching the video is how long it takes our robot to pick up a single can. For manipulation, I primarily relied on inverse kinematics, feedback control, and a programmed sequence of movements.
+One thing you might have noticed is how long it takes our robot to pick up a single can: more than a minute. For manipulation, I primarily relied on inverse kinematics, feedback control, and a programmed sequence of movements.
 
 Interestingly, one of the biggest bottlenecks was transferring the can from the ground to the bin on the robot’s back. When I experimented with faster movements, the can would sometimes slip beyond the acceptable threshold.
 
@@ -234,7 +234,7 @@ The robot also starts with a finished map of the ground and the trees, its depth
 
 **Generalizability**
 
-Lastly, the video demonstrates one successful mission in one simulated forest. While our robot successfully collected all seven cans in this particular mission, this alone does not guarantee the same performance across different environments, terrain conditions, and litter distributions. I picked this mission because it was fast, complete and had no problems. In other runs the robot stopped at a safety check or brought home fewer cans.
+Lastly, this page shows one successful mission in one simulated forest. While our robot successfully collected all seven cans in this particular mission, this alone does not guarantee the same performance across different environments, terrain conditions, and litter distributions. I picked this mission because it was fast, complete and had no problems. In other runs the robot stopped at a safety check or brought home fewer cans.
 
 ---
 
