@@ -22,7 +22,7 @@ from grasping.plan import PlanError
 from grasping.put_down import PutDown, Retreat
 from grasping.touch import FORCE_LONG, FORCE_MAX, FORCE_SUM_MAX, GRIP_MIN, SLIP_MAX, SLIP_SPEED_MAX
 from robot.bin import can_in_bin
-from robot.state import ARM, BASE_QUAT, BIN_MOTOR, FEET, JAW, beyond_limits, free_joint, hinge_limits, rotation, tilt_deg
+from robot.state import ARM, BASE_QUAT, BIN_MOTOR, FEET, JAW, JAW_KP, beyond_limits, free_joint, hinge_limits, rotation, tilt_deg
 from walking.forest_map import z_at
 from walking.safety import Limits, SafetyMonitor
 
@@ -43,7 +43,11 @@ class Retries:
 
 
 class Sensors:
-    """Reads one simulation step: forces on the pads, contacts that must not happen, and the limits of the body."""
+    """Reads one simulation step: forces on the pads, contacts that must not happen, and the limits of the body.
+
+    Most of this comes straight from the simulator and is exact: the force of every contact, and the true pose of the can, from which
+    `slip` is computed. A real gripper would need force and tactile sensors for it, and would measure less well.
+    """
 
     def __init__(self, m, d, can, stored, limits, read_force):
         self.m, self.limits, self.read_force = m, limits, read_force
@@ -264,10 +268,10 @@ class Grasp:
         self.q, self.jaw = c.update(s.forces, s.slip, s.slip_speed(), rise, self.eyes.perceive)
         phase, angle, grip = c.step_name, float(d.qpos[JAW]), self.config["grip"]
         if phase == "CLOSE" and self.jaw_touch is None and angle >= grip["slow_from_jaw_rad"]:
-            self.jaw = min(self.jaw, angle + grip["slow_Nm"] / 5.0)  # the last bit of closing is gentle
+            self.jaw = min(self.jaw, angle + grip["slow_Nm"] / JAW_KP)  # the last bit of closing is gentle
         self.pressed |= s.forces[1] > 0
         if self.pressed and phase in ("CLOSE", "HOLD"):
-            self.jaw = min(self.jaw, angle + grip["ground_Nm"] / 5.0)  # hold lightly while the can lies on the ground
+            self.jaw = min(self.jaw, angle + grip["ground_Nm"] / JAW_KP)  # hold lightly while the can lies on the ground
         if c.failed:
             self._retreat(t)
         self._enter(phase)
@@ -363,7 +367,7 @@ class Grasp:
         return float(np.linalg.norm(self.d.qvel[v : v + 3]))
 
     def _can_is_stored(self):
-        """The simulator's own state is read here, only to score the result."""
+        """The referee: the true position of the cans, read from the simulator."""
         s = self.sensors
         inside = all(can_in_bin(self.d, a) for a in (s.can_address, *s.stored.values()))
         return bool(inside and s.supported > 0 and self._can_speed() <= 0.02 and s.can_on_ground == 0 and s.standing)

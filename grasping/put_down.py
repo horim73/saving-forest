@@ -8,12 +8,12 @@ Both end with the arm at its first pose, so the robot can step a little and try 
 
 import numpy as np
 
-from grasping.collector import CLOSE_UNSAFE, HOLD_TORQUE, JAW_TRAVEL, KP, PRESS_UNSAFE, SUPPORT_LOST, UNDO
+from grasping.collector import CLOSE_UNSAFE, HOLD_TORQUE, JAW_TRAVEL, PRESS_UNSAFE, SUPPORT_LOST, UNDO
 from grasping.kinematics import JAW_OPEN, ease
 from grasping.path_checker import PAD_OVERLAP, SAMPLES
 from grasping.plan import ABOVE, PlanError, travel_time
 from grasping.touch import GRIP_MIN, TOOL_STILL, Steady
-from robot.state import ARM, JAW
+from robot.state import ARM, JAW, JAW_KP
 
 LEFT_TO_GO = 0.15  # part of the lift that is left when the jaw opens: the can drops the last 6 mm
 HOME_SPEED, HOME_TOL = 0.5, 0.015  # rad/s, rad
@@ -25,9 +25,15 @@ class ArmReturn:
 
     gives_back_can = True
 
-    def __init__(self, t, plan):
-        self.plan, self.failed, self.done = plan, None, False
+    def __init__(self, t, plan, arm):
+        self.plan, self.arm, self.failed, self.done = plan, arm, None, False
         self.t0, self.steady, self.legs, self.trim = t, Steady(0.1), [], 0.0
+
+    def _solve(self, now, point, start):
+        solution = self.arm.solve(now, point, self.plan.R, start)
+        if not solution.ok:
+            raise PlanError("no way back for the arm")
+        return solution.q
 
     def _enter(self, phase, stage, t, hold_s=0.1):
         self.phase, self.stage, self.t0, self.steady = phase, stage, t, Steady(hold_s)
@@ -75,11 +81,11 @@ class ArmReturn:
 
 class PutDown(ArmReturn):
     def __init__(self, t, collector):
-        super().__init__(t, collector.plan)
+        super().__init__(t, collector.plan, collector.arm)
         self.c, self.d, self.anchor = collector, collector.d, collector.anchor
         self.low, high, T = collector.path  # the lift, driven backwards
         now = self.d.qpos.copy()
-        arm, jaw = collector.arm, float(now[JAW])
+        arm, jaw = self.arm, float(now[JAW])
         step = arm.pinch(now, high, jaw)[0] - arm.pinch(now, self.low, jaw)[0]
         if np.max(np.abs(collector.q - high)) > 1e-6 or not 0.035 <= step[2] <= 0.045 or np.linalg.norm(step[:2]) > 0.005:
             raise PlanError("the lift cannot be driven backwards")
@@ -89,7 +95,7 @@ class PutDown(ArmReturn):
         self._enter("LOWER", "LOWER", t)
 
     def _step(self, t, elapsed, arm_q, jaw, forces, tool_speed):
-        hold = min(jaw + HOLD_TORQUE / KP, self.anchor + JAW_TRAVEL + HOLD_TORQUE / KP)
+        hold = min(jaw + HOLD_TORQUE / JAW_KP, self.anchor + JAW_TRAVEL + HOLD_TORQUE / JAW_KP)
         if self.stage in ("LOWER", "ARRIVE") and min(forces) < GRIP_MIN:
             raise RuntimeError("a pad lost the can while putting it down")
         if self.stage == "LOWER":
@@ -121,7 +127,7 @@ class PutDown(ArmReturn):
 
     def _plan_way_back(self):
         """Back along the approach line, up, and home."""
-        arm, plan, now = self.c.arm, self.plan, self.d.qpos.copy()
+        arm, plan, now = self.arm, self.plan, self.d.qpos.copy()
         point = arm.pinch(now, self.q, JAW_OPEN)[0]
         z = plan.R[:, 2]
         back = float((point - plan.points["DESCEND"]) @ z)
@@ -134,12 +140,6 @@ class PutDown(ArmReturn):
         self._check_way_back(now, ways)
         plan.check_jaw_at_start(now)
         self.legs = [(n, a, b, travel_time(a, b, HOME_SPEED) if n == "HOME" else travel_time(a, b)) for n, a, b in ways]
-
-    def _solve(self, now, point, start):
-        solution = self.c.arm.solve(now, point, self.plan.R, start)
-        if not solution.ok:
-            raise PlanError("no way back for the arm")
-        return solution.q
 
     def _check_way_back(self, now, ways):
         """The pads may touch the can only while they leave it. Errors that contradict the last touch are left out."""
@@ -160,7 +160,7 @@ class PutDown(ArmReturn):
 
 class Retreat(ArmReturn):
     def __init__(self, t, collector):
-        super().__init__(t, collector.plan)
+        super().__init__(t, collector.plan, collector.arm)
         why, plan, arm = collector.failed, collector.plan, collector.arm
         now = collector.d.qpos.copy()
         jaw, q = float(now[JAW]), collector.q.copy()
@@ -192,8 +192,8 @@ class Retreat(ArmReturn):
             if self.touching:
                 q0 = a + max(0.0, part - BACK_OFF / length) * (b - a)
                 ways.append(("BACK_OFF", q, q0))
-        up = self._solve(arm, now, at(q0) + [0.0, 0.0, ABOVE], q0)
-        over = self._solve(arm, now, plan.points["PREGRASP"], up)
+        up = self._solve(now, at(q0) + [0.0, 0.0, ABOVE], q0)
+        over = self._solve(now, plan.points["PREGRASP"], up)
         if max(np.max(np.abs(up - q0)), np.max(np.abs(over - up))) > 0.6:
             raise PlanError("the arm would swing on the way back")
         plan.check("PREGRASP", now, plan.start_arm, over, JAW_OPEN, JAW_OPEN)
@@ -202,12 +202,6 @@ class Retreat(ArmReturn):
         self.legs = [(n, a, b, travel_time(a, b)) for n, a, b in ways]
         self.q, self.jaw = q, JAW_OPEN if self.jaw_from is None else jaw
         self._enter("RELEASE", "WAIT", t)
-
-    def _solve(self, arm, now, point, start):
-        solution = arm.solve(now, point, self.plan.R, start)
-        if not solution.ok:
-            raise PlanError("no way back for the arm")
-        return solution.q
 
     def _step(self, t, elapsed, arm_q, jaw, forces, tool_speed):
         force = max(forces)

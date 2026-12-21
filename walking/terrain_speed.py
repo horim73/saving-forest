@@ -11,16 +11,11 @@ import math
 
 import numpy as np
 
-
-def projected_gravity(quat_wxyz):
-    """Direction of gravity in the body frame (the same quantity the walking policy observes)."""
-    q = np.asarray(quat_wxyz, dtype=np.float64)
-    w, v = q[0], q[1:]
-    g = np.array([0.0, 0.0, -1.0])
-    return g * (2 * w * w - 1) - 2 * w * np.cross(v, g) + 2 * v * np.dot(v, g)
+from robot.state import projected_gravity
 
 
-def tilt_deg(quat_wxyz):
+def felt_tilt_deg(quat_wxyz):
+    """Tilt of the trunk from the measured direction of gravity."""
     g = projected_gravity(quat_wxyz)
     return math.degrees(math.acos(max(-1.0, min(1.0, -g[2] / max(1e-12, float(np.linalg.norm(g)))))))
 
@@ -43,7 +38,7 @@ class SpeedGovernor:
 
     def step(self, quat_wxyz, speed, yaw_rate):
         c = self.cfg
-        now = tilt_deg(quat_wxyz)
+        now = felt_tilt_deg(quat_wxyz)
         if self.tilt is None:
             self.tilt = now
         else:

@@ -28,7 +28,7 @@ from grasping.touch import (
     ReadyWatch,
     Steady,
 )
-from robot.state import ARM, JAW, rotation
+from robot.state import ARM, JAW, JAW_KP, rotation
 
 JOINT_MARGIN = 0.01  # rad; the usual margin of 0.02 is just reached at the normal stance
 TRACK_EVERY, LOOK_EVERY = 0.5, 0.15  # s between camera looks while reaching, and just before the approach
@@ -36,7 +36,7 @@ KEEP_LOOK_S, KEEP_LOOK_M, KEEP_LOOK_RAD = 30.0, 0.01, np.radians(1)  # an earlie
 FOLLOW_M, BLEND_S, MAX_FOLLOWS = 0.0002, 0.5, 60  # the approach line is planned again when the robot has swayed this far
 PRESS_ON = 0.0006  # m the fixed pad moves on after the first touch, so that it keeps touching
 MAX_REPLANS, MAX_WAITS, TRUNK_STILL = 6, 4, 0.0004  # retries of the approach; trunk speed (m/s) at which it may start
-FULL_TORQUE, HOLD_TORQUE, KP = 1.0, 0.4, 5.0  # N m on the jaw; its spring constant
+FULL_TORQUE, HOLD_TORQUE = 1.0, 0.4  # N m on the jaw
 JAW_TRAVEL = 0.035  # rad the jaw may close further than where it first touched
 TARGET_MOVED = "the can is not where it was"
 CLOSE_UNSAFE, PRESS_UNSAFE = "closing the jaw here is not safe", "pressing on here is not safe"
@@ -250,7 +250,7 @@ class Collector:
         if moving > 0 and self.anchor is None:
             self.anchor = jaw
         if self.anchor is None:
-            self.jaw = min(jaw + FULL_TORQUE / KP, JAW_REST)
+            self.jaw = min(jaw + FULL_TORQUE / JAW_KP, JAW_REST)
         else:
             self._hold(t, jaw)
         if first:
@@ -278,7 +278,7 @@ class Collector:
         if self.phase in ("LIFT", "LIFT_HOLD"):
             more = soft_step((t - self.t0 - self.grip["lift_delay_s"]) / self.grip["lift_ramp_s"]) if self.phase == "LIFT" else 1.0
             torque += (self.grip["lift_Nm"] - HOLD_TORQUE) * more
-        self.jaw = min(jaw + torque / KP, self.anchor + JAW_TRAVEL + torque / KP)
+        self.jaw = min(jaw + torque / JAW_KP, self.anchor + JAW_TRAVEL + torque / JAW_KP)
 
     # ---- keeping the approach line in place while the robot sways ---------------------------------------------------------
     def _sway(self, now, jaw):

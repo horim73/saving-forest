@@ -10,10 +10,10 @@ from robot.paths import BIN
 
 BASE_POS, BASE_QUAT = slice(0, 3), slice(3, 7)  # of qpos: trunk position and orientation (w, x, y, z)
 LEGS, ARM, JAW, BIN_Q = slice(7, 19), slice(19, 25), 25, 26  # of qpos
-BASE_VEL, LEGS_V, ARM_V, JAW_V, BIN_V = slice(0, 6), slice(6, 18), slice(18, 24), 24, 25  # of qvel
+LEGS_V, ARM_V, JAW_V, BIN_V = slice(6, 18), slice(18, 24), 24, 25  # of qvel; the first six are the trunk
 LEG_MOTORS, ARM_MOTORS, JAW_MOTOR, BIN_MOTOR = slice(0, 12), slice(12, 18), 18, 19  # of ctrl
-ROBOT_NQ, ROBOT_NV, ROBOT_NU = 27, 26, 20
 FEET = ("FL", "FR", "RL", "RR")
+JAW_KP = 5.0  # N m / rad, the spring constant of the gripper motor; its damping is 1 N m s / rad
 
 BIN_CFG = json.loads(BIN.read_text())
 
@@ -22,6 +22,14 @@ def rotation(quat):
     mat = np.zeros(9)
     mujoco.mju_quat2Mat(mat, np.asarray(quat, float))
     return mat.reshape(3, 3)
+
+
+def projected_gravity(quat):
+    """Direction of gravity in the frame of the trunk, as an inertial sensor on the robot would measure it."""
+    q = np.asarray(quat, dtype=np.float64)
+    w, v = q[0], q[1:]
+    g = np.array([0.0, 0.0, -1.0])
+    return g * (2 * w * w - 1) - 2 * w * np.cross(v, g) + 2 * v * np.dot(v, g)
 
 
 def yaw_of(quat):

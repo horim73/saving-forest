@@ -29,9 +29,6 @@ class Command:
     vx: float
     yaw_rate: float
     mode: str
-    index: int
-    dist_m: float = float("nan")
-    heading_err_rad: float = float("nan")
 
 
 def in_trunk_frame(pose, target_xy):
@@ -98,7 +95,7 @@ class CruiseTarget:
 
     def tick(self, t, pose) -> Command:
         if self.status != RUNNING:
-            return Command(0.0, 0.0, STAND, 0)
+            return Command(0.0, 0.0, STAND)
         p = self.p
         dt = max(0.0, t - (self.t_last if self.t_last is not None else t))
         self.t_last = t
@@ -109,10 +106,10 @@ class CruiseTarget:
         if dist <= (p["final_tol_m"] if self.final else p["pass_tol_m"]):
             self.status = ARRIVED
             self.v = 0.0 if self.final else self.v
-            return Command(0.0, 0.0, REACHED, 0, dist, e)
+            return Command(0.0, 0.0, REACHED)
         if t - self.t0 >= p["timeout_s"]:
             self.status, self.reason = FAILED, "timeout"
-            return Command(0.0, 0.0, STAND, 0)
+            return Command(0.0, 0.0, STAND)
         if self.mode == ALIGN and abs(e) < p["align_exit_rad"]:
             self.mode = TRACK
         elif self.mode != ALIGN and abs(e) > p["align_enter_rad"]:
@@ -120,7 +117,7 @@ class CruiseTarget:
         if self.mode == ALIGN:
             self.v = 0.0
             rate = math.copysign(min(p["turn_max"], max(p["turn_min"], p["k_yaw"] * abs(e))), e)
-            return Command(0.0, rate, ALIGN, 0, dist, e)
+            return Command(0.0, rate, ALIGN)
         want = self._speed_limit(pose)
         if self.final and dist < p["slow_radius_m"]:
             want = min(want, max(p["approach_speed"], want * dist / p["slow_radius_m"]))
@@ -128,7 +125,7 @@ class CruiseTarget:
         want = max(p["min_speed"], want)
         self.v = min(want, self.v + p["accel_m_s2"] * dt) if want > self.v else want
         rate = max(-p["track_yaw_max"], min(p["track_yaw_max"], p["k_yaw"] * e))
-        return Command(max(p["min_speed"], self.v), rate, TRACK, 0, dist, e)
+        return Command(max(p["min_speed"], self.v), rate, TRACK)
 
 
 class ApproachTarget:
@@ -187,7 +184,7 @@ class ApproachTarget:
 
     def tick(self, t, pose) -> Command:
         if self.status != RUNNING:
-            return Command(0.0, 0.0, STAND, 0)
+            return Command(0.0, 0.0, STAND)
         ex, ey, b = self.errors(pose)
         self.info = dict(ex=ex, ey=ey, bearing_err=b)
         passing = self.lane is not None and not self.last_stage
@@ -195,15 +192,15 @@ class ApproachTarget:
         tol_yaw = self.lane["via_tol_rad"] if passing else self.tol_yaw
         if ex <= tol_x and abs(b) <= tol_yaw:
             self.status = ARRIVED
-            return Command(0.0, 0.0, REACHED, 0, ex, b)
+            return Command(0.0, 0.0, REACHED)
         if t - self.t0 >= self.timeout_s:
             self.status, self.reason = FAILED, "timeout"
-            return Command(0.0, 0.0, STAND, 0)
+            return Command(0.0, 0.0, STAND)
         if ex > tol_x and abs(b) <= self.turn_only:
             vx = self._forward_speed(ex, tol_x)
             self.lane_speed = vx
             rate = 0.0 if abs(b) < 0.02 else max(-self.yaw_max, min(self.yaw_max, self.k_yaw * b))
-            return Command(vx, rate, TRACK, 0, ex, b)
+            return Command(vx, rate, TRACK)
         self.lane_speed = 0.0
         rate = math.copysign(min(self.turn_max, max(self.turn_min, self.k_yaw * abs(b))), b)
-        return Command(0.0, rate, ALIGN, 0, ex, b)
+        return Command(0.0, rate, ALIGN)

@@ -14,10 +14,11 @@ from scipy.interpolate import CubicSpline
 from scipy.optimize import minimize
 
 from grasping.bin_scene import LANDING_CLEAR, STORED_CLEAR, segment_distance, yaw_axis
-from grasping.collector import HOLD_TORQUE, JAW_TRAVEL, KP, soft_step
+from grasping.collector import HOLD_TORQUE, JAW_TRAVEL, soft_step
 from grasping.kinematics import CAN_HALF_LENGTH, CAN_RADIUS, JAW_OPEN, ease, ease_with_cruise
 from grasping.touch import GRIP_MIN, TOOL_STILL, Steady
 from robot.paths import PLACEMENTS
+from robot.state import JAW_KP
 
 EMPTY_BIN_CHECKS, FLOOR_CHECKS, PILE_CHECKS = 6, 10, 8
 CREEP_LIMIT = 1.35  # a place may cost this much more creep than the best one
@@ -26,7 +27,6 @@ PILE_DROP_MAX = 0.040  # m, longest gap between a released can and the pile belo
 STEP_DOWN = 0.005  # m between two points of a way down
 CREEP_PER_TURN = 5.8  # mm s / rad^2, measured: creep of a held can per unit of `turning`
 LOWER_SPEED, LINK_SPEED, SEGMENT_LEAST = 0.06, 0.25, 3.0  # m/s, rad/s, s
-GRAVITY = np.array([0.0, 0.0, -9.81])
 
 
 @dataclass
@@ -224,7 +224,7 @@ class Grip:
 
 
 def hold_jaw(jaw, anchor, torque=HOLD_TORQUE):
-    return min(jaw + torque / KP, anchor + JAW_TRAVEL + torque / KP)
+    return min(jaw + torque / JAW_KP, anchor + JAW_TRAVEL + torque / JAW_KP)
 
 
 class Store:

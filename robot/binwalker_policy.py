@@ -15,6 +15,11 @@ import onnxruntime as ort
 import yaml
 
 from robot.paths import BINWALKER
+from robot.state import ARM, ARM_MOTORS, ARM_V, JAW, JAW_KP, JAW_MOTOR, JAW_V, LEG_MOTORS, LEGS, LEGS_V, projected_gravity, rotation
+
+POLICY_EVERY = 10  # simulation steps of 2 ms between two decisions of the policy: 50 per second
+KP_LEG, KD_LEG, KP_ARM, KD_ARM = 21.5, 3.5, 100.0, 10.0  # N m / rad and N m s / rad; the legs as in BinWalker
+JAW_AT_REST = 0.1  # rad
 
 
 def configuration():
@@ -29,8 +34,8 @@ def configuration():
         training_locomotion_env=env,
         use_vision=False,
         locomotion_policy_folder_path=str(BINWALKER / "policy"),
-        Kp_walking=21.5,
-        Kd_walking=3.5,
+        Kp_walking=KP_LEG,
+        Kd_walking=KD_LEG,
         Kp_stand_up_and_down=25.0,
         Kd_stand_up_and_down=2.0,
     )
@@ -54,16 +59,7 @@ def _binwalker_class():
 
 class WalkingPolicy(_binwalker_class()):
     def _get_projected_gravity(self, quat_wxyz):
-        q = np.asarray(quat_wxyz, dtype=np.float64)
-        w, v = q[0], q[1:]
-        g = np.array([0.0, 0.0, -1.0])
-        return g * (2 * w * w - 1) - 2 * w * np.cross(v, g) + 2 * v * np.dot(v, g)
-
-
-def rotation(q):
-    mat = np.zeros(9)
-    mujoco.mju_quat2Mat(mat, q)
-    return mat.reshape(3, 3)
+        return projected_gravity(quat_wxyz)
 
 
 class Controller:
@@ -72,7 +68,7 @@ class Controller:
     def __init__(self, model):
         self.model = model
         self.policy = WalkingPolicy(model)
-        self.leg_target = model.key("home").qpos[7:19].copy()
+        self.leg_target = model.key("home").qpos[LEGS].copy()
         self.arm_target = np.zeros(6)
         self.step_num = 1
         self.kp = self.kd = self.kpa = self.kda = 0.0
@@ -80,7 +76,7 @@ class Controller:
 
     def control(self, data, speed=0.0, yaw_rate=0.0):
         m, q, v = self.model, data.qpos, data.qvel
-        if self.step_num % 10 == 0:
+        if self.step_num % POLICY_EVERY == 0:
             R = rotation(q[3:7])
             yaw = np.arctan2(R[1, 0], R[0, 0])
             c, s = np.cos(yaw), np.sin(yaw)
@@ -92,23 +88,23 @@ class Controller:
                 base_lin_vel=R.T @ v[:3],
                 base_ang_vel=v[3:6],
                 heading_orientation_SO3=heading,
-                joints_pos_leg=q[7:19],
-                joints_vel_leg=v[6:18],
+                joints_pos_leg=q[LEGS],
+                joints_vel_leg=v[LEGS_V],
                 ref_base_lin_vel=heading @ np.array([speed, 0.0, 0.0]),
                 ref_base_ang_vel=np.array([0.0, 0.0, yaw_rate]),
                 ref_pose_command=np.zeros(2),
-                joints_pos_arm=q[19:25] + np.array([1.57, 0.0, 0.0, 0.0, 0.0, 0.0]),
+                joints_pos_arm=q[ARM] + np.array([1.57, 0.0, 0.0, 0.0, 0.0, 0.0]),
             )
-            self.kp, self.kd, self.kpa, self.kda = 21.5, 3.5, 100.0, 10.0
-            maximum = m.actuator_ctrlrange[:12, 1] * 0.95
+            self.kp, self.kd, self.kpa, self.kda = KP_LEG, KD_LEG, KP_ARM, KD_ARM
+            maximum = m.actuator_ctrlrange[LEG_MOTORS, 1] * 0.95
             self.leg_target = np.clip(
                 self.leg_target,
-                q[7:19] + (-maximum + self.kd * v[6:18]) / self.kp,
-                q[7:19] + (maximum + self.kd * v[6:18]) / self.kp,
+                q[LEGS] + (-maximum + self.kd * v[LEGS_V]) / self.kp,
+                q[LEGS] + (maximum + self.kd * v[LEGS_V]) / self.kp,
             )
-        data.ctrl[:12] = self.kp * (self.leg_target - q[7:19]) - self.kd * v[6:18]
-        pd = self.kpa * (self.arm_target - q[19:25]) - self.kda * v[18:24]
-        mujoco.mj_fullM(m, data, self.mass)
-        data.ctrl[12:18] = pd + self.mass[18:24, 18:24] @ pd + data.qfrc_bias[18:24]
-        data.ctrl[18] = 5.0 * (0.1 - q[25]) - v[24]
+        data.ctrl[LEG_MOTORS] = self.kp * (self.leg_target - q[LEGS]) - self.kd * v[LEGS_V]
+        pd = self.kpa * (self.arm_target - q[ARM]) - self.kda * v[ARM_V]
+        mujoco.mj_fullM(m, data, self.mass)  # the arm: PD control, scaled by its inertia, plus gravity compensation
+        data.ctrl[ARM_MOTORS] = pd + self.mass[ARM_V, ARM_V] @ pd + data.qfrc_bias[ARM_V]
+        data.ctrl[JAW_MOTOR] = JAW_KP * (JAW_AT_REST - q[JAW]) - v[JAW_V]
         self.step_num += 1

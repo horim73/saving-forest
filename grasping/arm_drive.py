@@ -7,7 +7,7 @@ most of that out: a slow integrator, and a feed-forward from the speed and accel
 import mujoco
 import numpy as np
 
-from robot.state import ARM, ARM_V, JAW, JAW_MOTOR, JAW_V, hold_bin
+from robot.state import ARM, ARM_V, JAW, JAW_KP, JAW_MOTOR, JAW_V, hold_bin
 
 
 class ArmDrive:
@@ -41,7 +41,7 @@ class ArmDrive:
         self.last_q = q.copy()
         controller.arm_target = q + self.offset + extra
         controller.control(d, 0.0, 0.0)
-        d.ctrl[JAW_MOTOR] = 5 * (jaw - d.qpos[JAW]) - d.qvel[JAW_V]
+        d.ctrl[JAW_MOTOR] = JAW_KP * (jaw - d.qpos[JAW]) - d.qvel[JAW_V]
         hold_bin(self.m, d)
 
     def _forward(self, d, speed, dt):

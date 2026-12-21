@@ -56,9 +56,6 @@ class Intrinsics:
     def vfov_deg(self) -> float:
         return float(np.degrees(2 * np.arctan(self.height / 2.0 / self.fy)))
 
-    def as_tuple(self):
-        return self.width, self.height, self.fx, self.fy, self.cx, self.cy
-
     def backproject(self, u, v, z) -> np.ndarray:
         u, v, z = np.broadcast_arrays(np.asarray(u, float), np.asarray(v, float), np.asarray(z, float))
         return np.stack([(u - self.cx) / self.fx * z, (v - self.cy) / self.fy * z, z], axis=-1)

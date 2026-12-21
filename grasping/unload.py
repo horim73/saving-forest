@@ -190,7 +190,7 @@ def run_unload(m, d, controller, stored, cans, station, limits, step, kinematic=
         stop = "step_budget"
     delivered, left = [], []
     for n, a in address.items():
-        # The simulator's own state is read here, only to score the result.
+        # The referee: the true position of the cans, read from the simulator.
         out = not can_in_bin(d, a) and after[n].at_rest() and in_station(d.qpos[a : a + 3], station["xy"], station["yaw"], station["z"])
         (delivered if out else left).append(n)
     checks = dict(

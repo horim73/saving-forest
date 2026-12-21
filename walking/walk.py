@@ -54,7 +54,7 @@ class Watch:
         self.m, self.cans, self.stored = m, cans, {n: free_joint(m, n)[0] for n in stored}
         self.walk_limits = limits["walk"]
         self.monitor = SafetyMonitor(m.nu, float(m.opt.timestep), Limits(**limits["safety"]))
-        self.contacts = ContactSorter(mujoco, m, stored)
+        self.contacts = ContactSorter(m)
         self.robot = set(np.flatnonzero(self.contacts.robot).tolist())
         names = [m.geom(g).name or "" for g in range(m.ngeom)]
         self.station = {g for g, n in enumerate(names) if n.startswith("station_")}
@@ -93,7 +93,7 @@ class Watch:
         if i % 5 == 0:
             for n, a in self.stored.items():
                 self.rest[n].add(d, a, R)
-        feet, on_ground, on_itself, on_litter, deepest = self.contacts.classify(d)
+        feet, on_ground, on_itself, deepest = self.contacts.classify(d)
         static_body, static_foot, hard = self._touching(d)
         lo, hi = m.actuator_ctrlrange[:, 0], m.actuator_ctrlrange[:, 1]
         force = d.actuator_force
@@ -120,7 +120,7 @@ class Watch:
             n_feet=len(feet),
             n_static_body=static_body,
             n_static_foot=static_foot,
-            n_litter=on_litter,
+            n_litter=0,  # only for grasping; while walking, touching a can ends the mission at once (see `_touching`)
             inside_map=in_box((x, y), self.walk_limits["bounds"], -self.monitor.L.map_margin_m),
         )
         if tilt > self.walk_limits["trunk_tilt_stop_deg"]:
@@ -137,7 +137,11 @@ class Watch:
 
 
 def _judge(m, d, sup, watch, envelope, stop, kinematic):
-    """Compare the end of the walk with what it was for. The simulator's own state is read here, only to score the result."""
+    """Compare the end of the walk with what it was for.
+
+    This is the referee, not the robot: it reads the true position of the cans from the simulator. Its verdict also decides what
+    happens next. A can that does not really lie where the arm can take it is not grasped, even if the cameras say it does.
+    """
     mujoco.mj_kinematics(m, d)
     pose, R = trunk_pose(d), rotation(d.qpos[3:7])
     feet = set(FEET) if kinematic else watch.contacts.classify(d)[0]
