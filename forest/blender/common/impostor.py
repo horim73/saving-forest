@@ -20,7 +20,7 @@ from .lighting import setup_cycles
 from .materials import G, _sock
 
 TILE_W, TILE_H = 384, 768
-VIEWS_DEG = (0.0, 30.0, 60.0, 90.0, 120.0, 150.0)  # 15 deg steps were tested in c3a-3 and spilled more
+VIEWS_DEG = (0.0, 30.0, 60.0, 90.0, 120.0, 150.0)  # 15 deg steps were tested and spilled more
 N_TILES = len(VIEWS_DEG) + 1
 import tomllib as _toml  # noqa: E402
 
@@ -155,7 +155,7 @@ def impostor_mesh(name: str, atlas_path: Path, info: dict):
     g.link(g.n("ShaderNodeUVMap", uv_map="UVMap").outputs["UV"], tex.inputs["Vector"])
     bs = g.n("ShaderNodeBsdfPrincipled")
     from .tree_materials import _scale_col
-    # c3a-3: separate gains for the vertical cards (side views) and the top card (aerial views)
+    # separate gains for the vertical cards (side views) and the top card (aerial views)
     def _oattr(name):
         at = g.n("ShaderNodeAttribute", attribute_type="OBJECT", attribute_name=name)
         return at.outputs["Fac"] if "Fac" in at.outputs else at.outputs["Factor"]
@@ -177,7 +177,7 @@ def impostor_mesh(name: str, atlas_path: Path, info: dict):
     g.link(geo.outputs["Incoming"], dot.inputs[0])
     g.link(geo.outputs["True Normal"], dot.inputs[1])
     facing = g.smooth(g.math("ABSOLUTE", _sock(dot.outputs, "Value")), FADE[0], FADE[1])
-    # c3a-3: alpha gain compensates the edge thinning of a minified, alpha-tested silhouette at 100 m+
+    # alpha gain compensates the edge thinning of a minified, alpha-tested silhouette at 100 m+
     alpha = g.math("MINIMUM", g.math("MULTIPLY", g.math("MULTIPLY", tex.outputs["Alpha"], facing), ALPHA_GAIN), 1.0)
     tp = g.n("ShaderNodeBsdfTransparent")
     mix = g.n("ShaderNodeMixShader")

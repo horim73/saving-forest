@@ -91,7 +91,6 @@ def build_parts(cfg: dict, pad_z: float) -> dict:
     wy = m.ymax - NOTCH - LOG_R
     ix, iy = wx - LOG_R, wy - LOG_R                           # inner log faces
     z_eave = zf + LOG_R + (COURSES - 1) * COURSE + LOG_R     # top of the top course
-    rise = (wy + LOG_R + OVERHANG) * math.tan(math.radians(PITCH_DEG))
     z_ridge = z_eave + (wy + LOG_R) * math.tan(math.radians(PITCH_DEG))
 
     door_front = {"name": "front_door", "wall": "S", "c": 0.0, "w": 0.9, "z0": zf, "z1": zf + 2.05, "clear_w": 0.9, "clear_h": 2.0}
@@ -343,7 +342,7 @@ def build_parts(cfg: dict, pad_z: float) -> dict:
     P.add("box", "kitchen_top", I, "stone", False, center=(1.75, iy - 0.3, zf + 0.92), size=(2.26, 0.64, 0.05))
     P.add("box", "kitchen_shelf", I, "planks", False, center=(1.75, iy - 0.12, zf + 1.75), size=(2.0, 0.24, 0.04))
     P.add("prop", "bookshelf", I, "prop", False, slug="Shelf_01", location=(-0.55, iy - 0.14, zf), yaw=0.0, target=2.08)
-    for sz_, zz in ((0.0, 0.42), (0.0, 0.95), (0.0, 1.47)):
+    for zz in (0.42, 0.95, 1.47):
         P.add("prop", "books", I, "prop", False, slug="book_encyclopedia_set_01", location=(-0.55, iy - 0.16, zf + zz), yaw=0.0, target=0.55)
     P.add("box", "bed_frame", I, "planks", False, center=(2.0, -iy + 0.55, zf + 0.22), size=(1.95, 1.0, 0.44))
     P.add("box", "bed_mattress", I, "blanket", False, center=(2.0, -iy + 0.55, zf + 0.5), size=(1.9, 0.95, 0.16))

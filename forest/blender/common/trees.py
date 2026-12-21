@@ -102,7 +102,7 @@ def build_wood(name, arrays, rec, species, min_radius, rng_seed=0, max_sides=Non
     max_level = WOOD_MAX_LEVEL[species] if max_level is None else max_level
     off, P, R = arrays["stem_offset"], arrays["pts"], arrays["rad"]
     lv, kind, tag = arrays["stem_level"], arrays["stem_kind"], arrays["stem_tag"]
-    parent, pidx = arrays["stem_parent"], arrays["stem_pidx"]
+    parent = arrays["stem_parent"]
     flare, phase = rec["trunk_model"]["flare"], rec["trunk_model"]["flare_phase"]
     rng = np.random.default_rng(rng_seed)
     V, F, S, UV = [], [], [], []
@@ -222,7 +222,7 @@ def build_leaves(name, arrays, atlas: dict, bend=0.10, cup=0.06, card_shape="hex
 
 
 def build_shoots(name, arrays, atlas: dict, cross_deg=72.0, card_scale=1.0, cross_all=True, card_shape="quad", centered=False):
-    """Spruce spray cards (c3a-2): alpha-fitted hexagons from the shoot atlas rows (4 tris each), two crossed
+    """Spruce spray cards: alpha-fitted hexagons from the shoot atlas rows (4 tris each), two crossed
     cards per spray (bottle-brush volume from every side). The hexagons cut the transparent card area ~40 %
     and the bare crown interior removes hidden layers, which keeps alpha depth within 16 bounces."""
     pos, d, n = arrays["shoot_pos"], arrays["shoot_dir"], arrays["shoot_nrm"]

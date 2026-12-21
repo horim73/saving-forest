@@ -1,4 +1,4 @@
-"""Saving Forest world generation (Milestone 1).
+"""Saving Forest world generation.
 
 Pure numpy + stdlib so the same code runs inside Blender's bundled Python and in the
 project venv (MuJoCo side). Pillow-dependent visualisation lives in ``viz`` and must not be

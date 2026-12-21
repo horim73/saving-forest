@@ -3,7 +3,7 @@
 Run (headless, after scripts/generate_vegetation.py and the two vegetation libraries):
     "$BLENDER" -b --factory-startup --python forest/blender/build_vegetation.py
 
-Opens forest/blender/saving_forest_world.blend, verifies that the frozen content is untouched (terrain vertex z,
+Opens forest/blender/saving_forest_world.blend, verifies that the existing content is untouched (terrain vertex z,
 482 trees, 83 obstacles: names and matrices), replaces 40_Vegetation_Visual with one point-cloud object per layer
 (SF_VegInstancer Geometry Nodes, cinematic tier, no culling in the saved file) and the variant wrapper collections under
 99_Asset_Sources, checks instance parity against the vegetation-placement arrays, and saves. The world without vegetation is copied once to
@@ -37,7 +37,7 @@ REPORT = REPO / "forest" / "exports" / "validation" / "vegetation_report.json"
 LAYOUT = REPO / "forest" / "exports" / "layout"
 
 
-def frozen_signature() -> dict:
+def forest_signature() -> dict:
     """Names + rounded world matrices of every tree and obstacle instance (must be identical before / after)."""
     h = hashlib.sha256()
     n = 0
@@ -57,7 +57,7 @@ def main() -> int:
     bpy.ops.wm.open_mainfile(filepath=str(WORLD))
     manifest = json.loads((VEG_DIR / "vegetation_manifest.json").read_text())
     report: dict = {"step": "ground-cover/shrub", "pass": True, "issues": []}
-    before = frozen_signature()
+    before = forest_signature()
     H = np.load(LAYOUT / "heightfield.npy")
     vz = float(np.max(np.abs(measure_vertex_z(bpy.data.objects["Terrain_Visual"]).astype(np.float64) - H)))
     cols = scaffold_all()
@@ -77,12 +77,12 @@ def main() -> int:
     for layer, o in objs.items():  # light viewport: the dense layers are evaluated at render time only
         if layer in ("L1_litter", "L4_grass", "L3_moss"):
             o.modifiers["SF_VegInstancer"].show_viewport = False
-    after = frozen_signature()
-    report["frozen_before"], report["frozen_after"] = before, after
+    after = forest_signature()
+    report["content_before"], report["content_after"] = before, after
     report["terrain_vertex_z_max_err_m"] = vz
     if before != after or before["objects"] != 565:
         report["pass"] = False
-        report["issues"].append("frozen trees / obstacles changed")
+        report["issues"].append("trees / obstacles changed")
     if vz > 1e-5:
         report["pass"] = False
         report["issues"].append("terrain vertex z changed")
@@ -102,7 +102,7 @@ def main() -> int:
         print(f"  {k:11s} points {r['points']:7d} instances {r['instances']:7d} pos {r.get('max_pos_err_m', -1):.1e} "
               f"rot {r.get('max_rot_err_sampled', -1):.1e} var {r.get('variant_mismatch', -1)} {'PASS' if r['pass'] else 'FAIL'}")
     print(f"vegetation build_vegetation {'PASS' if report['pass'] else 'ISSUES ' + str(report['issues'])} — {report['runtime_s']} s, "
-          f"frozen {after['objects']} objects unchanged {before == after}, blend {report['blend_mb']} MB")
+          f"existing {after['objects']} objects unchanged {before == after}, blend {report['blend_mb']} MB")
     return 0 if report["pass"] else 1
 
 

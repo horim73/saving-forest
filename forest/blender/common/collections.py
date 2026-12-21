@@ -49,19 +49,6 @@ def scaffold_all() -> dict[str, bpy.types.Collection]:
     return {name: get_or_create(name, root) for name in COLLECTIONS}
 
 
-def set_visibility(name: str, *, viewport: bool = True, render: bool = True) -> None:
-    """Toggle viewport/render visibility of a collection by name."""
-    col = bpy.data.collections.get(name)
-    if col is None:
-        return
-    # Layer-collection visibility (viewport)
-    for vlc in _iter_vlc(bpy.context.view_layer.layer_collection):
-        if vlc.collection.name == name:
-            vlc.hide_viewport = not viewport
-            vlc.exclude = False
-    col.hide_render = not render
-
-
 def _iter_vlc(vlc):
     yield vlc
     for child in vlc.children:

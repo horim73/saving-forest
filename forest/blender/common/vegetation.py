@@ -17,16 +17,14 @@ import numpy as np
 
 REPO = Path(__file__).resolve().parents[3]
 VEG_DIR = REPO / "forest" / "exports" / "vegetation"
-LIB_C40 = REPO / "forest" / "assets" / "library" / "vegetation.blend"
+LIB_PLANTS = REPO / "forest" / "assets" / "library" / "vegetation.blend"
 LIB_PROC = REPO / "forest" / "assets" / "library" / "vegetation_procedural.blend"
 LAYERS = ["L1_litter", "L2_debris", "L3_moss", "L4_grass", "L4_forb", "L5_fern", "L6_shrub", "L7_sapling"]
 GROUND = ["L1_litter", "L2_debris", "L3_moss", "L4_grass", "L4_forb"]   # ground-cover
-MID = ["L5_fern", "L6_shrub", "L7_sapling"]                              # shrub
 SEMANTIC = {"L1_litter": 40, "L2_debris": 41, "L3_moss": 42, "L4_grass": 43, "L4_forb": 43, "L5_fern": 44, "L6_shrub": 45, "L7_sapling": 46}
 # render-only culling distances (m; 0 = never culled) and the L0 -> L1 switch distance
 CULL_M = {"L1_litter": 22.0, "L2_debris": 45.0, "L3_moss": 35.0, "L4_grass": 45.0, "L4_forb": 40.0, "L5_fern": 70.0, "L6_shrub": 0.0, "L7_sapling": 0.0}
 LOD_M = {"L1_litter": 10.0, "L2_debris": 20.0, "L3_moss": 15.0, "L4_grass": 15.0, "L4_forb": 15.0, "L5_fern": 25.0, "L6_shrub": 25.0, "L7_sapling": 25.0}
-SOCKETS = ["Variants L0", "Variants L1", "Tier Threshold", "Camera Position", "Camera Forward", "Cull Distance", "Cull Cos", "LOD Distance"]
 
 
 def load_layer(layer: str) -> dict:
@@ -131,15 +129,11 @@ def set_input(mod, ids: dict, name: str, value) -> None:
     getattr(mod.properties.inputs, ids[name]).value = value
 
 
-def get_input(mod, ids: dict, name: str):
-    return getattr(mod.properties.inputs, ids[name]).value
-
-
 def link_variants(manifest: dict, sources_root: bpy.types.Collection) -> dict:
     """Wrapper collections VEGV_<layer>_L<k> -> children VEGV_<layer>_L<k>_<idx> (each holding the linked source)."""
-    need_c40 = sorted({f"{v['collection']}_L{k}" for layer in LAYERS for v in manifest["variants"][layer] if v["source"] == "library" for k in (0, 1)})
+    need_plants = sorted({f"{v['collection']}_L{k}" for layer in LAYERS for v in manifest["variants"][layer] if v["source"] == "library" for k in (0, 1)})
     need_proc = sorted({f"{v['collection']}_L{k}" for layer in LAYERS for v in manifest["variants"][layer] if v["source"] == "procedural" for k in (0, 1)})
-    for lib, need in ((LIB_C40, need_c40), (LIB_PROC, need_proc)):
+    for lib, need in ((LIB_PLANTS, need_plants), (LIB_PROC, need_proc)):
         missing = [n for n in need if n not in bpy.data.collections]
         if missing:
             with bpy.data.libraries.load(str(lib), link=True, relative=True) as (src, dst):

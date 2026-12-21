@@ -29,11 +29,6 @@ def cell_max_slope_deg(H: np.ndarray, dx: float) -> np.ndarray:
     return triangle_slopes_deg(H, dx).max(axis=-1)
 
 
-def slopes_from_triangles(tri_slopes: np.ndarray) -> np.ndarray:
-    """Cell max from an externally measured (n-1, n-1, 2) triangle slope array."""
-    return tri_slopes.max(axis=-1)
-
-
 def footprint_slope_deg(H: np.ndarray, dx: float, footprint_m: float) -> tuple[np.ndarray, float]:
     """Least-squares plane slope over a square robot footprint, evaluated for every window.
 

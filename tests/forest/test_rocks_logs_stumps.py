@@ -1,8 +1,8 @@
-"""Rocks, fallen logs and stumps: provenance, determinism, frozen trees, exclusions, transforms, terrain
+"""Rocks, fallen logs and stumps: provenance, determinism, unchanged trees, exclusions, transforms, terrain
 contact, collision proxies (MuJoCo), ecology rules and route preservation.
 
 Runs on the saved placements.json / obstacle_catalog.json and recomputes independently where practical. Blender
-results come from forest/exports/validation/forest_forest_report.json (skipped if build_forest.py was not run).
+results come from forest/exports/validation/forest_report.json (skipped if build_forest.py was not run).
 """
 
 from __future__ import annotations
@@ -106,10 +106,10 @@ def test_pinned_sources_and_licenses():
         assert s in lic and a["author"].split(" (")[0] in lic
 
 
-# --------------------------------------------------------------------------- frozen trees + determinism
+# --------------------------------------------------------------------------- trees unchanged + determinism
 
 
-def test_trees_frozen(cfg, doc):
+def test_trees_are_unchanged(cfg, doc):
     blob = json.dumps(doc["trees"], sort_keys=True, separators=(",", ":")).encode()
     assert hashlib.sha256(blob).hexdigest() == FROZEN_TREES_SHA256, "the approved 482-tree distribution changed"
     assert doc["placement_config_hash"] == placement_config_hash(cfg) == FROZEN_TREE_CONFIG

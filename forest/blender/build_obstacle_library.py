@@ -267,7 +267,7 @@ def process(vid: str, spec, root) -> dict:
         X = V[:, 0]
         x0, x1 = float(X.min()), float(X.max())
         st = np.linspace(x0, x1, nseg + 1)
-        centers, radii = [], []
+        centers = []
         for k in range(nseg + 1):
             w = np.abs(X - st[k]) <= max(0.15, (x1 - x0) / nseg / 3)
             P = V[w]

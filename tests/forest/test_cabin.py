@@ -2,7 +2,7 @@
 
 Checks: deterministic part list from cabin_spec + pad height; robot-envelope checks (door, threshold, ramp, landing, dock
 pad, turning circle); every physical part inside the layout route footprints (so the accepted route results stay exact);
-nothing of the forest inside the cabin footprints; library / world build reports (frozen content, relative paths, no
+nothing of the forest inside the cabin footprints; library / world build reports (existing content, relative paths, no
 missing textures); provenance of the cabin downloads; budgets; render settings and the bounded performance protocol.
 """
 
@@ -34,7 +34,7 @@ def man():
     return json.loads(MAN.read_text())
 
 
-def test_deterministic_and_frozen_inputs(cfg, man, tmp_path):
+def test_deterministic_and_inputs_unchanged(cfg, man, tmp_path):
     m2 = generate_cabin(cfg, LAYOUT, out_dir=tmp_path)
     assert (tmp_path / "cabin_manifest.json").read_bytes() == MAN.read_bytes()
     assert m2["cabin_config_hash"] == man["cabin_config_hash"] == cabin_config_hash(cfg)

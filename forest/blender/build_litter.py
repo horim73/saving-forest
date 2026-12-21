@@ -5,9 +5,9 @@
 1. forest/assets/library/litter.blend: 12 procedural source collections SRC_LITTER_<variant> (exact plan sizes).
 2. World: 50_Litter/50_Litter_Items (one empty per item, LITTER_<type>_<NNNN>, instancing the linked variant; transform
    verbatim from litter_manifest.json) and 50_Litter/50_Litter_Zones (one empty per zone with radius / density /
-   type-mix / randomisation properties). The frozen content (terrain, forest, vegetation, backdrop, cabin) is verified
+   type-mix / randomisation properties). The existing content (terrain, forest, vegetation, backdrop, cabin) is verified
    unchanged; the world without them is archived once to forest/exports/archive/before_litter/.
-Report: forest/exports/validation/litter_litter_report.json
+Report: forest/exports/validation/litter_report.json
 """
 
 from __future__ import annotations
@@ -29,7 +29,7 @@ sys.path.insert(0, str(REPO / "."))
 
 from build_backdrop_vegetation import mesh_sig, veg_sig  # noqa: E402
 from build_cabin import backdrop_sig  # noqa: E402
-from build_vegetation import frozen_signature  # noqa: E402
+from build_vegetation import forest_signature  # noqa: E402
 
 from forest.blender.common.collections import get_or_create, scaffold_all  # noqa: E402
 from forest.blender.common.litter import build_variants, mesh_bounds, tri_count  # noqa: E402
@@ -38,7 +38,7 @@ WORLD = REPO / "forest" / "blender" / "saving_forest_world.blend"
 LIB = REPO / "forest" / "assets" / "library" / "litter.blend"
 MAN = REPO / "forest" / "exports" / "litter" / "litter_manifest.json"
 BACKUP = REPO / "forest" / "exports" / "archive" / "before_litter" / "saving_forest_world.blend"
-REPORT = REPO / "forest" / "exports" / "validation" / "litter_litter_report.json"
+REPORT = REPO / "forest" / "exports" / "validation" / "litter_report.json"
 
 
 def cabin_sig() -> str:
@@ -74,7 +74,7 @@ def main() -> int:
     rep: dict = {"step": "litter", "pass": True, "issues": [], "library": lib}
 
     def sig():
-        return {"forest": frozen_signature(), "vegetation": veg_sig(), "backdrop_ring": mesh_sig(bpy.data.objects["Backdrop_Ring"]),
+        return {"forest": forest_signature(), "vegetation": veg_sig(), "backdrop_ring": mesh_sig(bpy.data.objects["Backdrop_Ring"]),
                 "terrain": mesh_sig(bpy.data.objects["Terrain_Visual"]), "backdrop_vegetation": backdrop_sig(), "cabin": cabin_sig()}
 
     before = sig()
@@ -125,7 +125,7 @@ def main() -> int:
         zones.objects.link(o)
     bpy.context.view_layer.update()
     after = sig()
-    rep["frozen_before"], rep["frozen_after"] = before, after
+    rep["content_before"], rep["content_after"] = before, after
     # parity: world transforms == manifest
     err_p, err_q = 0.0, 0.0
     for it in man["items"]:
@@ -138,7 +138,7 @@ def main() -> int:
                 "evaluated_instances": n_inst, "libraries": sorted({lib.filepath for lib in bpy.data.libraries})})
     rep["library_relative"] = all(p.startswith("//") for p in rep["libraries"])
     rep["manifest_sha256"] = hashlib.sha256(MAN.read_bytes()).hexdigest()
-    for ok, msg in ((before == after, "frozen content changed"), (before["forest"]["objects"] == 565, "frozen forest != 565"),
+    for ok, msg in ((before == after, "existing content changed"), (before["forest"]["objects"] == 565, "forest objects != 565"),
                     (err_p <= 1e-5 and err_q <= 1e-6, "transform parity"), (n_inst >= len(man["items"]), "instances not evaluated"),
                     (rep["library_relative"], "absolute library path")):
         if not ok:
@@ -150,7 +150,7 @@ def main() -> int:
     rep["runtime_s"] = round(time.perf_counter() - t0, 1)
     REPORT.write_text(json.dumps(rep, indent=1, sort_keys=True) + "\n")
     print(f"litter build_litter {'PASS' if rep['pass'] else 'ISSUES ' + str(rep['issues'])}: {len(man['items'])} items, {n_inst} instances, "
-          f"pos err {err_p:.1e}, frozen unchanged {before == after}, 50_Litter before {rep['50_Litter_before']}, lib tris {lib['unique_tris']}")
+          f"pos err {err_p:.1e}, existing content unchanged {before == after}, 50_Litter before {rep['50_Litter_before']}, lib tris {lib['unique_tris']}")
     return 0 if rep["pass"] else 1
 
 

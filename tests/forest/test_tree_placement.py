@@ -2,7 +2,7 @@
 
 Checks run on the saved forest/exports/layout/placements.json and are recomputed independently where
 practical (trail distances, ground heights, collider transforms, MuJoCo ray casts). Blender results are read from
-forest/exports/validation/forest_forest_report.json and skipped if build_forest.py has not been run.
+forest/exports/validation/forest_report.json and skipped if build_forest.py has not been run.
 """
 
 from __future__ import annotations

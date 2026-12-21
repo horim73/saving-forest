@@ -4,9 +4,9 @@
 
 10_Cabin/{10_Cabin_Exterior, 10_Cabin_Interior, 10_Cabin_Utility} each hold one empty instancing the linked
 SRC_CABIN_<group> collection at the identity transform (the parts are built in world coordinates). Verifies that the
-frozen content is untouched (terrain, 565 trees/obstacles, vegetation, Backdrop_Ring, backdrop vegetation) and
+existing content is untouched (terrain, 565 trees/obstacles, vegetation, Backdrop_Ring, backdrop vegetation) and
 archives the world without it once to forest/exports/archive/before_cabin/. Report:
-forest/exports/validation/cabin_cabin_report.json
+forest/exports/validation/cabin_report.json
 """
 
 from __future__ import annotations
@@ -26,14 +26,14 @@ sys.path.insert(0, str(REPO))
 sys.path.insert(0, str(REPO / "."))
 
 from build_backdrop_vegetation import mesh_sig, veg_sig  # noqa: E402
-from build_vegetation import frozen_signature  # noqa: E402
+from build_vegetation import forest_signature  # noqa: E402
 
 from forest.blender.common.collections import get_or_create, scaffold_all  # noqa: E402
 
 WORLD = REPO / "forest" / "blender" / "saving_forest_world.blend"
 LIB = REPO / "forest" / "assets" / "library" / "cabin.blend"
 BACKUP = REPO / "forest" / "exports" / "archive" / "before_cabin" / "saving_forest_world.blend"
-REPORT = REPO / "forest" / "exports" / "validation" / "cabin_cabin_report.json"
+REPORT = REPO / "forest" / "exports" / "validation" / "cabin_report.json"
 GROUPS = ("Exterior", "Interior", "Utility")
 
 
@@ -55,7 +55,7 @@ def main() -> int:
     rep: dict = {"step": "cabin", "pass": True, "issues": []}
 
     def sig():
-        return {"forest": frozen_signature(), "vegetation": veg_sig(), "backdrop_ring": mesh_sig(bpy.data.objects["Backdrop_Ring"]),
+        return {"forest": forest_signature(), "vegetation": veg_sig(), "backdrop_ring": mesh_sig(bpy.data.objects["Backdrop_Ring"]),
                 "terrain": mesh_sig(bpy.data.objects["Terrain_Visual"]), "backdrop_vegetation": backdrop_sig()}
 
     before = sig()
@@ -86,16 +86,15 @@ def main() -> int:
         objs.append(o)
     bpy.context.view_layer.update()
     after = sig()
-    rep["frozen_before"], rep["frozen_after"] = before, after
+    rep["content_before"], rep["content_after"] = before, after
     deps = bpy.context.evaluated_depsgraph_get()
     n_inst = sum(1 for i in deps.object_instances if i.is_instance and i.parent is not None and i.parent.original.name.startswith("CABIN_"))
     rep["cabin_instances_evaluated"] = n_inst
     rep["libraries"] = sorted({lib.filepath for lib in bpy.data.libraries})
     rep["library_relative"] = all(p.startswith("//") for p in rep["libraries"])
-    man = json.loads((REPO / "forest" / "exports" / "cabin" / "cabin_manifest.json").read_text())
     rep["manifest_sha256"] = hashlib.sha256((REPO / "forest" / "exports" / "cabin" / "cabin_manifest.json").read_bytes()).hexdigest()
     rep["library_sha256"] = hashlib.sha256(LIB.read_bytes()).hexdigest()
-    for ok, msg in ((before == after, "frozen content changed"), (before["forest"]["objects"] == 565, "frozen forest count != 565"),
+    for ok, msg in ((before == after, "existing content changed"), (before["forest"]["objects"] == 565, "forest object count != 565"),
                     (n_inst > 300, "cabin collection instances not evaluated"), (rep["library_relative"], "absolute library path")):
         if not ok:
             rep["pass"] = False
@@ -105,7 +104,7 @@ def main() -> int:
     rep["blend_mb"] = round(WORLD.stat().st_size / 2**20, 2)
     rep["runtime_s"] = round(time.perf_counter() - t0, 1)
     REPORT.write_text(json.dumps(rep, indent=1, sort_keys=True) + "\n")
-    print(f"cabin build_cabin {'PASS' if rep['pass'] else 'ISSUES ' + str(rep['issues'])}: {n_inst} instances, frozen unchanged {before == after}, "
+    print(f"cabin build_cabin {'PASS' if rep['pass'] else 'ISSUES ' + str(rep['issues'])}: {n_inst} instances, existing content unchanged {before == after}, "
           f"10_Cabin before {rep['10_Cabin_before']}, blend {rep['blend_mb']} MB")
     return 0 if rep["pass"] else 1
 

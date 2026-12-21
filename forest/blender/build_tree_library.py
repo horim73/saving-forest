@@ -6,7 +6,7 @@ Run (headless):
 Outputs:
     forest/assets/library/trees.blend           (source collections SRC_TREE_<variant> under 99_Asset_Sources)
     forest/assets/asset_catalog.json            (per-variant dimensions, budgets, colliders, provenance)
-    forest/exports/validation/c3a/library_build_report.json
+    forest/exports/validation/trees/library_build_report.json
 
 Measurements are taken on the actual Blender meshes (not the skeleton): triangle counts, bounding
 box height, DBH from trunk vertices at 1.3 m, collider containment of every trunk vertex in the robot
@@ -49,7 +49,7 @@ from forest.treegen.colliders import seg_dist  # noqa: E402
 LIB = REPO / "forest" / "assets" / "library"
 BLEND_OUT = LIB / "trees.blend"
 CATALOG = REPO / "forest" / "assets" / "asset_catalog.json"
-REPORT = REPO / "forest" / "exports" / "validation" / "c3a" / "library_build_report.json"
+REPORT = REPO / "forest" / "exports" / "validation" / "trees" / "library_build_report.json"
 IMPOSTOR_DIR = LIB / "textures" / "impostors"
 
 
@@ -178,7 +178,7 @@ def main() -> int:
         props = {"sf_class": "tree", "sf_semantic_id": rec["sf_semantic_id"], "sf_variant": vid, "sf_species": sp,
                  "sf_physics": json.dumps({"colliders": rec["colliders"], "lod_independent": True})}
         seed = int(hashlib.sha256(vid.encode()).hexdigest()[:8], 16)  # deterministic (hash() is salted per process)
-        wme, wst = build_wood(f"TREE_{vid}_LOD0_wood", arrays, rec, sp, spc["twig_min_radius_m"], rng_seed=seed)
+        wme, _ = build_wood(f"TREE_{vid}_LOD0_wood", arrays, rec, sp, spc["twig_min_radius_m"], rng_seed=seed)
         wood = _obj(f"TREE_{vid}_LOD0_wood", wme, mats["bark"], lod0, {**props, "sf_part": "wood", "sf_lod": 0, "sf_lod_gain": 1.0})
         if sp == "spruce":
             ad = json.loads((atlas_dir / "spruce_shoot_atlas.json").read_text())
@@ -197,7 +197,7 @@ def main() -> int:
         lod_objs = {}
         for lod in (1, 2):
             lw = dict(LOD_WOOD[lod])
-            spo = cfg["lod"].get(f"lod{lod}_species", {}).get(sp, {})  # c3a-3 per-species LOD overrides
+            spo = cfg["lod"].get(f"lod{lod}_species", {}).get(sp, {})  # per-species LOD overrides
             if "wood_max_level" in spo:
                 lw["max_level"] = spo["wood_max_level"]
             lc = _col(f"SRC_TREE_{vid}_LOD{lod}", col)
@@ -206,9 +206,9 @@ def main() -> int:
             k = float(lodcfg[lod - 1])
             caf = cfg["lod"]["card_area_factor"]
             grow_f = math.sqrt(k) * spo.get("card_area_factor", caf[lod - 1] if isinstance(caf, list) else caf)
-            pull = spo.get("inward_pull", cfg["lod"].get("inward_pull", [0.0, 0.0])[lod - 1])  # c3a-3: outline preservation
+            pull = spo.get("inward_pull", cfg["lod"].get("inward_pull", [0.0, 0.0])[lod - 1])  # outline preservation
             shape = cfg["lod"].get("broadleaf_card_shape", ["hex", "hex"])[lod - 1]
-            sil = spo.get("silhouette_gamma")  # c3a-3: silhouette-preserving decimation (LOD2)
+            sil = spo.get("silhouette_gamma")  # silhouette-preserving decimation (LOD2)
             if sp == "spruce":
                 if sil:
                     keep, g_i = _silhouette_keep(arrays["shoot_exposure"], k, sil, spo["card_area_factor"])
@@ -261,7 +261,7 @@ def main() -> int:
             lod_objs[lod] = (wo, fo)
         # ---- LOD3: crossed impostor (6 vertical cards + 1 horizontal)
         m_ = rec["measured_stage_a"]
-        # c3a-3: bake from LOD0 (the reference look; LOD0 objects carry gain 1.0) -> no inherited LOD1 error
+        # bake from LOD0 (the reference look; LOD0 objects carry gain 1.0) -> no inherited LOD1 error
         atlas_path, imp_info = bake_impostor(vid, (wood, fol), m_["height_m"], m_["crown_diameter_m"], IMPOSTOR_DIR)
         imp_info["baked_from"] = "LOD0"
         lc3 = _col(f"SRC_TREE_{vid}_LOD3", col)

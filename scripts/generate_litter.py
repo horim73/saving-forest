@@ -3,7 +3,7 @@
 
     uv run python scripts/generate_litter.py
 
-Writes forest/exports/litter/{litter_manifest.json, litter_map.png}. Reads the frozen layout, placements,
+Writes forest/exports/litter/{litter_manifest.json, litter_map.png}. Reads the saved layout, placements,
 vegetation and soft-obstacle outputs; writes nothing else.
 """
 

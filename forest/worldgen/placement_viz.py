@@ -90,7 +90,6 @@ def placement_map(doc: dict, layout_dir: Path, path: Path, cfg: dict | None = No
                         f"heightfield {doc['heightfield_sha16']}", fill=MUTED, font=f_s)
 
     px, py = cv.panel_x, cv.mt
-    lines = [("Legend", f_b, INK)]
     d.text((px, py), "Legend", fill=INK, font=f_b)
     py += 30
     for sp in ("birch", "beech", "spruce"):

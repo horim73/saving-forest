@@ -61,7 +61,6 @@ def _download_file(url: str, dest: Path, retries: int = 3, delay: float = 3.0) -
         try:
             req = urllib.request.Request(url, headers={"User-Agent": "saving-forest-fetcher/1.0"})
             with urllib.request.urlopen(req, timeout=60) as r, open(tmp, "wb") as fh:
-                total = int(r.headers.get("Content-Length", 0))
                 downloaded = 0
                 block = 1 << 16  # 64 kB
                 while True:

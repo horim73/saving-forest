@@ -69,14 +69,14 @@ def test_refined_ground_is_the_same_surface(man):
     blob = (OUT / man["outputs"]["hfield_used"]).read_bytes()
     n = np.frombuffer(blob[:8], dtype=np.int32)
     fine = np.frombuffer(blob[8:], dtype=np.float32).reshape(int(n[0]), int(n[1]))
-    assert np.array_equal(fine[::k, ::k], coarse), "coarse nodes must be bit-identical to the frozen terrain binary"
+    assert np.array_equal(fine[::k, ::k], coarse), "coarse nodes must be bit-identical to the terrain binary"
     assert np.array_equal(fine, refine_hfield(coarse, k))
     i, j = 123, 457  # an interior fine node inside a coarse SE triangle: exact planar interpolation
     ci, cj, v, u = i // k, j // k, (i % k) / k, (j % k) / k
     if u >= v:
         z = coarse[ci, cj] + u * (coarse[ci, cj + 1] - coarse[ci, cj]) + v * (coarse[ci + 1, cj + 1] - coarse[ci, cj + 1])
         assert abs(float(fine[i, j]) - z) < 1e-6
-    assert sha(PHYS / HFIELD) == man["inputs"]["heightfield_bin"], "the frozen binary itself is unchanged"
+    assert sha(PHYS / HFIELD) == man["inputs"]["heightfield_bin"], "the binary itself is unchanged"
 
 
 def test_tool_rack_flush_on_wall():

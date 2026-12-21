@@ -138,8 +138,3 @@ def write(rec: dict, arrays: dict, out_root: Path = EXPORT_DIR) -> Path:
     np.savez(d / "skeleton.npz", **arrays)
     (d / "tree.json").write_text(json.dumps(rec, indent=1, sort_keys=True) + "\n")
     return d
-
-
-def load_arrays(vid: str, root: Path = EXPORT_DIR) -> dict[str, np.ndarray]:
-    with np.load(root / vid / "skeleton.npz") as z:
-        return {k: z[k] for k in z.files}

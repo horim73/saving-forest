@@ -443,7 +443,6 @@ def moss_patch(name, R, rng, strands, mats, level):
     """Strand copies scattered in a disc (density falls off toward an irregular edge)."""
     V_all, F_all, UV_all, off = [], [], [], 0
     n = int(2400 * math.pi * R * R) if level == 0 else int(900 * math.pi * R * R)
-    edge = 1.0 + 0.25 * np.sin(np.arange(7)[None] * 0 + 0)  # placeholder (overwritten below)
     harm = rng.uniform(0, 2 * math.pi, 4)
     for _ in range(n):
         a = rng.uniform(0, 2 * math.pi)

@@ -9,7 +9,7 @@ in tree.json / asset_catalog.json). Tests:
   * a 0.15 m sphere and a 0.3 m box (free bodies) driven horizontally at the trunk from 8 directions at
     0.4-0.6 m height make contact with a tree geom and never end up on the far side (no pass-through);
   * contact normal points away from the trunk axis.
-Writes forest/exports/validation/c3a/<variant>_colliders.xml and colliders_mujoco.json.
+Writes forest/exports/validation/trees/<variant>_colliders.xml and colliders_mujoco.json.
 Canonical physics/exports/** is never touched.
 """
 
@@ -25,7 +25,7 @@ import numpy as np
 
 REPO = Path(__file__).resolve().parents[1]
 TREES = REPO / "forest" / "exports" / "trees"
-OUT = REPO / "forest" / "exports" / "validation" / "c3a"
+OUT = REPO / "forest" / "exports" / "validation" / "trees"
 
 
 def xml_for(rec: dict, body: str, start, vel_dir) -> str:
@@ -38,7 +38,7 @@ def xml_for(rec: dict, body: str, start, vel_dir) -> str:
     shape = '<geom name="probe" type="sphere" size="0.15" mass="2.0" friction="0.02 0.005 0.0001"/>' if body == "sphere" else \
             '<geom name="probe" type="box" size="0.15 0.15 0.15" mass="4.0" friction="0.02 0.005 0.0001"/>'
     sx, sy, sz = start
-    return f"""<mujoco model="c3a_{rec['id']}_colliders">
+    return f"""<mujoco model="{rec['id']}_colliders">
   <option timestep="0.002" integrator="implicitfast" gravity="0 0 -9.81"/>
   <worldbody>
     <geom name="ground" type="plane" size="20 20 0.1" friction="0.02 0.005 0.0001"/>  <!-- low: probes must reach the trunk -->

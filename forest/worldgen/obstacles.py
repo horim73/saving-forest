@@ -1,6 +1,6 @@
 """Deterministic placement of rocks, fallen logs and stumps (pure numpy + stdlib).
 
-Runs after the frozen tree placement (worldgen.placement) on the same context (heightfield, trails, zones, cabin).
+Runs after the finished tree placement (worldgen.placement) on the same context (heightfield, trails, zones, cabin).
 Inputs: world.toml [obstacles], forest/assets/obstacle_catalog.json (built by
 forest/blender/build_obstacle_library.py from the pinned Poly Haven models).
 

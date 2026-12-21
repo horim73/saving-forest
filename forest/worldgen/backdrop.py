@@ -447,7 +447,6 @@ def build_shell(ctx: Context, surf: Surface) -> dict:
     mature = {s: [v for v in ctx.variants.values() if v["species"] == s and v["age_class"] == "mature"] for s in SPECIES}
     Hs = np.array([np.mean([v["height_m"] for v in mature[s]]) for s in SPECIES])
     Rs = np.array([np.mean([v["crown_radius_m"] for v in mature[s]]) for s in SPECIES])
-    Bs = np.array([np.mean([v["crown_base_m"] for v in mature[s]]) for s in SPECIES])
     lam = sc["height_wavelength_m"]
     stand_h = 1.0 + sc["height_variation"] * fbm(C[:, 0] / lam, C[:, 1] / lam, _nseed(cfg, 3), octaves=2)
     CH = Hs[csp] * sc["height_scale"] * rng.uniform(0.86, 1.1, size=len(C)) * stand_h

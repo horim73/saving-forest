@@ -6,7 +6,7 @@
 Needs forest/exports/backdrop/backdrop_ring_mesh.npz (forest/blender/export_backdrop_surface.py).
 Writes forest/exports/backdrop/{backdrop_trees.json, understory/*.npy, treeline_shell.npz, backdrop_manifest.json,
 backdrop_map.png} and runs the hard checks (outside the world square, on the surface, off the trail continuations,
-budgets). Nothing inside the world square, no frozen file and no physics file is written.
+budgets). Nothing inside the world square, no layout file and no physics file is written.
 """
 
 from __future__ import annotations

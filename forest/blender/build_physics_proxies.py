@@ -4,7 +4,7 @@
 
 Reads physics/exports/world/physics_manifest.json (the exported shapes) and writes two joined, wire-displayed, never
 rendered meshes: COL_BOUNDARY_WALLS (4 boxes) and COL_CABIN_COLLIDERS (130 boxes / cylinders / ramp wedge), plus
-COL_LITTER_ITEMS (40 collider sets at their litter poses). The frozen scene content is verified unchanged; the world without them
+COL_LITTER_ITEMS (40 collider sets at their litter poses). The existing scene content is verified unchanged; the world without them
 is archived once to forest/exports/archive/before_proxies/. Report: forest/exports/validation/proxy_report.json
 """
 
@@ -28,7 +28,7 @@ sys.path.insert(0, str(REPO / "."))
 from build_backdrop_vegetation import mesh_sig, veg_sig  # noqa: E402
 from build_cabin import backdrop_sig  # noqa: E402
 from build_litter import cabin_sig  # noqa: E402
-from build_vegetation import frozen_signature  # noqa: E402
+from build_vegetation import forest_signature  # noqa: E402
 
 from forest.blender.common.collections import scaffold_all  # noqa: E402
 
@@ -81,7 +81,7 @@ def main() -> int:
     man = json.loads(MAN.read_text())
 
     def sig():
-        return {"forest": frozen_signature(), "vegetation": veg_sig(), "backdrop_ring": mesh_sig(bpy.data.objects["Backdrop_Ring"]),
+        return {"forest": forest_signature(), "vegetation": veg_sig(), "backdrop_ring": mesh_sig(bpy.data.objects["Backdrop_Ring"]),
                 "terrain": mesh_sig(bpy.data.objects["Terrain_Visual"]), "backdrop_vegetation": backdrop_sig(), "cabin": cabin_sig(),
                 "litter": sorted((o.name, tuple(round(v, 6) for v in o.matrix_world.translation)) for o in bpy.data.objects if o.name.startswith("LITTER_") and o.library is None)}
 
@@ -96,7 +96,7 @@ def main() -> int:
     I3 = np.eye(3)
     walls = [box((h + t, 0, zc), (t, h + 2 * t, hz), I3), box((-h - t, 0, zc), (t, h + 2 * t, hz), I3),
              box((0, h + t, zc), (h + 2 * t, t, hz), I3), box((0, -h - t, zc), (h + 2 * t, t, hz), I3)]
-    ob_w, nw = joined("COL_BOUNDARY_WALLS", walls, col)
+    _, nw = joined("COL_BOUNDARY_WALLS", walls, col)
     pieces = []
     for s in man["cabin_colliders"]:
         if s["type"] == "box":
@@ -110,7 +110,7 @@ def main() -> int:
             V = [(w["x0"], w["y0"], w["z_base"]), (w["x1"], w["y0"], w["z_base"]), (w["x1"], w["y1"], w["z_base"]), (w["x0"], w["y1"], w["z_base"]),
                  (w["x0"], w["y0"], w["z_hi"]), (w["x1"], w["y0"], w["z_lo"]), (w["x1"], w["y1"], w["z_lo"]), (w["x0"], w["y1"], w["z_hi"])]
             pieces.append((V, [(3, 2, 1, 0), (4, 5, 6, 7), (0, 1, 5, 4), (2, 3, 7, 6), (3, 0, 4, 7), (1, 2, 6, 5)]))
-    ob_c, nc = joined("COL_CABIN_COLLIDERS", pieces, col)
+    _, nc = joined("COL_CABIN_COLLIDERS", pieces, col)
     lit = json.loads((REPO / "forest/exports/litter/litter_manifest.json").read_text())
     pos = {it["name"]: it for it in lit["items"]}
     lp = []
@@ -122,10 +122,10 @@ def main() -> int:
             ctr = c + R @ np.asarray(g["pos"])
             ax = R[:, 2]
             lp.append(cyl(ctr - ax * g["size"][1], ctr + ax * g["size"][1], g["size"][0], seg=12))
-    ob_l, nl = joined("COL_LITTER_ITEMS", lp, col)
+    _, nl = joined("COL_LITTER_ITEMS", lp, col)
     bpy.context.view_layer.update()
     after = sig()
-    rep = {"pass": before == after, "frozen_before_equals_after": before == after, "boundary_boxes": nw, "cabin_colliders": nc,
+    rep = {"pass": before == after, "content_unchanged": before == after, "boundary_boxes": nw, "cabin_colliders": nc,
            "litter_collider_cylinders": nl, "physics_manifest_sha256": hashlib.sha256(MAN.read_bytes()).hexdigest()}
     bpy.ops.wm.save_as_mainfile(filepath=str(WORLD), compress=True)
     Path(str(WORLD) + "1").unlink(missing_ok=True)

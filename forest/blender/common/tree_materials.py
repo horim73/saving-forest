@@ -282,7 +282,7 @@ def _instance_term(g, scale):
     if var is None:
         var = g.n("ShaderNodeValue")
         var.name = var.label = "SF_InstanceVar"
-        var.outputs[0].default_value = 1.0  # placement instances vary; single-variant look-dev sets 0
+        var.outputs[0].default_value = 1.0  # placement instances vary; single-variant renders set 0
     return g.math("MULTIPLY", g.math("MULTIPLY", g.math("SUBTRACT", oi.outputs["Random"], 0.5), scale), var.outputs[0])
 
 
@@ -376,7 +376,7 @@ def shoot_material(season_t: float):
     col = _tex(g, _img(LIB_TEX / "spruce_shoot_atlas_color.png", False), uv).outputs["Color"]
     alpha = _tex(g, _img(LIB_TEX / "spruce_shoot_atlas_opacity.png", True), uv).outputs["Color"]
     rnd, ex = g.attr("sf_leaf_rand"), g.attr("sf_exposure")
-    # c3a-2: darker, slightly bluer Norway-spruce foliage; interior shoots darker still
+    # darker, slightly bluer Norway-spruce foliage; interior shoots darker still
     val = g.math("MULTIPLY", g.math("ADD", 0.66, g.math("MULTIPLY", g.math("MINIMUM", ex, 1.0), 0.26)), g.math("ADD", 0.9, g.math("MULTIPLY", rnd, 0.2)))
     val = g.math("MULTIPLY", val, g.math("ADD", 1.0, _instance_term(g, 0.14)))
     hue = g.math("ADD", g.math("ADD", 0.507, g.math("MULTIPLY", g.math("SUBTRACT", rnd, 0.5), 0.02)), _instance_term(g, 0.012))

@@ -7,8 +7,6 @@ and are independent of LOD: no LOD switch can change physical geometry.
 
 from __future__ import annotations
 
-import math
-
 import numpy as np
 
 from .trunk import surface_radius
@@ -190,7 +188,3 @@ def obstruction_records(tree_arrays: dict, gen: dict, robot: dict) -> dict:
 def mujoco_geoms(caps, friction=(0.9, 0.005, 0.0001)) -> list[dict]:
     return [{"type": "capsule", "fromto": c["fromto"], "size": [c["radius"]], "friction": list(friction),
              "contype": 1, "conaffinity": 1, "role": c["role"]} for c in caps]
-
-
-def angle_deg(v) -> float:
-    return math.degrees(math.acos(max(-1.0, min(1.0, v))))

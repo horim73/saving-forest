@@ -3,7 +3,7 @@
 
     uv run python scripts/generate_vegetation.py [--out forest/exports/vegetation] [--no-routes] [--no-maps]
 
-Reads world.toml [vegetation], the frozen layout, placements.json and the vegetation catalog; writes per-layer .npy
+Reads world.toml [vegetation], the saved layout, placements.json and the vegetation catalog; writes per-layer .npy
 arrays, fields, soft_obstacles.json, vegetation_manifest.json (hashes, counts, tiers, exclusion diagnostics, 5 route
 modes) and maps (vegetation_map.png, soft_obstacle_map.png). Exit 0 only if every hard check passes.
 """

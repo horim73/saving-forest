@@ -13,7 +13,7 @@ import tomllib
 from forest.worldgen.config import REPO_ROOT
 
 ASSETS = REPO_ROOT / "forest" / "assets"
-C2_TEXTURES = ["forest_floor", "forest_leaves_02", "leaves_forest_ground", "brown_mud_leaves_01", "forrest_ground_01",
+GROUND_TEXTURES = ["forest_floor", "forest_leaves_02", "leaves_forest_ground", "brown_mud_leaves_01", "forrest_ground_01",
                "gravel_floor", "leaf_scattered_gravel", "stony_dirt_path", "excavated_soil_wall"]
 # Poly Haven "dimensions" (mm) of the pinned textures — the physical truth the material must honour.
 POLY_HAVEN_SIZE_M = {"forest_floor": 2.14, "forest_leaves_02": 3.0, "leaves_forest_ground": 1.26, "brown_mud_leaves_01": 1.3,
@@ -27,7 +27,7 @@ POLY_HAVEN_SIZE_M = {"forest_floor": 2.14, "forest_leaves_02": 3.0, "leaves_fore
 def test_texture_pins_have_physical_size_and_height_map():
     cat = tomllib.loads((ASSETS / "asset_sources.toml").read_text())
     pins = {a["slug"]: a for a in cat["assets"] if a["group"] == "ground" and a["type"] == "texture"}
-    for slug in C2_TEXTURES:
+    for slug in GROUND_TEXTURES:
         assert abs(pins[slug]["size_m"] - POLY_HAVEN_SIZE_M[slug]) < 0.01, slug
         assert "disp" in pins[slug]["maps"], slug
 

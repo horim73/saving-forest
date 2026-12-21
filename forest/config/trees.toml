@@ -20,9 +20,9 @@ voxel_m = 0.4                       # shade-competition grid
 
 [render]
 default_season = "late_summer"      # D2
-# c3a-2: dense conifer sprays need more than Cycles' default 16 transparent bounces. Measured (spruce_v01,
+# dense conifer sprays need more than Cycles' default 16 transparent bounces. Measured (spruce_v01,
 # 16 vs 64 / 32 vs 64): d15 0.54 -> 0.05 %, d05_up 2.57 -> 0.24 %, crown_backlit 2.84 -> 0.47 % of pixels
-# differing > 2 % (threshold 0.5 %). Applied by the tree look-dev; placement/vegetation world renders must adopt it too.
+# differing > 2 % (threshold 0.5 %). Applied by the tree test renders; placement/vegetation world renders must adopt it too.
 transparent_max_bounces = 32
 [render.seasons]                    # season_t drives the foliage shader only (never geometry)
 late_summer = 0.12
@@ -32,32 +32,32 @@ peak_autumn = 0.8
 [lod]                               # distance bands from the camera (m); asset-library budgets below
 bands_m = [20.0, 45.0, 100.0]       # LOD0 < 20 m <= LOD1 < 45 m <= LOD2 < 100 m <= LOD3 (impostor)
 card_area_factor = [0.95, 0.85]     # LODn cards = nested 1/k subset scaled by sqrt(k) * factor (LOD1, LOD2)
-inward_pull = [0.0, 0.5]            # c3a-3: LOD2 outer cards pulled toward the crown centroid by their growth
-broadleaf_card_shape = ["hex", "quad"]  # c3a-3: LOD2 quads (2 tris) -> twice the cards for the same budget
-[lod.lod2_species]                  # c3a-3: per-species LOD2 tuning (outline preservation at 45 m)
+inward_pull = [0.0, 0.5]            # LOD2 outer cards pulled toward the crown centroid by their growth
+broadleaf_card_shape = ["hex", "quad"]  # LOD2 quads (2 tris) -> twice the cards for the same budget
+[lod.lod2_species]                  # per-species LOD2 tuning (outline preservation at 45 m)
 birch = { card_area_factor = 0.95, inward_pull = 0.35, silhouette_gamma = 2.0 }
 beech = { card_area_factor = 0.85, inward_pull = 0.5, silhouette_gamma = 2.0 }
 spruce = { card_area_factor = 0.85, inward_pull = 0.5, wood_max_level = 0, silhouette_gamma = 2.0 }   # trunk only; cards carry the branches
-[lod.impostor]                      # c3a-3: LOD3 card fade window and alpha gain
+[lod.impostor]                      # LOD3 card fade window and alpha gain
 fade = [0.88, 0.98]
 alpha_gain = 1.1
 [lod.gain]                          # albedo gain per LOD1, LOD2, LOD3 (calibrated on the v01 trees, validated on all)
 # chained luminance ratios L(k-1)/L(k) measured at the switch distances with gain 1:
 # birch 0.955 / 1.017 / 1.049, beech 1.030 / 1.081 / 0.841, spruce 0.996 / 1.112 / 0.919
-# c3a-3 recalibration of LOD2/LOD3 against LOD0 references at 45 / 100 m (shading where both cover the pixel).
+# recalibration of LOD2/LOD3 against LOD0 references at 45 / 100 m (shading where both cover the pixel).
 # Display luminance responds ~ albedo^(1/2.2) through the view transform, so gain *= ratio^-2.2:
 # L2/L0 birch 1.032, beech 1.068, spruce 1.044; L3/L0 birch 0.871, beech 0.993, spruce 0.923 (LOD1 unchanged)
 birch = [0.955, 0.906, 2.8]          # birch/spruce LOD3: empirical sweep (impostor brightness responds weakly)
 beech = [1.030, 0.963, 0.951]
 spruce = [0.996, 1.008, 1.6]
-[lod.gain_top]                      # c3a-3: LOD3 top (aerial) card gain, separate from the side cards
+[lod.gain_top]                      # LOD3 top (aerial) card gain, separate from the side cards
 birch = 1.0
 beech = 0.95
 spruce = 0.85
 [lod.reduction]                     # k for LOD1, LOD2 per species
-birch = [3.0, 6.0]                  # c3a-3: LOD2 k halved with quad cards (was 12)
+birch = [3.0, 6.0]                  # LOD2 k halved with quad cards (was 12)
 beech = [5.0, 14.0]                 # (was 28)
-spruce = [3.4, 14.0]                # c3a-3: LOD2 k 18 -> 14 (branch tubes dropped at LOD2, see below)
+spruce = [3.4, 14.0]                # LOD2 k 18 -> 14 (branch tubes dropped at LOD2, see below)
 
 # --------------------------------------------------------------------------- leaf atlases (ambientCG CC0)
 # petiole_side = where the petioles point in the atlas image (orients each fitted card base -> tip).
@@ -201,7 +201,7 @@ flare = { amp = 0.30, height_m = 0.35, lobes = 5, lobe_amp = 0.18 }
 pipe_exponent = 2.2
 twig_min_radius_m = 0.0045
 stubs = { per_m = 3.0, length_m = [0.08, 0.60], radius_m = [0.008, 0.025] }
-shade = { lo = 0.22, hi = 0.55, l2_floor = 0.85, l3_floor = 0.70, leaf_floor = 0.10 }   # c3a-2: bare interior (fewer hidden alpha layers)
+shade = { lo = 0.22, hi = 0.55, l2_floor = 0.85, l3_floor = 0.70, leaf_floor = 0.10 }   # bare interior (fewer hidden alpha layers)
 whorl_spacing_m = [0.45, 0.70]
 whorl_count = [4, 6]
 interwhorl_per_m = 1.5
@@ -209,7 +209,7 @@ shoot_card_m = 0.26                # needle spray card length (atlas row = main 
 shoot_width_m = 0.12
 shoot_target = 40000
 shoot_overlap = 0.62               # card step = overlap * card length
-shoot_card_scale = 1.2             # c3a-2: sprays drawn 20 % larger than their segment (more cover per alpha layer)
+shoot_card_scale = 1.2             # sprays drawn 20 % larger than their segment (more cover per alpha layer)
 # natural branch-length variation, fuller upper crown
 reach_variation = { whorl = [0.85, 1.15], branch = [0.78, 1.25], short_p = 0.10, short_f = 0.55 }
 top_l2_boost = 1.0                 # up to 2x secondary branches on the upper whorls
@@ -266,7 +266,7 @@ species = "birch"
 seed_tag = 4
 [variants.overrides]
 crown_radius_m = [2.6, 3.2]
-sweep_m = [0.04, 0.10]             # c3a-3: the default 0.10-0.28 m sweep drew an unnatural S-shaped trunk
+sweep_m = [0.04, 0.10]             # the default 0.10-0.28 m sweep drew an unnatural S-shaped trunk
 [[variants]]
 id = "beech_v01"
 species = "beech"

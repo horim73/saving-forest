@@ -123,18 +123,6 @@ def polyline_intersections(A: np.ndarray, B: np.ndarray) -> list[tuple[int, floa
     return [(int(i), float(t[i, j]), int(j), float(u[i, j])) for i, j in np.argwhere(hit)]
 
 
-def chaikin(pts: np.ndarray, rounds: int = 2) -> np.ndarray:
-    """Corner-cutting smoothing that keeps the end points."""
-    for _ in range(rounds):
-        q = 0.75 * pts[:-1] + 0.25 * pts[1:]
-        r = 0.25 * pts[:-1] + 0.75 * pts[1:]
-        mid = np.empty((2 * len(q), 2))
-        mid[0::2] = q
-        mid[1::2] = r
-        pts = np.vstack([pts[:1], mid, pts[-1:]])
-    return pts
-
-
 # --------------------------------------------------------------------------- shapes / distance fields
 
 

@@ -147,7 +147,7 @@ author      = "Greg Zaal"
 # Replaces the earlier pins (bark_willow, tree_bark_03, LeafSet001-003,
 # Foliage001/002 = grass atlases, PineNeedles001 = loose pine needles) which did not fit the species.
 # size_m = physical tile size where the source publishes it (Poly Haven 'dimensions', ambientCG
-# dimensionX); ambientCG Bark001/Bark005 publish none -> 1.0 m nominal, set visually in look-dev.
+# dimensionX); ambientCG Bark001/Bark005 publish none -> 1.0 m nominal, set visually in test renders.
 # Leaf atlases: physical leaf sizes come from forest/config/trees.toml, not from the atlas.
 # Checksums of every downloaded file: forest/assets/asset_checksums.json
 # ---------------------------------------------------------------------------
@@ -365,7 +365,7 @@ slug        = "shrub_02"
 type        = "model"
 resolution  = "2k"
 group  = "vegetation"
-use         = "L6 shrubs: lanceolate-leaved shrub set (suitability judged at the plant-library look-dev)"
+use         = "L6 shrubs: lanceolate-leaved shrub set (suitability judged at the plant-library test renders)"
 license     = "CC0"
 author      = "Rico Cilliers"
 url         = "https://polyhaven.com/a/shrub_02"
@@ -387,7 +387,7 @@ slug        = "shrub_04"
 type        = "model"
 resolution  = "2k"
 group  = "vegetation"
-use         = "L4/L6 low glossy-leaved shrub branches (0.28 m; suitability judged at look-dev)"
+use         = "L4/L6 low glossy-leaved shrub branches (0.28 m; suitability judged at test renders)"
 license     = "CC0"
 author      = "Rico Cilliers"
 url         = "https://polyhaven.com/a/shrub_04"

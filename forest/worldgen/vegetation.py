@@ -1,6 +1,6 @@
 """Deterministic, visual-only vegetation placement (pure numpy + stdlib; importable inside Blender).
 
-Inputs (frozen, never modified): world.toml [vegetation] (+ layout / zones / robot envelope), the stage-1 layout
+Inputs (read only): world.toml [vegetation] (+ layout / zones / robot envelope), the stage-1 layout
 (heightfield, trails, masks), placements.json (482 trees, 83 obstacles), the vegetation catalog.
 Outputs: forest/exports/vegetation/ - per layer: <layer>_{ids,pos,quat,scale,variant,tier,tint}.npy, fields/*.npy,
 vegetation_manifest.json (hashes, counts, tiers, diagnostics, soft obstacles, routes).

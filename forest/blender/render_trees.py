@@ -1,14 +1,14 @@
-"""tree library look-dev renders of individual trees (separate file; never the world .blend).
+"""Tree library: test renders of individual trees (separate file; never the world .blend).
 
 Run (headless):
     "$BLENDER" -b --factory-startup --python forest/blender/render_trees.py -- \
         [--variants birch_v01 ...] [--views tt d05_up d15 ...] [--quality draft|preview] [--res-scale 1.0]
 
 The trees are *linked* from forest/assets/library/trees.blend and placed as collection instances
-(the same mechanism placement will use). Ground = a flat look-dev patch with the base scene forest-floor material;
+(the same mechanism placement will use). Ground = a flat test patch with the base scene forest-floor material;
 lighting = the base scene sunny / misty rigs. Outputs:
-    forest/exports/renders/c3a/<variant>/<view>.png
-    forest/exports/renders/c3a/render_log.json      (time, Cycles peak memory, RSS, triangles)
+    forest/exports/renders/trees/<variant>/<view>.png
+    forest/exports/renders/trees/render_log.json      (time, Cycles peak memory, RSS, triangles)
     forest/blender/tree_lookdev.blend
 """
 
@@ -17,7 +17,6 @@ from __future__ import annotations
 import argparse
 import json
 import math
-import re
 import resource
 import sys
 import time
@@ -37,7 +36,7 @@ from forest.blender.common.materials import build_terrain_material  # noqa: E402
 from forest.blender.common.tree_materials import set_season  # noqa: E402
 
 LIB = REPO / "forest" / "assets" / "library" / "trees.blend"
-OUT = REPO / "forest" / "exports" / "renders" / "c3a"
+OUT = REPO / "forest" / "exports" / "renders" / "trees"
 LOOKDEV = REPO / "forest" / "blender" / "tree_lookdev.blend"
 TREES = REPO / "forest" / "exports" / "trees"
 CFG = tomllib.loads((REPO / "forest" / "config" / "trees.toml").read_text())
@@ -50,14 +49,6 @@ _stats = {"last": ""}
 
 def _stats_handler(stats):
     _stats["last"] = stats if isinstance(stats, str) else str(stats)
-
-
-def peak_mb() -> float | None:
-    m = re.search(r"Peak[: ]+([\d.]+)\s*([MG])", _stats["last"])
-    if not m:
-        return None
-    v = float(m.group(1))
-    return v * 1024 if m.group(2) == "G" else v
 
 
 def parse():
@@ -164,7 +155,7 @@ def link_tree(vid, name_suffix="LOOKDEV"):
 
 
 def set_instance_var(value: float) -> None:
-    """Per-instance colour/season variation (Object Info random) — off for single-variant look-dev views."""
+    """Per-instance colour/season variation (Object Info random) — off for single-variant views."""
     for m in bpy.data.materials:
         if m.node_tree is not None and (n := m.node_tree.nodes.get("SF_InstanceVar")) is not None:
             n.outputs[0].default_value = value
@@ -259,7 +250,7 @@ def view_specs(vid, rec):
         # a fixed ground camera (35 mm, 960x540) so the tree has its true on-screen size at the switch distance
         tz = min(H * 0.48, 1.6 + 0.35 * d)
         base = dict(loc=pos(d, front, 1.6), tgt=(0, 0, tz), lens=35.0, res=(960, 540), light="sunny", samples=64)
-        for j in sorted({0, k - 1, k}):  # LOD0 reference at every switch distance (c3a-3)
+        for j in sorted({0, k - 1, k}):  # LOD0 reference at every switch distance
             specs[f"lod{k}_d{int(d)}_L{j}"] = dict(base, mode="ground", lod=j)
             specs[f"lod{k}_d{int(d)}_L{j}_mask"] = dict(base, mode="mask", lod=j, samples=16)
     specs["eevee_lod1"] = dict(specs["d40"], lod=1, engine="eevee")
@@ -313,7 +304,7 @@ def _render(scene, cam, path, res, samples, log, key, extra):
 
 
 def repetition_views(scene, out_root, log, hide):
-    """12 jittered instances per species (yaw, +-15 % scale, <= 3 deg tilt, per-instance colour) - look-dev only."""
+    """12 jittered instances per species (yaw, +-15 % scale, <= 3 deg tilt, per-instance colour) - test renders only."""
     rng = np.random.default_rng(20261122)
     spacing = {"birch": 8.0, "beech": 11.0, "spruce": 7.0}
     for o in hide:

@@ -12,7 +12,7 @@ forest/exports/archive/before_forest/saving_forest_world.blend before the first 
 
 Outputs:
     forest/blender/saving_forest_world.blend         (populated)
-    forest/exports/validation/forest_forest_report.json (transform / ground / library checks, budgets)
+    forest/exports/validation/forest_report.json (transform / ground / library checks, budgets)
 """
 
 from __future__ import annotations
@@ -48,7 +48,7 @@ from forest.worldgen.io import heightfield_hash  # noqa: E402
 LAYOUT = REPO / "forest" / "exports" / "layout"
 WORLD = REPO / "forest" / "blender" / "saving_forest_world.blend"
 BACKUP = REPO / "forest" / "exports" / "archive" / "before_forest" / "saving_forest_world.blend"
-REPORT = REPO / "forest" / "exports" / "validation" / "forest_forest_report.json"
+REPORT = REPO / "forest" / "exports" / "validation" / "forest_report.json"
 
 
 def main() -> int:

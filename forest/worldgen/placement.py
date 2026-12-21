@@ -807,7 +807,7 @@ def build_placements(cfg: dict, layout_dir: Path, catalog_path: Path = CATALOG_P
         "trees": result["trees"],
     }
     obstacles = None
-    if with_obstacles and "obstacles" in cfg:  # Rocks, logs, stumps placed after the frozen trees
+    if with_obstacles and "obstacles" in cfg:  # Rocks, logs, stumps placed after the trees
         from .obstacles import obstacle_config_hash, obstacle_summary, place_obstacles
 
         res = place_obstacles(ctx, result["trees"])

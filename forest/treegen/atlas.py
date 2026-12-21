@@ -119,8 +119,6 @@ def analyze_leaf_atlas(opacity_path: Path, petiole_side: str, res: int = 512) ->
         t = (uv - c) @ ax
         tmin, tmax = float(t.min()), float(t.max())
         ln = tmax - tmin
-        s = (t - tmin) / ln
-        w = ((uv - c) @ side) / ln
         # pixel corners (not centres) so the card covers whole texels, plus a 1-texel safety pad
         half = 0.5 / res
         corners = np.concatenate([uv + np.array([dx, dy]) for dx in (-half, half) for dy in (-half, half)])
@@ -153,7 +151,7 @@ ROWS = [  # (name, needle density, colour age 0 young .. 1 old, brown fraction, 
     ("mature_b", 0.90, 0.85, 0.02, 1.00),
     ("old", 0.60, 1.00, 0.10, 0.95),
 ]
-YOUNG = np.array([0.30, 0.47, 0.15])   # c3a-2: darker, bluer Norway-spruce greens
+YOUNG = np.array([0.30, 0.47, 0.15])   # darker, bluer Norway-spruce greens
 MATURE = np.array([0.055, 0.12, 0.085])
 BROWN = np.array([0.36, 0.24, 0.11])
 TWIG = np.array([0.45, 0.28, 0.14])
@@ -409,7 +407,7 @@ def analyze_grid_atlas(opacity_path: Path, grid, cell, base_px=(40, None), res_d
         poly = _reduce_polygon(hull, MAX_VERTS)
         base = np.array([(ox + base_px[0]) / W, 1.0 - (oy + ch / 2) / H])
         ln = float(((poly[:, 0] - base[0]) * W).max()) / W  # length along +u to the furthest card vertex
-        ax, side = np.array([1.0, 0.0]), np.array([0.0, 1.0])
+        ax = np.array([1.0, 0.0])
         # leaf-frame units are the spray length in uv-u; v distances are scaled by the atlas aspect
         sw = np.stack([(poly[:, 0] - base[0]) / ln, (poly[:, 1] - base[1]) * (H / W) / ln], axis=1)
         area_poly = 0.5 * abs(np.dot(poly[:, 0], np.roll(poly[:, 1], 1)) - np.dot(poly[:, 1], np.roll(poly[:, 0], 1))) * W * H

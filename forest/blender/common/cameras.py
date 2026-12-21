@@ -77,10 +77,6 @@ def _trail_pose(name: str, frac_from: float, frac_to: float, eye: float, tgt_h: 
     return (a[0], a[1], _ground_z(*a) + eye), (b[0], b[1], _ground_z(*b) + tgt_h)
 
 
-def _ground_pose(xy, target_xy, eye: float, tgt_h: float):
-    return (xy[0], xy[1], _ground_z(*xy) + eye), (target_xy[0], target_xy[1], _ground_z(*target_xy) + tgt_h)
-
-
 def setup_cameras(col: bpy.types.Collection, meta: dict) -> dict[str, bpy.types.Object]:
     """Create all canonical cameras.  Returns name→object mapping."""
     pad_z = meta.get("cabin_pad_height_m", 1.13)

@@ -227,7 +227,7 @@ def generate(cfg: dict, vid: str) -> Tree:
     axis_fn = trunk_axis_fn(trunk_pts)
     fork = sp.get("fork")
     trunk2 = None
-    if fork:  # c3a-2: twin stem (birch) / forked leader (beech); a second level-0 stem
+    if fork:  # twin stem (birch) / forked leader (beech); a second level-0 stem
         fz = u(rng, fork["z_m"])
         fang = math.radians(u(rng, fork["angle_deg"]))
         faz = rng.random() * 2 * math.pi
@@ -276,7 +276,7 @@ def generate(cfg: dict, vid: str) -> Tree:
     if is_spruce:
         z = max(zc0 - 0.3, sp.get("min_whorl_z_m", 0.25))
         az0 = rng.random() * 2 * math.pi
-        rv = sp.get("reach_variation")  # c3a-2: natural branch-length variation (whorl x branch x broken tips)
+        rv = sp.get("reach_variation")  # natural branch-length variation (whorl x branch x broken tips)
         while z < H - 0.35:
             nb = int(rng.integers(sp["whorl_count"][0], sp["whorl_count"][1] + 1))
             wf = u(rng, rv["whorl"]) if rv else 1.0
@@ -290,7 +290,7 @@ def generate(cfg: dict, vid: str) -> Tree:
             gap = u(rng, sp["whorl_spacing_m"]) * (0.75 + 0.35 * smoothstep(env.t(z), 0.0, 0.6) - 0.3 * smoothstep(env.t(z), 0.85, 1.0))
             n_iw = int(round(gap * sp["interwhorl_per_m"] * rng.random() * 2))
             tib = sp.get("top_interwhorl_boost", 0.0)
-            if tib:  # c3a-2: fuller spire (spruce only)
+            if tib:  # fuller spire (spruce only)
                 n_iw += int(round(gap * sp["interwhorl_per_m"] * tib * float(smoothstep(env.t(z), 0.65, 0.9))))
             for _ in range(n_iw):
                 l1_specs.append((z + gap * (0.25 + 0.5 * rng.random()), rng.random() * 2 * math.pi, True, 1.0))
@@ -519,7 +519,7 @@ def _spruce_shoots(tree, sp, env, rng, l1_stems, l2_stems, l3_stems, H):
     trunk = tree.stems[0]
     hosts = [(s, 0.0 if env.t(s.pts[0, 2]) > 0.6 else 0.15, False) for s in l1_stems]
     hosts += [(s, 0.0, False) for s in l2_stems] + [(s, 0.0, True) for s in l3_stems]
-    # leader: the top of the trunk carries shoots too (c3a-2: longer leader section -> fuller spire)
+    # leader: the top of the trunk carries shoots too (longer leader section -> fuller spire)
     lead = sp.get("leader_shoot_m", 1.6)
     hosts.append((trunk, max(0.0, 1.0 - lead / trunk.length), True))
     for s, s0, hanging in hosts:

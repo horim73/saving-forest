@@ -182,7 +182,7 @@ def by_normal(name: str, up, down, z_threshold: float) -> bpy.types.Material:
 
 def painting_material() -> bpy.types.Material:
     """A small framed landscape (procedural: sky / far hills / meadow bands, no texture)."""
-    mat = bpy.data.materials.get("CABIN_C8_painting") or bpy.data.materials.new("CABIN_C8_painting")
+    mat = bpy.data.materials.get("CABIN_extra_painting") or bpy.data.materials.new("CABIN_extra_painting")
     mat.use_nodes = True
     nt = mat.node_tree
     nt.nodes.clear()
@@ -269,19 +269,19 @@ def material_table() -> dict:
         "cat_bed": flat("CABIN_cat_bed", (0.45, 0.3, 0.18), rough=0.95, noise=0.2, noise_scale=30.0),
         "sisal": flat("CABIN_sisal", (0.62, 0.5, 0.32), rough=0.95, noise=0.35, noise_scale=60.0),
         "candle": flat("CABIN_candle", (0.9, 0.85, 0.72), rough=0.5, emit=(1.0, 0.6, 0.25), emit_strength=2.0),
-        # finishing polish (visual only; see C8_OVERRIDES / finishing_polish_parts)
-        "slate_sarking": by_normal("CABIN_C8_slate_sarking",  # roof slabs: slate on top, sawn sarking boards underneath
+        # finishing polish (visual only; see MATERIAL_OVERRIDES / finishing_polish_parts)
+        "slate_sarking": by_normal("CABIN_extra_slate_sarking",  # roof slabs: slate on top, sawn sarking boards underneath
                                    ("pbr", ("roof_slates_02",), dict(tint=(0.55, 0.57, 0.6), sat=0.6, value=0.75)),
                                    ("pbr", ("raw_plank_wall",), dict(sat=0.65, value=0.42, tint=(0.95, 0.8, 0.62))), -0.3),
-        "annex_slab": by_normal("CABIN_C8_annex_slab",  # annex floor: sealed dark concrete on top, a stone plinth like the cabin footing
+        "annex_slab": by_normal("CABIN_extra_annex_slab",  # annex floor: sealed dark concrete on top, a stone plinth like the cabin footing
                                 ("flat", ((0.105, 0.1, 0.092),), dict(rough=0.7, noise=0.22, noise_scale=2.5)),
                                 ("pbr", ("rustic_stone_wall",), dict(value=0.85)), 0.5),
-        "annex_planks": pbr("CABIN_C8_annex_planks", "raw_plank_wall", sat=0.75, value=0.46, tint=(0.92, 0.76, 0.6)),
+        "annex_planks": pbr("CABIN_extra_annex_planks", "raw_plank_wall", sat=0.75, value=0.46, tint=(0.92, 0.76, 0.6)),
         "painting": painting_material(),
-        "ceramic": flat("CABIN_C8_ceramic", (0.42, 0.37, 0.29), rough=0.35, noise=0.1, noise_scale=12.0),  # round 2: darker glaze
-        "crock": flat("CABIN_C8_crock", (0.2, 0.11, 0.055), rough=0.4, noise=0.15, noise_scale=10.0),
-        "enamel": flat("CABIN_C8_enamel", (0.03, 0.14, 0.09), rough=0.25),
-        "doormat": flat("CABIN_C8_doormat", (0.2, 0.14, 0.08), rough=0.95, noise=0.35, noise_scale=40.0),
+        "ceramic": flat("CABIN_extra_ceramic", (0.42, 0.37, 0.29), rough=0.35, noise=0.1, noise_scale=12.0),  # round 2: darker glaze
+        "crock": flat("CABIN_extra_crock", (0.2, 0.11, 0.055), rough=0.4, noise=0.15, noise_scale=10.0),
+        "enamel": flat("CABIN_extra_enamel", (0.03, 0.14, 0.09), rough=0.25),
+        "doormat": flat("CABIN_extra_doormat", (0.2, 0.14, 0.08), rough=0.95, noise=0.35, noise_scale=40.0),
     }
 
 
@@ -289,24 +289,24 @@ def material_table() -> dict:
 
 FINISHING_VERSION = "1.0"
 # per-part material overrides: the cabin part list (and so the physics inputs) stays byte-identical
-C8_OVERRIDES = {
+MATERIAL_OVERRIDES = {
     "CABIN_annex_floor_01": "annex_slab",          # the pale concrete plinth / floor strip (cabin limitation)
     "CABIN_roof_N_01": "slate_sarking",            # the slate back face seen from inside (cabin limitation)
     "CABIN_roof_S_01": "slate_sarking",
     "CABIN_porch_roof_01": "slate_sarking",
     "CABIN_annex_roof_01": "slate_sarking",
 }
-C8_OVERRIDE_PREFIX = {"CABIN_annex_wall_": "annex_planks"}  # stain the annex boards toward the log tone
+MATERIAL_OVERRIDE_PREFIX = {"CABIN_annex_wall_": "annex_planks"}  # stain the annex boards toward the log tone
 # round 2: the 120 W annex area light (2.1 m above an 8 m2 room) blew out the floor and back wall in daylight; same
 # colour (4000 K) and position, lower power. Visual only (lights are not in the physics model).
-C8_LIGHT_WATTS = {"CABIN_annex_light_01": 45.0}
-C8_PROUD_M = 0.004  # trim on a wall face stands this far out (below the physics 5 mm collider-coverage tolerance)
+LIGHT_WATTS = {"CABIN_annex_light_01": 45.0}
+TRIM_PROUD_M = 0.004  # trim on a wall face stands this far out (below the physics 5 mm collider-coverage tolerance)
 
 
 def finishing_material_key(p: dict) -> str:
-    if p["name"] in C8_OVERRIDES:
-        return C8_OVERRIDES[p["name"]]
-    for pre, key in C8_OVERRIDE_PREFIX.items():
+    if p["name"] in MATERIAL_OVERRIDES:
+        return MATERIAL_OVERRIDES[p["name"]]
+    for pre, key in MATERIAL_OVERRIDE_PREFIX.items():
         if p["name"].startswith(pre):
             return key
     return p["material"]
@@ -328,23 +328,23 @@ def finishing_polish_parts(man: dict) -> list[dict]:
     out = []
 
     def box(name, group, mat, center, size, pitch=0.0):
-        out.append({"name": f"CABIN_C8_{name}", "group": group, "material": mat, "kind": "box", "center": [float(c) for c in center],
+        out.append({"name": f"CABIN_extra_{name}", "group": group, "material": mat, "kind": "box", "center": [float(c) for c in center],
                     "size": [float(c) for c in size], "pitch": float(pitch), "collider": False, "physical": False})
 
     def cyl(name, group, mat, center, r, h):
-        out.append({"name": f"CABIN_C8_{name}", "group": group, "material": mat, "kind": "cyl", "center": [float(c) for c in center],
+        out.append({"name": f"CABIN_extra_{name}", "group": group, "material": mat, "kind": "cyl", "center": [float(c) for c in center],
                     "r": float(r), "h": float(h), "collider": False, "physical": False})
 
     def lathe(name, group, mat, center, profile):  # r / h = bounding cylinder (for the clearance test)
-        out.append({"name": f"CABIN_C8_{name}", "group": group, "material": mat, "kind": "lathe", "center": [float(c) for c in center],
+        out.append({"name": f"CABIN_extra_{name}", "group": group, "material": mat, "kind": "lathe", "center": [float(c) for c in center],
                     "profile": [[float(r), float(z)] for r, z in profile], "r": float(max(r for r, _ in profile)),
                     "h": float(max(z for _, z in profile)), "collider": False, "physical": False})
 
     def jar(r, h):  # body, shoulder, neck, closed top
         return [(0.0, 0.0), (r * 0.85, 0.0), (r, 0.03), (r, h * 0.78), (r * 0.72, h * 0.9), (r * 0.62, h * 0.92), (r * 0.62, h), (0.0, h)]
 
-    # annex: corner boards on the two free (east) corners, 0.12 m wide on each face, C8_PROUD_M proud
-    t, w, zc, hz = C8_PROUD_M, 0.12, (zw0 + zw1) / 2, zw1 - zw0
+    # annex: corner boards on the two free (east) corners, 0.12 m wide on each face, TRIM_PROUD_M proud
+    t, w, zc, hz = TRIM_PROUD_M, 0.12, (zw0 + zw1) / 2, zw1 - zw0
     for k, sy in enumerate((1.0, -1.0)):
         yc = sy * a["ymax"]
         box(f"annex_corner_E_{k + 1:02d}", "Utility", "trim", (a["xmax"] + t / 2, yc - sy * w / 2, zc), (t, w, hz))
@@ -549,7 +549,7 @@ def build(man: dict, groups: dict, prop_root: bpy.types.Collection) -> dict:
                                for p in polish]
     made["finishing_material_overrides"] = {p["name"]: finishing_material_key(p) for p in man["parts"] if finishing_material_key(p) != p["material"]}
     made["finishing_version"] = FINISHING_VERSION
-    made["finishing_light_overrides_w"] = {k: [next(p["watts"] for p in man["parts"] if p["name"] == k), v] for k, v in C8_LIGHT_WATTS.items()}
+    made["finishing_light_overrides_w"] = {k: [next(p["watts"] for p in man["parts"] if p["name"] == k), v] for k, v in LIGHT_WATTS.items()}
     for p in [*man["parts"], *polish]:
         if p.get("collider_only"):
             continue
@@ -591,7 +591,7 @@ def build(man: dict, groups: dict, prop_root: bpy.types.Collection) -> dict:
         elif k == "light":
             ld = bpy.data.lights.new(p["name"], p["type"])
             ld.color = kelvin_rgb(p["kelvin"])
-            ld.energy = C8_LIGHT_WATTS.get(p["name"], p["watts"])
+            ld.energy = LIGHT_WATTS.get(p["name"], p["watts"])
             if p["type"] == "AREA":
                 ld.size = p.get("size", 1.0)
             else:
@@ -620,7 +620,7 @@ def build(man: dict, groups: dict, prop_root: bpy.types.Collection) -> dict:
             o["sf_semantic_id"] = 60 if p["group"] == "Exterior" else (61 if p["group"] == "Interior" else 62)
             o["sf_physics"] = "collider (physics, cabin_manifest.json)" if p.get("collider") else "none"
             o["sf_group"] = p["group"]
-            if p["name"].startswith("CABIN_C8_"):
+            if p["name"].startswith("CABIN_extra_"):
                 o["sf_finishing_polish"] = FINISHING_VERSION
             if o.type == "MESH":
                 made["meshes"] += 1

@@ -144,7 +144,7 @@ def species_views(doc) -> dict:
     out = {}
     for sp, (sc, cam, look) in best.items():
         tgt = cam + look * 12
-        out[f"understory_{sp}"] = {"cam": (f"CAM_C4_Understory_{sp}", (cam[0], cam[1], _ground_z(*cam) + 1.5),
+        out[f"understory_{sp}"] = {"cam": (f"CAM_view_Understory_{sp}", (cam[0], cam[1], _ground_z(*cam) + 1.5),
                                            (tgt[0], tgt[1], _ground_z(*tgt) + 1.2), 24.0),
                                    "mode": "ground", "light": "sunny", "res": (1280, 720), "samples": 128, "score": round(float(sc), 3)}
     return out
@@ -176,7 +176,7 @@ def hazel_closeup(doc):
     dist, k, cam = min(cands, key=lambda c: c[0])
     q = pos[k]
     h = tab[int(var[k])]["height"]
-    return {"cam": ("CAM_C4_Shrub_Closeup", (cam[0], cam[1], _ground_z(*cam) + 1.5), (float(q[0]), float(q[1]), float(q[2]) + 0.45 * h), 30.0),
+    return {"cam": ("CAM_view_Shrub_Closeup", (cam[0], cam[1], _ground_z(*cam) + 1.5), (float(q[0]), float(q[1]), float(q[2]) + 0.45 * h), 30.0),
             "mode": "ground", "light": "sunny", "res": (1280, 720), "samples": 128, "target_shrub": int(k)}
 
 
@@ -186,7 +186,7 @@ def view_specs() -> dict:
         "aerial_top": {"camera": "CAM_Aerial_TopDown", "mode": "studio", "light": "sunny", "res": (1200, 1200), "samples": 96},
         "oblique": {"camera": "CAM_Oblique_Diorama", "mode": "studio", "light": "sunny", "res": (1440, 960), "samples": 96},
     }
-    # trail A: the base scene trail-A pose (A_east 0.80 -> 0.42, eye 1.6 m), framed for the canopy as the tree library terrain look-dev
+    # trail A: the base scene trail-A pose (A_east 0.80 -> 0.42, eye 1.6 m), framed for the canopy as the tree library test renders
     loc, tgt = _trail_pose("A_east", 0.80, 0.42, eye=1.6, tgt_h=1.0)
     specs["trail_a"] = {"cam": ("CAM_C3b_Trail_A", loc, (tgt[0], tgt[1], tgt[2] + 4.0), 22.0), "mode": "ground",
                         "light": "sunny", "res": (1280, 720), "samples": 128}
@@ -263,19 +263,19 @@ def view_specs() -> dict:
         loc, tgt = _trail_pose(trail, f0, f1, eye=1.6, tgt_h=1.0)
         d = np.array(tgt[:2]) - np.array(loc[:2])
         far = np.array(tgt[:2]) + d / np.linalg.norm(d) * 40.0  # aim 40 m beyond the exit (horizon in frame)
-        specs[key] = {"cam": (f"CAM_C4_4_{key}", loc, (far[0], far[1], loc[2] + tgt_h - 1.0), lens), "mode": "ground",
+        specs[key] = {"cam": (f"CAM_view_{key}", loc, (far[0], far[1], loc[2] + tgt_h - 1.0), lens), "mode": "ground",
                       "light": "sunny", "res": (1280, 720), "samples": 128}
     yloc = (1.0, -9.0)
-    specs["yard_boundary"] = {"cam": ("CAM_C4_4_yard_boundary", (yloc[0], yloc[1], _ground_z(*yloc) + 1.6),
+    specs["yard_boundary"] = {"cam": ("CAM_view_yard_boundary", (yloc[0], yloc[1], _ground_z(*yloc) + 1.6),
                                       (-12.0, -62.0, _ground_z(-10.0, -49.5) + 7.0), 24.0),
                               "mode": "ground", "light": "sunny", "res": (1280, 720), "samples": 128}
     sloc = (1.8, 40.0)  # above the canopy over the north trail exit: the band, the shell and the distant treeline
-    specs["treeline_silhouette"] = {"cam": ("CAM_C4_4_treeline_silhouette", (sloc[0], sloc[1], _ground_z(*sloc) + 33.0),
+    specs["treeline_silhouette"] = {"cam": ("CAM_view_treeline_silhouette", (sloc[0], sloc[1], _ground_z(*sloc) + 33.0),
                                             (10.0, 190.0, _ground_z(*sloc) + 16.0), 30.0),
                                     "mode": "ground", "light": "sunny", "res": (1280, 720), "samples": 128}
     # The east glade (sunlit meadow) from its west rim, sun from the right-behind
     gl, _ = _trail_pose("A_east", 0.38, 0.5, eye=1.6, tgt_h=1.0)  # on the trail tread at the glade's north rim
-    specs["glade_east"] = {"cam": ("CAM_C4_5_glade_east", gl, (32.0, -9.0, _ground_z(32.0, -9.0) + 2.0), 24.0),
+    specs["glade_east"] = {"cam": ("CAM_view_glade_east", gl, (32.0, -9.0, _ground_z(32.0, -9.0) + 2.0), 24.0),
                            "mode": "ground", "light": "sunny", "res": (1280, 720), "samples": 128}
     # cabin views (references 6 and 7) and the robot home port
     pz = json.loads((REPO / "forest" / "exports" / "layout" / "heightfield.json").read_text())["cabin_pad_height_m"]

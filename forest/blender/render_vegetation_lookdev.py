@@ -1,4 +1,4 @@
-"""Isolated look-dev tiles of the vegetation library (never the world .blend; nothing is saved).
+"""Isolated test tiles of the vegetation library (never the world .blend; nothing is saved).
 
 Run (headless):
     "$BLENDER" -b --factory-startup --disable-autoexec --python forest/blender/render_vegetation_lookdev.py -- [--samples 48]

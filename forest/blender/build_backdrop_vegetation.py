@@ -3,7 +3,7 @@
 Run (headless, after scripts/generate_backdrop.py):
     "$BLENDER" -b --factory-startup --python forest/blender/build_backdrop_vegetation.py
 
-Opens forest/blender/saving_forest_world.blend, verifies the frozen content (terrain vertex z; 482 trees and 83
+Opens forest/blender/saving_forest_world.blend, verifies the existing content (terrain vertex z; 482 trees and 83
 obstacles: names, matrices, LOD sources; the vegetation objects; the Backdrop_Ring mesh), replaces
 60_Backdrop/61_Backdrop_Vegetation (L8 trees, L8u understory, L9 shell), checks parity / opacity / azimuth coverage,
 and saves. The world without them is copied once to forest/exports/archive/before_backdrop/.
@@ -26,7 +26,7 @@ REPO = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(REPO))
 sys.path.insert(0, str(REPO / "."))
 
-from build_vegetation import frozen_signature  # noqa: E402
+from build_vegetation import forest_signature  # noqa: E402
 
 from forest.blender.common.backdrop_veg import (
     BD_DIR,
@@ -83,7 +83,7 @@ def main() -> int:
         shutil.copy2(WORLD, BACKUP)
     bpy.ops.wm.open_mainfile(filepath=str(WORLD))
     report: dict = {"step": "backdrop", "pass": True, "issues": []}
-    before = {"forest": frozen_signature(), "vegetation": veg_sig(), "backdrop_ring": mesh_sig(bpy.data.objects["Backdrop_Ring"]),
+    before = {"forest": forest_signature(), "vegetation": veg_sig(), "backdrop_ring": mesh_sig(bpy.data.objects["Backdrop_Ring"]),
               "terrain": mesh_sig(bpy.data.objects["Terrain_Visual"])}
     H = np.load(LAYOUT / "heightfield.npy")
     vz = float(np.max(np.abs(measure_vertex_z(bpy.data.objects["Terrain_Visual"]).astype(np.float64) - H)))
@@ -95,9 +95,9 @@ def main() -> int:
     doc = load_placements()
     lods = link_lod_collections(doc)
     trees = load_trees()
-    objs = populate_trees(trees, subs["trees"], lods)
+    populate_trees(trees, subs["trees"], lods)
     # L8u understory: the vegetation node group and variant wrappers
-    # reuse the vegetation wrapper collections and node group as saved (re-creating them would detach the frozen VEG_ layers)
+    # reuse the vegetation wrapper collections and node group as saved (re-creating them would detach the VEG_ layers)
     wrappers = {(layer, k): bpy.data.collections[f"VEGV_{layer}_L{k}"] for layer in LAYERS for k in (0, 1)}
     ng = bpy.data.node_groups["SF_VegInstancer"]
     uobjs = {}
@@ -122,9 +122,9 @@ def main() -> int:
     report["shell"] = {"triangles": len(shell.data.polygons), "vertices": len(shell.data.vertices),
                        "opaque_material": shell_is_opaque(shell.data.materials[0]), "camera_only": shell_camera_only(shell),
                        "max_azimuth_gap_deg": max_azimuth_gap_deg(V), "boundary_loops": boundary_loops(Fs), "min_edge_distance_m": float((np.max(np.abs(V[:, :2]), 1) - 50.0).min())}
-    after = {"forest": frozen_signature(), "vegetation": veg_sig(), "backdrop_ring": mesh_sig(bpy.data.objects["Backdrop_Ring"]),
+    after = {"forest": forest_signature(), "vegetation": veg_sig(), "backdrop_ring": mesh_sig(bpy.data.objects["Backdrop_Ring"]),
              "terrain": mesh_sig(bpy.data.objects["Terrain_Visual"])}
-    report["frozen_before"], report["frozen_after"] = before, after
+    report["content_before"], report["content_after"] = before, after
     report["terrain_vertex_z_max_err_m"] = vz
     # nothing physical: every new object is sf_physics = none and lies outside the world square
     new = list(root.all_objects)
@@ -133,8 +133,8 @@ def main() -> int:
     inside = [o.name for o in new if o.type == "EMPTY" and max(abs(o.location.x), abs(o.location.y)) <= 50.0]
     report["inside_world_square"] = inside
     checks = [
-        (before == after, "frozen content changed (forest / vegetation / backdrop ring / terrain)"),
-        (before["forest"]["objects"] == 565, "frozen forest count != 565"),
+        (before == after, "existing content changed (forest / vegetation / backdrop ring / terrain)"),
+        (before["forest"]["objects"] == 565, "forest object count != 565"),
         (vz <= 1e-5, "terrain vertex z changed"),
         (report["tree_parity"]["pass"], "L8 tree parity"),
         (all(r["pass"] for r in report["understory_parity"].values()), "L8u understory parity"),
@@ -162,7 +162,7 @@ def main() -> int:
     REPORT.write_text(json.dumps(report, indent=2, sort_keys=True) + "\n")
     print(json.dumps({k: report[k] for k in ("tree_parity", "understory_parity", "shell", "new_objects")}, indent=1))
     print(f"backdrop build_backdrop_vegetation {'PASS' if report['pass'] else 'ISSUES ' + str(report['issues'])} — "
-          f"{report['runtime_s']} s, frozen unchanged {before == after}, blend {report['blend_mb']} MB")
+          f"{report['runtime_s']} s, existing content unchanged {before == after}, blend {report['blend_mb']} MB")
     return 0 if report["pass"] else 1
 
 

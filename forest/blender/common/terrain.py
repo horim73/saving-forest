@@ -186,7 +186,6 @@ def _canopy_cover_field(H: np.ndarray, dx: float, clearing_norm: np.ndarray, see
 def bake_semantic_attributes(obj: bpy.types.Object, H: np.ndarray, meta: dict, seed: int = 20261121) -> None:
     """Compute and store all sf_ vertex attributes on obj.data."""
     mesh = obj.data
-    n = H.shape[0]
     dx = meta["grid_spacing_m"]
 
     # --- load pre-computed masks from layout export ---

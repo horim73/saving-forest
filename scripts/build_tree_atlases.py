@@ -79,7 +79,7 @@ def main() -> int:
         }
         print(f"{sp_name} spray atlas: {cards['n_leaves']} sprays, alpha mean {info['alpha_mean']}")
     nd = paint_needle_atlas(TEX_OUT)
-    # c3a-2: alpha-fitted hexagon per spray row (cuts transparent card area -> fewer alpha layers per ray)
+    # alpha-fitted hexagon per spray row (cuts transparent card area -> fewer alpha layers per ray)
     rows_px = (nd["size_px"][0], nd["size_px"][1] // len(nd["rows"]))
     nd["cards"] = analyze_grid_atlas(TEX_OUT / nd["opacity"], (1, len(nd["rows"])), rows_px, base_px=(12, None))
     (ATLAS_OUT / "spruce_shoot_atlas.json").write_text(json.dumps(nd, indent=1) + "\n")

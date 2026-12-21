@@ -1,4 +1,4 @@
-# Saving Forest — world configuration (single source of truth for Milestone 1).
+# Saving Forest — world configuration (single source of truth).
 #
 # Units: meters / degrees. Coordinates: right-handed, Z up, +X east, +Y north.
 # Origin: center of the main cabin footprint; z = 0 is the lowest terrain point.
@@ -260,7 +260,7 @@ obstacle_band_m = [0.0, 0.85]      # colliders intersecting this height band abo
 
 # --------------------------------------------------------------------------- obstacles (obstacle)
 # Rocks, fallen logs and stumps (pinned Poly Haven models -> forest/assets/library/obstacles.blend and
-# forest/assets/obstacle_catalog.json). Placed after the frozen trees by forest/worldgen/obstacles.py
+# forest/assets/obstacle_catalog.json). Placed after the trees by forest/worldgen/obstacles.py
 # and written to placements.json["obstacles"]. Not part of the layout hash nor of the tree placement hash
 # (placement_config_hash covers [world] + [placement] only); placements.json records obstacle_config_hash.
 [obstacles]
@@ -473,7 +473,7 @@ moss_patch_radius_m = [0.18, 0.3, 0.45]
 
 # ------------------------------------------------------------------------------------------------------------------
 # backdrop: visual-only forest edge and distant background beyond the 100 m world square.
-# Not part of any frozen hash (config.NON_LAYOUT_SECTIONS); no physics, no collision, not in placements.json.
+# Not part of any layout hash (config.NON_LAYOUT_SECTIONS); no physics, no collision, not in placements.json.
 [backdrop]
 version = "1.0"                  # [backdrop.shell] front_recess_m + floor_* only (L8 / L8u unchanged)
 seed_stream = 6000
@@ -535,7 +535,7 @@ sunny = { fog_density = 0.0017, fog_color = [0.76, 0.85, 1.0] }
 # ------------------------------------------------------------------------------------------------------------------
 # litter: litter zones + items. Physical objects placed in Python (forest/worldgen/litter.py) and
 # written to forest/exports/litter/litter_manifest.json (an independently versioned derivative: placements.json,
-# the layout and every frozen hash are unchanged; config.NON_LAYOUT_SECTIONS). 
+# the layout and its hashes are unchanged; config.NON_LAYOUT_SECTIONS). 
 [litter]
 version = "1.0"
 seed_stream = 7000

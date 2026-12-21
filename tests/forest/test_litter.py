@@ -2,7 +2,7 @@
 
 Checks: deterministic placement; plan dimensions / masses; zone metadata; spacing, zone bounds, terrain contact, pose
 axes; every item reachable from the dock in the conservative route mode (recomputed independently); nothing taller than
-the step height (routes unaffected); frozen inputs; Blender library / world parity; matched renders; bounded perf.
+the step height (routes unaffected); unchanged inputs; Blender library / world parity; matched renders; bounded perf.
 """
 
 from __future__ import annotations

@@ -54,7 +54,7 @@ ASSETS = {
     "moss_01": ("L3_moss", 200, [(f"moss_strand_{c}", f"moss_strand_{c}_LOD0", f"moss_strand_{c}_LOD2") for c in "abcdefghij"]
                 + [(f"moss_strand_tall_{c}", f"moss_strand_tall_{c}_LOD0", f"moss_strand_tall_{c}_LOD2") for c in "ab"]),
     "dry_branches_medium_01": ("L2_debris", 30000, [(f"dry_branches_{c}", f"dry_branches_medium_01_{c}", None) for c in "abc"]),
-    # part "a" excluded after the plant-library look-dev: a 1.45 x 2.28 m piece that renders as a flat brown soil slab, 0.17 m tall
+    # part "a" excluded after the plant-library test renders: a 1.45 x 2.28 m piece that renders as a flat brown soil slab, 0.17 m tall
     # (above the 0.15 m step height). The seven small root pieces b-h (0.05-0.14 m) are kept.
     "root_cluster_02": ("L2_roots", 20000, [(f"root_cluster_02_{c}", f"root_cluster_02_{c}", None) for c in "bcdefgh"]),
     "fir_sapling": ("L7_sapling", 30000, [(f"fir_sapling_{c}", f"fir_sapling_{c}", None) for c in "abc"]),
