@@ -14,6 +14,8 @@ from robot.settings import SETTINGS
 def test_the_robot_brings_cans_home(short_mission, tmp_path):
     calls, summary = short_mission(dry=False)
     outcomes = [(c["tool"].removeprefix("forest."), c["answer"].get("outcome")) for c in calls]
+    for c, (tool, outcome) in zip(calls, outcomes, strict=True):  # shown in the log of the automatic tests, to compare processors
+        print(f"{c['t'][0]:9.3f} s to {c['t'][1]:9.3f} s  {tool} {outcome or ''}")
     held = [c["args"]["handle"] for c in calls if c["answer"].get("outcome") == "held"]
     assert held and sorted(summary["delivered"]) == sorted(held)
     assert outcomes[-4:-2] == [("return_home", "docked"), ("unload", "delivered")]

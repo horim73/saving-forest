@@ -258,7 +258,10 @@ class Mission:
                 v["visited"] |= v["name"] in sup.visited
         self.unreachable |= {r["id"] for r in sup.refused if r["why"] in ("out_of_reach", "lane_blocked") and "id" in r}
         seen = self.coverage.stats()["seen_fraction"]
-        self._record(kind, result, can=options.get("only"), fault=sup.fault, visited=len(sup.visited), stored=len(self.stored), seen=seen)
+        recorded, fault = result, sup.fault
+        if kind == "scan" and fault == "no_target_found" and result["stop"] is None and sup.visited:
+            recorded, fault = dict(result, verdict="PASS"), None  # the normal end of a scan: it was not looking for a can to approach
+        self._record(kind, recorded, can=options.get("only"), fault=fault, visited=len(sup.visited), stored=len(self.stored), seen=seen)
         return sup, result, tour
 
     def viewpoint(self, name):
@@ -348,9 +351,7 @@ class Mission:
         limits = dict(G["limits"], centre_xy=np.array(self._here()), safety=self.cfg["limits"]["safety"])
         eyes = Eyes(self, walking=False)
         step, read_force = self.sim.grasp(name)
-        result = run_grasp(
-            self.m, self.d, self.controller, eyes, name, self.stored, limits, G, self.retries, step, read_force
-        )
+        result = run_grasp(self.m, self.d, self.controller, eyes, name, self.stored, limits, G, self.retries, step, read_force)
         row = {k: result[k] for k in ("refusal", "loose_seat", "max_slip_mm", "phases")}
         self._record("grasp", result, can=name, stored=len(self.stored), **row)
         if result["verdict"] == "PASS":

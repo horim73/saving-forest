@@ -24,4 +24,4 @@ jobs:
       - name: Build the forest
         run: uv run python scripts/build_physics.py
       - name: Tests
-        run: uv run pytest -v --durations=10
+        run: uv run pytest -v --durations=10 -rP

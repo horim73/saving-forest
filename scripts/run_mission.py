@@ -1,10 +1,11 @@
 #!/usr/bin/env python3
 """Run a cleaning mission.
 
-    uv run python scripts/run_mission.py --dry           a dry run: every decision, no physics (about an hour)
-    uv run python scripts/run_mission.py                 the full physics simulation (several hours)
+    uv run python scripts/run_mission.py                 the full physics simulation
+    uv run python scripts/run_mission.py --dry           a dry run: every decision, no physics
 
-Needs the forest model, see scripts/build_physics.py. The records go to runs/<name>.
+Both take between 10 and 60 minutes, depending on the computer. Needs the forest model, see scripts/build_physics.py. The records go
+to runs/<name>.
 """
 
 import argparse

@@ -4,6 +4,8 @@ The robot is moved along its commands and the can sticks to the gripper, so this
 tests/test_physics_mission.py does that. The expected calls and times come from the research code this repository was made from.
 """
 
+import json
+
 import mujoco
 import pytest
 
@@ -24,7 +26,7 @@ EXPECTED = [
 
 
 @pytest.mark.slow
-def test_one_can_from_start_to_end(short_mission, monkeypatch):
+def test_one_can_from_start_to_end(short_mission, monkeypatch, tmp_path):
     def no_physics(*args, **kw):
         raise AssertionError("a dry run must not simulate")
 
@@ -35,3 +37,6 @@ def test_one_can_from_start_to_end(short_mission, monkeypatch):
     # every platform renders the depth images a little differently, so the times get some room
     assert [c["t"][1] for c in calls] == pytest.approx([e[2] for e in EXPECTED], abs=3.0)
     assert summary["delivered"] == ["can_2"] and summary["trips"] == 1
+    segments = json.loads((tmp_path / "run/ledger.json").read_text())["segments"]
+    verdicts = [(s["segment"], s["verdict"] == "PASS") for s in segments]
+    assert verdicts == [("scan", True), ("approach", False), ("approach", True), ("grasp", True), ("return", True), ("unload", True)]
