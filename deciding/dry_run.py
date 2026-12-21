@@ -10,7 +10,23 @@ import math
 import mujoco
 import numpy as np
 
-from robot.state import ARM, ARM_V, BASE_QUAT, BIN_MOTOR, BIN_Q, BIN_V, FEET, JAW, JAW_MOTOR, JAW_V, LEGS, free_joint, rotation, yaw_of
+from robot.state import (
+    ARM,
+    ARM_V,
+    BASE_QUAT,
+    BIN_MOTOR,
+    BIN_Q,
+    BIN_V,
+    FEET,
+    JAW,
+    JAW_KP,
+    JAW_MOTOR,
+    JAW_V,
+    LEGS,
+    free_joint,
+    rotation,
+    yaw_of,
+)
 from walking.forest_map import z_at
 
 TRUNK_HEIGHT = 0.3408  # m above the ground
@@ -164,7 +180,7 @@ class DryGrasp:
         d.qpos[BASE_QUAT], d.qpos[LEGS] = turned(self.base[BASE_QUAT], t * self.SWAY_RAD_S), self.legs
 
     def _move_arm(self, m, d):
-        wanted_jaw = d.qpos[JAW] + (d.ctrl[JAW_MOTOR] + d.qvel[JAW_V]) / 5.0
+        wanted_jaw = d.qpos[JAW] + (d.ctrl[JAW_MOTOR] + d.qvel[JAW_V]) / JAW_KP
         mujoco.mj_fullM(m, d, self.mass)
         stiff, error = 1 + np.diag(self.mass)[ARM_V], self.ctl.arm_target - d.qpos[ARM]
         push = stiff * 100.0 * np.abs(error) - m.dof_frictionloss[ARM_V]

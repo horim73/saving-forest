@@ -2,7 +2,13 @@
 
 import json
 import math
+import platform
+import shutil
+import time
 from pathlib import Path
+
+import mujoco
+import numpy as np
 
 from deciding.dry_run import DryRun
 from deciding.mission import Mission, plain
@@ -19,6 +25,7 @@ def run_mission(layout: Path, out: Path, dry: bool, settings=None) -> dict:
 
     out = Path(out)
     out.mkdir(parents=True)
+    shutil.copy(layout, out / "layout.json")
     settings = settings or mission_settings()
     if dry:  # how deep a can sits between the jaws comes out of the physics; the stand-in would fail this check for no reason
         settings["grasp"]["seat"]["far_out_mm"] = math.inf
@@ -32,11 +39,15 @@ def run_mission(layout: Path, out: Path, dry: bool, settings=None) -> dict:
         result = gap.execute(GRAPH, tools, inputs={}, trace_dir=out / "graph", checkpoints="off", max_node_workers=1)
     finally:
         mission.close()
+        if not dry:
+            simulator.save_motion(out / "motion.npz")
     if tools.error is not None:
         raise tools.error
     summary = dict(
         dry=dry,
-        end=tools.end or f"graph:{result.status}",
+        wall_s=round(time.monotonic() - mission.started),
+        made_with=dict(python=platform.python_version(), mujoco=mujoco.__version__, numpy=np.__version__, machine=platform.platform()),
+        end=tools.end or f"graph: {result.error or result.exit_status}",
         delivered=tools.delivered,
         cans=len(mission.cans),
         trips=tools.trip,

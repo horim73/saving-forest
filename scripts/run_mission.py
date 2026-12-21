@@ -4,7 +4,7 @@
     uv run python scripts/run_mission.py --dry           a dry run: every decision, no physics (about an hour)
     uv run python scripts/run_mission.py                 the full physics simulation (several hours)
 
-Needs the forest model, see scripts/export_physics_world.py. The records go to runs/<name>.
+Needs the forest model, see scripts/build_physics.py. The records go to runs/<name>.
 """
 
 import argparse
