@@ -34,9 +34,59 @@ references:
     year: 2026
     doi: 10.1109/AIM65483.2026.11658311
     notes: The robot model, the bin and the walking policy come from this project.
-  - type: software
-    title: Graph-as-Policy
+  - type: conference-paper
+    title: "GaP: A Graph-as-Policy Multi-Agent Self-Learning Harness for Variational Automation (VA) Tasks"
     authors:
-      - name: graph-as-policy authors
+      - family-names: Chen
+        given-names: Kaiyuan
+      - family-names: Xie
+        given-names: Shuangyu
+      - family-names: Fu
+        given-names: Letian
+      - family-names: Yu
+        given-names: Justin
+      - family-names: Pacini
+        given-names: William
+      - family-names: Bajamahal
+        given-names: Sandeep
+      - family-names: Kim
+        given-names: Hudson
+      - family-names: Drake
+        given-names: Jaimyn
+      - family-names: Kim
+        given-names: Daehwa
+      - family-names: Xue
+        given-names: Haoru
+      - family-names: Francis
+        given-names: Jonathan
+      - family-names: Juette
+        given-names: Christian
+      - family-names: Schaldenbrand
+        given-names: Peter
+      - family-names: Seker
+        given-names: Muhammet Yunus
+      - family-names: Wickramarachchi
+        given-names: Ruwan
+      - family-names: Yoo
+        given-names: Uksang
+      - family-names: Wang
+        given-names: Guanzhi
+      - family-names: Murali
+        given-names: Adithyavairavan
+      - family-names: Sundaralingam
+        given-names: Balakumar
+      - family-names: Sastry
+        given-names: S. Shankar
+      - family-names: Huang
+        given-names: Spencer
+      - family-names: Zhu
+        given-names: Yuke
+      - family-names: Fan
+        given-names: Linxi
+      - family-names: Goldberg
+        given-names: Ken
+    collection-title: Conference on Robot Learning (CoRL)
+    year: 2026
+    url: https://arxiv.org/abs/2607.05369
     repository-code: https://github.com/graph-robots/graph-as-policy
-    notes: Runs the decision graph.
+    notes: The Graph-as-Policy framework runs the decision graph.

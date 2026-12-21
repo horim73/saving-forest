@@ -7,7 +7,7 @@ Every file here is an unchanged copy:
 | Here | In BinWalker | What it is |
 |---|---|---|
 | `aliengo/*.stl` | `deploy/mujoco/models/aliengo/assets/` | body and legs of the Unitree AlienGo; made by Unitree Robotics (BSD-3-Clause), see below and [aliengo/LICENSE](aliengo/LICENSE) |
-| `z1/*.stl` | `deploy/mujoco/models/z1/assets/` | the Unitree Z1 arm and its gripper; own license from Unitree Robotics (BSD-3-Clause), see [z1/LICENSE](z1/LICENSE) |
+| `z1/*.stl` | `deploy/mujoco/models/z1/assets/` | the Unitree Z1 arm and its gripper; made by Unitree Robotics (BSD-3-Clause), the same files as `unitree_z1/assets/` in [MuJoCo Menagerie](https://github.com/google-deepmind/mujoco_menagerie/tree/main/unitree_z1), see [z1/LICENSE](z1/LICENSE) |
 | `trash_box.stl` | `deploy/mujoco/models/trash_box.stl` | the bin |
 | `policy/exported/policy.onnx`, `policy/env.yaml` | `tested_policies/locomotion/rough/` | the trained walking policy and its settings |
 | `locomotion_policy_wrapper.py` | `deploy/locomotion_policy_wrapper.py` | turns the robot's state into the policy's input |
