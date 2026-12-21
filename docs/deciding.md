@@ -24,13 +24,13 @@ GaP is the framework. It defines what a graph looks like, checks it and runs it.
 ## The rules, in order
 
 1. The bin is full: go home.
-2. The nearest can on gentle ground (under 1.85°). A can that blocks the way to another one counts as a little closer.
+2. The nearest can on gentle ground (up to 1.85°). A can that blocks the way to another one counts as a little closer.
 3. The nearest can on steeper ground (up to 4°).
 4. The nearest place that would show new ground.
 5. A can on very steep ground, only with an empty bin.
 6. Nothing left: go home, unload, finish.
 
-With cans on board, anything more than 30 m away waits for the next trip.
+Only options that fit the remaining time are considered. Within each slope band, confirmed cans are preferred over cans that need another look. With cans on board, routes longer than 30 m wait for the next trip; this also applies to exploration viewpoints.
 
 These are rules of thumb. They pick one next step at a time and never plan all the trips together. Collecting everything on the shortest way with a bin of limited size is a hard problem of its own (the capacitated vehicle routing problem), and this code does not solve it.
 
@@ -42,8 +42,8 @@ The graph picks the task. It never moves a joint. Each tool runs a complete, gua
 
 ## Why a graph
 
-Every decision is written down with the rule that made it. When the robot goes home with three cans, `decisions.jsonl` says why. For a robot I have to debug, that was worth more than a policy that is a little better and can't explain itself. 
+Every decision is written down with the rule that made it. When the robot goes home with three cans, `decisions.jsonl` says why. That makes it possible to inspect a decision without inferring the rule from the robot’s movements.
 
 ## Learning the decisions
 
-I also tried reinforcement learning (PPO) for this step, in fast models without physics that only counted time, distance and risk. In the test closest to the real robot, one can per trip, the learned policy was not better than a planner that looks ahead with the same model. Learning helped only when the model of the walking times was wrong, and correcting the model helped more. So the mission uses fixed rules. The learned policies are not part of this repository.
+Development records describe reinforcement learning (PPO) experiments for this step, in fast models without physics that only counted time, distance and risk. In the test closest to the real robot, one can per trip, the learned policy was not better than a planner that looks ahead with the same model. Learning helped only when the model of the walking times was wrong, and correcting the model helped more. So the mission uses fixed rules. The learned policies and evaluation records are not part of this repository, so those comparisons cannot be reproduced here.

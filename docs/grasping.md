@@ -23,8 +23,8 @@ There is a difference between *no* and *stop*. If a check says no before anythin
 
 ![The bin tips over the blue box](images/bin_tip.jpg)
 
-## What I learned
+## Slip and grip placement
 
-**Faster arms drop cans.** The can slips when the arm speeds up while the wrist is turned the wrong way. The carry path now goes slower exactly where the can would creep and faster elsewhere.
+The carry path accounts for wrist orientation and limits motion where slip is a concern. Faster transfer needs testing with the same slip checks active.
 
-**Where the can sits in the jaw matters more than how hard the jaw closes.** A can held only at the tips of the pads slips out whatever the force is.
+The depth of the can between the pads matters as well as grip force. The controller checks seating before carrying; increasing force alone does not establish that a shallow grasp will hold.

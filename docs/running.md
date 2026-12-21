@@ -3,7 +3,7 @@
 You need [uv](https://docs.astral.sh/uv/), which also installs the right Python (3.11). Everything runs on a laptop processor, without a GPU. MuJoCo draws the images of the robot's cameras, so the machine needs working OpenGL. On a Linux machine without a screen, set `MUJOCO_GL=egl` or `MUJOCO_GL=osmesa`.
 
 ```bash
-uv sync
+uv sync --locked
 uv run python scripts/build_physics.py
 ```
 
@@ -24,7 +24,7 @@ Every run writes a new folder in `runs/`:
 | `summary.json` | cans delivered, trips, time, how the mission ended, software versions |
 | `decisions.jsonl` | every call of the decision graph: what it could see, what it chose and why |
 | `ledger.json` | what each piece of work did, with the measured errors and slips |
-| `motion.npz` | position of every joint and every can, 25 times per second |
+| `motion.npz` (physics runs only) | position of every joint and every can, 25 times per second |
 | `layout.json` | where the cans lay |
 | `graph/` | the trace that Graph-as-Policy writes itself |
 
@@ -33,9 +33,11 @@ A mission has limits on real time, not only on simulated time: 99 minutes for th
 ## Play it back
 
 ```bash
-uv run python scripts/replay_mission.py runs/<name>        # Linux
-uv run mjpython scripts/replay_mission.py runs/<name>      # macOS
+uv run python scripts/replay_mission.py runs/your-run-folder        # Linux
+uv run mjpython scripts/replay_mission.py runs/your-run-folder      # macOS
 ```
+
+Replace `your-run-folder` with the output folder printed by the mission command. Dry runs do not write `motion.npz` and cannot be replayed this way.
 
 This opens MuJoCo's viewer and moves the robot along the recorded motion. `--start 600` begins at a later second and `--speed 4` plays faster. With `--picture 170 can.png` it saves one picture instead of opening a window.
 
@@ -79,7 +81,7 @@ The pictures show a run from 10 December 2026 on a Linux cluster, made with an e
 | Computer | x86-64, Linux | Apple M5, macOS 27.2 |
 | Python, MuJoCo, NumPy | 3.11.18, 4.0.1, 2.4.6 | the same |
 
-The two runs don't match to the last digit, and they can't: the two processors round differently, and small differences grow in a simulation with contacts. The robots were less than 1 mm apart for the first 38 seconds and never more than 4 cm away from each other's path.
+The two runs do not match to the last digit. Floating-point differences between platforms can grow in a simulation with contacts; these runs do not isolate every source of divergence. The robots were less than 1 mm apart for the first 38 seconds and never more than 4 cm away from each other's path.
 
 The difference in time comes from two pickups. The fourth can was put away 6 seconds faster. At the fifth can, the check before closing the gripper refused, so the arm went back, the robot stepped closer and the second try worked. That cost 49 seconds. The run doesn't record which part of that check failed. Repeating the check afterwards gives a likely reason: at the can's true position the grasp is fine, but if the camera's estimate is 1 or 2 mm off in the wrong direction, the check refuses. That is true at the other cans too, so a second try can happen at any of them.
 

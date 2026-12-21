@@ -16,8 +16,10 @@ Two more rules came from things that went wrong:
 
 ## Far away
 
-Up to 3.2 m a sighting is good enough for the map. Between 3.2 m and 6 m it is not, but it is good enough to be curious: if something looked like a can three times at the same spot, that spot becomes a place to visit ([`deciding/far_places.py`](../deciding/far_places.py)).
+Up to 3.2 m a sighting is good enough for the map. Between 3.2 m and 6 m it is not, but it is good enough to be curious: three consistent sightings can make that spot a place to visit ([`deciding/far_places.py`](../deciding/far_places.py)).
 
-## What I learned
+If every existing viewpoint has been visited or ruled out, the code can consider a single distant sighting. Zone, clearance and maximum-check limits still apply.
 
-The gripper has only a few millimeters of room around a can. An estimate that looks perfect on a picture can still be too far off to grasp. So the robot looks again right before it reaches, and it plans for an error of up to 5 mm and 3° instead of hoping there is none.
+## Why the robot looks again
+
+The gripper has only a few millimeters of room around a can. An estimate that looks perfect on a picture can still be too far off to grasp. So the robot looks again right before it reaches, and it plans for an error of up to 5 mm and 3° during the grasp checks. Passing those sampled checks is not a guarantee for every possible error.

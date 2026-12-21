@@ -44,6 +44,6 @@ On 21 December 2026 the forest was built this way from an empty folder. The pict
 
 The textures, plant models and sky are CC0. [`forest/assets/LICENSES.md`](../forest/assets/LICENSES.md) names every author.
 
-## What I learned
+## Checking clearance
 
-A forest that looks right and a forest that a robot can walk through are two different checks. Trees that looked well spaced from above left gaps too narrow for the robot. Checking routes with the robot's real width caught that early.
+A forest that looks right and a forest that a robot can walk through are two different checks. A gap that looks wide from above may still be too narrow for the robot. The route checks use a robot-sized shape to test that clearance.
