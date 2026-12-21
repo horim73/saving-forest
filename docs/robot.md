@@ -14,8 +14,8 @@ The robot is [BinWalker](https://github.com/iit-DLSLab/trash-collection-isaaclab
 
 ## What the robot knows, and what it is given
 
-It finds the cans with its own depth cameras. Three things it is given, and a real robot would have to work for them: its own position and heading, a map of the ground and the trees, and the place of the box at the cabin.
+It finds the cans with its own depth cameras. Its own position and heading, a map of the ground and everything solid, and the place of the box at the cabin are given to it. Some checks during a grasp also read exact values from the simulator. A real robot would have to work for all of these. [Limits](limits.md) has the full list.
 
 ## The bin
 
-The bin holds four cans in fixed places. Each place was searched for beforehand, and is checked again before every use with the cans that are already inside ([Grasping](grasping.md)). At the cabin the robot stops next to the blue box and the bin tips over its edge.
+The robot carries at most four cans. Where it lets go of a can comes from a table that was computed beforehand, and the place is checked again before every use with the cans that are already inside ([Grasping](grasping.md)). A can falls the last bit and may end up on top of the others. At the cabin the robot stops next to the blue box and the bin tips over its edge.

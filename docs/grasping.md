@@ -15,7 +15,7 @@ One grasp takes about 65 seconds. Most of that is carrying the can to the bin.
 
 ## Say no early
 
-There is a difference between *no* and *stop*. If a check says no before anything has gone wrong, the arm puts the can down or goes back ([`put_down.py`](../grasping/put_down.py)), and the robot steps a little to the side and tries again. If a limit is crossed while something moves, the mission ends.
+There is a difference between *no* and *stop*. If a check says no before anything has gone wrong, the arm puts the can down or goes back ([`put_down.py`](../grasping/put_down.py)), and the robot steps a little closer and tries again. If a limit is crossed while something moves, the mission ends.
 
 ## Unload
 

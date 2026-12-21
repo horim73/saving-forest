@@ -9,8 +9,9 @@
 | [Walking](walking.md) | the map, the route, the gaits, the last meter | [`walking/`](../walking/) |
 | [Grasping](grasping.md) | pick up, store, unload | [`grasping/`](../grasping/) |
 | [Deciding](deciding.md) | the decision graph and its rules | [`deciding/`](../deciding/) |
-| [Limits](limits.md) | what this project does not show | |
+| [Limits](limits.md) | what this project does not show, and what the robot is given | |
+| [How AI was used](ai_assistance.md) | who did what | |
 
-[Running it](running.md) explains how to install everything, build the forest and run a mission.
+[Running it](running.md) explains how to install everything, build the forest, run a mission and play it back.
 
 Two conventions hold everywhere. Units are meters, kilograms, seconds and radians (degrees where a name ends in `_deg`). Coordinates are x east, y north, z up, with the origin at the cabin.
