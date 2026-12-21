@@ -8,7 +8,7 @@ uv run python scripts/build_physics.py
 uv run pytest
 ```
 
-`uv sync` installs the Python packages, including the Graph-as-Policy runner at a fixed commit. `build_physics.py` computes the layout, the trees and every solid object, and writes the MuJoCo forest to `physics/exports/world/`. It takes about two minutes and gives the same files every time.
+`uv sync` installs the Python packages, including the Graph-as-Policy runner at a fixed commit. `build_physics.py` computes the layout, the trees and every solid object, and writes the MuJoCo forest to `physics/exports/world/`. It takes about two minutes and gives the same files every time. On another kind of processor the last digits can differ.
 
 ## Run a mission
 

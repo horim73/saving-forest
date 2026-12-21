@@ -3,7 +3,8 @@
 
     uv run python scripts/build_physics.py
 
-Every step checks its own result and stops the build if a check fails. The same settings give the same files.
+Every step checks its own result and stops the build if a check fails. The same settings give the
+same files; on another kind of processor the last digits can differ.
 """
 
 import subprocess
