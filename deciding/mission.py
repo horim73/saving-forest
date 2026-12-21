@@ -7,8 +7,8 @@
   go_home(), unload()
 
 The mission does not choose. It offers options to the decision graph (deciding/graph) and carries out what the graph asks for.
-What it knows about cans comes from the cameras; the simulator's own state is used to know where the robot is, to drive it, and to score
-the result.
+What it knows about the place of a can comes from the cameras. The simulator gives it its own position, the forces on the gripper, and
+the verdict on every piece of work (docs/limits.md lists everything that is not sensed).
 """
 
 import json
@@ -409,8 +409,7 @@ class Mission:
         delivered = list(self.stored) if self.sim.kinematic and passed else result["delivered"]
         self._record("unload", result, delivered=delivered, left=[n for n in self.stored if n not in delivered])
         self.sim.delivered(self.m, self.d, delivered, station)
-        if passed:
-            self.stored = []
+        self.stored = [n for n in self.stored if n not in delivered]
         return delivered, result
 
     def close(self):
