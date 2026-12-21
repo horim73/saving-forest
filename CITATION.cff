@@ -1,0 +1,42 @@
+cff-version: 1.2.0
+title: Saving Forest
+message: If you use this repository, please cite it, and please cite BinWalker for the robot.
+type: software
+authors:
+  - family-names: Song
+    given-names: Edward
+repository-code: https://github.com/horim73/saving-forest
+license: MIT
+keywords:
+  - robotics
+  - simulation
+  - mobile manipulation
+  - MuJoCo
+references:
+  - type: conference-paper
+    title: "BinWalker: Development and Field Evaluation of a Quadruped Manipulator Platform for Sustainable Litter Collection"
+    authors:
+      - family-names: Turrisi
+        given-names: Giulio
+      - family-names: Bratta
+        given-names: Angelo
+      - family-names: Minelli
+        given-names: Giovanni
+      - family-names: Abati
+        given-names: Gabriel Fischer
+      - family-names: Rad
+        given-names: Amir H.
+      - family-names: Virgolino Soares
+        given-names: João Carlos
+      - family-names: Semini
+        given-names: Claudio
+    collection-title: 2026 IEEE/ASME International Conference on Advanced Intelligent Mechatronics (AIM)
+    year: 2026
+    doi: 10.1109/AIM65483.2026.11658311
+    notes: The robot model, the bin and the walking policy come from this project.
+  - type: software
+    title: Graph-as-Policy
+    authors:
+      - name: graph-as-policy authors
+    repository-code: https://github.com/graph-robots/graph-as-policy
+    notes: Runs the decision graph.

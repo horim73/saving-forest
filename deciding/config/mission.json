@@ -1,0 +1,309 @@
+{
+ "mission": {
+  "start_dock": [11.0, 0.0, 0.0],
+  "station_centre_xy": [10.9455, 0.51],
+  "station_box": [10.6255, 0.265, 11.2655, 0.755],
+  "exits": [
+   {
+    "dock": [11.0, 0.0, 0.0],
+    "waypoints": [
+     [12.5, 0.0, 0.0]
+    ]
+   },
+   {
+    "dock": [10.891, 1.02, 3.141592653589793],
+    "waypoints": [
+     [10.0, 1.7, 1.5707963267948966],
+     [12.4, 1.7, 0.0],
+     [12.5, 0.0, -1.5707963267948966]
+    ]
+   }
+  ],
+  "zones": ["litter_zone_08"],
+  "viewpoint_spacing_m": 5.0,
+  "viewpoints_offered": 3,
+  "known_ground": 0.85,
+  "far_place_looks": 2,
+  "capacity": 4,
+  "max_trips": 14,
+  "time_limit_s": 5400.0,
+  "wall_limit_s": 5940,
+  "max_redocks": 1,
+  "redock_undock_m": 1.0,
+  "undock_away_m": 0.2,
+  "trims_m": [0.0, -0.02, 0.02, -0.04],
+  "restance": {
+   "step_m": 0.005,
+   "steps": 12,
+   "min_run": 3,
+   "stop_offset_m": 0.035,
+   "timeout_s": 20.0,
+   "time_s": 25.0
+  },
+  "times": {
+   "walk_m_s": 0.1943,
+   "look_s": 1.6,
+   "turn_s": 2.212,
+   "scan_looks": 8,
+   "undock_s": 30.0,
+   "approach_s": 75.0,
+   "grasp_s": 165.0,
+   "unload_s": 20.0,
+   "dock_s": 70.0,
+   "reserve_s": 150.0,
+   "slowdown": 1.47
+  }
+ },
+ "walking": {
+  "gait_step_freq_hz": 1.8,
+  "gait_switch": {
+   "v_on_m_s": 0.3,
+   "v_off_m_s": 0.27,
+   "hold_s": 0.3
+  },
+  "terrain_speed": {
+   "v_flat": 0.75,
+   "v_slope": 0.36,
+   "tilt_full_deg": 4.0,
+   "tilt_slow_deg": 7.0,
+   "attack_s": 0.05,
+   "release_s": 1.5,
+   "v_turn": 0.55,
+   "turn_rad_s": 0.3,
+   "decel_m_s2": 1.0
+  },
+  "corner_braking": {
+   "decel_m_s2": 0.4,
+   "settle_s": 0.4,
+   "v_brake_m_s": 0.1,
+   "v_stop_m_s": 0.02
+  },
+  "lane": {
+   "v_lane": 0.25,
+   "a_dec": 0.25,
+   "lag_s": 0.4,
+   "via_tol_m": 0.1,
+   "via_tol_rad": 0.15
+  }
+ },
+ "seeing": {
+  "missing_cans": {
+   "max_range_m": 3.0,
+   "margin_px": 15,
+   "min_misses": 2,
+   "occlusion_tol_m": 0.1,
+   "range_margin_m": 0.3,
+   "bearing_margin_deg": 5.0,
+   "phases": ["SCAN_LOOK", "PERCEIVE", "STAND_END"]
+  },
+  "far_places": {
+   "min_confidence": 0.5,
+   "max_range_m": 6.0,
+   "max_checks": 4
+  }
+ },
+ "approach": {
+  "stand0_s": 1.0,
+  "stand_end_s": 3.0,
+  "goal_rel": [0.55, 0.0, -0.0524],
+  "lane_stages_m": [1.0, 0.4],
+  "stage_timeout_s": [120.0, 60.0, 60.0],
+  "perception": {
+   "period_s": 0.5,
+   "range_m": [0.35, 3.2],
+   "bearing_max_deg": 25.0
+  },
+  "perceive_timeout_s": 10.0,
+  "undock_m": 0.85,
+  "exit_timeout_s": 90.0,
+  "jaw_ready_timeout_s": 20.0,
+  "scan": {
+   "looks": 8,
+   "step_rad": 0.785,
+   "rate_rad_s": 0.8,
+   "lead_rad": 0.03,
+   "look_s": 1.6,
+   "turn_timeout_s": 8.0,
+   "skip_seen_fraction": 0.85
+  },
+  "face": {
+   "tol_rad": 0.08,
+   "rate_rad_s": 1.0,
+   "timeout_s": 25.0
+  },
+  "selection": {
+   "station_margin_m": 0.3,
+   "min_obstacle_clear_m": 0.6,
+   "min_can_isolation_m": 1.0,
+   "min_station_clear_m": 0.6,
+   "map_margin_m": 0.35,
+   "blocker_margin_m": 0.05,
+   "standoff_margin_m": 0.2,
+   "low_end_m": -0.312
+  },
+  "transit_timeout_s": 90.0,
+  "select_max_range_m": 3.5,
+  "cruise": {
+   "cruise": 0.75,
+   "cruise_loaded": 0.6,
+   "turn_max": 1.0,
+   "accel_m_s2": 0.2
+  },
+  "reposition_speed_m_s": 0.16,
+  "turn_slew": {
+   "start_rad_s": 0.2,
+   "accel_rad_s2": 0.4
+  },
+  "fine_turn_max_rad_s": 1.0,
+  "fine_speed_m_s": 0.1382
+ },
+ "grasp": {
+  "stand_s": 3.0,
+  "time_s": 175.0,
+  "time_margin_s": 45.0,
+  "carry_s": 58.33,
+  "limits": {
+   "max_sim_steps": 87500,
+   "max_wall_s": 1190.0,
+   "radius_m": 3.2
+  },
+  "grip": {
+   "lift_delay_s": 0.2,
+   "lift_ramp_s": 0.4,
+   "lift_Nm": 0.6,
+   "slow_from_jaw_rad": -1.03,
+   "slow_Nm": 0.4,
+   "ground_Nm": 0.28
+  },
+  "arm": {
+   "integrator": {
+    "band_rad": 0.006,
+    "tau_s": 0.2,
+    "clamp_rad": 0.006
+   },
+   "feed_forward": {
+    "jump_rad_s": 1.6,
+    "accel_max_rad_s2": 12.0,
+    "friction_rad_s": 0.002,
+    "kp": 100.0,
+    "kd": 10.0,
+    "max_rad": 0.25
+   }
+  },
+  "seat": {
+   "mm_per_rad": 809.32,
+   "mm": 987.241,
+   "far_out_mm": 198.5
+  },
+  "carry": {
+   "grip": {
+    "ramp_s": 1.0,
+    "settle_s": 1.5,
+    "squeeze_Nm": 0.6,
+    "slip_on_rad": 0.0005,
+    "slip_steps": 5,
+    "squeeze_max_Nm": 0.7,
+    "rate_Nm_s": 0.25
+   },
+   "path": {
+    "wrist_path": [0.23, 0.5198, 0.913, -0.4419, 0.503, 1.3409, -0.0448, -0.7457],
+    "speed_rad_s": 0.5,
+    "creep_budget_mm": 1.0,
+    "creep_ms": 12.5,
+    "creep_offsets_mm_s": [
+     [2.48, 0.14],
+     [-1.23, -0.47],
+     [0.23, 7.94],
+     [0.16, -0.29]
+    ],
+    "creep_doubt": 0.2,
+    "gain_least_s": 5.0
+   }
+  },
+  "retract": {
+   "stand_s": 2.0,
+   "column_m_s": 0.15,
+   "speed_rad_s": 1.5
+  }
+ },
+ "return": {
+  "stand0_s": 3.0,
+  "stand_end_s": 3.0,
+  "nominal": [0.55, 0.0],
+  "lane_stages_m": [1.6],
+  "stage_timeout_s": [120.0, 90.0],
+  "docks": [
+   {
+    "pose": [11.0, 0.0, 0.0],
+    "usual_error": [-0.0315, -0.0128, 0.0633]
+   },
+   {
+    "pose": [10.891, 1.02, 3.141592653589793],
+    "usual_error": [-0.0314, -0.0263, 0.0627]
+   }
+  ],
+  "min_station_clear_m": 0.6,
+  "min_obstacle_clear_m": 0.6,
+  "lookahead_m": 0.75,
+  "course": {
+   "window_s": 2.0,
+   "min_travel_m": 0.06,
+   "alpha": 0.05,
+   "max_rad": 0.25,
+   "min_speed_m_s": 0.07
+  },
+  "final_align": {
+   "tol_rad": 0.06,
+   "rate_rad_s": 0.08,
+   "timeout_s": 20.0
+  },
+  "transit_timeout_s": 90.0,
+  "cruise": {
+   "cruise": 0.75,
+   "cruise_loaded": 0.6,
+   "turn_max": 1.0,
+   "accel_m_s2": 0.2
+  },
+  "turn_slew": {
+   "start_rad_s": 0.2,
+   "accel_rad_s2": 0.4
+  }
+ },
+ "unload": {
+  "max_sim_steps": 11000,
+  "max_wall_s": 900.0,
+  "stand_s": 3.0,
+  "final_s": 3.0
+ },
+ "limits": {
+  "walk": {
+   "max_sim_steps": 1200000,
+   "max_wall_s": 3600.0,
+   "bounds": [-49.0, -49.0, 49.0, 49.0],
+   "trunk_tilt_stop_deg": 10.0
+  },
+  "safety": {
+   "fall_height_above_terrain_m": 0.15,
+   "fall_upright_cos": 0.5,
+   "tilt_deg": 15.0,
+   "penetration_m": 0.012,
+   "speed_xy_m_s": 1.0,
+   "yaw_rate_rad_s": 2.0,
+   "saturation_s": 0.1,
+   "joint_excess_rad": 0.05,
+   "nonfoot_terrain_steps": 10,
+   "self_contact_steps": 50,
+   "no_support_s": 0.3,
+   "static_body_steps": 5,
+   "static_foot_steps": 50,
+   "litter_steps": 3,
+   "map_margin_m": 0.3,
+   "settle_s": 2.0
+  },
+  "jaw_rest": {
+   "target_rad": -0.4,
+   "rate_rad_s": 0.25,
+   "ready_tol_rad": 0.1
+  }
+ }
+}

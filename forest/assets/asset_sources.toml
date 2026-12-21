@@ -1,0 +1,667 @@
+# Saving Forest — asset catalogue (single source of truth for CC0 downloads).
+#
+# Every entry is pinned by its Poly Haven or ambientCG slug/ID and resolution.
+# The 'group' field controls which fetch_assets.py --group NAME call
+# downloads the item.  Local path is always forest/assets/downloads/<source>/<slug>/.
+#
+# Sources
+#   poly_haven   : https://polyhaven.com/api/v2/assets/<slug>  (textures + HDRIs + models)
+#   ambientcg    : https://ambientcg.com/api/v2/full_json?id=<slug>  (textures)
+#
+# Resolution: 2k for most textures, 4k for HDRIs.  Models at the resolution listed on PH.
+
+# ---------------------------------------------------------------------------
+# Ground and sky: terrain materials, trails, world edges, lighting
+# ---------------------------------------------------------------------------
+
+[[assets]]
+source      = "poly_haven"
+slug        = "forest_floor"
+type        = "texture"
+resolution  = "2k"
+size_m      = 2.14          # physical tile size (Poly Haven "dimensions")
+maps        = ["diff", "nor_gl", "arm", "rough", "disp"]  # disp = visual bump only
+group  = "ground"
+use         = "ground base"
+license     = "CC0"
+author      = "Rob Tuytel"
+
+[[assets]]
+source      = "poly_haven"
+slug        = "forest_leaves_02"
+type        = "texture"
+resolution  = "2k"
+size_m      = 3.0          # physical tile size (Poly Haven "dimensions")
+maps        = ["diff", "nor_gl", "arm", "rough", "disp"]  # disp = visual bump only
+group  = "ground"
+use         = "leaf-litter layer 1"
+license     = "CC0"
+author      = "Rob Tuytel"
+
+[[assets]]
+source      = "poly_haven"
+slug        = "leaves_forest_ground"
+type        = "texture"
+resolution  = "2k"
+size_m      = 1.26          # physical tile size (Poly Haven "dimensions")
+maps        = ["diff", "nor_gl", "arm", "rough", "disp"]  # disp = visual bump only
+group  = "ground"
+use         = "leaf-litter layer 2"
+license     = "CC0"
+author      = "Rob Tuytel"
+
+[[assets]]
+source      = "poly_haven"
+slug        = "brown_mud_leaves_01"
+type        = "texture"
+resolution  = "2k"
+size_m      = 1.3          # physical tile size (Poly Haven "dimensions")
+maps        = ["diff", "nor_gl", "arm", "rough", "disp"]  # disp = visual bump only
+group  = "ground"
+use         = "trail shoulder dirt"
+license     = "CC0"
+author      = "Rob Tuytel"
+
+[[assets]]
+source      = "poly_haven"
+slug        = "forrest_ground_01"
+type        = "texture"
+resolution  = "2k"
+size_m      = 2.0          # physical tile size (Poly Haven "dimensions")
+maps        = ["diff", "nor_gl", "arm", "rough", "disp"]  # disp = visual bump only
+group  = "ground"
+use         = "moss/moisture zone"
+license     = "CC0"
+author      = "Joost Vanhoutte"
+
+[[assets]]
+source      = "poly_haven"
+slug        = "gravel_floor"
+type        = "texture"
+resolution  = "2k"
+size_m      = 2.25          # physical tile size (Poly Haven "dimensions")
+maps        = ["diff", "nor_gl", "arm", "rough", "disp"]  # disp = visual bump only
+group  = "ground"
+use         = "trail core gravel"
+license     = "CC0"
+author      = "Rob Tuytel"
+
+[[assets]]
+source      = "poly_haven"
+slug        = "leaf_scattered_gravel"
+type        = "texture"
+resolution  = "2k"
+size_m      = 1.8          # physical tile size (Poly Haven "dimensions")
+maps        = ["diff", "nor_gl", "arm", "rough", "disp"]  # disp = visual bump only
+group  = "ground"
+use         = "gravel/leaf blend"
+license     = "CC0"
+author      = "Rob Tuytel"
+
+[[assets]]
+source      = "poly_haven"
+slug        = "stony_dirt_path"
+type        = "texture"
+resolution  = "2k"
+size_m      = 2.17          # physical tile size (Poly Haven "dimensions")
+maps        = ["diff", "nor_gl", "arm", "rough", "disp"]  # disp = visual bump only
+group  = "ground"
+use         = "trail tread fallback"
+license     = "CC0"
+author      = "Rob Tuytel"
+
+[[assets]]
+source      = "poly_haven"
+slug        = "excavated_soil_wall"
+type        = "texture"
+resolution  = "2k"
+size_m      = 2.0          # physical tile size (Poly Haven "dimensions")
+maps        = ["diff", "nor_gl", "arm", "rough", "disp"]  # disp = visual bump only
+group  = "ground"
+use         = "diorama soil-cut skirt"
+license     = "CC0"
+author      = "Rob Tuytel"
+
+[[assets]]
+source      = "poly_haven"
+slug        = "kloofendal_48d_partly_cloudy_puresky"
+type        = "hdri"
+resolution  = "4k"
+group  = "ground"
+use         = "sunny late-morning sky"
+license     = "CC0"
+author      = "Greg Zaal"
+
+[[assets]]
+source      = "poly_haven"
+slug        = "kloofendal_misty_morning_puresky"
+type        = "hdri"
+resolution  = "4k"
+group  = "ground"
+use         = "misty morning hero preset"
+license     = "CC0"
+author      = "Greg Zaal"
+
+# ---------------------------------------------------------------------------
+# Trees: bark and leaf atlases for procedural trees
+# Replaces the earlier pins (bark_willow, tree_bark_03, LeafSet001-003,
+# Foliage001/002 = grass atlases, PineNeedles001 = loose pine needles) which did not fit the species.
+# size_m = physical tile size where the source publishes it (Poly Haven 'dimensions', ambientCG
+# dimensionX); ambientCG Bark001/Bark005 publish none -> 1.0 m nominal, set visually in look-dev.
+# Leaf atlases: physical leaf sizes come from forest/config/trees.toml, not from the atlas.
+# Checksums of every downloaded file: forest/assets/asset_checksums.json
+# ---------------------------------------------------------------------------
+
+[[assets]]
+source      = "poly_haven"
+slug        = "chinese_hackberry_bark"
+type        = "texture"
+resolution  = "2k"
+size_m      = 1.8
+maps        = ["diff", "nor_gl", "arm", "rough", "disp"]
+group  = "trees"
+use         = "beech bark (smooth grey, light lenticels), tinted silver-grey"
+license     = "CC0"
+author      = "Charlotte Baglioni"
+
+[[assets]]
+source      = "poly_haven"
+slug        = "pine_bark"
+type        = "texture"
+resolution  = "2k"
+size_m      = 2.0
+maps        = ["diff", "nor_gl", "arm", "rough", "disp"]
+group  = "trees"
+use         = "spruce bark (tinted reddish-grey)"
+license     = "CC0"
+author      = "Dimitrios Savva"
+
+[[assets]]
+source      = "ambientcg"
+slug        = "Bark014"
+type        = "texture"
+resolution  = "2K-JPG"
+size_m      = 1.2
+maps        = ["Color", "NormalGL", "Roughness", "AmbientOcclusion", "Displacement"]
+group  = "trees"
+use         = "spruce bark alternative; NOT used (pine_bark chosen)"
+license     = "CC0"
+author      = "ambientCG"
+
+[[assets]]
+source      = "ambientcg"
+slug        = "Bark001"
+type        = "texture"
+resolution  = "2K-JPG"
+size_m      = 1.0
+maps        = ["Color", "NormalGL", "Roughness", "Displacement"]
+group  = "trees"
+use         = "birch lower-trunk black fissured bark"
+license     = "CC0"
+author      = "ambientCG"
+
+[[assets]]
+source      = "ambientcg"
+slug        = "Bark005"
+type        = "texture"
+resolution  = "2K-JPG"
+size_m      = 1.0
+maps        = ["Color", "NormalGL", "Roughness", "AmbientOcclusion", "Displacement"]
+group  = "trees"
+use         = "beech bark alternative; NOT used (chinese_hackberry_bark chosen)"
+license     = "CC0"
+author      = "ambientCG"
+
+[[assets]]
+source      = "ambientcg"
+slug        = "LeafSet004"
+type        = "texture"
+resolution  = "2K-JPG"
+maps        = ["Color", "Opacity", "NormalGL", "Roughness", "Displacement"]
+group  = "trees"
+use         = "candidate; NOT used after inspection (lilac, cordate)"
+license     = "CC0"
+author      = "ambientCG"
+
+[[assets]]
+source      = "ambientcg"
+slug        = "LeafSet024"
+type        = "texture"
+resolution  = "2K-JPG"
+maps        = ["Color", "Opacity", "NormalGL", "Roughness", "Displacement"]
+group  = "trees"
+use         = "beech leaves (oval, parallel veins) - selected after inspection"
+license     = "CC0"
+author      = "ambientCG"
+
+[[assets]]
+source      = "ambientcg"
+slug        = "LeafSet006"
+type        = "texture"
+resolution  = "2K-JPG"
+maps        = ["Color", "Opacity", "NormalGL", "Roughness", "Displacement"]
+group  = "trees"
+use         = "birch leaves (pointed, serrate; shader colour-corrected) - selected after inspection"
+license     = "CC0"
+author      = "ambientCG"
+
+[[assets]]
+source      = "ambientcg"
+slug        = "LeafSet007"
+type        = "texture"
+resolution  = "2K-JPG"
+maps        = ["Color", "Opacity", "NormalGL", "Roughness", "Displacement"]
+group  = "trees"
+use         = "autumn colour reference for the season shader (not sampled)"
+license     = "CC0"
+author      = "ambientCG"
+
+[[assets]]
+source      = "ambientcg"
+slug        = "LeafSet019"
+type        = "texture"
+resolution  = "2K-JPG"
+maps        = ["Color", "Opacity", "NormalGL", "Roughness", "Displacement"]
+group  = "trees"
+use         = "fallback only; NOT used (flat fir/cedar frond)"
+license     = "CC0"
+author      = "ambientCG"
+
+# ---------------------------------------------------------------------------
+# Placement: rocks, logs and stumps
+# ---------------------------------------------------------------------------
+
+[[assets]]
+source      = "poly_haven"
+slug        = "rock_moss_set_01"
+type        = "model"
+resolution  = "2k"
+group  = "obstacles"
+use         = "rock set (6 rocks, 2.1-3.4 m; pinned as \"small\", scaled per instance)"
+license     = "CC0"
+author      = "Kless Gyzen"  # obstacle: corrected from the Poly Haven API (pinned as "Rob Tuytel")
+
+[[assets]]
+source      = "poly_haven"
+slug        = "rock_moss_set_02"
+type        = "model"
+resolution  = "2k"
+group  = "obstacles"
+use         = "rock set (7 rocks, 1.0-2.5 m; pinned as \"medium\")"
+license     = "CC0"
+author      = "Kless Gyzen"  # obstacle: corrected from the Poly Haven API (pinned as "Rob Tuytel")
+
+[[assets]]
+source      = "poly_haven"
+slug        = "boulder_01"
+type        = "model"
+resolution  = "2k"
+group  = "obstacles"
+use         = "large boulder"
+license     = "CC0"
+author      = "Rico Cilliers"  # obstacle: corrected from the Poly Haven API (pinned as "Jakub Javůrek")
+
+[[assets]]
+source      = "poly_haven"
+slug        = "dead_tree_trunk"
+type        = "model"
+resolution  = "2k"
+group  = "obstacles"
+use         = "fallen log 1"
+license     = "CC0"
+author      = "Rob Tuytel"
+
+[[assets]]
+source      = "poly_haven"
+slug        = "dead_tree_trunk_02"
+type        = "model"
+resolution  = "2k"
+group  = "obstacles"
+use         = "fallen log 2"
+license     = "CC0"
+author      = "Jenelle van Heerden (photography), Rico Cilliers (processing)"  # obstacle: corrected from the Poly Haven API (pinned as "Rob Tuytel")
+
+[[assets]]
+source      = "poly_haven"
+slug        = "tree_stump_01"
+type        = "model"
+resolution  = "2k"
+group  = "obstacles"
+use         = "tree stump 1"
+license     = "CC0"
+author      = "Rob Tuytel"
+
+[[assets]]
+source      = "poly_haven"
+slug        = "tree_stump_02"
+type        = "model"
+resolution  = "2k"
+group  = "obstacles"
+use         = "tree stump 2"
+license     = "CC0"
+author      = "Rob Tuytel"
+
+# ---------------------------------------------------------------------------
+# Vegetation: understory and ground cover (Poly Haven CC0, verified against the API)
+# Excluded after review: bark_debris_01 (Karoo desert sticks: ecologically unsuitable), celandine_01 and
+# grass_medium_02 (1.0-1.75M polygons: replaced by procedural grass), root_cluster_01 (1.5 m tall: physical
+# obstacle), pine_roots (100 MB near-duplicate of root_cluster_02).
+# ---------------------------------------------------------------------------
+
+[[assets]]
+source      = "poly_haven"
+slug        = "fern_02"
+type        = "model"
+resolution  = "2k"
+group  = "vegetation"
+use         = "L5 ferns: 4 clumps, split into variants"
+license     = "CC0"
+author      = "Rob Tuytel (scanning), Rico Cilliers (modeling)"
+url         = "https://polyhaven.com/a/fern_02"
+
+[[assets]]
+source      = "poly_haven"
+slug        = "shrub_02"
+type        = "model"
+resolution  = "2k"
+group  = "vegetation"
+use         = "L6 shrubs: lanceolate-leaved shrub set (suitability judged at the plant-library look-dev)"
+license     = "CC0"
+author      = "Rico Cilliers"
+url         = "https://polyhaven.com/a/shrub_02"
+
+[[assets]]
+source      = "poly_haven"
+slug        = "shrub_03"
+type        = "model"
+resolution  = "2k"
+group  = "vegetation"
+use         = "L4/L6 low forb-shrub with seed spikes (0.4 m)"
+license     = "CC0"
+author      = "Rico Cilliers"
+url         = "https://polyhaven.com/a/shrub_03"
+
+[[assets]]
+source      = "poly_haven"
+slug        = "shrub_04"
+type        = "model"
+resolution  = "2k"
+group  = "vegetation"
+use         = "L4/L6 low glossy-leaved shrub branches (0.28 m; suitability judged at look-dev)"
+license     = "CC0"
+author      = "Rico Cilliers"
+url         = "https://polyhaven.com/a/shrub_04"
+
+[[assets]]
+source      = "poly_haven"
+slug        = "nettle_plant"
+type        = "model"
+resolution  = "2k"
+group  = "vegetation"
+use         = "L4 nettle (moist ground)"
+license     = "CC0"
+author      = "Rob Tuytel (photography), Rico Cilliers (modeling)"
+url         = "https://polyhaven.com/a/nettle_plant"
+
+[[assets]]
+source      = "poly_haven"
+slug        = "weed_plant_02"
+type        = "model"
+resolution  = "2k"
+group  = "vegetation"
+use         = "L4 low weed clusters (edges, gaps)"
+license     = "CC0"
+author      = "Rob Tuytel (photography), Rico Cilliers (modeling)"
+url         = "https://polyhaven.com/a/weed_plant_02"
+
+[[assets]]
+source      = "poly_haven"
+slug        = "dandelion_01"
+type        = "model"
+resolution  = "2k"
+group  = "vegetation"
+use         = "L4 dandelion rosettes (clearing lawn, trail shoulders)"
+license     = "CC0"
+author      = "Rob Tuytel (photography), Rico Cilliers (modeling)"
+url         = "https://polyhaven.com/a/dandelion_01"
+
+[[assets]]
+source      = "poly_haven"
+slug        = "moss_01"
+type        = "model"
+resolution  = "2k"
+group  = "vegetation"
+use         = "L3 moss clumps (decimated)"
+license     = "CC0"
+author      = "Rob Tuytel"
+url         = "https://polyhaven.com/a/moss_01"
+
+[[assets]]
+source      = "poly_haven"
+slug        = "dry_branches_medium_01"
+type        = "model"
+resolution  = "2k"
+group  = "vegetation"
+use         = "L2 dry branches (woody debris)"
+license     = "CC0"
+author      = "Rico Cilliers"
+url         = "https://polyhaven.com/a/dry_branches_medium_01"
+
+[[assets]]
+source      = "poly_haven"
+slug        = "root_cluster_02"
+type        = "model"
+resolution  = "2k"
+group  = "vegetation"
+use         = "L2 surface roots near trunk bases (decimated; 0.20 m tall: soft obstacle)"
+license     = "CC0"
+author      = "Jenelle van Heerden"
+url         = "https://polyhaven.com/a/root_cluster_02"
+
+[[assets]]
+source      = "poly_haven"
+slug        = "fir_sapling"
+type        = "model"
+resolution  = "2k"
+group  = "vegetation"
+use         = "L7 fir saplings, 3 variations (decimated)"
+license     = "CC0"
+author      = "Rob Tuytel (photography), Rico Cilliers (modeling)"
+url         = "https://polyhaven.com/a/fir_sapling"
+
+[[assets]]
+source      = "poly_haven"
+slug        = "pine_sapling_small"
+type        = "model"
+resolution  = "2k"
+group  = "vegetation"
+use         = "L7 small pine sapling (decimated)"
+license     = "CC0"
+author      = "Rob Tuytel (photography), Rico Cilliers (modeling)"
+url         = "https://polyhaven.com/a/pine_sapling_small"
+
+# ---------------------------------------------------------------------------
+# Cabin: cabin exterior, interior, utility station (Poly Haven, CC0)
+# ---------------------------------------------------------------------------
+
+[[assets]]
+source      = "poly_haven"
+slug        = "wood_trunk_wall"
+type        = "texture"
+resolution  = "2k"
+size_m      = 1.25          # physical tile size (Poly Haven "dimensions")
+maps        = ["diff", "nor_gl", "arm", "rough", "disp"]  # disp = visual bump only
+group  = "cabin"
+use         = "cabin log-wall bark (log faces)"
+license     = "CC0"
+author      = "Amal Kumar"
+
+[[assets]]
+source      = "poly_haven"
+slug        = "roof_slates_02"
+type        = "texture"
+resolution  = "2k"
+size_m      = 3.0          # physical tile size (Poly Haven "dimensions")
+maps        = ["diff", "nor_gl", "arm", "rough", "disp"]  # disp = visual bump only
+group  = "cabin"
+use         = "cabin roof slates"
+license     = "CC0"
+author      = "Rob Tuytel"
+
+[[assets]]
+source      = "poly_haven"
+slug        = "rustic_stone_wall"
+type        = "texture"
+resolution  = "2k"
+size_m      = 1.52          # physical tile size (Poly Haven "dimensions")
+maps        = ["diff", "nor_gl", "arm", "rough", "disp"]  # disp = visual bump only
+group  = "cabin"
+use         = "stone footing, chimney, fireplace"
+license     = "CC0"
+author      = "Dimitrios Savva"
+
+[[assets]]
+source      = "poly_haven"
+slug        = "old_wood_floor"
+type        = "texture"
+resolution  = "2k"
+size_m      = 3.0          # physical tile size (Poly Haven "dimensions")
+maps        = ["diff", "nor_gl", "arm", "rough", "disp"]  # disp = visual bump only
+group  = "cabin"
+use         = "interior plank floor"
+license     = "CC0"
+author      = "Guillaume Monsergent"
+
+[[assets]]
+source      = "poly_haven"
+slug        = "wood_floor_deck"
+type        = "texture"
+resolution  = "2k"
+size_m      = 1.8          # physical tile size (Poly Haven "dimensions")
+maps        = ["diff", "nor_gl", "arm", "rough", "disp"]  # disp = visual bump only
+group  = "cabin"
+use         = "porch deck, steps, ramp"
+license     = "CC0"
+author      = "Dimitrios Savva"
+
+[[assets]]
+source      = "poly_haven"
+slug        = "raw_plank_wall"
+type        = "texture"
+resolution  = "2k"
+size_m      = 1.87          # physical tile size (Poly Haven "dimensions")
+maps        = ["diff", "nor_gl", "arm", "rough", "disp"]  # disp = visual bump only
+group  = "cabin"
+use         = "annex lean-to, gables, doors, fascia"
+license     = "CC0"
+author      = "Dimitrios Savva"
+
+[[assets]]
+source      = "poly_haven"
+slug        = "ArmChair_01"
+type        = "model"
+resolution  = "2k"
+group  = "cabin"
+use         = "interior: armchairs (x2)"
+license     = "CC0"
+author      = "Kirill Sannikov"
+url         = "https://polyhaven.com/a/ArmChair_01"
+
+[[assets]]
+source      = "poly_haven"
+slug        = "Sofa_01"
+type        = "model"
+resolution  = "2k"
+group  = "cabin"
+use         = "interior: sofa"
+license     = "CC0"
+author      = "Kirill Sannikov"
+url         = "https://polyhaven.com/a/Sofa_01"
+
+[[assets]]
+source      = "poly_haven"
+slug        = "Rockingchair_01"
+type        = "model"
+resolution  = "2k"
+group  = "cabin"
+use         = "interior: rocking chair by the fire"
+license     = "CC0"
+author      = "Jorge Camacho"
+url         = "https://polyhaven.com/a/Rockingchair_01"
+
+[[assets]]
+source      = "poly_haven"
+slug        = "WoodenTable_01"
+type        = "model"
+resolution  = "2k"
+group  = "cabin"
+use         = "interior: dining table"
+license     = "CC0"
+author      = "Ethan Place"
+url         = "https://polyhaven.com/a/WoodenTable_01"
+
+[[assets]]
+source      = "poly_haven"
+slug        = "Shelf_01"
+type        = "model"
+resolution  = "2k"
+group  = "cabin"
+use         = "interior: bookshelf"
+license     = "CC0"
+author      = "Gabriel Radić"
+url         = "https://polyhaven.com/a/Shelf_01"
+
+[[assets]]
+source      = "poly_haven"
+slug        = "Lantern_01"
+type        = "model"
+resolution  = "2k"
+group  = "cabin"
+use         = "porch / annex lantern"
+license     = "CC0"
+author      = "Rajil Jose Macatangay"
+url         = "https://polyhaven.com/a/Lantern_01"
+
+[[assets]]
+source      = "poly_haven"
+slug        = "vintage_oil_lamp"
+type        = "model"
+resolution  = "2k"
+group  = "cabin"
+use         = "interior table lamp"
+license     = "CC0"
+author      = "Monsta3D"
+url         = "https://polyhaven.com/a/vintage_oil_lamp"
+
+[[assets]]
+source      = "poly_haven"
+slug        = "potted_plant_01"
+type        = "model"
+resolution  = "2k"
+group  = "cabin"
+use         = "interior plant"
+license     = "CC0"
+author      = "Rico Cilliers"
+url         = "https://polyhaven.com/a/potted_plant_01"
+
+[[assets]]
+source      = "poly_haven"
+slug        = "book_encyclopedia_set_01"
+type        = "model"
+resolution  = "2k"
+group  = "cabin"
+use         = "bookshelf books"
+license     = "CC0"
+author      = "John Malcolm"
+url         = "https://polyhaven.com/a/book_encyclopedia_set_01"
+
+[[assets]]
+source      = "poly_haven"
+slug        = "hatchet"
+type        = "model"
+resolution  = "2k"
+group  = "cabin"
+use         = "yard: chopping stump hatchet"
+license     = "CC0"
+author      = "James Ray Cock, Ulan Cabanilla"
+url         = "https://polyhaven.com/a/hatchet"

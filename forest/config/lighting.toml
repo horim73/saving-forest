@@ -1,0 +1,16 @@
+# Lighting / exposure / atmosphere profile. Render-time only, opt-in:
+#   render_forest.py --lighting-profile forest/config/lighting.toml
+# Without the flag every render is the default look (forest/blender/common/lighting.py presets are unchanged).
+#
+# Diagnosis (single-factor draft tests): the near-black enclosed forest came from the display
+# tone curve, not from missing light paths.
+#   - Cycles bounces 3 -> 8 diffuse, 4 -> 8 transmission: no measurable change (understory_beech crushed 54.6 -> 54.5 %).
+#   - AgX look "Medium High Contrast" -> "Base Contrast": crushed blacks 54.6 -> 12.6 %, dark-region texture x2, while
+#     open highlights drop slightly (trail_a p95 141.7 -> 137.8).
+#   - Exposure / sky strength lift everything, the open areas included.
+# Decision: neutral AgX base contrast + a +0.3 EV exposure step. The HDRI-measured sun and sky (derived_hdri.json),
+# the Cycles integrator, the backdrop haze and all materials are unchanged; no lights are added.
+[sunny.view]
+look = "AgX - Base Contrast"
+exposure = 0.6                     # base-scene / backdrop: 0.3 with "AgX - Medium High Contrast"
+# misty preset: unchanged

@@ -1,0 +1,9 @@
+{
+ "about": "Two sharp folds of the ground that a foot can sink into in the simulator. Segments x1, y1, x2, y2 with a radius, in metres.",
+ "segments": [
+  [3.25, 5.05, 9.0, 5.0, 0.5],
+  [9.0, 5.0, 10.0, 4.45, 0.5],
+  [10.0, 4.45, 11.45, 2.6, 0.5],
+  [-5.85, -5.45, -5.95, -1.95, 0.5]
+ ]
+}

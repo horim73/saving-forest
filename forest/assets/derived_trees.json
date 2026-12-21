@@ -1,0 +1,160 @@
+{
+ "leaf_cards/LeafSet006": {
+  "kind": "derived data (card geometry + UVs, no new pixels)",
+  "license": "CC0 (derived from ambientCG CC0)",
+  "output": "forest/exports/trees/atlases/LeafSet006.json",
+  "script": "scripts/build_tree_atlases.py",
+  "source": "forest/assets/downloads/ambientcg/LeafSet006/LeafSet006_2K-JPG_Opacity.jpg",
+  "source_sha256": "7ea83d5f4364add6b1765a1c3a4899e22031f64b5839935c062503310b95463d"
+ },
+ "leaf_cards/LeafSet024": {
+  "kind": "derived data (card geometry + UVs, no new pixels)",
+  "license": "CC0 (derived from ambientCG CC0)",
+  "output": "forest/exports/trees/atlases/LeafSet024.json",
+  "script": "scripts/build_tree_atlases.py",
+  "source": "forest/assets/downloads/ambientcg/LeafSet024/LeafSet024_2K-JPG_Opacity.jpg",
+  "source_sha256": "9b473ec80076da82e1969e3bb898f5fb18643c8c2f9afcddae6f4750b9f098b7"
+ },
+ "textures/beech_spray_atlas": {
+  "kind": "derived texture (CC0 leaf scans composited on procedural twigs)",
+  "license": "CC0 (derived from ambientCG CC0)",
+  "outputs": {
+   "beech_spray_atlas_color.png": {
+    "path": "forest/assets/library/textures/beech_spray_atlas_color.png",
+    "sha256": "990c3098ca9fe1be7e1da35e4a5b8ff34a97395018c1d0867949df9f8c889fb1"
+   },
+   "beech_spray_atlas_leafid.png": {
+    "path": "forest/assets/library/textures/beech_spray_atlas_leafid.png",
+    "sha256": "36ce0e9b752557005fff4eb3e68a3a761e7d9ab6c00aa181bf0a7aadb762a7aa"
+   },
+   "beech_spray_atlas_normal.png": {
+    "path": "forest/assets/library/textures/beech_spray_atlas_normal.png",
+    "sha256": "3a78723a2c734cedb956e8bee2e610f7d6057b0c33c0cc29727a928e06bde55c"
+   },
+   "beech_spray_atlas_opacity.png": {
+    "path": "forest/assets/library/textures/beech_spray_atlas_opacity.png",
+    "sha256": "c785cf5e25416fd4030ae639338774988344163b2daa6f058989b95a5530f638"
+   }
+  },
+  "script": "forest/treegen/atlas.py:build_spray_atlas",
+  "source_sha256": {
+   "Color": "da791cef092ad05f1409e41b5cfd83fc7cfc068ffc656ef775f1b94e2d9f166d",
+   "NormalGL": "db4078cb793e3495c435a9822975e3dc9242e6a832ce74764ce94fe63384842a",
+   "Opacity": "9b473ec80076da82e1969e3bb898f5fb18643c8c2f9afcddae6f4750b9f098b7"
+  },
+  "sources": [
+   "forest/assets/downloads/ambientcg/LeafSet024/LeafSet024_2K-JPG_Color.jpg",
+   "forest/assets/downloads/ambientcg/LeafSet024/LeafSet024_2K-JPG_Opacity.jpg",
+   "forest/assets/downloads/ambientcg/LeafSet024/LeafSet024_2K-JPG_NormalGL.jpg"
+  ]
+ },
+ "textures/birch_spray_atlas": {
+  "kind": "derived texture (CC0 leaf scans composited on procedural twigs)",
+  "license": "CC0 (derived from ambientCG CC0)",
+  "outputs": {
+   "birch_spray_atlas_color.png": {
+    "path": "forest/assets/library/textures/birch_spray_atlas_color.png",
+    "sha256": "e6d49b2df01fc7a517bc60c0f0d16d5feeb0f1c46d89b944a58bde8bf132874e"
+   },
+   "birch_spray_atlas_leafid.png": {
+    "path": "forest/assets/library/textures/birch_spray_atlas_leafid.png",
+    "sha256": "c32942c0ec7cc33c632660aa1125883342d092de4fcb8a73774d7f9b146ecd78"
+   },
+   "birch_spray_atlas_normal.png": {
+    "path": "forest/assets/library/textures/birch_spray_atlas_normal.png",
+    "sha256": "5f75c3de75d5548fc452202be2133fa5115804ff380adc6b8c39703e78e06c95"
+   },
+   "birch_spray_atlas_opacity.png": {
+    "path": "forest/assets/library/textures/birch_spray_atlas_opacity.png",
+    "sha256": "7b6078775f3c2433c5eac0babb749eec8024719c8fde65faba57ccc08fc596b7"
+   }
+  },
+  "script": "forest/treegen/atlas.py:build_spray_atlas",
+  "source_sha256": {
+   "Color": "a43c9e52295e03174cdc8f1cfa467073d54e4c4f92d91f9b8f2f0089575c808d",
+   "NormalGL": "fb2f16e8ea0fbaf96f30abd2106ea00683a5d4c99dc2e385680b62c404649a8f",
+   "Opacity": "7ea83d5f4364add6b1765a1c3a4899e22031f64b5839935c062503310b95463d"
+  },
+  "sources": [
+   "forest/assets/downloads/ambientcg/LeafSet006/LeafSet006_2K-JPG_Color.jpg",
+   "forest/assets/downloads/ambientcg/LeafSet006/LeafSet006_2K-JPG_Opacity.jpg",
+   "forest/assets/downloads/ambientcg/LeafSet006/LeafSet006_2K-JPG_NormalGL.jpg"
+  ]
+ },
+ "textures/impostors": {
+  "kind": "derived texture (orthographic Cycles bakes of each variant's LOD1)",
+  "license": "CC0 (derived from CC0 and procedural inputs)",
+  "outputs": {
+   "beech_v01_impostor.png": {
+    "path": "forest/assets/library/textures/impostors/beech_v01_impostor.png",
+    "sha256": "cca896021b6b849a30fbe913821d97859efc2086923cbbab837c37a54af507b4"
+   },
+   "beech_v02_impostor.png": {
+    "path": "forest/assets/library/textures/impostors/beech_v02_impostor.png",
+    "sha256": "c903a01cc7b26a4d19bb90942c36fcde1e54615f01ea25c2eac695fa14ca527f"
+   },
+   "beech_v03_impostor.png": {
+    "path": "forest/assets/library/textures/impostors/beech_v03_impostor.png",
+    "sha256": "f7ae637c52d40de21adf748066c42455ee88a6887db24e87f64c708b31edd7c3"
+   },
+   "beech_v11_impostor.png": {
+    "path": "forest/assets/library/textures/impostors/beech_v11_impostor.png",
+    "sha256": "75d66bd2fdccd7456d7dda9f601f9bbe6a9915a7e3cf9dff88b6cde744974ada"
+   },
+   "birch_v01_impostor.png": {
+    "path": "forest/assets/library/textures/impostors/birch_v01_impostor.png",
+    "sha256": "7b5336d46bc0d90f77f7d7743e2677a96abf60a73b60feb72e46867fee760f42"
+   },
+   "birch_v02_impostor.png": {
+    "path": "forest/assets/library/textures/impostors/birch_v02_impostor.png",
+    "sha256": "6fc94c93c902a85416676e7a526ebcad5e30882f8adc345b55e422ee9fbf25b9"
+   },
+   "birch_v03_impostor.png": {
+    "path": "forest/assets/library/textures/impostors/birch_v03_impostor.png",
+    "sha256": "16773fe49e94fb29711f522b6027638991f89da90629d6b53abbbf27815ea2a9"
+   },
+   "birch_v04_impostor.png": {
+    "path": "forest/assets/library/textures/impostors/birch_v04_impostor.png",
+    "sha256": "2fe8e29425bd0a3a2e394d0b448491673aa138c650934085ca0af8186cfbb755"
+   },
+   "birch_v11_impostor.png": {
+    "path": "forest/assets/library/textures/impostors/birch_v11_impostor.png",
+    "sha256": "2b4ea69453e68be1611b40a87b23863999fe6a43d414c9a104fe8f85cfcc1ba6"
+   },
+   "spruce_v01_impostor.png": {
+    "path": "forest/assets/library/textures/impostors/spruce_v01_impostor.png",
+    "sha256": "28925458678f2a645d4c95b77855ffb59254dcbf34c95a7f779922be3ee8eb9c"
+   },
+   "spruce_v02_impostor.png": {
+    "path": "forest/assets/library/textures/impostors/spruce_v02_impostor.png",
+    "sha256": "e832e972843c0de2f8b566fabbfb15160ae6436c8feeaa22ae564014488a3e9f"
+   },
+   "spruce_v03_impostor.png": {
+    "path": "forest/assets/library/textures/impostors/spruce_v03_impostor.png",
+    "sha256": "917f733d21e37d77c13b1b1d4df1c50ef5b110a2795791dd33bcaa8f98dbc50b"
+   },
+   "spruce_v11_impostor.png": {
+    "path": "forest/assets/library/textures/impostors/spruce_v11_impostor.png",
+    "sha256": "a7c21e644a36aa96fa34601e4af0ba486a37fa52c046bc642287e9db80dc9ab6"
+   }
+  },
+  "script": "forest/blender/common/impostor.py:bake_impostor",
+  "sources": "forest/assets/library/trees.blend LOD1 meshes + the textures recorded above"
+ },
+ "textures/spruce_shoot_atlas": {
+  "kind": "procedural texture (own work)",
+  "license": "CC0 (Saving Forest procedural)",
+  "outputs": {
+   "spruce_shoot_atlas_color.png": {
+    "path": "forest/assets/library/textures/spruce_shoot_atlas_color.png",
+    "sha256": "dfb5e1194fba21dac323f958f8f1065774be924c8e57f5a05320e4d1bb756f93"
+   },
+   "spruce_shoot_atlas_opacity.png": {
+    "path": "forest/assets/library/textures/spruce_shoot_atlas_opacity.png",
+    "sha256": "57a50913b84acc3b284b228847df21c53d4a04d70db3764984c596b9d81127a6"
+   }
+  },
+  "script": "forest/treegen/atlas.py:paint_needle_atlas",
+  "source": "none (procedural)"
+ }
+}

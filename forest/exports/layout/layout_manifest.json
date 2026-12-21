@@ -1,0 +1,26 @@
+{
+  "config_hash": "ef5dad116a9f0ebf",
+  "files": {
+    "heightfield.json": "0d00f3bfe5143607560a173bd8eee264c016bb15ff38470fff8b08fe61189682",
+    "heightfield.npy": "ed519c1c7e13c2d4275e21c4e939dfaf667b212ac305c1733b663e81480bddb9",
+    "heightfield_16bit.png": "91b49ca4253bd63d2f042a0147f2621a89c2f68eacb280de6fdfefadc7e51faf",
+    "layout_map.png": "1880f3356d402cf75ee738a6bf24d1fb2a3b72555d21b121d641255e1c8cec27",
+    "masks/cell_limit_deg.npy": "12fc5f6ea52abd916ae6eb1574766e60ebad120ef4e46d86fc7a0459fe0e450a",
+    "masks/cell_zone.npy": "5da20d7fd41808f30e7b6eef186fe2bc7222888eeb7aba15474a1c4a49780315",
+    "masks/node_challenge_norm.npy": "3d1a503270b0fee367a270b9ec0f5c1f214226816104804cbef32c875db85680",
+    "masks/node_clearing_norm.npy": "985051f2eb4f18f8b608a14978c9bbe4cbdbc2bece0d3386b513f7ceeca4c4f2",
+    "masks/node_pad_sdf.npy": "ade7621eeec12026b2c6a04742291044e62f41905c136a5a69b969cdd667ec5f",
+    "masks/node_solver_fixed.npy": "d56a33ba1eb6154e967b4f268755e145d4c99daceaca1ef7dd777e2087d77806",
+    "masks/node_trail_edge_dist.npy": "4fb55b9871455d73d5fb7ae97b48dcfd4045679acdfebda14e10c2af45bbf15d",
+    "masks/node_trail_nearest.npy": "8ce1f9ed6f742aa062f4224cbd74aacf0bb7fc096f537af2be32b290b736cd89",
+    "route_report.json": "c52c4f38c9970d2e90061d1d2edca47bacd6af0f8ae76146ba77345c63428a2f",
+    "samples/random_xy.npy": "8d6f30bc9433d8806bb7ecd870f70fb4a9ddca7c69bbb4009b837171f6586387",
+    "samples/trail_table.npy": "67e23b6ca1a9966b8ef5383b95dc772eef1cf34fb329a262aec3a2af428d7061",
+    "slope_report.png": "0771bfd1376b215e39ca413e0ab8ccd23e3312916e00d605a918de2fea3e159f",
+    "trails.json": "373f019c5999735b5c469dced4a5d26b2d9ad146f4a418a03ebfbd3b3996e153",
+    "validation_numpy.json": "da57c60189c6fceb4b21cc5defd150c133f59f3f211affa05ab2aa83241dc38a",
+    "zones.json": "35daa19d0a807dc6c434b30d1613c29dccbddff1edaa14a5fd0dc24902e3e817"
+  },
+  "generator_version": "0.1.0",
+  "heightfield_sha16": "503da326883e920b"
+}

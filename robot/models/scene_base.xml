@@ -1,0 +1,36 @@
+<!-- What robot/build_scene.py puts around the robot: solver options, light, the dump station and one can. The station is
+     given relative to the first dock, on level ground; the builder moves it to its place and copies the can once per litter item. -->
+<mujoco model="Saving Forest: robot with bin, dump station and cans">
+  <include file="robot_with_bin.xml" />
+  <option cone="pyramidal" impratio="1" noslip_iterations="3" />
+  <statistic center="0 0 0.1" extent="0.8" />
+  <visual>
+    <headlight diffuse="0.4 0.4 0.4" ambient="0.25 0.25 0.25" specular="0.25 0.25 0.25" />
+    <rgba haze="0.99 0.99 0.99 1" />
+    <global azimuth="-130" elevation="-20" />
+  </visual>
+  <size memory="256M" />
+  <asset>
+    <texture type="skybox" builtin="gradient" rgb1="0.99 0.99 0.99" rgb2="0.99 0.99 0.99" width="512" height="3072" />
+    <texture type="2d" name="groundplane" builtin="checker" mark="edge" rgb1="0.93 0.93 0.93" rgb2="0.93 0.93 0.93" markrgb="0 0 0" width="250" height="250" />
+    <material name="groundplane" texture="groundplane" texuniform="true" texrepeat="5 5" reflectance="0.0" />
+  </asset>
+  <worldbody>
+    <light pos="0 0 5.0" dir="0 0 -1" directional="true" castshadow="false" />
+    <!-- forest goes here -->
+    <geom name="station_floor" type="box" pos="-0.0545 0.51 0.015" size="0.31 0.235 0.005" friction="1.0 0.005 0.0001" solref="0.02 1.0" solimp="0.9 0.95 0.001 0.5 2.0" contype="1" conaffinity="1" rgba=".1 .3 .8 .5" />
+    <geom name="station_xn" type="box" pos="-0.3595 0.51 0.165" size="0.005 0.235 0.145" friction="1.0 0.005 0.0001" solref="0.02 1.0" solimp="0.9 0.95 0.001 0.5 2.0" contype="1" conaffinity="1" rgba=".1 .3 .8 .5" />
+    <geom name="station_xp" type="box" pos="0.2505 0.51 0.165" size="0.005 0.235 0.145" friction="1.0 0.005 0.0001" solref="0.02 1.0" solimp="0.9 0.95 0.001 0.5 2.0" contype="1" conaffinity="1" rgba=".1 .3 .8 .5" />
+    <geom name="station_yn" type="box" pos="-0.0545 0.28 0.165" size="0.3 0.005 0.145" friction="1.0 0.005 0.0001" solref="0.02 1.0" solimp="0.9 0.95 0.001 0.5 2.0" contype="1" conaffinity="1" rgba=".1 .3 .8 .5" />
+    <geom name="station_yp" type="box" pos="-0.0545 0.74 0.165" size="0.3 0.005 0.145" friction="1.0 0.005 0.0001" solref="0.02 1.0" solimp="0.9 0.95 0.001 0.5 2.0" contype="1" conaffinity="1" rgba=".1 .3 .8 .5" />
+    <!-- an empty 330 ml can: 66 mm wide, 115 mm long, 13 g -->
+    <body name="can">
+      <freejoint name="can_free" />
+      <inertial pos="0.0 0.0 0.0" mass="0.013" diaginertia="2.700553096846847e-05 2.700553096846847e-05 1.2578685810810812e-05" />
+      <geom name="can_geom" type="cylinder" size="0.033 0.0575" friction="0.6 0.005 0.005" condim="6" priority="1" solref="0.02 1.0" solimp="0.9 0.95 0.001 0.5 2.0" contype="1" conaffinity="1" group="3" rgba="0.75 0.1 0.1 1" mass="0" />
+      <site name="can_centre" pos="0.0 0.0 0.0" size="0.004" rgba="1 1 0 1" group="4" />
+      <site name="can_top" pos="0.0 0.0 0.0575" size="0.004" rgba="1 1 0 1" group="4" />
+      <site name="can_bottom" pos="0.0 0.0 -0.0575" size="0.004" rgba="1 1 0 1" group="4" />
+    </body>
+  </worldbody>
+</mujoco>

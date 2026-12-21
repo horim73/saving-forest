@@ -1,0 +1,2620 @@
+{
+ "items": [
+  {
+   "contact": {
+    "max_m": 4e-05,
+    "min_m": -5e-05
+   },
+   "dims_m": {
+    "height": 0.21,
+    "radius": 0.033
+   },
+   "height_above_ground_m": 0.066,
+   "location": [
+    -22.241553,
+    2.727817,
+    0.922291
+   ],
+   "name": "LITTER_bottle_0001",
+   "pose": "lying",
+   "reach_path_m": 32.2,
+   "reach_steps_from_dock": 161,
+   "rotation_quat_wxyz": [
+    0.359911,
+    -0.591808,
+    -0.358129,
+    -0.626076
+   ],
+   "sf_class": "litter",
+   "sf_id": "LITTER_bottle_0001",
+   "sf_instance_id": 1,
+   "sf_physics": {
+    "friction_proposal": [
+     0.6,
+     0.005,
+     0.0001
+    ],
+    "geom": "cylinder",
+    "inertia_diag_kgm2": [
+     7.77101e-05,
+     7.77101e-05,
+     1.52258e-05
+    ],
+    "mass_kg": 0.015,
+    "size_mujoco": [
+     0.033,
+     0.105
+    ],
+    "status": "exported by physics/world_model.py",
+    "type": "free_joint"
+   },
+   "sf_semantic_id": 50,
+   "state": "intact",
+   "surface_slope_deg": 2.781,
+   "type": "bottle",
+   "variant": "bottle_clear",
+   "zone": "litter_zone_01"
+  },
+  {
+   "contact": {
+    "max_m": 1e-05,
+    "min_m": -9e-05
+   },
+   "dims_m": {
+    "height": 0.115,
+    "radius": 0.033
+   },
+   "height_above_ground_m": 0.066,
+   "location": [
+    -22.427257,
+    5.141815,
+    0.991352
+   ],
+   "name": "LITTER_can_0002",
+   "pose": "lying",
+   "reach_path_m": 32.4,
+   "reach_steps_from_dock": 162,
+   "rotation_quat_wxyz": [
+    0.56776,
+    -0.398607,
+    -0.577623,
+    -0.430247
+   ],
+   "sf_class": "litter",
+   "sf_id": "LITTER_can_0002",
+   "sf_instance_id": 2,
+   "sf_physics": {
+    "friction_proposal": [
+     0.6,
+     0.005,
+     0.0001
+    ],
+    "geom": "cylinder",
+    "inertia_diag_kgm2": [
+     2.70055e-05,
+     2.70055e-05,
+     1.25787e-05
+    ],
+    "mass_kg": 0.013,
+    "size_mujoco": [
+     0.033,
+     0.0575
+    ],
+    "status": "exported by physics/world_model.py",
+    "type": "free_joint"
+   },
+   "sf_semantic_id": 51,
+   "state": "intact",
+   "surface_slope_deg": 2.686,
+   "type": "can",
+   "variant": "can_blue_intact",
+   "zone": "litter_zone_01"
+  },
+  {
+   "contact": {
+    "max_m": 1e-05,
+    "min_m": -4e-05
+   },
+   "dims_m": {
+    "height": 0.035,
+    "radius": 0.038
+   },
+   "height_above_ground_m": 0.035,
+   "location": [
+    -23.028702,
+    4.003558,
+    0.912694
+   ],
+   "name": "LITTER_can_0003",
+   "pose": "crushed",
+   "reach_path_m": 33.0,
+   "reach_steps_from_dock": 165,
+   "rotation_quat_wxyz": [
+    0.816429,
+    0.001166,
+    -0.025386,
+    0.576887
+   ],
+   "sf_class": "litter",
+   "sf_id": "LITTER_can_0003",
+   "sf_instance_id": 3,
+   "sf_physics": {
+    "friction_proposal": [
+     0.6,
+     0.005,
+     0.0001
+    ],
+    "geom": "cylinder",
+    "inertia_diag_kgm2": [
+     9.6518e-06,
+     9.6518e-06,
+     1.38861e-05
+    ],
+    "mass_kg": 0.013,
+    "size_mujoco": [
+     0.038,
+     0.0175
+    ],
+    "status": "exported by physics/world_model.py",
+    "type": "free_joint"
+   },
+   "sf_semantic_id": 51,
+   "state": "crushed",
+   "surface_slope_deg": 2.912,
+   "type": "can",
+   "variant": "can_green_crushed",
+   "zone": "litter_zone_01"
+  },
+  {
+   "contact": {
+    "max_m": 5e-05,
+    "min_m": -0.00014
+   },
+   "dims_m": {
+    "height": 0.21,
+    "radius": 0.033
+   },
+   "height_above_ground_m": 0.066,
+   "location": [
+    -25.464652,
+    4.639701,
+    0.864189
+   ],
+   "name": "LITTER_bottle_0004",
+   "pose": "lying",
+   "reach_path_m": 35.4,
+   "reach_steps_from_dock": 177,
+   "rotation_quat_wxyz": [
+    0.690011,
+    -0.126219,
+    -0.698414,
+    -0.142023
+   ],
+   "sf_class": "litter",
+   "sf_id": "LITTER_bottle_0004",
+   "sf_instance_id": 4,
+   "sf_physics": {
+    "friction_proposal": [
+     0.6,
+     0.005,
+     0.0001
+    ],
+    "geom": "cylinder",
+    "inertia_diag_kgm2": [
+     7.77101e-05,
+     7.77101e-05,
+     1.52258e-05
+    ],
+    "mass_kg": 0.015,
+    "size_mujoco": [
+     0.033,
+     0.105
+    ],
+    "status": "exported by physics/world_model.py",
+    "type": "free_joint"
+   },
+   "sf_semantic_id": 50,
+   "state": "intact",
+   "surface_slope_deg": 1.45,
+   "type": "bottle",
+   "variant": "bottle_green",
+   "zone": "litter_zone_01"
+  },
+  {
+   "contact": {
+    "max_m": 0.00044,
+    "min_m": -5e-05
+   },
+   "dims_m": {
+    "height": 0.21,
+    "radius": 0.033
+   },
+   "height_above_ground_m": 0.066,
+   "location": [
+    -23.548237,
+    7.155377,
+    0.989293
+   ],
+   "name": "LITTER_bottle_0005",
+   "pose": "lying",
+   "reach_path_m": 33.6,
+   "reach_steps_from_dock": 168,
+   "rotation_quat_wxyz": [
+    0.233507,
+    -0.667212,
+    -0.248547,
+    -0.662213
+   ],
+   "sf_class": "litter",
+   "sf_id": "LITTER_bottle_0005",
+   "sf_instance_id": 5,
+   "sf_physics": {
+    "friction_proposal": [
+     0.6,
+     0.005,
+     0.0001
+    ],
+    "geom": "cylinder",
+    "inertia_diag_kgm2": [
+     7.77101e-05,
+     7.77101e-05,
+     1.52258e-05
+    ],
+    "mass_kg": 0.015,
+    "size_mujoco": [
+     0.033,
+     0.105
+    ],
+    "status": "exported by physics/world_model.py",
+    "type": "free_joint"
+   },
+   "sf_semantic_id": 50,
+   "state": "intact",
+   "surface_slope_deg": 1.284,
+   "type": "bottle",
+   "variant": "bottle_clear",
+   "zone": "litter_zone_01"
+  },
+  {
+   "contact": {
+    "max_m": 0.0,
+    "min_m": -0.00054
+   },
+   "dims_m": {
+    "height": 0.21,
+    "radius": 0.033
+   },
+   "height_above_ground_m": 0.066,
+   "location": [
+    24.549258,
+    8.591884,
+    1.084112
+   ],
+   "name": "LITTER_bottle_0006",
+   "pose": "lying",
+   "reach_path_m": 14.8,
+   "reach_steps_from_dock": 74,
+   "rotation_quat_wxyz": [
+    0.460175,
+    0.569545,
+    -0.457702,
+    0.504348
+   ],
+   "sf_class": "litter",
+   "sf_id": "LITTER_bottle_0006",
+   "sf_instance_id": 6,
+   "sf_physics": {
+    "friction_proposal": [
+     0.6,
+     0.005,
+     0.0001
+    ],
+    "geom": "cylinder",
+    "inertia_diag_kgm2": [
+     7.77101e-05,
+     7.77101e-05,
+     1.52258e-05
+    ],
+    "mass_kg": 0.015,
+    "size_mujoco": [
+     0.033,
+     0.105
+    ],
+    "status": "exported by physics/world_model.py",
+    "type": "free_joint"
+   },
+   "sf_semantic_id": 50,
+   "state": "intact",
+   "surface_slope_deg": 5.289,
+   "type": "bottle",
+   "variant": "bottle_green",
+   "zone": "litter_zone_02"
+  },
+  {
+   "contact": {
+    "max_m": 0.0,
+    "min_m": -0.0001
+   },
+   "dims_m": {
+    "height": 0.21,
+    "radius": 0.033
+   },
+   "height_above_ground_m": 0.066,
+   "location": [
+    22.160941,
+    6.804989,
+    1.148371
+   ],
+   "name": "LITTER_bottle_0007",
+   "pose": "lying",
+   "reach_path_m": 12.4,
+   "reach_steps_from_dock": 62,
+   "rotation_quat_wxyz": [
+    0.136001,
+    0.707392,
+    -0.145576,
+    0.678166
+   ],
+   "sf_class": "litter",
+   "sf_id": "LITTER_bottle_0007",
+   "sf_instance_id": 7,
+   "sf_physics": {
+    "friction_proposal": [
+     0.6,
+     0.005,
+     0.0001
+    ],
+    "geom": "cylinder",
+    "inertia_diag_kgm2": [
+     7.77101e-05,
+     7.77101e-05,
+     1.52258e-05
+    ],
+    "mass_kg": 0.015,
+    "size_mujoco": [
+     0.033,
+     0.105
+    ],
+    "status": "exported by physics/world_model.py",
+    "type": "free_joint"
+   },
+   "sf_semantic_id": 50,
+   "state": "intact",
+   "surface_slope_deg": 2.492,
+   "type": "bottle",
+   "variant": "bottle_clear",
+   "zone": "litter_zone_02"
+  },
+  {
+   "contact": {
+    "max_m": 0.0,
+    "min_m": -0.0
+   },
+   "dims_m": {
+    "height": 0.035,
+    "radius": 0.038
+   },
+   "height_above_ground_m": 0.035,
+   "location": [
+    18.407842,
+    9.904133,
+    1.21617
+   ],
+   "name": "LITTER_can_0008",
+   "pose": "crushed",
+   "reach_path_m": 10.0,
+   "reach_steps_from_dock": 50,
+   "rotation_quat_wxyz": [
+    0.490873,
+    -0.006248,
+    0.022968,
+    -0.870906
+   ],
+   "sf_class": "litter",
+   "sf_id": "LITTER_can_0008",
+   "sf_instance_id": 8,
+   "sf_physics": {
+    "friction_proposal": [
+     0.6,
+     0.005,
+     0.0001
+    ],
+    "geom": "cylinder",
+    "inertia_diag_kgm2": [
+     9.6518e-06,
+     9.6518e-06,
+     1.38861e-05
+    ],
+    "mass_kg": 0.013,
+    "size_mujoco": [
+     0.038,
+     0.0175
+    ],
+    "status": "exported by physics/world_model.py",
+    "type": "free_joint"
+   },
+   "sf_semantic_id": 51,
+   "state": "crushed",
+   "surface_slope_deg": 2.728,
+   "type": "can",
+   "variant": "can_red_crushed",
+   "zone": "litter_zone_02"
+  },
+  {
+   "contact": {
+    "max_m": 6e-05,
+    "min_m": -0.00014
+   },
+   "dims_m": {
+    "height": 0.21,
+    "radius": 0.033
+   },
+   "height_above_ground_m": 0.066,
+   "location": [
+    22.560837,
+    6.329404,
+    1.129605
+   ],
+   "name": "LITTER_bottle_0009",
+   "pose": "lying",
+   "reach_path_m": 12.8,
+   "reach_steps_from_dock": 64,
+   "rotation_quat_wxyz": [
+    0.053122,
+    0.714528,
+    -0.051691,
+    0.695669
+   ],
+   "sf_class": "litter",
+   "sf_id": "LITTER_bottle_0009",
+   "sf_instance_id": 9,
+   "sf_physics": {
+    "friction_proposal": [
+     0.6,
+     0.005,
+     0.0001
+    ],
+    "geom": "cylinder",
+    "inertia_diag_kgm2": [
+     7.77101e-05,
+     7.77101e-05,
+     1.52258e-05
+    ],
+    "mass_kg": 0.015,
+    "size_mujoco": [
+     0.033,
+     0.105
+    ],
+    "status": "exported by physics/world_model.py",
+    "type": "free_joint"
+   },
+   "sf_semantic_id": 50,
+   "state": "intact",
+   "surface_slope_deg": 1.533,
+   "type": "bottle",
+   "variant": "bottle_clear",
+   "zone": "litter_zone_02"
+  },
+  {
+   "contact": {
+    "max_m": 3e-05,
+    "min_m": -2e-05
+   },
+   "dims_m": {
+    "height": 0.115,
+    "radius": 0.033
+   },
+   "height_above_ground_m": 0.066,
+   "location": [
+    24.627606,
+    7.299083,
+    1.056281
+   ],
+   "name": "LITTER_can_0010",
+   "pose": "lying",
+   "reach_path_m": 14.8,
+   "reach_steps_from_dock": 74,
+   "rotation_quat_wxyz": [
+    0.010524,
+    -0.718964,
+    -0.018259,
+    -0.694727
+   ],
+   "sf_class": "litter",
+   "sf_id": "LITTER_can_0010",
+   "sf_instance_id": 10,
+   "sf_physics": {
+    "friction_proposal": [
+     0.6,
+     0.005,
+     0.0001
+    ],
+    "geom": "cylinder",
+    "inertia_diag_kgm2": [
+     2.70055e-05,
+     2.70055e-05,
+     1.25787e-05
+    ],
+    "mass_kg": 0.013,
+    "size_mujoco": [
+     0.033,
+     0.0575
+    ],
+    "status": "exported by physics/world_model.py",
+    "type": "free_joint"
+   },
+   "sf_semantic_id": 51,
+   "state": "dented",
+   "surface_slope_deg": 2.062,
+   "type": "can",
+   "variant": "can_red_dented",
+   "zone": "litter_zone_02"
+  },
+  {
+   "contact": {
+    "max_m": 5e-05,
+    "min_m": -1e-05
+   },
+   "dims_m": {
+    "height": 0.21,
+    "radius": 0.033
+   },
+   "height_above_ground_m": 0.066,
+   "location": [
+    18.035467,
+    7.508036,
+    1.1828
+   ],
+   "name": "LITTER_bottle_0011",
+   "pose": "lying",
+   "reach_path_m": 8.2,
+   "reach_steps_from_dock": 41,
+   "rotation_quat_wxyz": [
+    0.459003,
+    0.549266,
+    -0.462531,
+    0.523152
+   ],
+   "sf_class": "litter",
+   "sf_id": "LITTER_bottle_0011",
+   "sf_instance_id": 11,
+   "sf_physics": {
+    "friction_proposal": [
+     0.6,
+     0.005,
+     0.0001
+    ],
+    "geom": "cylinder",
+    "inertia_diag_kgm2": [
+     7.77101e-05,
+     7.77101e-05,
+     1.52258e-05
+    ],
+    "mass_kg": 0.015,
+    "size_mujoco": [
+     0.033,
+     0.105
+    ],
+    "status": "exported by physics/world_model.py",
+    "type": "free_joint"
+   },
+   "sf_semantic_id": 50,
+   "state": "intact",
+   "surface_slope_deg": 2.135,
+   "type": "bottle",
+   "variant": "bottle_blue",
+   "zone": "litter_zone_02"
+  },
+  {
+   "contact": {
+    "max_m": 0.00016,
+    "min_m": -0.00031
+   },
+   "dims_m": {
+    "height": 0.115,
+    "radius": 0.033
+   },
+   "height_above_ground_m": 0.066,
+   "location": [
+    4.093046,
+    -19.074154,
+    1.018957
+   ],
+   "name": "LITTER_can_0012",
+   "pose": "lying",
+   "reach_path_m": 19.0,
+   "reach_steps_from_dock": 95,
+   "rotation_quat_wxyz": [
+    0.549948,
+    -0.461472,
+    -0.533831,
+    -0.446794
+   ],
+   "sf_class": "litter",
+   "sf_id": "LITTER_can_0012",
+   "sf_instance_id": 12,
+   "sf_physics": {
+    "friction_proposal": [
+     0.6,
+     0.005,
+     0.0001
+    ],
+    "geom": "cylinder",
+    "inertia_diag_kgm2": [
+     2.70055e-05,
+     2.70055e-05,
+     1.25787e-05
+    ],
+    "mass_kg": 0.013,
+    "size_mujoco": [
+     0.033,
+     0.0575
+    ],
+    "status": "exported by physics/world_model.py",
+    "type": "free_joint"
+   },
+   "sf_semantic_id": 51,
+   "state": "intact",
+   "surface_slope_deg": 1.766,
+   "type": "can",
+   "variant": "can_green_intact",
+   "zone": "litter_zone_03"
+  },
+  {
+   "contact": {
+    "max_m": 4e-05,
+    "min_m": -0.0
+   },
+   "dims_m": {
+    "height": 0.035,
+    "radius": 0.038
+   },
+   "height_above_ground_m": 0.035,
+   "location": [
+    1.700208,
+    -15.395456,
+    1.104472
+   ],
+   "name": "LITTER_can_0013",
+   "pose": "crushed",
+   "reach_path_m": 15.4,
+   "reach_steps_from_dock": 77,
+   "rotation_quat_wxyz": [
+    0.44891,
+    -0.006471,
+    0.014623,
+    -0.893434
+   ],
+   "sf_class": "litter",
+   "sf_id": "LITTER_can_0013",
+   "sf_instance_id": 13,
+   "sf_physics": {
+    "friction_proposal": [
+     0.6,
+     0.005,
+     0.0001
+    ],
+    "geom": "cylinder",
+    "inertia_diag_kgm2": [
+     9.6518e-06,
+     9.6518e-06,
+     1.38861e-05
+    ],
+    "mass_kg": 0.013,
+    "size_mujoco": [
+     0.038,
+     0.0175
+    ],
+    "status": "exported by physics/world_model.py",
+    "type": "free_joint"
+   },
+   "sf_semantic_id": 51,
+   "state": "crushed",
+   "surface_slope_deg": 1.832,
+   "type": "can",
+   "variant": "can_blue_crushed",
+   "zone": "litter_zone_03"
+  },
+  {
+   "contact": {
+    "max_m": 0.00013,
+    "min_m": -0.00013
+   },
+   "dims_m": {
+    "height": 0.115,
+    "radius": 0.033
+   },
+   "height_above_ground_m": 0.066,
+   "location": [
+    -0.057824,
+    -16.705603,
+    1.101229
+   ],
+   "name": "LITTER_can_0014",
+   "pose": "lying",
+   "reach_path_m": 16.8,
+   "reach_steps_from_dock": 84,
+   "rotation_quat_wxyz": [
+    0.174971,
+    -0.699223,
+    -0.153625,
+    -0.675923
+   ],
+   "sf_class": "litter",
+   "sf_id": "LITTER_can_0014",
+   "sf_instance_id": 14,
+   "sf_physics": {
+    "friction_proposal": [
+     0.6,
+     0.005,
+     0.0001
+    ],
+    "geom": "cylinder",
+    "inertia_diag_kgm2": [
+     2.70055e-05,
+     2.70055e-05,
+     1.25787e-05
+    ],
+    "mass_kg": 0.013,
+    "size_mujoco": [
+     0.033,
+     0.0575
+    ],
+    "status": "exported by physics/world_model.py",
+    "type": "free_joint"
+   },
+   "sf_semantic_id": 51,
+   "state": "dented",
+   "surface_slope_deg": 2.561,
+   "type": "can",
+   "variant": "can_blue_dented",
+   "zone": "litter_zone_03"
+  },
+  {
+   "contact": {
+    "max_m": 0.00061,
+    "min_m": -0.00016
+   },
+   "dims_m": {
+    "height": 0.21,
+    "radius": 0.033
+   },
+   "height_above_ground_m": 0.066,
+   "location": [
+    3.488387,
+    -18.233263,
+    1.0395
+   ],
+   "name": "LITTER_bottle_0015",
+   "pose": "lying",
+   "reach_path_m": 18.2,
+   "reach_steps_from_dock": 91,
+   "rotation_quat_wxyz": [
+    0.557193,
+    0.457423,
+    -0.533648,
+    0.442176
+   ],
+   "sf_class": "litter",
+   "sf_id": "LITTER_bottle_0015",
+   "sf_instance_id": 15,
+   "sf_physics": {
+    "friction_proposal": [
+     0.6,
+     0.005,
+     0.0001
+    ],
+    "geom": "cylinder",
+    "inertia_diag_kgm2": [
+     7.77101e-05,
+     7.77101e-05,
+     1.52258e-05
+    ],
+    "mass_kg": 0.015,
+    "size_mujoco": [
+     0.033,
+     0.105
+    ],
+    "status": "exported by physics/world_model.py",
+    "type": "free_joint"
+   },
+   "sf_semantic_id": 50,
+   "state": "intact",
+   "surface_slope_deg": 2.273,
+   "type": "bottle",
+   "variant": "bottle_clear",
+   "zone": "litter_zone_03"
+  },
+  {
+   "contact": {
+    "max_m": 0.00072,
+    "min_m": -5e-05
+   },
+   "dims_m": {
+    "height": 0.21,
+    "radius": 0.033
+   },
+   "height_above_ground_m": 0.066,
+   "location": [
+    2.909579,
+    -20.315349,
+    0.989968
+   ],
+   "name": "LITTER_bottle_0016",
+   "pose": "lying",
+   "reach_path_m": 20.4,
+   "reach_steps_from_dock": 102,
+   "rotation_quat_wxyz": [
+    0.30246,
+    0.64573,
+    -0.306902,
+    0.630366
+   ],
+   "sf_class": "litter",
+   "sf_id": "LITTER_bottle_0016",
+   "sf_instance_id": 16,
+   "sf_physics": {
+    "friction_proposal": [
+     0.6,
+     0.005,
+     0.0001
+    ],
+    "geom": "cylinder",
+    "inertia_diag_kgm2": [
+     7.77101e-05,
+     7.77101e-05,
+     1.52258e-05
+    ],
+    "mass_kg": 0.015,
+    "size_mujoco": [
+     0.033,
+     0.105
+    ],
+    "status": "exported by physics/world_model.py",
+    "type": "free_joint"
+   },
+   "sf_semantic_id": 50,
+   "state": "intact",
+   "surface_slope_deg": 1.296,
+   "type": "bottle",
+   "variant": "bottle_green",
+   "zone": "litter_zone_03"
+  },
+  {
+   "contact": {
+    "max_m": 4e-05,
+    "min_m": -0.0001
+   },
+   "dims_m": {
+    "height": 0.21,
+    "radius": 0.033
+   },
+   "height_above_ground_m": 0.066,
+   "location": [
+    0.624425,
+    -20.777504,
+    1.042612
+   ],
+   "name": "LITTER_bottle_0017",
+   "pose": "lying",
+   "reach_path_m": 20.8,
+   "reach_steps_from_dock": 104,
+   "rotation_quat_wxyz": [
+    0.060038,
+    -0.711196,
+    -0.052231,
+    -0.698476
+   ],
+   "sf_class": "litter",
+   "sf_id": "LITTER_bottle_0017",
+   "sf_instance_id": 17,
+   "sf_physics": {
+    "friction_proposal": [
+     0.6,
+     0.005,
+     0.0001
+    ],
+    "geom": "cylinder",
+    "inertia_diag_kgm2": [
+     7.77101e-05,
+     7.77101e-05,
+     1.52258e-05
+    ],
+    "mass_kg": 0.015,
+    "size_mujoco": [
+     0.033,
+     0.105
+    ],
+    "status": "exported by physics/world_model.py",
+    "type": "free_joint"
+   },
+   "sf_semantic_id": 50,
+   "state": "intact",
+   "surface_slope_deg": 1.209,
+   "type": "bottle",
+   "variant": "bottle_clear",
+   "zone": "litter_zone_03"
+  },
+  {
+   "contact": {
+    "max_m": 0.00017,
+    "min_m": 0.0
+   },
+   "dims_m": {
+    "height": 0.21,
+    "radius": 0.033
+   },
+   "height_above_ground_m": 0.066,
+   "location": [
+    -36.594884,
+    2.257257,
+    0.714102
+   ],
+   "name": "LITTER_bottle_0018",
+   "pose": "lying",
+   "reach_path_m": 46.6,
+   "reach_steps_from_dock": 233,
+   "rotation_quat_wxyz": [
+    0.012249,
+    0.704079,
+    -0.015727,
+    0.709842
+   ],
+   "sf_class": "litter",
+   "sf_id": "LITTER_bottle_0018",
+   "sf_instance_id": 18,
+   "sf_physics": {
+    "friction_proposal": [
+     0.6,
+     0.005,
+     0.0001
+    ],
+    "geom": "cylinder",
+    "inertia_diag_kgm2": [
+     7.77101e-05,
+     7.77101e-05,
+     1.52258e-05
+    ],
+    "mass_kg": 0.015,
+    "size_mujoco": [
+     0.033,
+     0.105
+    ],
+    "status": "exported by physics/world_model.py",
+    "type": "free_joint"
+   },
+   "sf_semantic_id": 50,
+   "state": "intact",
+   "surface_slope_deg": 0.545,
+   "type": "bottle",
+   "variant": "bottle_green",
+   "zone": "litter_zone_04"
+  },
+  {
+   "contact": {
+    "max_m": 5e-05,
+    "min_m": -1e-05
+   },
+   "dims_m": {
+    "height": 0.21,
+    "radius": 0.033
+   },
+   "height_above_ground_m": 0.066,
+   "location": [
+    -41.584682,
+    1.425754,
+    0.717763
+   ],
+   "name": "LITTER_bottle_0019",
+   "pose": "lying",
+   "reach_path_m": 51.6,
+   "reach_steps_from_dock": 258,
+   "rotation_quat_wxyz": [
+    0.127213,
+    -0.702399,
+    -0.130031,
+    -0.688146
+   ],
+   "sf_class": "litter",
+   "sf_id": "LITTER_bottle_0019",
+   "sf_instance_id": 19,
+   "sf_physics": {
+    "friction_proposal": [
+     0.6,
+     0.005,
+     0.0001
+    ],
+    "geom": "cylinder",
+    "inertia_diag_kgm2": [
+     7.77101e-05,
+     7.77101e-05,
+     1.52258e-05
+    ],
+    "mass_kg": 0.015,
+    "size_mujoco": [
+     0.033,
+     0.105
+    ],
+    "status": "exported by physics/world_model.py",
+    "type": "free_joint"
+   },
+   "sf_semantic_id": 50,
+   "state": "intact",
+   "surface_slope_deg": 1.177,
+   "type": "bottle",
+   "variant": "bottle_clear",
+   "zone": "litter_zone_04"
+  },
+  {
+   "contact": {
+    "max_m": 0.0001,
+    "min_m": -5e-05
+   },
+   "dims_m": {
+    "height": 0.21,
+    "radius": 0.033
+   },
+   "height_above_ground_m": 0.066,
+   "location": [
+    -37.249674,
+    2.589905,
+    0.703769
+   ],
+   "name": "LITTER_bottle_0020",
+   "pose": "lying",
+   "reach_path_m": 47.2,
+   "reach_steps_from_dock": 236,
+   "rotation_quat_wxyz": [
+    0.154396,
+    -0.681093,
+    -0.159892,
+    -0.697645
+   ],
+   "sf_class": "litter",
+   "sf_id": "LITTER_bottle_0020",
+   "sf_instance_id": 20,
+   "sf_physics": {
+    "friction_proposal": [
+     0.6,
+     0.005,
+     0.0001
+    ],
+    "geom": "cylinder",
+    "inertia_diag_kgm2": [
+     7.77101e-05,
+     7.77101e-05,
+     1.52258e-05
+    ],
+    "mass_kg": 0.015,
+    "size_mujoco": [
+     0.033,
+     0.105
+    ],
+    "status": "exported by physics/world_model.py",
+    "type": "free_joint"
+   },
+   "sf_semantic_id": 50,
+   "state": "intact",
+   "surface_slope_deg": 1.413,
+   "type": "bottle",
+   "variant": "bottle_clear",
+   "zone": "litter_zone_04"
+  },
+  {
+   "contact": {
+    "max_m": 3e-05,
+    "min_m": -3e-05
+   },
+   "dims_m": {
+    "height": 0.21,
+    "radius": 0.033
+   },
+   "height_above_ground_m": 0.066,
+   "location": [
+    -41.29061,
+    1.637155,
+    0.710096
+   ],
+   "name": "LITTER_bottle_0021",
+   "pose": "lying",
+   "reach_path_m": 51.2,
+   "reach_steps_from_dock": 256,
+   "rotation_quat_wxyz": [
+    0.710343,
+    0.079892,
+    -0.694316,
+    0.083398
+   ],
+   "sf_class": "litter",
+   "sf_id": "LITTER_bottle_0021",
+   "sf_instance_id": 21,
+   "sf_physics": {
+    "friction_proposal": [
+     0.6,
+     0.005,
+     0.0001
+    ],
+    "geom": "cylinder",
+    "inertia_diag_kgm2": [
+     7.77101e-05,
+     7.77101e-05,
+     1.52258e-05
+    ],
+    "mass_kg": 0.015,
+    "size_mujoco": [
+     0.033,
+     0.105
+    ],
+    "status": "exported by physics/world_model.py",
+    "type": "free_joint"
+   },
+   "sf_semantic_id": 50,
+   "state": "intact",
+   "surface_slope_deg": 1.329,
+   "type": "bottle",
+   "variant": "bottle_clear",
+   "zone": "litter_zone_04"
+  },
+  {
+   "contact": {
+    "max_m": 8e-05,
+    "min_m": -0.00025
+   },
+   "dims_m": {
+    "height": 0.21,
+    "radius": 0.033
+   },
+   "height_above_ground_m": 0.066,
+   "location": [
+    -38.231131,
+    -0.053913,
+    0.685525
+   ],
+   "name": "LITTER_bottle_0022",
+   "pose": "lying",
+   "reach_path_m": 48.2,
+   "reach_steps_from_dock": 241,
+   "rotation_quat_wxyz": [
+    0.189906,
+    -0.683769,
+    -0.186799,
+    -0.67934
+   ],
+   "sf_class": "litter",
+   "sf_id": "LITTER_bottle_0022",
+   "sf_instance_id": 22,
+   "sf_physics": {
+    "friction_proposal": [
+     0.6,
+     0.005,
+     0.0001
+    ],
+    "geom": "cylinder",
+    "inertia_diag_kgm2": [
+     7.77101e-05,
+     7.77101e-05,
+     1.52258e-05
+    ],
+    "mass_kg": 0.015,
+    "size_mujoco": [
+     0.033,
+     0.105
+    ],
+    "status": "exported by physics/world_model.py",
+    "type": "free_joint"
+   },
+   "sf_semantic_id": 50,
+   "state": "intact",
+   "surface_slope_deg": 0.438,
+   "type": "bottle",
+   "variant": "bottle_green",
+   "zone": "litter_zone_04"
+  },
+  {
+   "contact": {
+    "max_m": 0.00012,
+    "min_m": -6e-05
+   },
+   "dims_m": {
+    "height": 0.115,
+    "radius": 0.033
+   },
+   "height_above_ground_m": 0.115,
+   "location": [
+    -2.381532,
+    29.075699,
+    1.503596
+   ],
+   "name": "LITTER_can_0023",
+   "pose": "upright",
+   "reach_path_m": 29.0,
+   "reach_steps_from_dock": 145,
+   "rotation_quat_wxyz": [
+    0.998208,
+    -0.011391,
+    0.008144,
+    -0.058174
+   ],
+   "sf_class": "litter",
+   "sf_id": "LITTER_can_0023",
+   "sf_instance_id": 23,
+   "sf_physics": {
+    "friction_proposal": [
+     0.6,
+     0.005,
+     0.0001
+    ],
+    "geom": "cylinder",
+    "inertia_diag_kgm2": [
+     2.70055e-05,
+     2.70055e-05,
+     1.25787e-05
+    ],
+    "mass_kg": 0.013,
+    "size_mujoco": [
+     0.033,
+     0.0575
+    ],
+    "status": "exported by physics/world_model.py",
+    "type": "free_joint"
+   },
+   "sf_semantic_id": 51,
+   "state": "intact",
+   "surface_slope_deg": 1.605,
+   "type": "can",
+   "variant": "can_blue_intact",
+   "zone": "litter_zone_05"
+  },
+  {
+   "contact": {
+    "max_m": 4e-05,
+    "min_m": -5e-05
+   },
+   "dims_m": {
+    "height": 0.21,
+    "radius": 0.033
+   },
+   "height_above_ground_m": 0.066,
+   "location": [
+    -0.780843,
+    25.464265,
+    1.485867
+   ],
+   "name": "LITTER_bottle_0024",
+   "pose": "lying",
+   "reach_path_m": 25.4,
+   "reach_steps_from_dock": 127,
+   "rotation_quat_wxyz": [
+    0.423555,
+    0.574235,
+    -0.410142,
+    0.568014
+   ],
+   "sf_class": "litter",
+   "sf_id": "LITTER_bottle_0024",
+   "sf_instance_id": 24,
+   "sf_physics": {
+    "friction_proposal": [
+     0.6,
+     0.005,
+     0.0001
+    ],
+    "geom": "cylinder",
+    "inertia_diag_kgm2": [
+     7.77101e-05,
+     7.77101e-05,
+     1.52258e-05
+    ],
+    "mass_kg": 0.015,
+    "size_mujoco": [
+     0.033,
+     0.105
+    ],
+    "status": "exported by physics/world_model.py",
+    "type": "free_joint"
+   },
+   "sf_semantic_id": 50,
+   "state": "intact",
+   "surface_slope_deg": 1.198,
+   "type": "bottle",
+   "variant": "bottle_blue",
+   "zone": "litter_zone_05"
+  },
+  {
+   "contact": {
+    "max_m": 9e-05,
+    "min_m": -5e-05
+   },
+   "dims_m": {
+    "height": 0.115,
+    "radius": 0.033
+   },
+   "height_above_ground_m": 0.066,
+   "location": [
+    -2.559959,
+    23.258031,
+    1.496718
+   ],
+   "name": "LITTER_can_0025",
+   "pose": "lying",
+   "reach_path_m": 23.2,
+   "reach_steps_from_dock": 116,
+   "rotation_quat_wxyz": [
+    0.682204,
+    -0.168417,
+    -0.690572,
+    -0.171302
+   ],
+   "sf_class": "litter",
+   "sf_id": "LITTER_can_0025",
+   "sf_instance_id": 25,
+   "sf_physics": {
+    "friction_proposal": [
+     0.6,
+     0.005,
+     0.0001
+    ],
+    "geom": "cylinder",
+    "inertia_diag_kgm2": [
+     2.70055e-05,
+     2.70055e-05,
+     1.25787e-05
+    ],
+    "mass_kg": 0.013,
+    "size_mujoco": [
+     0.033,
+     0.0575
+    ],
+    "status": "exported by physics/world_model.py",
+    "type": "free_joint"
+   },
+   "sf_semantic_id": 51,
+   "state": "intact",
+   "surface_slope_deg": 0.717,
+   "type": "can",
+   "variant": "can_green_intact",
+   "zone": "litter_zone_05"
+  },
+  {
+   "contact": {
+    "max_m": 0.00012,
+    "min_m": 0.0
+   },
+   "dims_m": {
+    "height": 0.21,
+    "radius": 0.033
+   },
+   "height_above_ground_m": 0.066,
+   "location": [
+    -1.296971,
+    27.595599,
+    1.482303
+   ],
+   "name": "LITTER_bottle_0026",
+   "pose": "lying",
+   "reach_path_m": 27.6,
+   "reach_steps_from_dock": 138,
+   "rotation_quat_wxyz": [
+    0.589281,
+    -0.410639,
+    -0.574587,
+    -0.392395
+   ],
+   "sf_class": "litter",
+   "sf_id": "LITTER_bottle_0026",
+   "sf_instance_id": 26,
+   "sf_physics": {
+    "friction_proposal": [
+     0.6,
+     0.005,
+     0.0001
+    ],
+    "geom": "cylinder",
+    "inertia_diag_kgm2": [
+     7.77101e-05,
+     7.77101e-05,
+     1.52258e-05
+    ],
+    "mass_kg": 0.015,
+    "size_mujoco": [
+     0.033,
+     0.105
+    ],
+    "status": "exported by physics/world_model.py",
+    "type": "free_joint"
+   },
+   "sf_semantic_id": 50,
+   "state": "intact",
+   "surface_slope_deg": 1.898,
+   "type": "bottle",
+   "variant": "bottle_clear",
+   "zone": "litter_zone_05"
+  },
+  {
+   "contact": {
+    "max_m": 2e-05,
+    "min_m": -0.00016
+   },
+   "dims_m": {
+    "height": 0.21,
+    "radius": 0.033
+   },
+   "height_above_ground_m": 0.066,
+   "location": [
+    -1.882713,
+    25.363566,
+    1.498369
+   ],
+   "name": "LITTER_bottle_0027",
+   "pose": "lying",
+   "reach_path_m": 25.4,
+   "reach_steps_from_dock": 127,
+   "rotation_quat_wxyz": [
+    0.269416,
+    0.655331,
+    -0.267722,
+    0.652902
+   ],
+   "sf_class": "litter",
+   "sf_id": "LITTER_bottle_0027",
+   "sf_instance_id": 27,
+   "sf_physics": {
+    "friction_proposal": [
+     0.6,
+     0.005,
+     0.0001
+    ],
+    "geom": "cylinder",
+    "inertia_diag_kgm2": [
+     7.77101e-05,
+     7.77101e-05,
+     1.52258e-05
+    ],
+    "mass_kg": 0.015,
+    "size_mujoco": [
+     0.033,
+     0.105
+    ],
+    "status": "exported by physics/world_model.py",
+    "type": "free_joint"
+   },
+   "sf_semantic_id": 50,
+   "state": "intact",
+   "surface_slope_deg": 0.24,
+   "type": "bottle",
+   "variant": "bottle_green",
+   "zone": "litter_zone_05"
+  },
+  {
+   "contact": {
+    "max_m": 5e-05,
+    "min_m": -3e-05
+   },
+   "dims_m": {
+    "height": 0.115,
+    "radius": 0.033
+   },
+   "height_above_ground_m": 0.115,
+   "location": [
+    -18.587589,
+    -23.049056,
+    1.723821
+   ],
+   "name": "LITTER_can_0028",
+   "pose": "upright",
+   "reach_path_m": 29.6,
+   "reach_steps_from_dock": 148,
+   "rotation_quat_wxyz": [
+    0.61786,
+    0.032401,
+    0.077933,
+    0.781745
+   ],
+   "sf_class": "litter",
+   "sf_id": "LITTER_can_0028",
+   "sf_instance_id": 28,
+   "sf_physics": {
+    "friction_proposal": [
+     0.6,
+     0.005,
+     0.0001
+    ],
+    "geom": "cylinder",
+    "inertia_diag_kgm2": [
+     2.70055e-05,
+     2.70055e-05,
+     1.25787e-05
+    ],
+    "mass_kg": 0.013,
+    "size_mujoco": [
+     0.033,
+     0.0575
+    ],
+    "status": "exported by physics/world_model.py",
+    "type": "free_joint"
+   },
+   "sf_semantic_id": 51,
+   "state": "dented",
+   "surface_slope_deg": 9.683,
+   "type": "can",
+   "variant": "can_red_dented",
+   "zone": "litter_zone_06"
+  },
+  {
+   "contact": {
+    "max_m": 0.00012,
+    "min_m": 0.0
+   },
+   "dims_m": {
+    "height": 0.21,
+    "radius": 0.033
+   },
+   "height_above_ground_m": 0.066,
+   "location": [
+    -15.633309,
+    -22.394944,
+    1.183416
+   ],
+   "name": "LITTER_bottle_0029",
+   "pose": "lying",
+   "reach_path_m": 29.0,
+   "reach_steps_from_dock": 145,
+   "rotation_quat_wxyz": [
+    0.437818,
+    0.622906,
+    -0.347444,
+    0.547344
+   ],
+   "sf_class": "litter",
+   "sf_id": "LITTER_bottle_0029",
+   "sf_instance_id": 29,
+   "sf_physics": {
+    "friction_proposal": [
+     0.6,
+     0.005,
+     0.0001
+    ],
+    "geom": "cylinder",
+    "inertia_diag_kgm2": [
+     7.77101e-05,
+     7.77101e-05,
+     1.52258e-05
+    ],
+    "mass_kg": 0.015,
+    "size_mujoco": [
+     0.033,
+     0.105
+    ],
+    "status": "exported by physics/world_model.py",
+    "type": "free_joint"
+   },
+   "sf_semantic_id": 50,
+   "state": "intact",
+   "surface_slope_deg": 9.556,
+   "type": "bottle",
+   "variant": "bottle_blue",
+   "zone": "litter_zone_06"
+  },
+  {
+   "contact": {
+    "max_m": 0.00099,
+    "min_m": -0.00023
+   },
+   "dims_m": {
+    "height": 0.21,
+    "radius": 0.033
+   },
+   "height_above_ground_m": 0.066,
+   "location": [
+    -18.353382,
+    -26.413097,
+    1.943926
+   ],
+   "name": "LITTER_bottle_0030",
+   "pose": "lying",
+   "reach_path_m": 33.0,
+   "reach_steps_from_dock": 165,
+   "rotation_quat_wxyz": [
+    0.251887,
+    0.715337,
+    -0.188998,
+    0.623799
+   ],
+   "sf_class": "litter",
+   "sf_id": "LITTER_bottle_0030",
+   "sf_instance_id": 30,
+   "sf_physics": {
+    "friction_proposal": [
+     0.6,
+     0.005,
+     0.0001
+    ],
+    "geom": "cylinder",
+    "inertia_diag_kgm2": [
+     7.77101e-05,
+     7.77101e-05,
+     1.52258e-05
+    ],
+    "mass_kg": 0.015,
+    "size_mujoco": [
+     0.033,
+     0.105
+    ],
+    "status": "exported by physics/world_model.py",
+    "type": "free_joint"
+   },
+   "sf_semantic_id": 50,
+   "state": "intact",
+   "surface_slope_deg": 9.008,
+   "type": "bottle",
+   "variant": "bottle_green",
+   "zone": "litter_zone_06"
+  },
+  {
+   "contact": {
+    "max_m": 0.0,
+    "min_m": -4e-05
+   },
+   "dims_m": {
+    "height": 0.035,
+    "radius": 0.038
+   },
+   "height_above_ground_m": 0.035,
+   "location": [
+    -17.195794,
+    -22.868708,
+    1.450807
+   ],
+   "name": "LITTER_can_0031",
+   "pose": "crushed",
+   "reach_path_m": 29.4,
+   "reach_steps_from_dock": 147,
+   "rotation_quat_wxyz": [
+    0.542049,
+    -0.084524,
+    0.019189,
+    -0.835865
+   ],
+   "sf_class": "litter",
+   "sf_id": "LITTER_can_0031",
+   "sf_instance_id": 31,
+   "sf_physics": {
+    "friction_proposal": [
+     0.6,
+     0.005,
+     0.0001
+    ],
+    "geom": "cylinder",
+    "inertia_diag_kgm2": [
+     9.6518e-06,
+     9.6518e-06,
+     1.38861e-05
+    ],
+    "mass_kg": 0.013,
+    "size_mujoco": [
+     0.038,
+     0.0175
+    ],
+    "status": "exported by physics/world_model.py",
+    "type": "free_joint"
+   },
+   "sf_semantic_id": 51,
+   "state": "crushed",
+   "surface_slope_deg": 9.945,
+   "type": "can",
+   "variant": "can_red_crushed",
+   "zone": "litter_zone_06"
+  },
+  {
+   "contact": {
+    "max_m": 9e-05,
+    "min_m": -9e-05
+   },
+   "dims_m": {
+    "height": 0.035,
+    "radius": 0.038
+   },
+   "height_above_ground_m": 0.035,
+   "location": [
+    -20.046206,
+    -24.950631,
+    2.037891
+   ],
+   "name": "LITTER_can_0032",
+   "pose": "crushed",
+   "reach_path_m": 31.6,
+   "reach_steps_from_dock": 158,
+   "rotation_quat_wxyz": [
+    0.987698,
+    -0.0551,
+    0.053462,
+    -0.136229
+   ],
+   "sf_class": "litter",
+   "sf_id": "LITTER_can_0032",
+   "sf_instance_id": 32,
+   "sf_physics": {
+    "friction_proposal": [
+     0.6,
+     0.005,
+     0.0001
+    ],
+    "geom": "cylinder",
+    "inertia_diag_kgm2": [
+     9.6518e-06,
+     9.6518e-06,
+     1.38861e-05
+    ],
+    "mass_kg": 0.013,
+    "size_mujoco": [
+     0.038,
+     0.0175
+    ],
+    "status": "exported by physics/world_model.py",
+    "type": "free_joint"
+   },
+   "sf_semantic_id": 51,
+   "state": "crushed",
+   "surface_slope_deg": 8.806,
+   "type": "can",
+   "variant": "can_green_crushed",
+   "zone": "litter_zone_06"
+  },
+  {
+   "contact": {
+    "max_m": 0.00013,
+    "min_m": -0.00023
+   },
+   "dims_m": {
+    "height": 0.21,
+    "radius": 0.033
+   },
+   "height_above_ground_m": 0.066,
+   "location": [
+    31.976914,
+    -9.747729,
+    1.077576
+   ],
+   "name": "LITTER_bottle_0033",
+   "pose": "lying",
+   "reach_path_m": 22.2,
+   "reach_steps_from_dock": 111,
+   "rotation_quat_wxyz": [
+    0.562414,
+    0.409096,
+    -0.575111,
+    0.430787
+   ],
+   "sf_class": "litter",
+   "sf_id": "LITTER_bottle_0033",
+   "sf_instance_id": 33,
+   "sf_physics": {
+    "friction_proposal": [
+     0.6,
+     0.005,
+     0.0001
+    ],
+    "geom": "cylinder",
+    "inertia_diag_kgm2": [
+     7.77101e-05,
+     7.77101e-05,
+     1.52258e-05
+    ],
+    "mass_kg": 0.015,
+    "size_mujoco": [
+     0.033,
+     0.105
+    ],
+    "status": "exported by physics/world_model.py",
+    "type": "free_joint"
+   },
+   "sf_semantic_id": 50,
+   "state": "intact",
+   "surface_slope_deg": 2.037,
+   "type": "bottle",
+   "variant": "bottle_blue",
+   "zone": "litter_zone_07"
+  },
+  {
+   "contact": {
+    "max_m": 0.00015,
+    "min_m": -5e-05
+   },
+   "dims_m": {
+    "height": 0.21,
+    "radius": 0.033
+   },
+   "height_above_ground_m": 0.066,
+   "location": [
+    31.625317,
+    -10.295256,
+    1.079762
+   ],
+   "name": "LITTER_bottle_0034",
+   "pose": "lying",
+   "reach_path_m": 22.2,
+   "reach_steps_from_dock": 111,
+   "rotation_quat_wxyz": [
+    0.690561,
+    0.005084,
+    -0.722136,
+    0.040239
+   ],
+   "sf_class": "litter",
+   "sf_id": "LITTER_bottle_0034",
+   "sf_instance_id": 34,
+   "sf_physics": {
+    "friction_proposal": [
+     0.6,
+     0.005,
+     0.0001
+    ],
+    "geom": "cylinder",
+    "inertia_diag_kgm2": [
+     7.77101e-05,
+     7.77101e-05,
+     1.52258e-05
+    ],
+    "mass_kg": 0.015,
+    "size_mujoco": [
+     0.033,
+     0.105
+    ],
+    "status": "exported by physics/world_model.py",
+    "type": "free_joint"
+   },
+   "sf_semantic_id": 50,
+   "state": "intact",
+   "surface_slope_deg": 3.83,
+   "type": "bottle",
+   "variant": "bottle_clear",
+   "zone": "litter_zone_07"
+  },
+  {
+   "contact": {
+    "max_m": 0.00016,
+    "min_m": -6e-05
+   },
+   "dims_m": {
+    "height": 0.21,
+    "radius": 0.033
+   },
+   "height_above_ground_m": 0.066,
+   "location": [
+    30.553675,
+    -6.752829,
+    1.135348
+   ],
+   "name": "LITTER_bottle_0035",
+   "pose": "lying",
+   "reach_path_m": 20.8,
+   "reach_steps_from_dock": 104,
+   "rotation_quat_wxyz": [
+    0.712541,
+    -0.015495,
+    -0.700867,
+    -0.028814
+   ],
+   "sf_class": "litter",
+   "sf_id": "LITTER_bottle_0035",
+   "sf_instance_id": 35,
+   "sf_physics": {
+    "friction_proposal": [
+     0.6,
+     0.005,
+     0.0001
+    ],
+    "geom": "cylinder",
+    "inertia_diag_kgm2": [
+     7.77101e-05,
+     7.77101e-05,
+     1.52258e-05
+    ],
+    "mass_kg": 0.015,
+    "size_mujoco": [
+     0.033,
+     0.105
+    ],
+    "status": "exported by physics/world_model.py",
+    "type": "free_joint"
+   },
+   "sf_semantic_id": 50,
+   "state": "intact",
+   "surface_slope_deg": 1.435,
+   "type": "bottle",
+   "variant": "bottle_blue",
+   "zone": "litter_zone_07"
+  },
+  {
+   "contact": {
+    "max_m": 1e-05,
+    "min_m": -3e-05
+   },
+   "dims_m": {
+    "height": 0.21,
+    "radius": 0.033
+   },
+   "height_above_ground_m": 0.066,
+   "location": [
+    34.64974,
+    -6.618325,
+    1.126115
+   ],
+   "name": "LITTER_bottle_0036",
+   "pose": "lying",
+   "reach_path_m": 24.8,
+   "reach_steps_from_dock": 124,
+   "rotation_quat_wxyz": [
+    0.105801,
+    0.694121,
+    -0.102533,
+    0.70462
+   ],
+   "sf_class": "litter",
+   "sf_id": "LITTER_bottle_0036",
+   "sf_instance_id": 36,
+   "sf_physics": {
+    "friction_proposal": [
+     0.6,
+     0.005,
+     0.0001
+    ],
+    "geom": "cylinder",
+    "inertia_diag_kgm2": [
+     7.77101e-05,
+     7.77101e-05,
+     1.52258e-05
+    ],
+    "mass_kg": 0.015,
+    "size_mujoco": [
+     0.033,
+     0.105
+    ],
+    "status": "exported by physics/world_model.py",
+    "type": "free_joint"
+   },
+   "sf_semantic_id": 50,
+   "state": "intact",
+   "surface_slope_deg": 0.891,
+   "type": "bottle",
+   "variant": "bottle_green",
+   "zone": "litter_zone_07"
+  },
+  {
+   "contact": {
+    "max_m": 0.0001,
+    "min_m": -9e-05
+   },
+   "dims_m": {
+    "height": 0.21,
+    "radius": 0.033
+   },
+   "height_above_ground_m": 0.066,
+   "location": [
+    15.320954,
+    21.562991,
+    1.15559
+   ],
+   "name": "LITTER_bottle_0037",
+   "pose": "lying",
+   "reach_path_m": 22.6,
+   "reach_steps_from_dock": 113,
+   "rotation_quat_wxyz": [
+    0.682171,
+    0.126251,
+    -0.712875,
+    0.102533
+   ],
+   "sf_class": "litter",
+   "sf_id": "LITTER_bottle_0037",
+   "sf_instance_id": 37,
+   "sf_physics": {
+    "friction_proposal": [
+     0.6,
+     0.005,
+     0.0001
+    ],
+    "geom": "cylinder",
+    "inertia_diag_kgm2": [
+     7.77101e-05,
+     7.77101e-05,
+     1.52258e-05
+    ],
+    "mass_kg": 0.015,
+    "size_mujoco": [
+     0.033,
+     0.105
+    ],
+    "status": "exported by physics/world_model.py",
+    "type": "free_joint"
+   },
+   "sf_semantic_id": 50,
+   "state": "intact",
+   "surface_slope_deg": 3.144,
+   "type": "bottle",
+   "variant": "bottle_green",
+   "zone": "litter_zone_08"
+  },
+  {
+   "contact": {
+    "max_m": 5e-05,
+    "min_m": -7e-05
+   },
+   "dims_m": {
+    "height": 0.115,
+    "radius": 0.033
+   },
+   "height_above_ground_m": 0.066,
+   "location": [
+    19.358423,
+    25.063453,
+    1.848275
+   ],
+   "name": "LITTER_can_0038",
+   "pose": "lying",
+   "reach_path_m": 25.0,
+   "reach_steps_from_dock": 125,
+   "rotation_quat_wxyz": [
+    0.633506,
+    -0.147232,
+    -0.712256,
+    -0.263977
+   ],
+   "sf_class": "litter",
+   "sf_id": "LITTER_can_0038",
+   "sf_instance_id": 38,
+   "sf_physics": {
+    "friction_proposal": [
+     0.6,
+     0.005,
+     0.0001
+    ],
+    "geom": "cylinder",
+    "inertia_diag_kgm2": [
+     2.70055e-05,
+     2.70055e-05,
+     1.25787e-05
+    ],
+    "mass_kg": 0.013,
+    "size_mujoco": [
+     0.033,
+     0.0575
+    ],
+    "status": "exported by physics/world_model.py",
+    "type": "free_joint"
+   },
+   "sf_semantic_id": 51,
+   "state": "dented",
+   "surface_slope_deg": 11.43,
+   "type": "can",
+   "variant": "can_green_dented",
+   "zone": "litter_zone_08"
+  },
+  {
+   "contact": {
+    "max_m": 0.00013,
+    "min_m": -0.0001
+   },
+   "dims_m": {
+    "height": 0.035,
+    "radius": 0.038
+   },
+   "height_above_ground_m": 0.035,
+   "location": [
+    16.680399,
+    21.862954,
+    1.232225
+   ],
+   "name": "LITTER_can_0039",
+   "pose": "crushed",
+   "reach_path_m": 23.4,
+   "reach_steps_from_dock": 117,
+   "rotation_quat_wxyz": [
+    0.992492,
+    0.033815,
+    -0.041827,
+    0.109851
+   ],
+   "sf_class": "litter",
+   "sf_id": "LITTER_can_0039",
+   "sf_instance_id": 39,
+   "sf_physics": {
+    "friction_proposal": [
+     0.6,
+     0.005,
+     0.0001
+    ],
+    "geom": "cylinder",
+    "inertia_diag_kgm2": [
+     9.6518e-06,
+     9.6518e-06,
+     1.38861e-05
+    ],
+    "mass_kg": 0.013,
+    "size_mujoco": [
+     0.038,
+     0.0175
+    ],
+    "status": "exported by physics/world_model.py",
+    "type": "free_joint"
+   },
+   "sf_semantic_id": 51,
+   "state": "crushed",
+   "surface_slope_deg": 6.166,
+   "type": "can",
+   "variant": "can_red_crushed",
+   "zone": "litter_zone_08"
+  },
+  {
+   "contact": {
+    "max_m": 4e-05,
+    "min_m": -0.00058
+   },
+   "dims_m": {
+    "height": 0.21,
+    "radius": 0.033
+   },
+   "height_above_ground_m": 0.066,
+   "location": [
+    16.078357,
+    19.614844,
+    1.130183
+   ],
+   "name": "LITTER_bottle_0040",
+   "pose": "lying",
+   "reach_path_m": 22.8,
+   "reach_steps_from_dock": 114,
+   "rotation_quat_wxyz": [
+    0.577147,
+    0.406906,
+    -0.580513,
+    0.405381
+   ],
+   "sf_class": "litter",
+   "sf_id": "LITTER_bottle_0040",
+   "sf_instance_id": 40,
+   "sf_physics": {
+    "friction_proposal": [
+     0.6,
+     0.005,
+     0.0001
+    ],
+    "geom": "cylinder",
+    "inertia_diag_kgm2": [
+     7.77101e-05,
+     7.77101e-05,
+     1.52258e-05
+    ],
+    "mass_kg": 0.015,
+    "size_mujoco": [
+     0.033,
+     0.105
+    ],
+    "status": "exported by physics/world_model.py",
+    "type": "free_joint"
+   },
+   "sf_semantic_id": 50,
+   "state": "intact",
+   "surface_slope_deg": 0.299,
+   "type": "bottle",
+   "variant": "bottle_clear",
+   "zone": "litter_zone_08"
+  }
+ ],
+ "litter_config_hash": "2ccd947e9a61810a",
+ "max_height_above_ground_m": 0.115,
+ "physics": "exported by physics/world_model.py as free bodies",
+ "placement_rule": "reachable from the dock in the conservative vegetation route mode (=> all five modes)",
+ "schema": "saving_forest.litter/1",
+ "step_height_m": 0.15,
+ "totals": {
+  "bottles": 26,
+  "by_pose": {
+   "crushed": 6,
+   "lying": 32,
+   "upright": 2
+  },
+  "by_variant": {
+   "bottle_blue": 5,
+   "bottle_clear": 12,
+   "bottle_green": 9,
+   "can_blue_crushed": 1,
+   "can_blue_dented": 1,
+   "can_blue_intact": 2,
+   "can_green_crushed": 2,
+   "can_green_dented": 1,
+   "can_green_intact": 2,
+   "can_red_crushed": 3,
+   "can_red_dented": 2
+  },
+  "cans": 14,
+  "items": 40
+ },
+ "version": "1.0",
+ "zones": [
+  {
+   "center": [
+    -25.1724,
+    4.4828
+   ],
+   "count": 5,
+   "density_per_m2": 0.0995,
+   "items": [
+    "LITTER_bottle_0001",
+    "LITTER_can_0002",
+    "LITTER_can_0003",
+    "LITTER_bottle_0004",
+    "LITTER_bottle_0005"
+   ],
+   "name": "litter_zone_01",
+   "radius_m": 4.0,
+   "randomization": {
+    "bottle_variants": {
+     "blue": 0.25,
+     "clear": 0.45,
+     "green": 0.3
+    },
+    "can_colorways": {
+     "blue": 0.35,
+     "green": 0.25,
+     "red": 0.4
+    },
+    "can_states": {
+     "crushed": 0.2,
+     "dented": 0.3,
+     "intact": 0.5
+    },
+    "edge_m": 0.4,
+    "min_spacing_m": 0.35,
+    "type_mix": {
+     "bottle": 0.5,
+     "can": 0.5
+    }
+   },
+   "requested": 5,
+   "route_source_reachable_conservative": true,
+   "sf_class": "litter_zone",
+   "sf_physics": "none",
+   "type_mix": {
+    "bottle": 3,
+    "can": 2
+   }
+  },
+  {
+   "center": [
+    21.3793,
+    8.6207
+   ],
+   "count": 6,
+   "density_per_m2": 0.1194,
+   "items": [
+    "LITTER_bottle_0006",
+    "LITTER_bottle_0007",
+    "LITTER_can_0008",
+    "LITTER_bottle_0009",
+    "LITTER_can_0010",
+    "LITTER_bottle_0011"
+   ],
+   "name": "litter_zone_02",
+   "radius_m": 4.0,
+   "randomization": {
+    "bottle_variants": {
+     "blue": 0.25,
+     "clear": 0.45,
+     "green": 0.3
+    },
+    "can_colorways": {
+     "blue": 0.35,
+     "green": 0.25,
+     "red": 0.4
+    },
+    "can_states": {
+     "crushed": 0.2,
+     "dented": 0.3,
+     "intact": 0.5
+    },
+    "edge_m": 0.4,
+    "min_spacing_m": 0.35,
+    "type_mix": {
+     "bottle": 0.5,
+     "can": 0.5
+    }
+   },
+   "requested": 6,
+   "route_source_reachable_conservative": true,
+   "sf_class": "litter_zone",
+   "sf_physics": "none",
+   "type_mix": {
+    "bottle": 4,
+    "can": 2
+   }
+  },
+  {
+   "center": [
+    3.1034,
+    -18.2759
+   ],
+   "count": 6,
+   "density_per_m2": 0.1194,
+   "items": [
+    "LITTER_can_0012",
+    "LITTER_can_0013",
+    "LITTER_can_0014",
+    "LITTER_bottle_0015",
+    "LITTER_bottle_0016",
+    "LITTER_bottle_0017"
+   ],
+   "name": "litter_zone_03",
+   "radius_m": 4.0,
+   "randomization": {
+    "bottle_variants": {
+     "blue": 0.25,
+     "clear": 0.45,
+     "green": 0.3
+    },
+    "can_colorways": {
+     "blue": 0.35,
+     "green": 0.25,
+     "red": 0.4
+    },
+    "can_states": {
+     "crushed": 0.2,
+     "dented": 0.3,
+     "intact": 0.5
+    },
+    "edge_m": 0.4,
+    "min_spacing_m": 0.35,
+    "type_mix": {
+     "bottle": 0.5,
+     "can": 0.5
+    }
+   },
+   "requested": 6,
+   "route_source_reachable_conservative": true,
+   "sf_class": "litter_zone",
+   "sf_physics": "none",
+   "type_mix": {
+    "bottle": 3,
+    "can": 3
+   }
+  },
+  {
+   "center": [
+    -38.9655,
+    0.0
+   ],
+   "count": 5,
+   "density_per_m2": 0.0995,
+   "items": [
+    "LITTER_bottle_0018",
+    "LITTER_bottle_0019",
+    "LITTER_bottle_0020",
+    "LITTER_bottle_0021",
+    "LITTER_bottle_0022"
+   ],
+   "name": "litter_zone_04",
+   "radius_m": 4.0,
+   "randomization": {
+    "bottle_variants": {
+     "blue": 0.25,
+     "clear": 0.45,
+     "green": 0.3
+    },
+    "can_colorways": {
+     "blue": 0.35,
+     "green": 0.25,
+     "red": 0.4
+    },
+    "can_states": {
+     "crushed": 0.2,
+     "dented": 0.3,
+     "intact": 0.5
+    },
+    "edge_m": 0.4,
+    "min_spacing_m": 0.35,
+    "type_mix": {
+     "bottle": 0.5,
+     "can": 0.5
+    }
+   },
+   "requested": 5,
+   "route_source_reachable_conservative": true,
+   "sf_class": "litter_zone",
+   "sf_physics": "none",
+   "type_mix": {
+    "bottle": 5,
+    "can": 0
+   }
+  },
+  {
+   "center": [
+    -1.3793,
+    26.5517
+   ],
+   "count": 5,
+   "density_per_m2": 0.0995,
+   "items": [
+    "LITTER_can_0023",
+    "LITTER_bottle_0024",
+    "LITTER_can_0025",
+    "LITTER_bottle_0026",
+    "LITTER_bottle_0027"
+   ],
+   "name": "litter_zone_05",
+   "radius_m": 4.0,
+   "randomization": {
+    "bottle_variants": {
+     "blue": 0.25,
+     "clear": 0.45,
+     "green": 0.3
+    },
+    "can_colorways": {
+     "blue": 0.35,
+     "green": 0.25,
+     "red": 0.4
+    },
+    "can_states": {
+     "crushed": 0.2,
+     "dented": 0.3,
+     "intact": 0.5
+    },
+    "edge_m": 0.4,
+    "min_spacing_m": 0.35,
+    "type_mix": {
+     "bottle": 0.5,
+     "can": 0.5
+    }
+   },
+   "requested": 5,
+   "route_source_reachable_conservative": true,
+   "sf_class": "litter_zone",
+   "sf_physics": "none",
+   "type_mix": {
+    "bottle": 3,
+    "can": 2
+   }
+  },
+  {
+   "center": [
+    -17.5862,
+    -23.7931
+   ],
+   "count": 5,
+   "density_per_m2": 0.0995,
+   "items": [
+    "LITTER_can_0028",
+    "LITTER_bottle_0029",
+    "LITTER_bottle_0030",
+    "LITTER_can_0031",
+    "LITTER_can_0032"
+   ],
+   "name": "litter_zone_06",
+   "radius_m": 4.0,
+   "randomization": {
+    "bottle_variants": {
+     "blue": 0.25,
+     "clear": 0.45,
+     "green": 0.3
+    },
+    "can_colorways": {
+     "blue": 0.35,
+     "green": 0.25,
+     "red": 0.4
+    },
+    "can_states": {
+     "crushed": 0.2,
+     "dented": 0.3,
+     "intact": 0.5
+    },
+    "edge_m": 0.4,
+    "min_spacing_m": 0.35,
+    "type_mix": {
+     "bottle": 0.5,
+     "can": 0.5
+    }
+   },
+   "requested": 5,
+   "route_source_reachable_conservative": true,
+   "sf_class": "litter_zone",
+   "sf_physics": "none",
+   "type_mix": {
+    "bottle": 2,
+    "can": 3
+   }
+  },
+  {
+   "center": [
+    32.7586,
+    -7.5862
+   ],
+   "count": 4,
+   "density_per_m2": 0.0796,
+   "items": [
+    "LITTER_bottle_0033",
+    "LITTER_bottle_0034",
+    "LITTER_bottle_0035",
+    "LITTER_bottle_0036"
+   ],
+   "name": "litter_zone_07",
+   "radius_m": 4.0,
+   "randomization": {
+    "bottle_variants": {
+     "blue": 0.25,
+     "clear": 0.45,
+     "green": 0.3
+    },
+    "can_colorways": {
+     "blue": 0.35,
+     "green": 0.25,
+     "red": 0.4
+    },
+    "can_states": {
+     "crushed": 0.2,
+     "dented": 0.3,
+     "intact": 0.5
+    },
+    "edge_m": 0.4,
+    "min_spacing_m": 0.35,
+    "type_mix": {
+     "bottle": 0.5,
+     "can": 0.5
+    }
+   },
+   "requested": 4,
+   "route_source_reachable_conservative": true,
+   "sf_class": "litter_zone",
+   "sf_physics": "none",
+   "type_mix": {
+    "bottle": 4,
+    "can": 0
+   }
+  },
+  {
+   "center": [
+    17.2414,
+    22.7586
+   ],
+   "count": 4,
+   "density_per_m2": 0.0796,
+   "items": [
+    "LITTER_bottle_0037",
+    "LITTER_can_0038",
+    "LITTER_can_0039",
+    "LITTER_bottle_0040"
+   ],
+   "name": "litter_zone_08",
+   "radius_m": 4.0,
+   "randomization": {
+    "bottle_variants": {
+     "blue": 0.25,
+     "clear": 0.45,
+     "green": 0.3
+    },
+    "can_colorways": {
+     "blue": 0.35,
+     "green": 0.25,
+     "red": 0.4
+    },
+    "can_states": {
+     "crushed": 0.2,
+     "dented": 0.3,
+     "intact": 0.5
+    },
+    "edge_m": 0.4,
+    "min_spacing_m": 0.35,
+    "type_mix": {
+     "bottle": 0.5,
+     "can": 0.5
+    }
+   },
+   "requested": 4,
+   "route_source_reachable_conservative": true,
+   "sf_class": "litter_zone",
+   "sf_physics": "none",
+   "type_mix": {
+    "bottle": 2,
+    "can": 2
+   }
+  }
+ ]
+}

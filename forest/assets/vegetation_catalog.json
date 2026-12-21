@@ -1,0 +1,5099 @@
+{
+ "assets": {
+  "dandelion_01": {
+   "l0_cap_tris": 12000,
+   "l0_tris_parts": 31863,
+   "layer": "L4_forb",
+   "manifest_blend_sha256": "73465cc57f6ab116beef77b003842a8bd4b82eafa4e73564533a24077ec67e36",
+   "parts": [
+    "dandelion_01_a",
+    "dandelion_01_b",
+    "dandelion_01_c",
+    "dandelion_01_d",
+    "dandelion_01_e"
+   ],
+   "source_blend_sha256": "73465cc57f6ab116beef77b003842a8bd4b82eafa4e73564533a24077ec67e36",
+   "source_tris_parts": 54764
+  },
+  "dry_branches_medium_01": {
+   "l0_cap_tris": 30000,
+   "l0_tris_parts": 16803,
+   "layer": "L2_debris",
+   "manifest_blend_sha256": "0cb5b0623501dfbc3158db391574cf720815b40608d557922654ef19527359d2",
+   "parts": [
+    "dry_branches_a",
+    "dry_branches_b",
+    "dry_branches_c"
+   ],
+   "source_blend_sha256": "0cb5b0623501dfbc3158db391574cf720815b40608d557922654ef19527359d2",
+   "source_tris_parts": 16803
+  },
+  "fern_02": {
+   "l0_cap_tris": 30000,
+   "l0_tris_parts": 6232,
+   "layer": "L5_fern",
+   "manifest_blend_sha256": "cf721e00ed5bb72f0b9c3fb59b8febc7b2b9b2082f162d5a80ba3a11e4e7028d",
+   "parts": [
+    "fern_02_a",
+    "fern_02_b",
+    "fern_02_c",
+    "fern_02_d"
+   ],
+   "source_blend_sha256": "cf721e00ed5bb72f0b9c3fb59b8febc7b2b9b2082f162d5a80ba3a11e4e7028d",
+   "source_tris_parts": 6232
+  },
+  "fir_sapling": {
+   "l0_cap_tris": 30000,
+   "l0_tris_parts": 90000,
+   "layer": "L7_sapling",
+   "manifest_blend_sha256": "80e41096cffc50caf229e6f1bb7d35cc3de82c9b026945b52f7c5cebe6451985",
+   "parts": [
+    "fir_sapling_a",
+    "fir_sapling_b",
+    "fir_sapling_c"
+   ],
+   "source_blend_sha256": "80e41096cffc50caf229e6f1bb7d35cc3de82c9b026945b52f7c5cebe6451985",
+   "source_tris_parts": 433021
+  },
+  "moss_01": {
+   "l0_cap_tris": 200,
+   "l0_tris_parts": 204,
+   "layer": "L3_moss",
+   "manifest_blend_sha256": "a4a81da265df7285997a84be09b93ff9db404ab33e32a3e76764ec184a3920a8",
+   "parts": [
+    "moss_strand_a",
+    "moss_strand_b",
+    "moss_strand_c",
+    "moss_strand_d",
+    "moss_strand_e",
+    "moss_strand_f",
+    "moss_strand_g",
+    "moss_strand_h",
+    "moss_strand_i",
+    "moss_strand_j",
+    "moss_strand_tall_a",
+    "moss_strand_tall_b"
+   ],
+   "source_blend_sha256": "a4a81da265df7285997a84be09b93ff9db404ab33e32a3e76764ec184a3920a8",
+   "source_tris_parts": 204
+  },
+  "nettle_plant": {
+   "l0_cap_tris": 12000,
+   "l0_tris_parts": 31304,
+   "layer": "L4_forb",
+   "manifest_blend_sha256": "879fbd37718fce5fd33183e236e9482c3e48428517a43b565188103808f6028c",
+   "parts": [
+    "nettle_medium_a",
+    "nettle_medium_b",
+    "nettle_small_a",
+    "nettle_small_b",
+    "nettle_tall_a",
+    "nettle_tall_b"
+   ],
+   "source_blend_sha256": "879fbd37718fce5fd33183e236e9482c3e48428517a43b565188103808f6028c",
+   "source_tris_parts": 31304
+  },
+  "pine_sapling_small": {
+   "l0_cap_tris": 30000,
+   "l0_tris_parts": 90000,
+   "layer": "L7_sapling",
+   "manifest_blend_sha256": "be93e781626ac672e8e5c8b52953dd41db7c135cdec85abd5a8b2d9cae02966a",
+   "parts": [
+    "pine_sapling_small_a",
+    "pine_sapling_small_b",
+    "pine_sapling_small_c"
+   ],
+   "source_blend_sha256": "be93e781626ac672e8e5c8b52953dd41db7c135cdec85abd5a8b2d9cae02966a",
+   "source_tris_parts": 398144
+  },
+  "root_cluster_02": {
+   "l0_cap_tris": 20000,
+   "l0_tris_parts": 97469,
+   "layer": "L2_roots",
+   "manifest_blend_sha256": "4f298dd65899622724eb74deecaf283eddf5e6cbd2929345de96dd7548a806ea",
+   "parts": [
+    "root_cluster_02_b",
+    "root_cluster_02_c",
+    "root_cluster_02_d",
+    "root_cluster_02_e",
+    "root_cluster_02_f",
+    "root_cluster_02_g",
+    "root_cluster_02_h"
+   ],
+   "source_blend_sha256": "4f298dd65899622724eb74deecaf283eddf5e6cbd2929345de96dd7548a806ea",
+   "source_tris_parts": 125702
+  },
+  "shrub_02": {
+   "l0_cap_tris": 30000,
+   "l0_tris_parts": 27254,
+   "layer": "L6_shrub",
+   "manifest_blend_sha256": "e6e06c7bb4e867c4b025dd0961d087425acfc257716b9a1031a41081615b1f15",
+   "parts": [
+    "shrub_02_a",
+    "shrub_02_b",
+    "shrub_02_c",
+    "shrub_02_d"
+   ],
+   "source_blend_sha256": "e6e06c7bb4e867c4b025dd0961d087425acfc257716b9a1031a41081615b1f15",
+   "source_tris_parts": 27254
+  },
+  "shrub_03": {
+   "l0_cap_tris": 12000,
+   "l0_tris_parts": 8287,
+   "layer": "L4_forb",
+   "manifest_blend_sha256": "23b5e7f9b6c6312930b474bc5e5c4b76b0c589a08a414c03001d480820cdfc37",
+   "parts": [
+    "shrub_03_a",
+    "shrub_03_b",
+    "shrub_03_c",
+    "shrub_03_d"
+   ],
+   "source_blend_sha256": "23b5e7f9b6c6312930b474bc5e5c4b76b0c589a08a414c03001d480820cdfc37",
+   "source_tris_parts": 8287
+  },
+  "shrub_04": {
+   "l0_cap_tris": 12000,
+   "l0_tris_parts": 27327,
+   "layer": "L4_forb",
+   "manifest_blend_sha256": "89469bce9d46beabcadcd41a6296ab38f79be864d8328ded0384e14de70d297c",
+   "parts": [
+    "shrub_04_a",
+    "shrub_04_b",
+    "shrub_04_c",
+    "shrub_04_d"
+   ],
+   "source_blend_sha256": "89469bce9d46beabcadcd41a6296ab38f79be864d8328ded0384e14de70d297c",
+   "source_tris_parts": 27327
+  },
+  "weed_plant_02": {
+   "l0_cap_tris": 12000,
+   "l0_tris_parts": 11116,
+   "layer": "L4_forb",
+   "manifest_blend_sha256": "a958ea51f16cf5e3cd69fe8e7e62cff2d098e2599f55aed597b171c4853250cd",
+   "parts": [
+    "weed_02_a",
+    "weed_02_b",
+    "weed_02_c",
+    "weed_02_d",
+    "weed_02_e"
+   ],
+   "source_blend_sha256": "a958ea51f16cf5e3cd69fe8e7e62cff2d098e2599f55aed597b171c4853250cd",
+   "source_tris_parts": 11116
+  }
+ },
+ "budget": {
+  "build_s": 17.5,
+  "library_mb": 22.44,
+  "parts": 60,
+  "source_tris_evaluated": 1140158,
+  "texture_budget_mb": 400,
+  "texture_cycles_mb_est": 283.5,
+  "texture_cycles_mb_est_source": 3360.0,
+  "texture_disk_mb": 84.39,
+  "texture_estimate_note": "Cycles estimate: RGB 8-bit = 4 B/px, grey 8-bit = 1 B/px; float sources 16 B/px. To be confirmed with measured Cycles memory at ground-cover.",
+  "texture_files": 60,
+  "unique_tris_L0": 437859,
+  "unique_tris_L1": 101300,
+  "unique_tris_all_levels": 539159
+ },
+ "step": "plant-library",
+ "conventions": {
+  "instancing": "link SRC_VEG_<part>_L<k> from the library",
+  "levels": "L0 near / L1 far (render-only choice)",
+  "origin": "XY = bounding-box centre of L0; z = 0 = the scan's ground plane",
+  "physics": "none (visual only; soft obstacles tracked in vegetation-placement)",
+  "units": "m",
+  "up": "+Z"
+ },
+ "images": {
+  "dandelion_01_alpha_1024.png": {
+   "colorspace": "Non-Color",
+   "cycles_bytes_est": 1048576,
+   "derived": true,
+   "exists": true,
+   "path": "forest/assets/library/textures/vegetation/dandelion_01_alpha_1024.png",
+   "px": [
+    1024,
+    1024
+   ]
+  },
+  "dandelion_01_diff_1024.png": {
+   "colorspace": "sRGB",
+   "cycles_bytes_est": 4194304,
+   "derived": true,
+   "exists": true,
+   "path": "forest/assets/library/textures/vegetation/dandelion_01_diff_1024.png",
+   "px": [
+    1024,
+    1024
+   ]
+  },
+  "dandelion_01_mask_512.png": {
+   "colorspace": "Non-Color",
+   "cycles_bytes_est": 262144,
+   "derived": true,
+   "exists": true,
+   "path": "forest/assets/library/textures/vegetation/dandelion_01_mask_512.png",
+   "px": [
+    512,
+    512
+   ]
+  },
+  "dandelion_01_nor_gl_1024.png": {
+   "colorspace": "Non-Color",
+   "cycles_bytes_est": 4194304,
+   "derived": true,
+   "exists": true,
+   "path": "forest/assets/library/textures/vegetation/dandelion_01_nor_gl_1024.png",
+   "px": [
+    1024,
+    1024
+   ]
+  },
+  "dandelion_01_rough_512.png": {
+   "colorspace": "Non-Color",
+   "cycles_bytes_est": 262144,
+   "derived": true,
+   "exists": true,
+   "path": "forest/assets/library/textures/vegetation/dandelion_01_rough_512.png",
+   "px": [
+    512,
+    512
+   ]
+  },
+  "dry_branches_medium_01_diff_1024.png": {
+   "colorspace": "sRGB",
+   "cycles_bytes_est": 4194304,
+   "derived": true,
+   "exists": true,
+   "path": "forest/assets/library/textures/vegetation/dry_branches_medium_01_diff_1024.png",
+   "px": [
+    1024,
+    1024
+   ]
+  },
+  "dry_branches_medium_01_nor_gl_1024.png": {
+   "colorspace": "Non-Color",
+   "cycles_bytes_est": 4194304,
+   "derived": true,
+   "exists": true,
+   "path": "forest/assets/library/textures/vegetation/dry_branches_medium_01_nor_gl_1024.png",
+   "px": [
+    1024,
+    1024
+   ]
+  },
+  "dry_branches_medium_01_rough_512.png": {
+   "colorspace": "Non-Color",
+   "cycles_bytes_est": 262144,
+   "derived": true,
+   "exists": true,
+   "path": "forest/assets/library/textures/vegetation/dry_branches_medium_01_rough_512.png",
+   "px": [
+    512,
+    512
+   ]
+  },
+  "fern_02_alpha_1024.png": {
+   "colorspace": "Non-Color",
+   "cycles_bytes_est": 1048576,
+   "derived": true,
+   "exists": true,
+   "path": "forest/assets/library/textures/vegetation/fern_02_alpha_1024.png",
+   "px": [
+    1024,
+    1024
+   ]
+  },
+  "fern_02_diff_2048.png": {
+   "colorspace": "sRGB",
+   "cycles_bytes_est": 16777216,
+   "derived": true,
+   "exists": true,
+   "path": "forest/assets/library/textures/vegetation/fern_02_diff_2048.png",
+   "px": [
+    2048,
+    2048
+   ]
+  },
+  "fern_02_nor_gl_2048.png": {
+   "colorspace": "Non-Color",
+   "cycles_bytes_est": 16777216,
+   "derived": true,
+   "exists": true,
+   "path": "forest/assets/library/textures/vegetation/fern_02_nor_gl_2048.png",
+   "px": [
+    2048,
+    2048
+   ]
+  },
+  "fern_02_rough_1024.png": {
+   "colorspace": "Non-Color",
+   "cycles_bytes_est": 1048576,
+   "derived": true,
+   "exists": true,
+   "path": "forest/assets/library/textures/vegetation/fern_02_rough_1024.png",
+   "px": [
+    1024,
+    1024
+   ]
+  },
+  "fir_sapling_branches_diff_2048.png": {
+   "colorspace": "sRGB",
+   "cycles_bytes_est": 16777216,
+   "derived": true,
+   "exists": true,
+   "path": "forest/assets/library/textures/vegetation/fir_sapling_branches_diff_2048.png",
+   "px": [
+    2048,
+    2048
+   ]
+  },
+  "fir_sapling_branches_disp_1024.png": {
+   "colorspace": "Non-Color",
+   "cycles_bytes_est": 1048576,
+   "derived": true,
+   "exists": true,
+   "path": "forest/assets/library/textures/vegetation/fir_sapling_branches_disp_1024.png",
+   "px": [
+    1024,
+    1024
+   ]
+  },
+  "fir_sapling_branches_nor_gl_2048.png": {
+   "colorspace": "Non-Color",
+   "cycles_bytes_est": 16777216,
+   "derived": true,
+   "exists": true,
+   "path": "forest/assets/library/textures/vegetation/fir_sapling_branches_nor_gl_2048.png",
+   "px": [
+    2048,
+    2048
+   ]
+  },
+  "fir_sapling_branches_rough_1024.png": {
+   "colorspace": "Non-Color",
+   "cycles_bytes_est": 1048576,
+   "derived": true,
+   "exists": true,
+   "path": "forest/assets/library/textures/vegetation/fir_sapling_branches_rough_1024.png",
+   "px": [
+    1024,
+    1024
+   ]
+  },
+  "fir_sapling_twigs_alpha_1024.png": {
+   "colorspace": "Non-Color",
+   "cycles_bytes_est": 1048576,
+   "derived": true,
+   "exists": true,
+   "path": "forest/assets/library/textures/vegetation/fir_sapling_twigs_alpha_1024.png",
+   "px": [
+    1024,
+    1024
+   ]
+  },
+  "fir_sapling_twigs_diff_2048.png": {
+   "colorspace": "sRGB",
+   "cycles_bytes_est": 16777216,
+   "derived": true,
+   "exists": true,
+   "path": "forest/assets/library/textures/vegetation/fir_sapling_twigs_diff_2048.png",
+   "px": [
+    2048,
+    2048
+   ]
+  },
+  "fir_sapling_twigs_mask_1024.png": {
+   "colorspace": "Non-Color",
+   "cycles_bytes_est": 1048576,
+   "derived": true,
+   "exists": true,
+   "path": "forest/assets/library/textures/vegetation/fir_sapling_twigs_mask_1024.png",
+   "px": [
+    1024,
+    1024
+   ]
+  },
+  "fir_sapling_twigs_nor_gl_2048.png": {
+   "colorspace": "Non-Color",
+   "cycles_bytes_est": 16777216,
+   "derived": true,
+   "exists": true,
+   "path": "forest/assets/library/textures/vegetation/fir_sapling_twigs_nor_gl_2048.png",
+   "px": [
+    2048,
+    2048
+   ]
+  },
+  "fir_sapling_twigs_rough_1024.png": {
+   "colorspace": "Non-Color",
+   "cycles_bytes_est": 1048576,
+   "derived": true,
+   "exists": true,
+   "path": "forest/assets/library/textures/vegetation/fir_sapling_twigs_rough_1024.png",
+   "px": [
+    1024,
+    1024
+   ]
+  },
+  "moss_01_alpha_1024.png": {
+   "colorspace": "Non-Color",
+   "cycles_bytes_est": 1048576,
+   "derived": true,
+   "exists": true,
+   "path": "forest/assets/library/textures/vegetation/moss_01_alpha_1024.png",
+   "px": [
+    1024,
+    1024
+   ]
+  },
+  "moss_01_diff_1024.png": {
+   "colorspace": "sRGB",
+   "cycles_bytes_est": 4194304,
+   "derived": true,
+   "exists": true,
+   "path": "forest/assets/library/textures/vegetation/moss_01_diff_1024.png",
+   "px": [
+    1024,
+    1024
+   ]
+  },
+  "moss_01_nor_gl_1024.png": {
+   "colorspace": "Non-Color",
+   "cycles_bytes_est": 4194304,
+   "derived": true,
+   "exists": true,
+   "path": "forest/assets/library/textures/vegetation/moss_01_nor_gl_1024.png",
+   "px": [
+    1024,
+    1024
+   ]
+  },
+  "moss_01_rough_512.png": {
+   "colorspace": "Non-Color",
+   "cycles_bytes_est": 262144,
+   "derived": true,
+   "exists": true,
+   "path": "forest/assets/library/textures/vegetation/moss_01_rough_512.png",
+   "px": [
+    512,
+    512
+   ]
+  },
+  "nettle_plant_alpha_1024.png": {
+   "colorspace": "Non-Color",
+   "cycles_bytes_est": 1048576,
+   "derived": true,
+   "exists": true,
+   "path": "forest/assets/library/textures/vegetation/nettle_plant_alpha_1024.png",
+   "px": [
+    1024,
+    1024
+   ]
+  },
+  "nettle_plant_diff_1024.png": {
+   "colorspace": "sRGB",
+   "cycles_bytes_est": 4194304,
+   "derived": true,
+   "exists": true,
+   "path": "forest/assets/library/textures/vegetation/nettle_plant_diff_1024.png",
+   "px": [
+    1024,
+    1024
+   ]
+  },
+  "nettle_plant_dry_diff_1024.png": {
+   "colorspace": "sRGB",
+   "cycles_bytes_est": 4194304,
+   "derived": true,
+   "exists": true,
+   "path": "forest/assets/library/textures/vegetation/nettle_plant_dry_diff_1024.png",
+   "px": [
+    1024,
+    1024
+   ]
+  },
+  "nettle_plant_nor_gl_1024.png": {
+   "colorspace": "Non-Color",
+   "cycles_bytes_est": 4194304,
+   "derived": true,
+   "exists": true,
+   "path": "forest/assets/library/textures/vegetation/nettle_plant_nor_gl_1024.png",
+   "px": [
+    1024,
+    1024
+   ]
+  },
+  "nettle_plant_rough_512.png": {
+   "colorspace": "Non-Color",
+   "cycles_bytes_est": 262144,
+   "derived": true,
+   "exists": true,
+   "path": "forest/assets/library/textures/vegetation/nettle_plant_rough_512.png",
+   "px": [
+    512,
+    512
+   ]
+  },
+  "pine_sapling_small_bark_diff_2048.png": {
+   "colorspace": "sRGB",
+   "cycles_bytes_est": 16777216,
+   "derived": true,
+   "exists": true,
+   "path": "forest/assets/library/textures/vegetation/pine_sapling_small_bark_diff_2048.png",
+   "px": [
+    2048,
+    2048
+   ]
+  },
+  "pine_sapling_small_bark_disp_1024.png": {
+   "colorspace": "Non-Color",
+   "cycles_bytes_est": 1048576,
+   "derived": true,
+   "exists": true,
+   "path": "forest/assets/library/textures/vegetation/pine_sapling_small_bark_disp_1024.png",
+   "px": [
+    1024,
+    1024
+   ]
+  },
+  "pine_sapling_small_bark_nor_gl_2048.png": {
+   "colorspace": "Non-Color",
+   "cycles_bytes_est": 16777216,
+   "derived": true,
+   "exists": true,
+   "path": "forest/assets/library/textures/vegetation/pine_sapling_small_bark_nor_gl_2048.png",
+   "px": [
+    2048,
+    2048
+   ]
+  },
+  "pine_sapling_small_bark_rough_1024.png": {
+   "colorspace": "Non-Color",
+   "cycles_bytes_est": 1048576,
+   "derived": true,
+   "exists": true,
+   "path": "forest/assets/library/textures/vegetation/pine_sapling_small_bark_rough_1024.png",
+   "px": [
+    1024,
+    1024
+   ]
+  },
+  "pine_sapling_small_twig_alpha_1024.png": {
+   "colorspace": "Non-Color",
+   "cycles_bytes_est": 1048576,
+   "derived": true,
+   "exists": true,
+   "path": "forest/assets/library/textures/vegetation/pine_sapling_small_twig_alpha_1024.png",
+   "px": [
+    1024,
+    1024
+   ]
+  },
+  "pine_sapling_small_twig_diff_2048.png": {
+   "colorspace": "sRGB",
+   "cycles_bytes_est": 16777216,
+   "derived": true,
+   "exists": true,
+   "path": "forest/assets/library/textures/vegetation/pine_sapling_small_twig_diff_2048.png",
+   "px": [
+    2048,
+    2048
+   ]
+  },
+  "pine_sapling_small_twig_mask_1024.png": {
+   "colorspace": "sRGB",
+   "cycles_bytes_est": 1048576,
+   "derived": true,
+   "exists": true,
+   "path": "forest/assets/library/textures/vegetation/pine_sapling_small_twig_mask_1024.png",
+   "px": [
+    1024,
+    1024
+   ]
+  },
+  "pine_sapling_small_twig_nor_gl_2048.png": {
+   "colorspace": "Non-Color",
+   "cycles_bytes_est": 16777216,
+   "derived": true,
+   "exists": true,
+   "path": "forest/assets/library/textures/vegetation/pine_sapling_small_twig_nor_gl_2048.png",
+   "px": [
+    2048,
+    2048
+   ]
+  },
+  "pine_sapling_small_twig_rough_1024.png": {
+   "colorspace": "Non-Color",
+   "cycles_bytes_est": 1048576,
+   "derived": true,
+   "exists": true,
+   "path": "forest/assets/library/textures/vegetation/pine_sapling_small_twig_rough_1024.png",
+   "px": [
+    1024,
+    1024
+   ]
+  },
+  "root_cluster_02_diff_1024.png": {
+   "colorspace": "sRGB",
+   "cycles_bytes_est": 4194304,
+   "derived": true,
+   "exists": true,
+   "path": "forest/assets/library/textures/vegetation/root_cluster_02_diff_1024.png",
+   "px": [
+    1024,
+    1024
+   ]
+  },
+  "root_cluster_02_nor_gl_1024.png": {
+   "colorspace": "Non-Color",
+   "cycles_bytes_est": 4194304,
+   "derived": true,
+   "exists": true,
+   "path": "forest/assets/library/textures/vegetation/root_cluster_02_nor_gl_1024.png",
+   "px": [
+    1024,
+    1024
+   ]
+  },
+  "root_cluster_02_rough_512.png": {
+   "colorspace": "Non-Color",
+   "cycles_bytes_est": 262144,
+   "derived": true,
+   "exists": true,
+   "path": "forest/assets/library/textures/vegetation/root_cluster_02_rough_512.png",
+   "px": [
+    512,
+    512
+   ]
+  },
+  "shrub_02_alpha_1024.png": {
+   "colorspace": "Non-Color",
+   "cycles_bytes_est": 1048576,
+   "derived": true,
+   "exists": true,
+   "path": "forest/assets/library/textures/vegetation/shrub_02_alpha_1024.png",
+   "px": [
+    1024,
+    1024
+   ]
+  },
+  "shrub_02_diff_2048.png": {
+   "colorspace": "sRGB",
+   "cycles_bytes_est": 16777216,
+   "derived": true,
+   "exists": true,
+   "path": "forest/assets/library/textures/vegetation/shrub_02_diff_2048.png",
+   "px": [
+    2048,
+    2048
+   ]
+  },
+  "shrub_02_mask_1024.png": {
+   "colorspace": "Non-Color",
+   "cycles_bytes_est": 1048576,
+   "derived": true,
+   "exists": true,
+   "path": "forest/assets/library/textures/vegetation/shrub_02_mask_1024.png",
+   "px": [
+    1024,
+    1024
+   ]
+  },
+  "shrub_02_nor_gl_2048.png": {
+   "colorspace": "Non-Color",
+   "cycles_bytes_est": 16777216,
+   "derived": true,
+   "exists": true,
+   "path": "forest/assets/library/textures/vegetation/shrub_02_nor_gl_2048.png",
+   "px": [
+    2048,
+    2048
+   ]
+  },
+  "shrub_02_rough_1024.png": {
+   "colorspace": "Non-Color",
+   "cycles_bytes_est": 1048576,
+   "derived": true,
+   "exists": true,
+   "path": "forest/assets/library/textures/vegetation/shrub_02_rough_1024.png",
+   "px": [
+    1024,
+    1024
+   ]
+  },
+  "shrub_03_alpha_1024.png": {
+   "colorspace": "Non-Color",
+   "cycles_bytes_est": 1048576,
+   "derived": true,
+   "exists": true,
+   "path": "forest/assets/library/textures/vegetation/shrub_03_alpha_1024.png",
+   "px": [
+    1024,
+    1024
+   ]
+  },
+  "shrub_03_diff_1024.png": {
+   "colorspace": "sRGB",
+   "cycles_bytes_est": 4194304,
+   "derived": true,
+   "exists": true,
+   "path": "forest/assets/library/textures/vegetation/shrub_03_diff_1024.png",
+   "px": [
+    1024,
+    1024
+   ]
+  },
+  "shrub_03_nor_gl_1024.png": {
+   "colorspace": "Non-Color",
+   "cycles_bytes_est": 4194304,
+   "derived": true,
+   "exists": true,
+   "path": "forest/assets/library/textures/vegetation/shrub_03_nor_gl_1024.png",
+   "px": [
+    1024,
+    1024
+   ]
+  },
+  "shrub_03_rough_512.png": {
+   "colorspace": "Non-Color",
+   "cycles_bytes_est": 262144,
+   "derived": true,
+   "exists": true,
+   "path": "forest/assets/library/textures/vegetation/shrub_03_rough_512.png",
+   "px": [
+    512,
+    512
+   ]
+  },
+  "shrub_04_alpha_1024.png": {
+   "colorspace": "Non-Color",
+   "cycles_bytes_est": 1048576,
+   "derived": true,
+   "exists": true,
+   "path": "forest/assets/library/textures/vegetation/shrub_04_alpha_1024.png",
+   "px": [
+    1024,
+    1024
+   ]
+  },
+  "shrub_04_diff_1024.png": {
+   "colorspace": "sRGB",
+   "cycles_bytes_est": 4194304,
+   "derived": true,
+   "exists": true,
+   "path": "forest/assets/library/textures/vegetation/shrub_04_diff_1024.png",
+   "px": [
+    1024,
+    1024
+   ]
+  },
+  "shrub_04_mask_512.png": {
+   "colorspace": "sRGB",
+   "cycles_bytes_est": 262144,
+   "derived": true,
+   "exists": true,
+   "path": "forest/assets/library/textures/vegetation/shrub_04_mask_512.png",
+   "px": [
+    512,
+    512
+   ]
+  },
+  "shrub_04_nor_gl_1024.png": {
+   "colorspace": "Non-Color",
+   "cycles_bytes_est": 4194304,
+   "derived": true,
+   "exists": true,
+   "path": "forest/assets/library/textures/vegetation/shrub_04_nor_gl_1024.png",
+   "px": [
+    1024,
+    1024
+   ]
+  },
+  "shrub_04_rough_512.png": {
+   "colorspace": "Non-Color",
+   "cycles_bytes_est": 262144,
+   "derived": true,
+   "exists": true,
+   "path": "forest/assets/library/textures/vegetation/shrub_04_rough_512.png",
+   "px": [
+    512,
+    512
+   ]
+  },
+  "weed_plant_02_alpha_1024.png": {
+   "colorspace": "Non-Color",
+   "cycles_bytes_est": 1048576,
+   "derived": true,
+   "exists": true,
+   "path": "forest/assets/library/textures/vegetation/weed_plant_02_alpha_1024.png",
+   "px": [
+    1024,
+    1024
+   ]
+  },
+  "weed_plant_02_diff_1024.png": {
+   "colorspace": "sRGB",
+   "cycles_bytes_est": 4194304,
+   "derived": true,
+   "exists": true,
+   "path": "forest/assets/library/textures/vegetation/weed_plant_02_diff_1024.png",
+   "px": [
+    1024,
+    1024
+   ]
+  },
+  "weed_plant_02_nor_gl_1024.png": {
+   "colorspace": "Non-Color",
+   "cycles_bytes_est": 4194304,
+   "derived": true,
+   "exists": true,
+   "path": "forest/assets/library/textures/vegetation/weed_plant_02_nor_gl_1024.png",
+   "px": [
+    1024,
+    1024
+   ]
+  },
+  "weed_plant_02_rough_512.png": {
+   "colorspace": "Non-Color",
+   "cycles_bytes_est": 262144,
+   "derived": true,
+   "exists": true,
+   "path": "forest/assets/library/textures/vegetation/weed_plant_02_rough_512.png",
+   "px": [
+    512,
+    512
+   ]
+  }
+ },
+ "library_blend": "forest/assets/library/vegetation.blend",
+ "manifest": "forest/assets/provenance/vegetation_asset_manifest.json",
+ "parts": {
+  "dandelion_01_a": {
+   "above_step_height": true,
+   "asset": "dandelion_01",
+   "dimensions_m": {
+    "x": 0.2204,
+    "y": 0.2576,
+    "z_max": 0.1618,
+    "z_min": -0.0024
+   },
+   "layer": "L4_forb",
+   "levels": {
+    "L0": {
+     "collection": "SRC_VEG_dandelion_01_a_L0",
+     "deviation": {
+      "max_m": 0.00078,
+      "mean_m": 4e-05,
+      "p95_m": 0.00017
+     },
+     "materials": [
+      "dandelion_01"
+     ],
+     "mesh_sha256": "cf763c90fd425a34f57688b317d75c0aee8464aa63458f237dae3e9ff29e6515",
+     "method": "Decimate collapse (triangulate) of author LOD0",
+     "ratio": 0.50973,
+     "tris": 11999,
+     "verts": 9397
+    },
+    "L1": {
+     "collection": "SRC_VEG_dandelion_01_a_L1",
+     "deviation": {
+      "max_m": 0.01096,
+      "mean_m": 0.00163,
+      "p95_m": 0.00467
+     },
+     "materials": [
+      "dandelion_01"
+     ],
+     "mesh_sha256": "dbe0785f71e2cc3c2996561bce057e901aae218ccae70bc97b613f2099116eef",
+     "method": "author LOD2 (dandelion_01_a_LOD2, evaluated)",
+     "tris": 629,
+     "verts": 500
+    }
+   },
+   "part": "dandelion_01_a",
+   "recentre_xy_m": [
+    0.016029,
+    -0.007897
+   ],
+   "source_lod_object": "dandelion_01_a_LOD2",
+   "source_object": "dandelion_01_a_LOD0",
+   "source_tris_evaluated": 23542
+  },
+  "dandelion_01_b": {
+   "above_step_height": false,
+   "asset": "dandelion_01",
+   "dimensions_m": {
+    "x": 0.2018,
+    "y": 0.2179,
+    "z_max": 0.1117,
+    "z_min": -0.0022
+   },
+   "layer": "L4_forb",
+   "levels": {
+    "L0": {
+     "collection": "SRC_VEG_dandelion_01_b_L0",
+     "deviation": {
+      "max_m": 0.0006,
+      "mean_m": 4e-05,
+      "p95_m": 0.00015
+     },
+     "materials": [
+      "dandelion_01"
+     ],
+     "mesh_sha256": "4092b455d86bede776de52b87693c27bf1b2ae29512de4f6aee6038f897b2119",
+     "method": "Decimate collapse (triangulate) of author LOD0",
+     "ratio": 0.51374,
+     "tris": 12000,
+     "verts": 9466
+    },
+    "L1": {
+     "collection": "SRC_VEG_dandelion_01_b_L1",
+     "deviation": {
+      "max_m": 0.00941,
+      "mean_m": 0.00142,
+      "p95_m": 0.0044
+     },
+     "materials": [
+      "dandelion_01"
+     ],
+     "mesh_sha256": "393521b5e3c59484daddc2b6944ff8a5fa16e9a9c3771722b06426aa3815b1a7",
+     "method": "author LOD2 (dandelion_01_b_LOD2, evaluated)",
+     "tris": 619,
+     "verts": 489
+    }
+   },
+   "part": "dandelion_01_b",
+   "recentre_xy_m": [
+    1.025398,
+    0.006647
+   ],
+   "source_lod_object": "dandelion_01_b_LOD2",
+   "source_object": "dandelion_01_b_LOD0",
+   "source_tris_evaluated": 23358
+  },
+  "dandelion_01_c": {
+   "above_step_height": false,
+   "asset": "dandelion_01",
+   "dimensions_m": {
+    "x": 0.1699,
+    "y": 0.1671,
+    "z_max": 0.0988,
+    "z_min": -0.0021
+   },
+   "layer": "L4_forb",
+   "levels": {
+    "L0": {
+     "collection": "SRC_VEG_dandelion_01_c_L0",
+     "materials": [
+      "dandelion_01"
+     ],
+     "mesh_sha256": "cc4280825f5a41d87fa3f0dd6c590ca1e33dc3e2e3e645614793965e0565909f",
+     "method": "author LOD0 (evaluated)",
+     "ratio": 1.0,
+     "tris": 3180,
+     "verts": 2099
+    },
+    "L1": {
+     "collection": "SRC_VEG_dandelion_01_c_L1",
+     "deviation": {
+      "max_m": 0.00647,
+      "mean_m": 0.0008,
+      "p95_m": 0.00267
+     },
+     "materials": [
+      "dandelion_01"
+     ],
+     "mesh_sha256": "64caadb44485167c6bd31e56f80e49ca450d82c6d1d0feb80a6b7fc0fdb02e59",
+     "method": "author LOD2 (dandelion_01_c_LOD2, evaluated)",
+     "tris": 326,
+     "verts": 275
+    }
+   },
+   "part": "dandelion_01_c",
+   "recentre_xy_m": [
+    1.993984,
+    -0.004135
+   ],
+   "source_lod_object": "dandelion_01_c_LOD2",
+   "source_object": "dandelion_01_c_LOD0",
+   "source_tris_evaluated": 3180
+  },
+  "dandelion_01_d": {
+   "above_step_height": false,
+   "asset": "dandelion_01",
+   "dimensions_m": {
+    "x": 0.1221,
+    "y": 0.1435,
+    "z_max": 0.0536,
+    "z_min": -0.0019
+   },
+   "layer": "L4_forb",
+   "levels": {
+    "L0": {
+     "collection": "SRC_VEG_dandelion_01_d_L0",
+     "materials": [
+      "dandelion_01"
+     ],
+     "mesh_sha256": "d226c398d3f842341b605049f727f74b2cf31f51c67a848caf643053821aba02",
+     "method": "author LOD0 (evaluated)",
+     "ratio": 1.0,
+     "tris": 2604,
+     "verts": 1665
+    },
+    "L1": {
+     "collection": "SRC_VEG_dandelion_01_d_L1",
+     "deviation": {
+      "max_m": 0.00516,
+      "mean_m": 0.00074,
+      "p95_m": 0.00266
+     },
+     "materials": [
+      "dandelion_01"
+     ],
+     "mesh_sha256": "451b0e6f891378ed2371e598baf942a37a3e74a6cc0e411c235e775494fd137f",
+     "method": "author LOD2 (dandelion_01_d_LOD2, evaluated)",
+     "tris": 302,
+     "verts": 239
+    }
+   },
+   "part": "dandelion_01_d",
+   "recentre_xy_m": [
+    2.991313,
+    -0.015993
+   ],
+   "source_lod_object": "dandelion_01_d_LOD2",
+   "source_object": "dandelion_01_d_LOD0",
+   "source_tris_evaluated": 2604
+  },
+  "dandelion_01_e": {
+   "above_step_height": false,
+   "asset": "dandelion_01",
+   "dimensions_m": {
+    "x": 0.2139,
+    "y": 0.2053,
+    "z_max": 0.0391,
+    "z_min": -0.0084
+   },
+   "layer": "L4_forb",
+   "levels": {
+    "L0": {
+     "collection": "SRC_VEG_dandelion_01_e_L0",
+     "materials": [
+      "dandelion_01"
+     ],
+     "mesh_sha256": "bc3783fb14173b3a1b386e32954ffc21f57e594e281e7948580b6b09004d90a6",
+     "method": "author LOD0 (evaluated)",
+     "ratio": 1.0,
+     "tris": 2080,
+     "verts": 1355
+    },
+    "L1": {
+     "collection": "SRC_VEG_dandelion_01_e_L1",
+     "deviation": {
+      "max_m": 0.00579,
+      "mean_m": 0.00067,
+      "p95_m": 0.00217
+     },
+     "materials": [
+      "dandelion_01"
+     ],
+     "mesh_sha256": "24e6c98efbba084e27002fbddc15d72a981e0d9a30607e52d62bf3614272197f",
+     "method": "author LOD2 (dandelion_01_e_LOD2, evaluated)",
+     "tris": 280,
+     "verts": 243
+    }
+   },
+   "part": "dandelion_01_e",
+   "recentre_xy_m": [
+    4.013216,
+    0.012992
+   ],
+   "source_lod_object": "dandelion_01_e_LOD2",
+   "source_object": "dandelion_01_e_LOD0",
+   "source_tris_evaluated": 2080
+  },
+  "dry_branches_a": {
+   "above_step_height": true,
+   "asset": "dry_branches_medium_01",
+   "dimensions_m": {
+    "x": 0.3231,
+    "y": 1.2992,
+    "z_max": 0.3245,
+    "z_min": -0.0165
+   },
+   "layer": "L2_debris",
+   "levels": {
+    "L0": {
+     "collection": "SRC_VEG_dry_branches_a_L0",
+     "materials": [
+      "dry_branches_medium_01"
+     ],
+     "mesh_sha256": "20b49de1963f54e32cb581952d20d09c0be7558e10e5b8fe6e459015ae97d458",
+     "method": "author LOD0 (evaluated)",
+     "ratio": 1.0,
+     "tris": 5933,
+     "verts": 2969
+    },
+    "L1": {
+     "collection": "SRC_VEG_dry_branches_a_L1",
+     "deviation": {
+      "max_m": 0.00599,
+      "mean_m": 0.00074,
+      "p95_m": 0.00182
+     },
+     "materials": [
+      "dry_branches_medium_01"
+     ],
+     "mesh_sha256": "5de3da9b3da60a05572f3c12a8c70add1a5df14a99e71de7a7ef7dc48822cb7c",
+     "method": "Decimate collapse (triangulate) of L0",
+     "ratio": 0.25,
+     "tris": 1483,
+     "verts": 744
+    }
+   },
+   "part": "dry_branches_a",
+   "recentre_xy_m": [
+    0.385906,
+    -0.040254
+   ],
+   "source_lod_object": null,
+   "source_object": "dry_branches_medium_01_a",
+   "source_tris_evaluated": 5933
+  },
+  "dry_branches_b": {
+   "above_step_height": false,
+   "asset": "dry_branches_medium_01",
+   "dimensions_m": {
+    "x": 0.1512,
+    "y": 1.0385,
+    "z_max": 0.1401,
+    "z_min": -0.0018
+   },
+   "layer": "L2_debris",
+   "levels": {
+    "L0": {
+     "collection": "SRC_VEG_dry_branches_b_L0",
+     "materials": [
+      "dry_branches_medium_01"
+     ],
+     "mesh_sha256": "4476a2c9952275043a831449d50e8f41647687db3504bc27f7c92b76889461b8",
+     "method": "author LOD0 (evaluated)",
+     "ratio": 1.0,
+     "tris": 5254,
+     "verts": 2629
+    },
+    "L1": {
+     "collection": "SRC_VEG_dry_branches_b_L1",
+     "deviation": {
+      "max_m": 0.00721,
+      "mean_m": 0.00075,
+      "p95_m": 0.00193
+     },
+     "materials": [
+      "dry_branches_medium_01"
+     ],
+     "mesh_sha256": "901d0a5d61febf780eb51f3c004ce641e2ae163df3e0803b9ea0bdc0b8f6c323",
+     "method": "Decimate collapse (triangulate) of L0",
+     "ratio": 0.25,
+     "tris": 1312,
+     "verts": 658
+    }
+   },
+   "part": "dry_branches_b",
+   "recentre_xy_m": [
+    -0.032979,
+    0.002181
+   ],
+   "source_lod_object": null,
+   "source_object": "dry_branches_medium_01_b",
+   "source_tris_evaluated": 5254
+  },
+  "dry_branches_c": {
+   "above_step_height": false,
+   "asset": "dry_branches_medium_01",
+   "dimensions_m": {
+    "x": 0.1306,
+    "y": 0.7771,
+    "z_max": 0.1386,
+    "z_min": -0.0046
+   },
+   "layer": "L2_debris",
+   "levels": {
+    "L0": {
+     "collection": "SRC_VEG_dry_branches_c_L0",
+     "materials": [
+      "dry_branches_medium_01"
+     ],
+     "mesh_sha256": "bfd242c053de7738bb8c3b1ca4a88180d1ad508683dc1c4c25d7a21ffbcfb922",
+     "method": "author LOD0 (evaluated)",
+     "ratio": 1.0,
+     "tris": 5616,
+     "verts": 2810
+    },
+    "L1": {
+     "collection": "SRC_VEG_dry_branches_c_L1",
+     "deviation": {
+      "max_m": 0.00493,
+      "mean_m": 0.00064,
+      "p95_m": 0.00176
+     },
+     "materials": [
+      "dry_branches_medium_01"
+     ],
+     "mesh_sha256": "abc8c5e3aa5c5d0c45aaf4d92a21e9ff6240c3939fe9913b9a47d4492eb7acbc",
+     "method": "Decimate collapse (triangulate) of L0",
+     "ratio": 0.25,
+     "tris": 1404,
+     "verts": 704
+    }
+   },
+   "part": "dry_branches_c",
+   "recentre_xy_m": [
+    -0.446764,
+    -0.067048
+   ],
+   "source_lod_object": null,
+   "source_object": "dry_branches_medium_01_c",
+   "source_tris_evaluated": 5616
+  },
+  "fern_02_a": {
+   "above_step_height": true,
+   "asset": "fern_02",
+   "dimensions_m": {
+    "x": 0.5519,
+    "y": 0.6134,
+    "z_max": 0.258,
+    "z_min": -0.0288
+   },
+   "layer": "L5_fern",
+   "levels": {
+    "L0": {
+     "collection": "SRC_VEG_fern_02_a_L0",
+     "materials": [
+      "fern_02"
+     ],
+     "mesh_sha256": "1ae64cbc5cba37fe7bac5542bdc9517907dcf0be7d5a02adbb40cc613bb303ba",
+     "method": "author LOD0 (evaluated)",
+     "ratio": 1.0,
+     "tris": 784,
+     "verts": 525
+    },
+    "L1": {
+     "collection": "SRC_VEG_fern_02_a_L1",
+     "deviation": {
+      "max_m": 0.01407,
+      "mean_m": 0.00239,
+      "p95_m": 0.00634
+     },
+     "materials": [
+      "fern_02"
+     ],
+     "mesh_sha256": "070321bcc2c387e57670e052802a18d42d5cb605e4bef6673a7f3109457c37d5",
+     "method": "Decimate collapse (triangulate) of L0",
+     "ratio": 0.25,
+     "tris": 195,
+     "verts": 171
+    }
+   },
+   "part": "fern_02_a",
+   "recentre_xy_m": [
+    0.021687,
+    0.995443
+   ],
+   "source_lod_object": null,
+   "source_object": "fern_02_a",
+   "source_tris_evaluated": 784
+  },
+  "fern_02_b": {
+   "above_step_height": true,
+   "asset": "fern_02",
+   "dimensions_m": {
+    "x": 0.9897,
+    "y": 0.8937,
+    "z_max": 0.3972,
+    "z_min": -0.0305
+   },
+   "layer": "L5_fern",
+   "levels": {
+    "L0": {
+     "collection": "SRC_VEG_fern_02_b_L0",
+     "materials": [
+      "fern_02"
+     ],
+     "mesh_sha256": "aee4d77388f45c23df9de719101db05355112a2c10a858c9f075ffdaecdc62ff",
+     "method": "author LOD0 (evaluated)",
+     "ratio": 1.0,
+     "tris": 2384,
+     "verts": 1590
+    },
+    "L1": {
+     "collection": "SRC_VEG_fern_02_b_L1",
+     "deviation": {
+      "max_m": 0.01949,
+      "mean_m": 0.00279,
+      "p95_m": 0.0076
+     },
+     "materials": [
+      "fern_02"
+     ],
+     "mesh_sha256": "259590c16b99e64c91df5c23510354d5c80115874eda417394e59d09e3c5b655",
+     "method": "Decimate collapse (triangulate) of L0",
+     "ratio": 0.25,
+     "tris": 596,
+     "verts": 521
+    }
+   },
+   "part": "fern_02_b",
+   "recentre_xy_m": [
+    0.033269,
+    0.02497
+   ],
+   "source_lod_object": null,
+   "source_object": "fern_02_b",
+   "source_tris_evaluated": 2384
+  },
+  "fern_02_c": {
+   "above_step_height": true,
+   "asset": "fern_02",
+   "dimensions_m": {
+    "x": 0.8743,
+    "y": 0.7652,
+    "z_max": 0.3202,
+    "z_min": -0.0288
+   },
+   "layer": "L5_fern",
+   "levels": {
+    "L0": {
+     "collection": "SRC_VEG_fern_02_c_L0",
+     "materials": [
+      "fern_02"
+     ],
+     "mesh_sha256": "d0413ba4a52a801b32cf5c2db47dd75e9cace80761b6cf79b8935553fa7287ea",
+     "method": "author LOD0 (evaluated)",
+     "ratio": 1.0,
+     "tris": 2248,
+     "verts": 1500
+    },
+    "L1": {
+     "collection": "SRC_VEG_fern_02_c_L1",
+     "deviation": {
+      "max_m": 0.01385,
+      "mean_m": 0.00253,
+      "p95_m": 0.00666
+     },
+     "materials": [
+      "fern_02"
+     ],
+     "mesh_sha256": "4182d5a90a090373b1d79ee0aa3de8d0b2356a8879a921a8d4c5e41efe6207e1",
+     "method": "Decimate collapse (triangulate) of L0",
+     "ratio": 0.25,
+     "tris": 561,
+     "verts": 489
+    }
+   },
+   "part": "fern_02_c",
+   "recentre_xy_m": [
+    -1.007224,
+    -0.034669
+   ],
+   "source_lod_object": null,
+   "source_object": "fern_02_c",
+   "source_tris_evaluated": 2248
+  },
+  "fern_02_d": {
+   "above_step_height": true,
+   "asset": "fern_02",
+   "dimensions_m": {
+    "x": 0.5728,
+    "y": 0.5933,
+    "z_max": 0.1995,
+    "z_min": -0.0136
+   },
+   "layer": "L5_fern",
+   "levels": {
+    "L0": {
+     "collection": "SRC_VEG_fern_02_d_L0",
+     "materials": [
+      "fern_02"
+     ],
+     "mesh_sha256": "f1d193439cff9d096e2694bc3fbbbc0879952fc65b2dc9c1766a37757503afaa",
+     "method": "author LOD0 (evaluated)",
+     "ratio": 1.0,
+     "tris": 816,
+     "verts": 545
+    },
+    "L1": {
+     "collection": "SRC_VEG_fern_02_d_L1",
+     "deviation": {
+      "max_m": 0.01322,
+      "mean_m": 0.00237,
+      "p95_m": 0.00596
+     },
+     "materials": [
+      "fern_02"
+     ],
+     "mesh_sha256": "e3b63914245e7c4ec90d8b0f3c32aca07e5e7cd0be13be9447ffae93df6b08d9",
+     "method": "Decimate collapse (triangulate) of L0",
+     "ratio": 0.25,
+     "tris": 203,
+     "verts": 176
+    }
+   },
+   "part": "fern_02_d",
+   "recentre_xy_m": [
+    -0.995611,
+    0.944502
+   ],
+   "source_lod_object": null,
+   "source_object": "fern_02_d",
+   "source_tris_evaluated": 816
+  },
+  "fir_sapling_a": {
+   "above_step_height": true,
+   "asset": "fir_sapling",
+   "dimensions_m": {
+    "x": 0.8611,
+    "y": 0.8219,
+    "z_max": 1.293,
+    "z_min": -0.0083
+   },
+   "layer": "L7_sapling",
+   "levels": {
+    "L0": {
+     "collection": "SRC_VEG_fir_sapling_a_L0",
+     "deviation": {
+      "max_m": 0.0064,
+      "mean_m": 0.00074,
+      "p95_m": 0.00158
+     },
+     "materials": [
+      "fir_sapling_branches",
+      "fir_sapling_twigs"
+     ],
+     "mesh_sha256": "ba656cfa2d7a13e8548d437a377ba07da28697be29382403d689addf14eb615b",
+     "method": "Decimate collapse (triangulate) of author LOD0",
+     "ratio": 0.19059,
+     "tris": 30000,
+     "verts": 65144
+    },
+    "L1": {
+     "collection": "SRC_VEG_fir_sapling_a_L1",
+     "deviation": {
+      "max_m": 0.12547,
+      "mean_m": 0.0074,
+      "p95_m": 0.04034
+     },
+     "materials": [
+      "fir_sapling_branches",
+      "fir_sapling_twigs"
+     ],
+     "mesh_sha256": "ba2b8ea468ccaa94d7e068e60b96b19016f6758080305db32652b0f4626aab67",
+     "method": "Decimate collapse (triangulate) of L0",
+     "ratio": 0.25,
+     "tris": 7500,
+     "verts": 43042
+    }
+   },
+   "part": "fir_sapling_a",
+   "recentre_xy_m": [
+    0.006384,
+    -0.015088
+   ],
+   "source_lod_object": null,
+   "source_object": "fir_sapling_a",
+   "source_tris_evaluated": 157402
+  },
+  "fir_sapling_b": {
+   "above_step_height": true,
+   "asset": "fir_sapling",
+   "dimensions_m": {
+    "x": 0.6397,
+    "y": 0.8173,
+    "z_max": 0.9512,
+    "z_min": -0.0004
+   },
+   "layer": "L7_sapling",
+   "levels": {
+    "L0": {
+     "collection": "SRC_VEG_fir_sapling_b_L0",
+     "deviation": {
+      "max_m": 0.0061,
+      "mean_m": 0.00058,
+      "p95_m": 0.00143
+     },
+     "materials": [
+      "fir_sapling_branches",
+      "fir_sapling_twigs"
+     ],
+     "mesh_sha256": "57b15283cfec7a50230ccf2617ad9d2a0bc90b000ed5d20a386119a2ee56990b",
+     "method": "Decimate collapse (triangulate) of author LOD0",
+     "ratio": 0.19884,
+     "tris": 30000,
+     "verts": 63695
+    },
+    "L1": {
+     "collection": "SRC_VEG_fir_sapling_b_L1",
+     "deviation": {
+      "max_m": 0.09715,
+      "mean_m": 0.00756,
+      "p95_m": 0.04
+     },
+     "materials": [
+      "fir_sapling_branches",
+      "fir_sapling_twigs"
+     ],
+     "mesh_sha256": "e8acd2b21cc61acdee364961b029901edce817af277ef5c3fd3d5617eb1130f6",
+     "method": "Decimate collapse (triangulate) of L0",
+     "ratio": 0.25,
+     "tris": 7500,
+     "verts": 41598
+    }
+   },
+   "part": "fir_sapling_b",
+   "recentre_xy_m": [
+    -0.994196,
+    -0.021602
+   ],
+   "source_lod_object": null,
+   "source_object": "fir_sapling_b",
+   "source_tris_evaluated": 150876
+  },
+  "fir_sapling_c": {
+   "above_step_height": true,
+   "asset": "fir_sapling",
+   "dimensions_m": {
+    "x": 0.6223,
+    "y": 0.634,
+    "z_max": 0.7358,
+    "z_min": -0.0004
+   },
+   "layer": "L7_sapling",
+   "levels": {
+    "L0": {
+     "collection": "SRC_VEG_fir_sapling_c_L0",
+     "deviation": {
+      "max_m": 0.03773,
+      "mean_m": 0.00044,
+      "p95_m": 0.00109
+     },
+     "materials": [
+      "fir_sapling_branches",
+      "fir_sapling_twigs"
+     ],
+     "mesh_sha256": "154db72944914e959e066de99a163a32eac4105b9740ab6b0f45f129c85e6e49",
+     "method": "Decimate collapse (triangulate) of author LOD0",
+     "ratio": 0.24049,
+     "tris": 30000,
+     "verts": 57823
+    },
+    "L1": {
+     "collection": "SRC_VEG_fir_sapling_c_L1",
+     "deviation": {
+      "max_m": 0.08258,
+      "mean_m": 0.00532,
+      "p95_m": 0.03109
+     },
+     "materials": [
+      "fir_sapling_branches",
+      "fir_sapling_twigs"
+     ],
+     "mesh_sha256": "0720277ef6e744ad4009488d1b4e89ff699d17d0174d507224ce6f0b5de0298e",
+     "method": "Decimate collapse (triangulate) of L0",
+     "ratio": 0.25,
+     "tris": 7500,
+     "verts": 35686
+    }
+   },
+   "part": "fir_sapling_c",
+   "recentre_xy_m": [
+    -1.994676,
+    -0.002931
+   ],
+   "source_lod_object": null,
+   "source_object": "fir_sapling_c",
+   "source_tris_evaluated": 124743
+  },
+  "moss_strand_a": {
+   "above_step_height": false,
+   "asset": "moss_01",
+   "dimensions_m": {
+    "x": 0.0142,
+    "y": 0.0159,
+    "z_max": 0.026,
+    "z_min": 0.0
+   },
+   "layer": "L3_moss",
+   "levels": {
+    "L0": {
+     "collection": "SRC_VEG_moss_strand_a_L0",
+     "materials": [
+      "moss_01"
+     ],
+     "mesh_sha256": "f718a867624bb95be2b9a9eb4059be330b256747a5ffdb46eca62aa9391200cd",
+     "method": "author LOD0 (evaluated)",
+     "ratio": 1.0,
+     "tris": 24,
+     "verts": 24
+    },
+    "L1": {
+     "collection": "SRC_VEG_moss_strand_a_L1",
+     "deviation": {
+      "max_m": 0.00483,
+      "mean_m": 0.00119,
+      "p95_m": 0.00325
+     },
+     "materials": [
+      "moss_01"
+     ],
+     "mesh_sha256": "3be39294d73358d828a8aa7fbe9c6c3817352768c7f051c39f9219739582cb90",
+     "method": "author LOD2 (moss_strand_a_LOD2, evaluated)",
+     "tris": 6,
+     "verts": 12
+    }
+   },
+   "part": "moss_strand_a",
+   "recentre_xy_m": [
+    0.001796,
+    -0.00212
+   ],
+   "source_lod_object": "moss_strand_a_LOD2",
+   "source_object": "moss_strand_a_LOD0",
+   "source_tris_evaluated": 24
+  },
+  "moss_strand_b": {
+   "above_step_height": false,
+   "asset": "moss_01",
+   "dimensions_m": {
+    "x": 0.0095,
+    "y": 0.0095,
+    "z_max": 0.0148,
+    "z_min": 0.0
+   },
+   "layer": "L3_moss",
+   "levels": {
+    "L0": {
+     "collection": "SRC_VEG_moss_strand_b_L0",
+     "materials": [
+      "moss_01"
+     ],
+     "mesh_sha256": "a933d67273b152bc118415bfd72fc8cb6a1d8c9731b67d41cdb1384b6b79a2be",
+     "method": "author LOD0 (evaluated)",
+     "ratio": 1.0,
+     "tris": 16,
+     "verts": 16
+    },
+    "L1": {
+     "collection": "SRC_VEG_moss_strand_b_L1",
+     "deviation": {
+      "max_m": 0.00207,
+      "mean_m": 0.00038,
+      "p95_m": 0.002
+     },
+     "materials": [
+      "moss_01"
+     ],
+     "mesh_sha256": "48327aed15fd0538b417a8a85bde3cbd13b561831942d254860705a37bc3b879",
+     "method": "author LOD2 (moss_strand_b_LOD2, evaluated)",
+     "tris": 4,
+     "verts": 8
+    }
+   },
+   "part": "moss_strand_b",
+   "recentre_xy_m": [
+    -0.018346,
+    -0.000322
+   ],
+   "source_lod_object": "moss_strand_b_LOD2",
+   "source_object": "moss_strand_b_LOD0",
+   "source_tris_evaluated": 16
+  },
+  "moss_strand_c": {
+   "above_step_height": false,
+   "asset": "moss_01",
+   "dimensions_m": {
+    "x": 0.0182,
+    "y": 0.014,
+    "z_max": 0.0277,
+    "z_min": -0.0001
+   },
+   "layer": "L3_moss",
+   "levels": {
+    "L0": {
+     "collection": "SRC_VEG_moss_strand_c_L0",
+     "materials": [
+      "moss_01"
+     ],
+     "mesh_sha256": "271e2b3290fa2801815442007fb0737dc6c34c1143304aba047e7fab7730f679",
+     "method": "author LOD0 (evaluated)",
+     "ratio": 1.0,
+     "tris": 24,
+     "verts": 24
+    },
+    "L1": {
+     "collection": "SRC_VEG_moss_strand_c_L1",
+     "deviation": {
+      "max_m": 0.00372,
+      "mean_m": 0.00081,
+      "p95_m": 0.00256
+     },
+     "materials": [
+      "moss_01"
+     ],
+     "mesh_sha256": "794314ba57b9bc0fa7a88b0c1cc47977a0e141d09586eb673e91369655560167",
+     "method": "author LOD2 (moss_strand_c_LOD2, evaluated)",
+     "tris": 6,
+     "verts": 12
+    }
+   },
+   "part": "moss_strand_c",
+   "recentre_xy_m": [
+    -0.034808,
+    -0.002037
+   ],
+   "source_lod_object": "moss_strand_c_LOD2",
+   "source_object": "moss_strand_c_LOD0",
+   "source_tris_evaluated": 24
+  },
+  "moss_strand_d": {
+   "above_step_height": false,
+   "asset": "moss_01",
+   "dimensions_m": {
+    "x": 0.0136,
+    "y": 0.0156,
+    "z_max": 0.0232,
+    "z_min": -0.0035
+   },
+   "layer": "L3_moss",
+   "levels": {
+    "L0": {
+     "collection": "SRC_VEG_moss_strand_d_L0",
+     "materials": [
+      "moss_01"
+     ],
+     "mesh_sha256": "1fc14f47da9e668aaaee152942308c8e4b850314a3a6dff1b0515e8c057d199b",
+     "method": "author LOD0 (evaluated)",
+     "ratio": 1.0,
+     "tris": 16,
+     "verts": 16
+    },
+    "L1": {
+     "collection": "SRC_VEG_moss_strand_d_L1",
+     "deviation": {
+      "max_m": 0.00418,
+      "mean_m": 0.00106,
+      "p95_m": 0.00296
+     },
+     "materials": [
+      "moss_01"
+     ],
+     "mesh_sha256": "9cfc8ab2ceae7712738499ff87a60c14379f568530ab3359a3eea503328bda9e",
+     "method": "author LOD2 (moss_strand_d_LOD2, evaluated)",
+     "tris": 4,
+     "verts": 8
+    }
+   },
+   "part": "moss_strand_d",
+   "recentre_xy_m": [
+    -0.053883,
+    0.001033
+   ],
+   "source_lod_object": "moss_strand_d_LOD2",
+   "source_object": "moss_strand_d_LOD0",
+   "source_tris_evaluated": 16
+  },
+  "moss_strand_e": {
+   "above_step_height": false,
+   "asset": "moss_01",
+   "dimensions_m": {
+    "x": 0.0112,
+    "y": 0.0127,
+    "z_max": 0.0216,
+    "z_min": 0.0
+   },
+   "layer": "L3_moss",
+   "levels": {
+    "L0": {
+     "collection": "SRC_VEG_moss_strand_e_L0",
+     "materials": [
+      "moss_01"
+     ],
+     "mesh_sha256": "986e7c46e7aad5fae5e4e586773d1a4c5f3c0a46dc34ceb582f3c5fa459b04e6",
+     "method": "author LOD0 (evaluated)",
+     "ratio": 1.0,
+     "tris": 20,
+     "verts": 19
+    },
+    "L1": {
+     "collection": "SRC_VEG_moss_strand_e_L1",
+     "deviation": {
+      "max_m": 0.00276,
+      "mean_m": 0.00097,
+      "p95_m": 0.00275
+     },
+     "materials": [
+      "moss_01"
+     ],
+     "mesh_sha256": "3408d3cdc6ae730487c8a952c088db9df5153cd7dd056ab7b6a0b0ae5955713e",
+     "method": "author LOD2 (moss_strand_e_LOD2, evaluated)",
+     "tris": 4,
+     "verts": 8
+    }
+   },
+   "part": "moss_strand_e",
+   "recentre_xy_m": [
+    -0.078932,
+    0.001698
+   ],
+   "source_lod_object": "moss_strand_e_LOD2",
+   "source_object": "moss_strand_e_LOD0",
+   "source_tris_evaluated": 20
+  },
+  "moss_strand_f": {
+   "above_step_height": false,
+   "asset": "moss_01",
+   "dimensions_m": {
+    "x": 0.0128,
+    "y": 0.013,
+    "z_max": 0.0301,
+    "z_min": 0.0
+   },
+   "layer": "L3_moss",
+   "levels": {
+    "L0": {
+     "collection": "SRC_VEG_moss_strand_f_L0",
+     "materials": [
+      "moss_01"
+     ],
+     "mesh_sha256": "c45876e4c6f6c7a8c698830a8e7ac5bb510596344e542fa47b286cf2692ba172",
+     "method": "author LOD0 (evaluated)",
+     "ratio": 1.0,
+     "tris": 20,
+     "verts": 19
+    },
+    "L1": {
+     "collection": "SRC_VEG_moss_strand_f_L1",
+     "deviation": {
+      "max_m": 0.00273,
+      "mean_m": 0.00103,
+      "p95_m": 0.0025
+     },
+     "materials": [
+      "moss_01"
+     ],
+     "mesh_sha256": "a44cbfb7866f9e64a107f47c22f1c1c065b74a0ea31685954637df79354aa2ff",
+     "method": "author LOD2 (moss_strand_f_LOD2, evaluated)",
+     "tris": 4,
+     "verts": 8
+    }
+   },
+   "part": "moss_strand_f",
+   "recentre_xy_m": [
+    -0.096646,
+    -0.000172
+   ],
+   "source_lod_object": "moss_strand_f_LOD2",
+   "source_object": "moss_strand_f_LOD0",
+   "source_tris_evaluated": 20
+  },
+  "moss_strand_g": {
+   "above_step_height": false,
+   "asset": "moss_01",
+   "dimensions_m": {
+    "x": 0.0129,
+    "y": 0.0095,
+    "z_max": 0.0216,
+    "z_min": -0.0
+   },
+   "layer": "L3_moss",
+   "levels": {
+    "L0": {
+     "collection": "SRC_VEG_moss_strand_g_L0",
+     "materials": [
+      "moss_01"
+     ],
+     "mesh_sha256": "23380f6d6bff616d17f3b84b7a3ced97e6bd1978872f71103a92436c26540b3d",
+     "method": "author LOD0 (evaluated)",
+     "ratio": 1.0,
+     "tris": 16,
+     "verts": 16
+    },
+    "L1": {
+     "collection": "SRC_VEG_moss_strand_g_L1",
+     "deviation": {
+      "max_m": 0.00286,
+      "mean_m": 0.00067,
+      "p95_m": 0.0023
+     },
+     "materials": [
+      "moss_01"
+     ],
+     "mesh_sha256": "cc0442a7e14fc325b6f1883b22d187fc511162cdfc3bcb6639ac10423df01e42",
+     "method": "author LOD2 (moss_strand_g_LOD2, evaluated)",
+     "tris": 4,
+     "verts": 8
+    }
+   },
+   "part": "moss_strand_g",
+   "recentre_xy_m": [
+    -0.111084,
+    0.000823
+   ],
+   "source_lod_object": "moss_strand_g_LOD2",
+   "source_object": "moss_strand_g_LOD0",
+   "source_tris_evaluated": 16
+  },
+  "moss_strand_h": {
+   "above_step_height": false,
+   "asset": "moss_01",
+   "dimensions_m": {
+    "x": 0.0107,
+    "y": 0.0057,
+    "z_max": 0.0176,
+    "z_min": 0.0
+   },
+   "layer": "L3_moss",
+   "levels": {
+    "L0": {
+     "collection": "SRC_VEG_moss_strand_h_L0",
+     "materials": [
+      "moss_01"
+     ],
+     "mesh_sha256": "8ee2f6dfee79fbf6382e7a67a10fb9261d04ced7a478557adedf433f5c2bbbfd",
+     "method": "author LOD0 (evaluated)",
+     "ratio": 1.0,
+     "tris": 6,
+     "verts": 7
+    },
+    "L1": {
+     "collection": "SRC_VEG_moss_strand_h_L1",
+     "deviation": {
+      "max_m": 0.0011,
+      "mean_m": 0.00016,
+      "p95_m": 0.00077
+     },
+     "materials": [
+      "moss_01"
+     ],
+     "mesh_sha256": "1543fc59207efc0a6def0276d3d27f177aad0e7e2f607bcdbe00da48504a7ab0",
+     "method": "author LOD2 (moss_strand_h_LOD2, evaluated)",
+     "tris": 4,
+     "verts": 6
+    }
+   },
+   "part": "moss_strand_h",
+   "recentre_xy_m": [
+    -0.155896,
+    -0.002875
+   ],
+   "source_lod_object": "moss_strand_h_LOD2",
+   "source_object": "moss_strand_h_LOD0",
+   "source_tris_evaluated": 6
+  },
+  "moss_strand_i": {
+   "above_step_height": false,
+   "asset": "moss_01",
+   "dimensions_m": {
+    "x": 0.0165,
+    "y": 0.0127,
+    "z_max": 0.0147,
+    "z_min": 0.0
+   },
+   "layer": "L3_moss",
+   "levels": {
+    "L0": {
+     "collection": "SRC_VEG_moss_strand_i_L0",
+     "materials": [
+      "moss_01"
+     ],
+     "mesh_sha256": "61b0ac3d33914584d1836f462dd88d782cc59f09bb6a0e4d28b240c98c11c49e",
+     "method": "author LOD0 (evaluated)",
+     "ratio": 1.0,
+     "tris": 6,
+     "verts": 7
+    },
+    "L1": {
+     "collection": "SRC_VEG_moss_strand_i_L1",
+     "deviation": {
+      "max_m": 0.00143,
+      "mean_m": 0.0002,
+      "p95_m": 0.001
+     },
+     "materials": [
+      "moss_01"
+     ],
+     "mesh_sha256": "3efdea2b8af69cf21e3724da5ebb9e80eeb8d1b1509a74c771fdc693bda1d1ff",
+     "method": "author LOD2 (moss_strand_i_LOD2, evaluated)",
+     "tris": 4,
+     "verts": 6
+    }
+   },
+   "part": "moss_strand_i",
+   "recentre_xy_m": [
+    -0.182064,
+    0.000501
+   ],
+   "source_lod_object": "moss_strand_i_LOD2",
+   "source_object": "moss_strand_i_LOD0",
+   "source_tris_evaluated": 6
+  },
+  "moss_strand_j": {
+   "above_step_height": false,
+   "asset": "moss_01",
+   "dimensions_m": {
+    "x": 0.0166,
+    "y": 0.0188,
+    "z_max": 0.0068,
+    "z_min": -0.0022
+   },
+   "layer": "L3_moss",
+   "levels": {
+    "L0": {
+     "collection": "SRC_VEG_moss_strand_j_L0",
+     "materials": [
+      "moss_01"
+     ],
+     "mesh_sha256": "7f3074ea663f7798a56350cee0c4d3de21cea01657706dd1a5668f815b478a3b",
+     "method": "author LOD0 (evaluated)",
+     "ratio": 1.0,
+     "tris": 8,
+     "verts": 8
+    },
+    "L1": {
+     "collection": "SRC_VEG_moss_strand_j_L1",
+     "deviation": {
+      "max_m": 0.0054,
+      "mean_m": 0.00196,
+      "p95_m": 0.00467
+     },
+     "materials": [
+      "moss_01"
+     ],
+     "mesh_sha256": "09f2c5adef86f6b0ca8438e2d45ba43a724115db35345c2ee2eb5760baf30929",
+     "method": "author LOD2 (moss_strand_j_LOD2, evaluated)",
+     "tris": 2,
+     "verts": 4
+    }
+   },
+   "part": "moss_strand_j",
+   "recentre_xy_m": [
+    -0.198057,
+    0.009933
+   ],
+   "source_lod_object": "moss_strand_j_LOD2",
+   "source_object": "moss_strand_j_LOD0",
+   "source_tris_evaluated": 8
+  },
+  "moss_strand_tall_a": {
+   "above_step_height": false,
+   "asset": "moss_01",
+   "dimensions_m": {
+    "x": 0.0214,
+    "y": 0.0113,
+    "z_max": 0.0332,
+    "z_min": -0.0004
+   },
+   "layer": "L3_moss",
+   "levels": {
+    "L0": {
+     "collection": "SRC_VEG_moss_strand_tall_a_L0",
+     "materials": [
+      "moss_01"
+     ],
+     "mesh_sha256": "d3bc1de12ceea5e75263a8f811b5ca88ae8d438b660b812d80aa75f10b1d08d4",
+     "method": "author LOD0 (evaluated)",
+     "ratio": 1.0,
+     "tris": 24,
+     "verts": 24
+    },
+    "L1": {
+     "collection": "SRC_VEG_moss_strand_tall_a_L1",
+     "deviation": {
+      "max_m": 0.0026,
+      "mean_m": 0.00104,
+      "p95_m": 0.00215
+     },
+     "materials": [
+      "moss_01"
+     ],
+     "mesh_sha256": "69f8dcb3a89d52b2061b2c0f78521e3c0b8a1878a2055531bd20629332b3b82e",
+     "method": "author LOD2 (moss_strand_tall_a_LOD2, evaluated)",
+     "tris": 8,
+     "verts": 12
+    }
+   },
+   "part": "moss_strand_tall_a",
+   "recentre_xy_m": [
+    -0.130738,
+    -0.001853
+   ],
+   "source_lod_object": "moss_strand_tall_a_LOD2",
+   "source_object": "moss_strand_tall_a_LOD0",
+   "source_tris_evaluated": 24
+  },
+  "moss_strand_tall_b": {
+   "above_step_height": false,
+   "asset": "moss_01",
+   "dimensions_m": {
+    "x": 0.0177,
+    "y": 0.0118,
+    "z_max": 0.0368,
+    "z_min": -0.0004
+   },
+   "layer": "L3_moss",
+   "levels": {
+    "L0": {
+     "collection": "SRC_VEG_moss_strand_tall_b_L0",
+     "materials": [
+      "moss_01"
+     ],
+     "mesh_sha256": "41a880bc578364bee598cd6d995ed50890f8a3a6696e45079028bc04f22d752e",
+     "method": "author LOD0 (evaluated)",
+     "ratio": 1.0,
+     "tris": 24,
+     "verts": 24
+    },
+    "L1": {
+     "collection": "SRC_VEG_moss_strand_tall_b_L1",
+     "deviation": {
+      "max_m": 0.00292,
+      "mean_m": 0.00054,
+      "p95_m": 0.00241
+     },
+     "materials": [
+      "moss_01"
+     ],
+     "mesh_sha256": "b2b9125708d437150e923a7ef67d05ea720b509d419c45387bb6c828fa4e493d",
+     "method": "author LOD2 (moss_strand_tall_b_LOD2, evaluated)",
+     "tris": 8,
+     "verts": 12
+    }
+   },
+   "part": "moss_strand_tall_b",
+   "recentre_xy_m": [
+    -0.141081,
+    0.000179
+   ],
+   "source_lod_object": "moss_strand_tall_b_LOD2",
+   "source_object": "moss_strand_tall_b_LOD0",
+   "source_tris_evaluated": 24
+  },
+  "nettle_medium_a": {
+   "above_step_height": false,
+   "asset": "nettle_plant",
+   "dimensions_m": {
+    "x": 0.0773,
+    "y": 0.0891,
+    "z_max": 0.1299,
+    "z_min": -0.0016
+   },
+   "layer": "L4_forb",
+   "levels": {
+    "L0": {
+     "collection": "SRC_VEG_nettle_medium_a_L0",
+     "materials": [
+      "nettle_plant"
+     ],
+     "mesh_sha256": "41b90c329699bef96f3fcbb62033b067493c1192c30f9bff634a03c6c18d9161",
+     "method": "author LOD0 (evaluated)",
+     "ratio": 1.0,
+     "tris": 5896,
+     "verts": 3386
+    },
+    "L1": {
+     "collection": "SRC_VEG_nettle_medium_a_L1",
+     "deviation": {
+      "max_m": 0.00219,
+      "mean_m": 0.00023,
+      "p95_m": 0.0006
+     },
+     "materials": [
+      "nettle_plant"
+     ],
+     "mesh_sha256": "a056939b7b48e2d1a020884d6efe4571a498426ffa8c67016c1817d205cc151f",
+     "method": "author LOD2 (nettle_plant_medium_a_LOD2, evaluated)",
+     "tris": 852,
+     "verts": 632
+    }
+   },
+   "part": "nettle_medium_a",
+   "recentre_xy_m": [
+    -0.410213,
+    -0.002034
+   ],
+   "source_lod_object": "nettle_plant_medium_a_LOD2",
+   "source_object": "nettle_plant_medium_a_LOD0",
+   "source_tris_evaluated": 5896
+  },
+  "nettle_medium_b": {
+   "above_step_height": false,
+   "asset": "nettle_plant",
+   "dimensions_m": {
+    "x": 0.0655,
+    "y": 0.0662,
+    "z_max": 0.1029,
+    "z_min": -0.0017
+   },
+   "layer": "L4_forb",
+   "levels": {
+    "L0": {
+     "collection": "SRC_VEG_nettle_medium_b_L0",
+     "materials": [
+      "nettle_plant"
+     ],
+     "mesh_sha256": "e7684048abbaed754ecb178cb5660e1c4a4860ca3639b20449522dea35d2717e",
+     "method": "author LOD0 (evaluated)",
+     "ratio": 1.0,
+     "tris": 5664,
+     "verts": 3252
+    },
+    "L1": {
+     "collection": "SRC_VEG_nettle_medium_b_L1",
+     "deviation": {
+      "max_m": 0.00199,
+      "mean_m": 0.0005,
+      "p95_m": 0.00103
+     },
+     "materials": [
+      "nettle_plant"
+     ],
+     "mesh_sha256": "41ecea4084523785337fe08133d8258440c7a4632baf997b6dce53ea43d08b4f",
+     "method": "author LOD2 (nettle_plant_medium_b_LOD2, evaluated)",
+     "tris": 811,
+     "verts": 599
+    }
+   },
+   "part": "nettle_medium_b",
+   "recentre_xy_m": [
+    -0.61287,
+    -0.000385
+   ],
+   "source_lod_object": "nettle_plant_medium_b_LOD2",
+   "source_object": "nettle_plant_medium_b_LOD0",
+   "source_tris_evaluated": 5664
+  },
+  "nettle_small_a": {
+   "above_step_height": false,
+   "asset": "nettle_plant",
+   "dimensions_m": {
+    "x": 0.0642,
+    "y": 0.0435,
+    "z_max": 0.0613,
+    "z_min": -0.0013
+   },
+   "layer": "L4_forb",
+   "levels": {
+    "L0": {
+     "collection": "SRC_VEG_nettle_small_a_L0",
+     "materials": [
+      "nettle_plant"
+     ],
+     "mesh_sha256": "217c21df1843752e33f6a2318ee375eb7a395873dac9330978a765485eb4ed34",
+     "method": "author LOD0 (evaluated)",
+     "ratio": 1.0,
+     "tris": 3592,
+     "verts": 2078
+    },
+    "L1": {
+     "collection": "SRC_VEG_nettle_small_a_L1",
+     "deviation": {
+      "max_m": 0.00151,
+      "mean_m": 0.00038,
+      "p95_m": 0.00083
+     },
+     "materials": [
+      "nettle_plant"
+     ],
+     "mesh_sha256": "e2066d74fe991dd673c792329f65b17164fba35b08b218dc18da96a379735ef2",
+     "method": "author LOD2 (nettle_plant_small_a_LOD2, evaluated)",
+     "tris": 572,
+     "verts": 422
+    }
+   },
+   "part": "nettle_small_a",
+   "recentre_xy_m": [
+    -0.801169,
+    -0.000518
+   ],
+   "source_lod_object": "nettle_plant_small_a_LOD2",
+   "source_object": "nettle_plant_small_a_LOD0",
+   "source_tris_evaluated": 3592
+  },
+  "nettle_small_b": {
+   "above_step_height": false,
+   "asset": "nettle_plant",
+   "dimensions_m": {
+    "x": 0.0597,
+    "y": 0.0385,
+    "z_max": 0.021,
+    "z_min": -0.0007
+   },
+   "layer": "L4_forb",
+   "levels": {
+    "L0": {
+     "collection": "SRC_VEG_nettle_small_b_L0",
+     "materials": [
+      "nettle_plant"
+     ],
+     "mesh_sha256": "5210d8a2ac0cbc949dfceb2483c1ccc56d227019a364394b97b33af27a5d9d72",
+     "method": "author LOD0 (evaluated)",
+     "ratio": 1.0,
+     "tris": 1088,
+     "verts": 646
+    },
+    "L1": {
+     "collection": "SRC_VEG_nettle_small_b_L1",
+     "deviation": {
+      "max_m": 0.00094,
+      "mean_m": 0.00031,
+      "p95_m": 0.00062
+     },
+     "materials": [
+      "nettle_plant"
+     ],
+     "mesh_sha256": "e13108e1ac4489d76bc3b012784154053f8e448397063a95bbe0932264bc0466",
+     "method": "author LOD2 (nettle_plant_small_b_LOD2, evaluated)",
+     "tris": 152,
+     "verts": 123
+    }
+   },
+   "part": "nettle_small_b",
+   "recentre_xy_m": [
+    -1.000298,
+    0.001018
+   ],
+   "source_lod_object": "nettle_plant_small_b_LOD2",
+   "source_object": "nettle_plant_small_b_LOD0",
+   "source_tris_evaluated": 1088
+  },
+  "nettle_tall_a": {
+   "above_step_height": true,
+   "asset": "nettle_plant",
+   "dimensions_m": {
+    "x": 0.1036,
+    "y": 0.0901,
+    "z_max": 0.2128,
+    "z_min": -0.0039
+   },
+   "layer": "L4_forb",
+   "levels": {
+    "L0": {
+     "collection": "SRC_VEG_nettle_tall_a_L0",
+     "materials": [
+      "nettle_plant"
+     ],
+     "mesh_sha256": "67c30275ff0872938b269b1c7bed8129b24098c1bb8112f23672a6b0e2096e7f",
+     "method": "author LOD0 (evaluated)",
+     "ratio": 1.0,
+     "tris": 6984,
+     "verts": 4019
+    },
+    "L1": {
+     "collection": "SRC_VEG_nettle_tall_a_L1",
+     "deviation": {
+      "max_m": 0.00162,
+      "mean_m": 0.00023,
+      "p95_m": 0.00067
+     },
+     "materials": [
+      "nettle_plant"
+     ],
+     "mesh_sha256": "9aeb2624b25e445521f1c862b0986f072167814ef8df62679332d22aea076f34",
+     "method": "author LOD2 (nettle_plant_tall_a_LOD2, evaluated)",
+     "tris": 974,
+     "verts": 735
+    }
+   },
+   "part": "nettle_tall_a",
+   "recentre_xy_m": [
+    0.000833,
+    -0.000764
+   ],
+   "source_lod_object": "nettle_plant_tall_a_LOD2",
+   "source_object": "nettle_plant_tall_a_LOD0",
+   "source_tris_evaluated": 6984
+  },
+  "nettle_tall_b": {
+   "above_step_height": true,
+   "asset": "nettle_plant",
+   "dimensions_m": {
+    "x": 0.0823,
+    "y": 0.0947,
+    "z_max": 0.1871,
+    "z_min": -0.0056
+   },
+   "layer": "L4_forb",
+   "levels": {
+    "L0": {
+     "collection": "SRC_VEG_nettle_tall_b_L0",
+     "materials": [
+      "nettle_plant"
+     ],
+     "mesh_sha256": "95f4de3e2cb8c66922d16f03a66c8ab3cb94807a57a79e8f4d6bbce43bf9dbe6",
+     "method": "author LOD0 (evaluated)",
+     "ratio": 1.0,
+     "tris": 8080,
+     "verts": 4654
+    },
+    "L1": {
+     "collection": "SRC_VEG_nettle_tall_b_L1",
+     "deviation": {
+      "max_m": 0.00192,
+      "mean_m": 0.00029,
+      "p95_m": 0.00068
+     },
+     "materials": [
+      "nettle_plant"
+     ],
+     "mesh_sha256": "4cc4c144b4fe930a2c0dded8e83b47df37bbf5af6678be8ff2a84b1d02ac9ff8",
+     "method": "author LOD2 (nettle_plant_tall_b_LOD2, evaluated)",
+     "tris": 1144,
+     "verts": 866
+    }
+   },
+   "part": "nettle_tall_b",
+   "recentre_xy_m": [
+    -0.20012,
+    -0.001226
+   ],
+   "source_lod_object": "nettle_plant_tall_b_LOD2",
+   "source_object": "nettle_plant_tall_b_LOD0",
+   "source_tris_evaluated": 8080
+  },
+  "pine_sapling_small_a": {
+   "above_step_height": true,
+   "asset": "pine_sapling_small",
+   "dimensions_m": {
+    "x": 0.7882,
+    "y": 0.727,
+    "z_max": 1.283,
+    "z_min": -0.0161
+   },
+   "layer": "L7_sapling",
+   "levels": {
+    "L0": {
+     "collection": "SRC_VEG_pine_sapling_small_a_L0",
+     "deviation": {
+      "max_m": 0.01443,
+      "mean_m": 0.00066,
+      "p95_m": 0.00198
+     },
+     "materials": [
+      "pine_sapling_small_bark",
+      "pine_sapling_small_twig"
+     ],
+     "mesh_sha256": "585bdc81c068aba12d13ec6bef7fd04b33361df00411952efa7474d76ff77a4c",
+     "method": "Decimate collapse (triangulate) of author LOD0",
+     "ratio": 0.21052,
+     "tris": 30000,
+     "verts": 51939
+    },
+    "L1": {
+     "collection": "SRC_VEG_pine_sapling_small_a_L1",
+     "deviation": {
+      "max_m": 0.0362,
+      "mean_m": 0.00238,
+      "p95_m": 0.0084
+     },
+     "materials": [
+      "pine_sapling_small_bark",
+      "pine_sapling_small_twig"
+     ],
+     "mesh_sha256": "4fd3cf8ffd32e2a9fa3c2e7659f673fe6bd5605499478e83db9a130b4049bb33",
+     "method": "Decimate collapse (triangulate) of L0",
+     "ratio": 0.25,
+     "tris": 7500,
+     "verts": 31653
+    }
+   },
+   "part": "pine_sapling_small_a",
+   "recentre_xy_m": [
+    -0.03353,
+    -0.007665
+   ],
+   "source_lod_object": null,
+   "source_object": "pine_sapling_small_a",
+   "source_tris_evaluated": 142506
+  },
+  "pine_sapling_small_b": {
+   "above_step_height": true,
+   "asset": "pine_sapling_small",
+   "dimensions_m": {
+    "x": 0.5281,
+    "y": 0.7291,
+    "z_max": 1.0461,
+    "z_min": 0.0003
+   },
+   "layer": "L7_sapling",
+   "levels": {
+    "L0": {
+     "collection": "SRC_VEG_pine_sapling_small_b_L0",
+     "deviation": {
+      "max_m": 0.0171,
+      "mean_m": 0.00049,
+      "p95_m": 0.00145
+     },
+     "materials": [
+      "pine_sapling_small_bark",
+      "pine_sapling_small_twig"
+     ],
+     "mesh_sha256": "bdff6e02a165ed77121618429fa29bfa1f4a4532029ec60ef06f362c6755c077",
+     "method": "Decimate collapse (triangulate) of author LOD0",
+     "ratio": 0.24543,
+     "tris": 30000,
+     "verts": 47991
+    },
+    "L1": {
+     "collection": "SRC_VEG_pine_sapling_small_b_L1",
+     "deviation": {
+      "max_m": 0.0292,
+      "mean_m": 0.00185,
+      "p95_m": 0.00638
+     },
+     "materials": [
+      "pine_sapling_small_bark",
+      "pine_sapling_small_twig"
+     ],
+     "mesh_sha256": "af311c029b22fdd07f2431e705b7c72858b2a1c55af8772d9541169dee1ed57b",
+     "method": "Decimate collapse (triangulate) of L0",
+     "ratio": 0.25,
+     "tris": 7499,
+     "verts": 27899
+    }
+   },
+   "part": "pine_sapling_small_b",
+   "recentre_xy_m": [
+    -0.999136,
+    0.0338
+   ],
+   "source_lod_object": null,
+   "source_object": "pine_sapling_small_b",
+   "source_tris_evaluated": 122235
+  },
+  "pine_sapling_small_c": {
+   "above_step_height": true,
+   "asset": "pine_sapling_small",
+   "dimensions_m": {
+    "x": 0.5135,
+    "y": 0.5805,
+    "z_max": 0.9618,
+    "z_min": 0.0005
+   },
+   "layer": "L7_sapling",
+   "levels": {
+    "L0": {
+     "collection": "SRC_VEG_pine_sapling_small_c_L0",
+     "deviation": {
+      "max_m": 0.02075,
+      "mean_m": 0.00049,
+      "p95_m": 0.00149
+     },
+     "materials": [
+      "pine_sapling_small_bark",
+      "pine_sapling_small_twig"
+     ],
+     "mesh_sha256": "6d168cf9c8dd562f3f5b199bf2dcb15266245da7ca2163ec96f3093f1a3d3225",
+     "method": "Decimate collapse (triangulate) of author LOD0",
+     "ratio": 0.22488,
+     "tris": 30000,
+     "verts": 50057
+    },
+    "L1": {
+     "collection": "SRC_VEG_pine_sapling_small_c_L1",
+     "deviation": {
+      "max_m": 0.02355,
+      "mean_m": 0.00179,
+      "p95_m": 0.00626
+     },
+     "materials": [
+      "pine_sapling_small_bark",
+      "pine_sapling_small_twig"
+     ],
+     "mesh_sha256": "763553d33cadedeccf2ce3a4812e2e93da6c562d02bb6e0f65b5d40e70e38344",
+     "method": "Decimate collapse (triangulate) of L0",
+     "ratio": 0.25,
+     "tris": 7500,
+     "verts": 29850
+    }
+   },
+   "part": "pine_sapling_small_c",
+   "recentre_xy_m": [
+    -2.025361,
+    -0.03071
+   ],
+   "source_lod_object": null,
+   "source_object": "pine_sapling_small_c",
+   "source_tris_evaluated": 133403
+  },
+  "root_cluster_02_b": {
+   "above_step_height": false,
+   "asset": "root_cluster_02",
+   "dimensions_m": {
+    "x": 0.3271,
+    "y": 0.7815,
+    "z_max": 0.0657,
+    "z_min": -0.0232
+   },
+   "layer": "L2_roots",
+   "levels": {
+    "L0": {
+     "collection": "SRC_VEG_root_cluster_02_b_L0",
+     "materials": [
+      "root_cluster_02"
+     ],
+     "mesh_sha256": "53f0249c5695af87b5c1d3b321d6ae27165868f4980025956c260d9d4c5bb974",
+     "method": "author LOD0 (evaluated)",
+     "ratio": 1.0,
+     "tris": 18147,
+     "verts": 9249
+    },
+    "L1": {
+     "collection": "SRC_VEG_root_cluster_02_b_L1",
+     "deviation": {
+      "max_m": 0.00172,
+      "mean_m": 0.0002,
+      "p95_m": 0.00052
+     },
+     "materials": [
+      "root_cluster_02"
+     ],
+     "mesh_sha256": "a174883a5c11328d374d73d2f79783cb83a34059a903198386e0331052e68fd7",
+     "method": "Decimate collapse (triangulate) of L0",
+     "ratio": 0.25,
+     "tris": 4535,
+     "verts": 2414
+    }
+   },
+   "part": "root_cluster_02_b",
+   "recentre_xy_m": [
+    -0.847099,
+    0.954814
+   ],
+   "source_lod_object": null,
+   "source_object": "root_cluster_02_b",
+   "source_tris_evaluated": 18147
+  },
+  "root_cluster_02_c": {
+   "above_step_height": false,
+   "asset": "root_cluster_02",
+   "dimensions_m": {
+    "x": 0.2359,
+    "y": 0.3892,
+    "z_max": 0.0491,
+    "z_min": -0.0074
+   },
+   "layer": "L2_roots",
+   "levels": {
+    "L0": {
+     "collection": "SRC_VEG_root_cluster_02_c_L0",
+     "materials": [
+      "root_cluster_02"
+     ],
+     "mesh_sha256": "20bf7e64ea921748d6a5eb4abaaa3d8875d93fbc953beedd4837797f18babb81",
+     "method": "author LOD0 (evaluated)",
+     "ratio": 1.0,
+     "tris": 5958,
+     "verts": 3064
+    },
+    "L1": {
+     "collection": "SRC_VEG_root_cluster_02_c_L1",
+     "deviation": {
+      "max_m": 0.00288,
+      "mean_m": 0.00021,
+      "p95_m": 0.00055
+     },
+     "materials": [
+      "root_cluster_02"
+     ],
+     "mesh_sha256": "d470d4a7aa88cb44be259ab0647e14df0139a95715a7bf7a7fe68cfe08a9f623",
+     "method": "Decimate collapse (triangulate) of L0",
+     "ratio": 0.25,
+     "tris": 1488,
+     "verts": 816
+    }
+   },
+   "part": "root_cluster_02_c",
+   "recentre_xy_m": [
+    -0.88654,
+    0.288315
+   ],
+   "source_lod_object": null,
+   "source_object": "root_cluster_02_c",
+   "source_tris_evaluated": 5958
+  },
+  "root_cluster_02_d": {
+   "above_step_height": false,
+   "asset": "root_cluster_02",
+   "dimensions_m": {
+    "x": 0.3131,
+    "y": 0.9765,
+    "z_max": 0.0826,
+    "z_min": -0.0325
+   },
+   "layer": "L2_roots",
+   "levels": {
+    "L0": {
+     "collection": "SRC_VEG_root_cluster_02_d_L0",
+     "deviation": {
+      "max_m": 0.00111,
+      "mean_m": 5e-05,
+      "p95_m": 0.00018
+     },
+     "materials": [
+      "root_cluster_02"
+     ],
+     "mesh_sha256": "c0208efac0fcc5a54edd1fef5307c25346d934213f1ead2cb4800882a4acd7a7",
+     "method": "Decimate collapse (triangulate) of author LOD0",
+     "ratio": 0.65032,
+     "tris": 19999,
+     "verts": 10213
+    },
+    "L1": {
+     "collection": "SRC_VEG_root_cluster_02_d_L1",
+     "deviation": {
+      "max_m": 0.00533,
+      "mean_m": 0.0003,
+      "p95_m": 0.00078
+     },
+     "materials": [
+      "root_cluster_02"
+     ],
+     "mesh_sha256": "6b6d7b2e4d00e8520c5591c6d9051019068d7c375920d5731e001a79cb36d4a0",
+     "method": "Decimate collapse (triangulate) of L0",
+     "ratio": 0.25,
+     "tris": 4999,
+     "verts": 2682
+    }
+   },
+   "part": "root_cluster_02_d",
+   "recentre_xy_m": [
+    -0.922161,
+    -0.447219
+   ],
+   "source_lod_object": null,
+   "source_object": "root_cluster_02_d",
+   "source_tris_evaluated": 30754
+  },
+  "root_cluster_02_e": {
+   "above_step_height": false,
+   "asset": "root_cluster_02",
+   "dimensions_m": {
+    "x": 0.2999,
+    "y": 0.4005,
+    "z_max": 0.0542,
+    "z_min": -0.0052
+   },
+   "layer": "L2_roots",
+   "levels": {
+    "L0": {
+     "collection": "SRC_VEG_root_cluster_02_e_L0",
+     "materials": [
+      "root_cluster_02"
+     ],
+     "mesh_sha256": "f7b4ec2bce00f53e18b2601dd2c724062f4dc85090e6f9b00dba961c7923a514",
+     "method": "author LOD0 (evaluated)",
+     "ratio": 1.0,
+     "tris": 10635,
+     "verts": 5418
+    },
+    "L1": {
+     "collection": "SRC_VEG_root_cluster_02_e_L1",
+     "deviation": {
+      "max_m": 0.00277,
+      "mean_m": 0.00022,
+      "p95_m": 0.00059
+     },
+     "materials": [
+      "root_cluster_02"
+     ],
+     "mesh_sha256": "c21c832ca87299ecafc6288e806850707feeca17a33936626391a562939ad45d",
+     "method": "Decimate collapse (triangulate) of L0",
+     "ratio": 0.25,
+     "tris": 2657,
+     "verts": 1415
+    }
+   },
+   "part": "root_cluster_02_e",
+   "recentre_xy_m": [
+    -0.626302,
+    -1.159615
+   ],
+   "source_lod_object": null,
+   "source_object": "root_cluster_02_e",
+   "source_tris_evaluated": 10635
+  },
+  "root_cluster_02_f": {
+   "above_step_height": false,
+   "asset": "root_cluster_02",
+   "dimensions_m": {
+    "x": 0.3292,
+    "y": 1.2501,
+    "z_max": 0.1125,
+    "z_min": -0.0257
+   },
+   "layer": "L2_roots",
+   "levels": {
+    "L0": {
+     "collection": "SRC_VEG_root_cluster_02_f_L0",
+     "deviation": {
+      "max_m": 0.0009,
+      "mean_m": 7e-05,
+      "p95_m": 0.0002
+     },
+     "materials": [
+      "root_cluster_02"
+     ],
+     "mesh_sha256": "4badf2c18b34077557ab8e86c0c6dc4dc790d8fa44f03f6708ef84d18f0cad9c",
+     "method": "Decimate collapse (triangulate) of author LOD0",
+     "ratio": 0.53365,
+     "tris": 20000,
+     "verts": 10251
+    },
+    "L1": {
+     "collection": "SRC_VEG_root_cluster_02_f_L1",
+     "deviation": {
+      "max_m": 0.00234,
+      "mean_m": 0.00028,
+      "p95_m": 0.00068
+     },
+     "materials": [
+      "root_cluster_02"
+     ],
+     "mesh_sha256": "d9cb5edf932eb3fb011cedc6ab5a43ec7aae29b0d859ca1d8c108f6b61534a7b",
+     "method": "Decimate collapse (triangulate) of L0",
+     "ratio": 0.25,
+     "tris": 5000,
+     "verts": 2697
+    }
+   },
+   "part": "root_cluster_02_f",
+   "recentre_xy_m": [
+    -1.248582,
+    0.181299
+   ],
+   "source_lod_object": null,
+   "source_object": "root_cluster_02_f",
+   "source_tris_evaluated": 37478
+  },
+  "root_cluster_02_g": {
+   "above_step_height": false,
+   "asset": "root_cluster_02",
+   "dimensions_m": {
+    "x": 0.2696,
+    "y": 0.6766,
+    "z_max": 0.0527,
+    "z_min": -0.0055
+   },
+   "layer": "L2_roots",
+   "levels": {
+    "L0": {
+     "collection": "SRC_VEG_root_cluster_02_g_L0",
+     "materials": [
+      "root_cluster_02"
+     ],
+     "mesh_sha256": "4010dae70d1afab2cf82adfb0fdcdc20057b4f98582f4972c8cbdbb109b6f2e6",
+     "method": "author LOD0 (evaluated)",
+     "ratio": 1.0,
+     "tris": 12514,
+     "verts": 6404
+    },
+    "L1": {
+     "collection": "SRC_VEG_root_cluster_02_g_L1",
+     "deviation": {
+      "max_m": 0.00127,
+      "mean_m": 0.00018,
+      "p95_m": 0.00047
+     },
+     "materials": [
+      "root_cluster_02"
+     ],
+     "mesh_sha256": "b419ea188d2b1c950cc3a867fe62707e68d3b33f4e31881b55f82510a6873001",
+     "method": "Decimate collapse (triangulate) of L0",
+     "ratio": 0.25,
+     "tris": 3128,
+     "verts": 1689
+    }
+   },
+   "part": "root_cluster_02_g",
+   "recentre_xy_m": [
+    -1.509878,
+    0.288181
+   ],
+   "source_lod_object": null,
+   "source_object": "root_cluster_02_g",
+   "source_tris_evaluated": 12514
+  },
+  "root_cluster_02_h": {
+   "above_step_height": false,
+   "asset": "root_cluster_02",
+   "dimensions_m": {
+    "x": 0.2748,
+    "y": 0.4475,
+    "z_max": 0.0829,
+    "z_min": -0.0028
+   },
+   "layer": "L2_roots",
+   "levels": {
+    "L0": {
+     "collection": "SRC_VEG_root_cluster_02_h_L0",
+     "materials": [
+      "root_cluster_02"
+     ],
+     "mesh_sha256": "dcbd9183d04dc97abbcc125a7526907886d6f254308aad662227237f077f03b3",
+     "method": "author LOD0 (evaluated)",
+     "ratio": 1.0,
+     "tris": 10216,
+     "verts": 5209
+    },
+    "L1": {
+     "collection": "SRC_VEG_root_cluster_02_h_L1",
+     "deviation": {
+      "max_m": 0.00141,
+      "mean_m": 0.00019,
+      "p95_m": 0.00049
+     },
+     "materials": [
+      "root_cluster_02"
+     ],
+     "mesh_sha256": "df92ba8b4d4300372bbcf550020f7bdaf28c9fd3405d076b28272b9863b64c91",
+     "method": "Decimate collapse (triangulate) of L0",
+     "ratio": 0.25,
+     "tris": 2554,
+     "verts": 1362
+    }
+   },
+   "part": "root_cluster_02_h",
+   "recentre_xy_m": [
+    -1.239931,
+    -0.811448
+   ],
+   "source_lod_object": null,
+   "source_object": "root_cluster_02_h",
+   "source_tris_evaluated": 10216
+  },
+  "shrub_02_a": {
+   "above_step_height": true,
+   "asset": "shrub_02",
+   "dimensions_m": {
+    "x": 1.0661,
+    "y": 1.3335,
+    "z_max": 1.363,
+    "z_min": -0.0094
+   },
+   "layer": "L6_shrub",
+   "levels": {
+    "L0": {
+     "collection": "SRC_VEG_shrub_02_a_L0",
+     "materials": [
+      "shrub_02"
+     ],
+     "mesh_sha256": "1a53ec35d9fc1515a67f9b983ac80a6ddfcd7b2392ea869bf30d72eeefd78ca8",
+     "method": "author LOD0 (evaluated)",
+     "ratio": 1.0,
+     "tris": 7590,
+     "verts": 5035
+    },
+    "L1": {
+     "collection": "SRC_VEG_shrub_02_a_L1",
+     "deviation": {
+      "max_m": 0.0124,
+      "mean_m": 0.00086,
+      "p95_m": 0.00349
+     },
+     "materials": [
+      "shrub_02"
+     ],
+     "mesh_sha256": "6f060c1a4af4c37e8e7b56acf42dfc02cb0b0f7149e177d32672c6c0a69c63d5",
+     "method": "author LOD2 (shrub_02_a_LOD2, evaluated)",
+     "tris": 2335,
+     "verts": 1935
+    }
+   },
+   "part": "shrub_02_a",
+   "recentre_xy_m": [
+    1.167005,
+    -0.051112
+   ],
+   "source_lod_object": "shrub_02_a_LOD2",
+   "source_object": "shrub_02_a_LOD0",
+   "source_tris_evaluated": 7590
+  },
+  "shrub_02_b": {
+   "above_step_height": true,
+   "asset": "shrub_02",
+   "dimensions_m": {
+    "x": 0.9022,
+    "y": 1.04,
+    "z_max": 1.2175,
+    "z_min": -0.0065
+   },
+   "layer": "L6_shrub",
+   "levels": {
+    "L0": {
+     "collection": "SRC_VEG_shrub_02_b_L0",
+     "materials": [
+      "shrub_02"
+     ],
+     "mesh_sha256": "6989b1beb600712f25b33e68668817bda7df1b74ba157a6a0bb363625d0ae522",
+     "method": "author LOD0 (evaluated)",
+     "ratio": 1.0,
+     "tris": 5242,
+     "verts": 3546
+    },
+    "L1": {
+     "collection": "SRC_VEG_shrub_02_b_L1",
+     "deviation": {
+      "max_m": 0.01224,
+      "mean_m": 0.00089,
+      "p95_m": 0.00397
+     },
+     "materials": [
+      "shrub_02"
+     ],
+     "mesh_sha256": "2e058841463d128bce173e7517df99c83ec21a454f402852d09b0655b728fcf8",
+     "method": "author LOD2 (shrub_02_b_LOD2, evaluated)",
+     "tris": 1603,
+     "verts": 1364
+    }
+   },
+   "part": "shrub_02_b",
+   "recentre_xy_m": [
+    -0.00421,
+    0.100468
+   ],
+   "source_lod_object": "shrub_02_b_LOD2",
+   "source_object": "shrub_02_b_LOD0",
+   "source_tris_evaluated": 5242
+  },
+  "shrub_02_c": {
+   "above_step_height": true,
+   "asset": "shrub_02",
+   "dimensions_m": {
+    "x": 1.4357,
+    "y": 1.8568,
+    "z_max": 1.0503,
+    "z_min": -0.0181
+   },
+   "layer": "L6_shrub",
+   "levels": {
+    "L0": {
+     "collection": "SRC_VEG_shrub_02_c_L0",
+     "materials": [
+      "shrub_02"
+     ],
+     "mesh_sha256": "3d23b98ca068c0dd96c2ca58e01b4ed6aeb13cc6e1ee2d8050ed6ffc113a61e2",
+     "method": "author LOD0 (evaluated)",
+     "ratio": 1.0,
+     "tris": 9234,
+     "verts": 6256
+    },
+    "L1": {
+     "collection": "SRC_VEG_shrub_02_c_L1",
+     "deviation": {
+      "max_m": 0.01045,
+      "mean_m": 0.00074,
+      "p95_m": 0.00306
+     },
+     "materials": [
+      "shrub_02"
+     ],
+     "mesh_sha256": "a854fc75bba628f2321e3d93643e4ed1533e6f75728b46dd44bf9c83aac50e61",
+     "method": "author LOD2 (shrub_02_c_LOD2, evaluated)",
+     "tris": 2824,
+     "verts": 2419
+    }
+   },
+   "part": "shrub_02_c",
+   "recentre_xy_m": [
+    -1.390052,
+    0.010166
+   ],
+   "source_lod_object": "shrub_02_c_LOD2",
+   "source_object": "shrub_02_c_LOD0",
+   "source_tris_evaluated": 9234
+  },
+  "shrub_02_d": {
+   "above_step_height": true,
+   "asset": "shrub_02",
+   "dimensions_m": {
+    "x": 0.8778,
+    "y": 0.8922,
+    "z_max": 0.9784,
+    "z_min": -0.0205
+   },
+   "layer": "L6_shrub",
+   "levels": {
+    "L0": {
+     "collection": "SRC_VEG_shrub_02_d_L0",
+     "materials": [
+      "shrub_02"
+     ],
+     "mesh_sha256": "391be6380be418d489406ee6eb6c61f83be552e74c41da5a5d2ccb7377986376",
+     "method": "author LOD0 (evaluated)",
+     "ratio": 1.0,
+     "tris": 5188,
+     "verts": 3474
+    },
+    "L1": {
+     "collection": "SRC_VEG_shrub_02_d_L1",
+     "deviation": {
+      "max_m": 0.01127,
+      "mean_m": 0.00088,
+      "p95_m": 0.00305
+     },
+     "materials": [
+      "shrub_02"
+     ],
+     "mesh_sha256": "659577b13a600e9eb3549aaaa7e33a48ac8c4b5ffeece5b75b9dc5752a8f1cb3",
+     "method": "author LOD2 (shrub_02_d_LOD2, evaluated)",
+     "tris": 1591,
+     "verts": 1336
+    }
+   },
+   "part": "shrub_02_d",
+   "recentre_xy_m": [
+    -2.780328,
+    -0.085292
+   ],
+   "source_lod_object": "shrub_02_d_LOD2",
+   "source_object": "shrub_02_d_LOD0",
+   "source_tris_evaluated": 5188
+  },
+  "shrub_03_a": {
+   "above_step_height": true,
+   "asset": "shrub_03",
+   "dimensions_m": {
+    "x": 0.2006,
+    "y": 0.1512,
+    "z_max": 0.401,
+    "z_min": -0.0018
+   },
+   "layer": "L4_forb",
+   "levels": {
+    "L0": {
+     "collection": "SRC_VEG_shrub_03_a_L0",
+     "materials": [
+      "shrub_03"
+     ],
+     "mesh_sha256": "1f44f58929c1096c550a98675ff96745a833afb093c925fe5f4fe26efcb660c7",
+     "method": "author LOD0 (evaluated)",
+     "ratio": 1.0,
+     "tris": 2385,
+     "verts": 1694
+    },
+    "L1": {
+     "collection": "SRC_VEG_shrub_03_a_L1",
+     "deviation": {
+      "max_m": 0.00489,
+      "mean_m": 0.00025,
+      "p95_m": 0.00123
+     },
+     "materials": [
+      "shrub_03"
+     ],
+     "mesh_sha256": "2569cc3658f881631b72dbfc873b3011ad0a9acd5e8381ce520ceb24b3d20f84",
+     "method": "author LOD2 (shrub_03_a_LOD2, evaluated)",
+     "tris": 870,
+     "verts": 824
+    }
+   },
+   "part": "shrub_03_a",
+   "recentre_xy_m": [
+    -0.026768,
+    0.002896
+   ],
+   "source_lod_object": "shrub_03_a_LOD2",
+   "source_object": "shrub_03_a_LOD0",
+   "source_tris_evaluated": 2385
+  },
+  "shrub_03_b": {
+   "above_step_height": true,
+   "asset": "shrub_03",
+   "dimensions_m": {
+    "x": 0.1843,
+    "y": 0.1226,
+    "z_max": 0.3517,
+    "z_min": -0.0008
+   },
+   "layer": "L4_forb",
+   "levels": {
+    "L0": {
+     "collection": "SRC_VEG_shrub_03_b_L0",
+     "materials": [
+      "shrub_03"
+     ],
+     "mesh_sha256": "0b3eca1e970700a448ac40b2de74b86d03ddd67bcddc36702e62f4e86973fe8a",
+     "method": "author LOD0 (evaluated)",
+     "ratio": 1.0,
+     "tris": 2134,
+     "verts": 1522
+    },
+    "L1": {
+     "collection": "SRC_VEG_shrub_03_b_L1",
+     "deviation": {
+      "max_m": 0.0049,
+      "mean_m": 0.00025,
+      "p95_m": 0.00116
+     },
+     "materials": [
+      "shrub_03"
+     ],
+     "mesh_sha256": "46b2f9b9e8116b2a4630b0d11202f902b60e4be98904397aa19ff35e8e9b8d0f",
+     "method": "author LOD2 (shrub_03_b_LOD2, evaluated)",
+     "tris": 735,
+     "verts": 713
+    }
+   },
+   "part": "shrub_03_b",
+   "recentre_xy_m": [
+    -0.457174,
+    -0.00083
+   ],
+   "source_lod_object": "shrub_03_b_LOD2",
+   "source_object": "shrub_03_b_LOD0",
+   "source_tris_evaluated": 2134
+  },
+  "shrub_03_c": {
+   "above_step_height": true,
+   "asset": "shrub_03",
+   "dimensions_m": {
+    "x": 0.0958,
+    "y": 0.1132,
+    "z_max": 0.3036,
+    "z_min": -0.0008
+   },
+   "layer": "L4_forb",
+   "levels": {
+    "L0": {
+     "collection": "SRC_VEG_shrub_03_c_L0",
+     "materials": [
+      "shrub_03"
+     ],
+     "mesh_sha256": "92326437108b81a6c0fe73f2426b360d981466b2ea29f09c0536714a07b2d465",
+     "method": "author LOD0 (evaluated)",
+     "ratio": 1.0,
+     "tris": 1790,
+     "verts": 1274
+    },
+    "L1": {
+     "collection": "SRC_VEG_shrub_03_c_L1",
+     "deviation": {
+      "max_m": 0.00353,
+      "mean_m": 0.00019,
+      "p95_m": 0.00091
+     },
+     "materials": [
+      "shrub_03"
+     ],
+     "mesh_sha256": "8d241bcf89095981391cba462225f4688b05e9bf771670c46493f5647452875c",
+     "method": "author LOD2 (shrub_03_c_LOD2, evaluated)",
+     "tris": 674,
+     "verts": 645
+    }
+   },
+   "part": "shrub_03_c",
+   "recentre_xy_m": [
+    -0.863991,
+    0.003834
+   ],
+   "source_lod_object": "shrub_03_c_LOD2",
+   "source_object": "shrub_03_c_LOD0",
+   "source_tris_evaluated": 1790
+  },
+  "shrub_03_d": {
+   "above_step_height": true,
+   "asset": "shrub_03",
+   "dimensions_m": {
+    "x": 0.1128,
+    "y": 0.0893,
+    "z_max": 0.2546,
+    "z_min": -0.001
+   },
+   "layer": "L4_forb",
+   "levels": {
+    "L0": {
+     "collection": "SRC_VEG_shrub_03_d_L0",
+     "materials": [
+      "shrub_03"
+     ],
+     "mesh_sha256": "f23fa39350ff16ffc357fba50c340892673a1818a0a8cd7ea7079f951b861253",
+     "method": "author LOD0 (evaluated)",
+     "ratio": 1.0,
+     "tris": 1978,
+     "verts": 1392
+    },
+    "L1": {
+     "collection": "SRC_VEG_shrub_03_d_L1",
+     "deviation": {
+      "max_m": 0.00459,
+      "mean_m": 0.00024,
+      "p95_m": 0.00099
+     },
+     "materials": [
+      "shrub_03"
+     ],
+     "mesh_sha256": "2db9f7ddf59171dda01e3f0fd8bf4cde2f2a9f33794490db1975f7f1524e8bbb",
+     "method": "author LOD2 (shrub_03_d_LOD2, evaluated)",
+     "tris": 609,
+     "verts": 605
+    }
+   },
+   "part": "shrub_03_d",
+   "recentre_xy_m": [
+    -1.236989,
+    0.009551
+   ],
+   "source_lod_object": "shrub_03_d_LOD2",
+   "source_object": "shrub_03_d_LOD0",
+   "source_tris_evaluated": 1978
+  },
+  "shrub_04_a": {
+   "above_step_height": true,
+   "asset": "shrub_04",
+   "dimensions_m": {
+    "x": 0.1359,
+    "y": 0.1086,
+    "z_max": 0.1917,
+    "z_min": -0.0034
+   },
+   "layer": "L4_forb",
+   "levels": {
+    "L0": {
+     "collection": "SRC_VEG_shrub_04_a_L0",
+     "materials": [
+      "shrub_04"
+     ],
+     "mesh_sha256": "edfb403f56da68310682c1655cc6ca4e1ae3da983429082f34487526d4acbd98",
+     "method": "author LOD0 (evaluated)",
+     "ratio": 1.0,
+     "tris": 3726,
+     "verts": 2513
+    },
+    "L1": {
+     "collection": "SRC_VEG_shrub_04_a_L1",
+     "deviation": {
+      "max_m": 0.0017,
+      "mean_m": 0.00033,
+      "p95_m": 0.00093
+     },
+     "materials": [
+      "shrub_04"
+     ],
+     "mesh_sha256": "a0e3214de28969861c7e4a85e8211e08e70c0739370690d8cbbc3d75c9f0cd4a",
+     "method": "author LOD2 (shrub_04_a_LOD2, evaluated)",
+     "tris": 931,
+     "verts": 952
+    }
+   },
+   "part": "shrub_04_a",
+   "recentre_xy_m": [
+    -0.036655,
+    0.015539
+   ],
+   "source_lod_object": "shrub_04_a_LOD2",
+   "source_object": "shrub_04_a_LOD0",
+   "source_tris_evaluated": 3726
+  },
+  "shrub_04_b": {
+   "above_step_height": true,
+   "asset": "shrub_04",
+   "dimensions_m": {
+    "x": 0.1428,
+    "y": 0.1664,
+    "z_max": 0.2047,
+    "z_min": -0.003
+   },
+   "layer": "L4_forb",
+   "levels": {
+    "L0": {
+     "collection": "SRC_VEG_shrub_04_b_L0",
+     "materials": [
+      "shrub_04"
+     ],
+     "mesh_sha256": "cf26f52ce08b69489addee6aa7777ed48a3defe35e4d51a74916c5f688d077d8",
+     "method": "author LOD0 (evaluated)",
+     "ratio": 1.0,
+     "tris": 6589,
+     "verts": 4420
+    },
+    "L1": {
+     "collection": "SRC_VEG_shrub_04_b_L1",
+     "deviation": {
+      "max_m": 0.00232,
+      "mean_m": 0.00026,
+      "p95_m": 0.00083
+     },
+     "materials": [
+      "shrub_04"
+     ],
+     "mesh_sha256": "adbf59a755f0db4d11e3e5825f109d31782a6117b74bcc20a490d9d08890850c",
+     "method": "author LOD2 (shrub_04_b_LOD2, evaluated)",
+     "tris": 1646,
+     "verts": 1654
+    }
+   },
+   "part": "shrub_04_b",
+   "recentre_xy_m": [
+    -0.207947,
+    -0.001477
+   ],
+   "source_lod_object": "shrub_04_b_LOD2",
+   "source_object": "shrub_04_b_LOD0",
+   "source_tris_evaluated": 6589
+  },
+  "shrub_04_c": {
+   "above_step_height": true,
+   "asset": "shrub_04",
+   "dimensions_m": {
+    "x": 0.1562,
+    "y": 0.1686,
+    "z_max": 0.2729,
+    "z_min": -0.0076
+   },
+   "layer": "L4_forb",
+   "levels": {
+    "L0": {
+     "collection": "SRC_VEG_shrub_04_c_L0",
+     "materials": [
+      "shrub_04"
+     ],
+     "mesh_sha256": "eecb67efa248122df85df861dba4d0b9ec1c68ab9d096e0a73fcb38893b4a8b1",
+     "method": "author LOD0 (evaluated)",
+     "ratio": 1.0,
+     "tris": 6177,
+     "verts": 4108
+    },
+    "L1": {
+     "collection": "SRC_VEG_shrub_04_c_L1",
+     "deviation": {
+      "max_m": 0.00188,
+      "mean_m": 0.00026,
+      "p95_m": 0.00082
+     },
+     "materials": [
+      "shrub_04"
+     ],
+     "mesh_sha256": "da37c55834c2cea35a689f8cdc12294e9a6898035a05b33f4500dc3c30992e95",
+     "method": "author LOD2 (shrub_04_c_LOD2, evaluated)",
+     "tris": 1542,
+     "verts": 1545
+    }
+   },
+   "part": "shrub_04_c",
+   "recentre_xy_m": [
+    -0.421701,
+    -0.010163
+   ],
+   "source_lod_object": "shrub_04_c_LOD2",
+   "source_object": "shrub_04_c_LOD0",
+   "source_tris_evaluated": 6177
+  },
+  "shrub_04_d": {
+   "above_step_height": true,
+   "asset": "shrub_04",
+   "dimensions_m": {
+    "x": 0.2178,
+    "y": 0.1869,
+    "z_max": 0.2674,
+    "z_min": -0.0059
+   },
+   "layer": "L4_forb",
+   "levels": {
+    "L0": {
+     "collection": "SRC_VEG_shrub_04_d_L0",
+     "materials": [
+      "shrub_04"
+     ],
+     "mesh_sha256": "cc9c205db390d9dac859eea94d945b4bc314abc7425d643bd5be3d09aed944fc",
+     "method": "author LOD0 (evaluated)",
+     "ratio": 1.0,
+     "tris": 10835,
+     "verts": 7246
+    },
+    "L1": {
+     "collection": "SRC_VEG_shrub_04_d_L1",
+     "deviation": {
+      "max_m": 0.00183,
+      "mean_m": 0.00027,
+      "p95_m": 0.00082
+     },
+     "materials": [
+      "shrub_04"
+     ],
+     "mesh_sha256": "e24d2421b38a292334360c3c6bf74017346c63db13772244c8e53f3352a26548",
+     "method": "author LOD2 (shrub_04_d_LOD2, evaluated)",
+     "tris": 2708,
+     "verts": 2718
+    }
+   },
+   "part": "shrub_04_d",
+   "recentre_xy_m": [
+    -0.606585,
+    -0.002509
+   ],
+   "source_lod_object": "shrub_04_d_LOD2",
+   "source_object": "shrub_04_d_LOD0",
+   "source_tris_evaluated": 10835
+  },
+  "weed_02_a": {
+   "above_step_height": false,
+   "asset": "weed_plant_02",
+   "dimensions_m": {
+    "x": 0.2194,
+    "y": 0.2909,
+    "z_max": 0.0639,
+    "z_min": -0.0086
+   },
+   "layer": "L4_forb",
+   "levels": {
+    "L0": {
+     "collection": "SRC_VEG_weed_02_a_L0",
+     "materials": [
+      "weed_plant_02"
+     ],
+     "mesh_sha256": "a9183d9b890de34825f3b70be95c74da6a3c4928631ea995784872e9b8dd96bb",
+     "method": "author LOD0 (evaluated)",
+     "ratio": 1.0,
+     "tris": 2967,
+     "verts": 1754
+    },
+    "L1": {
+     "collection": "SRC_VEG_weed_02_a_L1",
+     "deviation": {
+      "max_m": 0.0072,
+      "mean_m": 0.0007,
+      "p95_m": 0.00272
+     },
+     "materials": [
+      "weed_plant_02"
+     ],
+     "mesh_sha256": "438e3f883f6e4c42dc713183b5a5c042bf21114dda016d56c9f1b1cf4309673b",
+     "method": "author LOD2 (weed_plant_02_a_LOD2, evaluated)",
+     "tris": 361,
+     "verts": 297
+    }
+   },
+   "part": "weed_02_a",
+   "recentre_xy_m": [
+    -0.024088,
+    0.034338
+   ],
+   "source_lod_object": "weed_plant_02_a_LOD2",
+   "source_object": "weed_plant_02_a_LOD0",
+   "source_tris_evaluated": 2967
+  },
+  "weed_02_b": {
+   "above_step_height": false,
+   "asset": "weed_plant_02",
+   "dimensions_m": {
+    "x": 0.1875,
+    "y": 0.1985,
+    "z_max": 0.0665,
+    "z_min": -0.0012
+   },
+   "layer": "L4_forb",
+   "levels": {
+    "L0": {
+     "collection": "SRC_VEG_weed_02_b_L0",
+     "materials": [
+      "weed_plant_02"
+     ],
+     "mesh_sha256": "0f0455bbaa8baf8fac78582a3f6abf879e93c1472ec09482a09a98d403cb1b98",
+     "method": "author LOD0 (evaluated)",
+     "ratio": 1.0,
+     "tris": 2273,
+     "verts": 1343
+    },
+    "L1": {
+     "collection": "SRC_VEG_weed_02_b_L1",
+     "deviation": {
+      "max_m": 0.00529,
+      "mean_m": 0.00059,
+      "p95_m": 0.00207
+     },
+     "materials": [
+      "weed_plant_02"
+     ],
+     "mesh_sha256": "2400f3390ad697d74b97a0dea99d3f2d5d2fb0feceb577625013c566b1879e3c",
+     "method": "author LOD2 (weed_plant_02_b_LOD2, evaluated)",
+     "tris": 303,
+     "verts": 248
+    }
+   },
+   "part": "weed_02_b",
+   "recentre_xy_m": [
+    -0.518493,
+    -0.011853
+   ],
+   "source_lod_object": "weed_plant_02_b_LOD2",
+   "source_object": "weed_plant_02_b_LOD0",
+   "source_tris_evaluated": 2273
+  },
+  "weed_02_c": {
+   "above_step_height": false,
+   "asset": "weed_plant_02",
+   "dimensions_m": {
+    "x": 0.1424,
+    "y": 0.1435,
+    "z_max": 0.0534,
+    "z_min": -0.0016
+   },
+   "layer": "L4_forb",
+   "levels": {
+    "L0": {
+     "collection": "SRC_VEG_weed_02_c_L0",
+     "materials": [
+      "weed_plant_02"
+     ],
+     "mesh_sha256": "9e4dab5a801c1359af1845fa1dce7951338e496680c8db5a681e24f5d1a1f7c8",
+     "method": "author LOD0 (evaluated)",
+     "ratio": 1.0,
+     "tris": 1766,
+     "verts": 1047
+    },
+    "L1": {
+     "collection": "SRC_VEG_weed_02_c_L1",
+     "deviation": {
+      "max_m": 0.00356,
+      "mean_m": 0.00036,
+      "p95_m": 0.00151
+     },
+     "materials": [
+      "weed_plant_02"
+     ],
+     "mesh_sha256": "7d593a6d490b28f3e52827cfb6bb0843642e6e8c95326c1425f1753dd3d48280",
+     "method": "author LOD2 (weed_plant_02_c_LOD2, evaluated)",
+     "tris": 247,
+     "verts": 202
+    }
+   },
+   "part": "weed_02_c",
+   "recentre_xy_m": [
+    -1.009132,
+    0.003882
+   ],
+   "source_lod_object": "weed_plant_02_c_LOD2",
+   "source_object": "weed_plant_02_c_LOD0",
+   "source_tris_evaluated": 1766
+  },
+  "weed_02_d": {
+   "above_step_height": false,
+   "asset": "weed_plant_02",
+   "dimensions_m": {
+    "x": 0.1541,
+    "y": 0.1081,
+    "z_max": 0.0385,
+    "z_min": -0.0004
+   },
+   "layer": "L4_forb",
+   "levels": {
+    "L0": {
+     "collection": "SRC_VEG_weed_02_d_L0",
+     "materials": [
+      "weed_plant_02"
+     ],
+     "mesh_sha256": "65c7c26494db06e631dcc7474fd566f93cbbc84d01f19e38599682841679c85b",
+     "method": "author LOD0 (evaluated)",
+     "ratio": 1.0,
+     "tris": 1928,
+     "verts": 1134
+    },
+    "L1": {
+     "collection": "SRC_VEG_weed_02_d_L1",
+     "deviation": {
+      "max_m": 0.00414,
+      "mean_m": 0.00043,
+      "p95_m": 0.00135
+     },
+     "materials": [
+      "weed_plant_02"
+     ],
+     "mesh_sha256": "56a4a1a48a922cd14aa9c6cb1ed27920d67abd2a8936acbf7bd52a1c4f5a03af",
+     "method": "author LOD2 (weed_plant_02_d_LOD2, evaluated)",
+     "tris": 230,
+     "verts": 188
+    }
+   },
+   "part": "weed_02_d",
+   "recentre_xy_m": [
+    -1.500383,
+    -0.00778
+   ],
+   "source_lod_object": "weed_plant_02_d_LOD2",
+   "source_object": "weed_plant_02_d_LOD0",
+   "source_tris_evaluated": 1928
+  },
+  "weed_02_e": {
+   "above_step_height": false,
+   "asset": "weed_plant_02",
+   "dimensions_m": {
+    "x": 0.1192,
+    "y": 0.061,
+    "z_max": 0.0366,
+    "z_min": -0.0035
+   },
+   "layer": "L4_forb",
+   "levels": {
+    "L0": {
+     "collection": "SRC_VEG_weed_02_e_L0",
+     "materials": [
+      "weed_plant_02"
+     ],
+     "mesh_sha256": "13779cc96547401dbf7b20f8286cf7b7379e813be8e5f6868072ee7676689222",
+     "method": "author LOD0 (evaluated)",
+     "ratio": 1.0,
+     "tris": 2182,
+     "verts": 1290
+    },
+    "L1": {
+     "collection": "SRC_VEG_weed_02_e_L1",
+     "deviation": {
+      "max_m": 0.00403,
+      "mean_m": 0.00028,
+      "p95_m": 0.00119
+     },
+     "materials": [
+      "weed_plant_02"
+     ],
+     "mesh_sha256": "e94c13ad61b73577cf1de09a23dac281789f878b7e4a34fc116d9257783b1cc7",
+     "method": "author LOD2 (weed_plant_02_e_LOD2, evaluated)",
+     "tris": 258,
+     "verts": 214
+    }
+   },
+   "part": "weed_02_e",
+   "recentre_xy_m": [
+    -1.980016,
+    -0.002886
+   ],
+   "source_lod_object": "weed_plant_02_e_LOD2",
+   "source_object": "weed_plant_02_e_LOD0",
+   "source_tris_evaluated": 2182
+  }
+ },
+ "schema": "saving_forest.vegetation_catalog/1",
+ "textures": {
+  "dandelion_01_alpha_1024.png": {
+   "asset": "dandelion_01",
+   "channels": 1,
+   "colorspace": "Non-Color",
+   "cycles_bytes_est": 1048576,
+   "kind": "grey",
+   "method": "box downsample x2; 8-bit PNG (grey)",
+   "path": "forest/assets/library/textures/vegetation/dandelion_01_alpha_1024.png",
+   "px": [
+    1024,
+    1024
+   ],
+   "sha256": "e9e89adf0673c68575445e00ab8d9c1eb8e899a4f793578c6c6cd328af231260",
+   "source": "forest/assets/downloads/poly_haven/dandelion_01/textures/dandelion_01_alpha_2k.png",
+   "source_cycles_bytes_est": 67108864,
+   "source_float_buffer": true,
+   "source_px": [
+    2048,
+    2048
+   ],
+   "source_sha256": "e38b2012cf9ab473ccbafb23fbc7a2667ecb0aa1cbc7b5de4b85f721a3ec0c2e"
+  },
+  "dandelion_01_diff_1024.png": {
+   "asset": "dandelion_01",
+   "channels": 3,
+   "colorspace": "sRGB",
+   "cycles_bytes_est": 4194304,
+   "kind": "colour",
+   "method": "box downsample x2; 8-bit PNG (RGB)",
+   "path": "forest/assets/library/textures/vegetation/dandelion_01_diff_1024.png",
+   "px": [
+    1024,
+    1024
+   ],
+   "sha256": "822f015f04372960850f6e7c18daacf2d38faf5c65963a1a35307adbeae1199b",
+   "source": "forest/assets/downloads/poly_haven/dandelion_01/textures/dandelion_01_diff_2k.jpg",
+   "source_cycles_bytes_est": 16777216,
+   "source_float_buffer": false,
+   "source_px": [
+    2048,
+    2048
+   ],
+   "source_sha256": "565a926562a7a2e7b4af99b85da2a7aabff70d7e2238511245a601901fab182f"
+  },
+  "dandelion_01_mask_512.png": {
+   "asset": "dandelion_01",
+   "channels": 1,
+   "colorspace": "Non-Color",
+   "cycles_bytes_est": 262144,
+   "kind": "grey",
+   "method": "box downsample x4; 8-bit PNG (grey)",
+   "path": "forest/assets/library/textures/vegetation/dandelion_01_mask_512.png",
+   "px": [
+    512,
+    512
+   ],
+   "sha256": "0c2eb5c064ff769966835d14d9d68dda67634127f9cb59a73083c7aef8d346fe",
+   "source": "forest/assets/downloads/poly_haven/dandelion_01/textures/dandelion_01_mask_2k.png",
+   "source_cycles_bytes_est": 67108864,
+   "source_float_buffer": true,
+   "source_px": [
+    2048,
+    2048
+   ],
+   "source_sha256": "0ca834bd00bec2ca34d88d5221777e28371d6f81349ce063c39ec2a73540b44b"
+  },
+  "dandelion_01_nor_gl_1024.png": {
+   "asset": "dandelion_01",
+   "channels": 3,
+   "colorspace": "Non-Color",
+   "cycles_bytes_est": 4194304,
+   "kind": "normal",
+   "method": "box downsample x2; 8-bit PNG (RGB)",
+   "path": "forest/assets/library/textures/vegetation/dandelion_01_nor_gl_1024.png",
+   "px": [
+    1024,
+    1024
+   ],
+   "sha256": "ca0a8632c3f39d8d1902e9c034196bdde4b378fa33fd2e96ceb2ba0ade54cfa8",
+   "source": "forest/assets/downloads/poly_haven/dandelion_01/textures/dandelion_01_nor_gl_2k.exr",
+   "source_cycles_bytes_est": 67108864,
+   "source_float_buffer": true,
+   "source_px": [
+    2048,
+    2048
+   ],
+   "source_sha256": "0df95b986c786d9a3483179a52df0272b7f9f418a838688cd97d5b97e45e51f0"
+  },
+  "dandelion_01_rough_512.png": {
+   "asset": "dandelion_01",
+   "channels": 1,
+   "colorspace": "Non-Color",
+   "cycles_bytes_est": 262144,
+   "kind": "grey",
+   "method": "box downsample x4; 8-bit PNG (grey)",
+   "path": "forest/assets/library/textures/vegetation/dandelion_01_rough_512.png",
+   "px": [
+    512,
+    512
+   ],
+   "sha256": "106e679ea76b070a058c9512ed4e6e22b11c8a9b977927e72b15a5e5f613ad98",
+   "source": "forest/assets/downloads/poly_haven/dandelion_01/textures/dandelion_01_rough_2k.exr",
+   "source_cycles_bytes_est": 67108864,
+   "source_float_buffer": true,
+   "source_px": [
+    2048,
+    2048
+   ],
+   "source_sha256": "8550f55713ecf756ece5009e3aba10e2b0a39a92839d196c59973d985fe150c5"
+  },
+  "dry_branches_medium_01_diff_1024.png": {
+   "asset": "dry_branches_medium_01",
+   "channels": 3,
+   "colorspace": "sRGB",
+   "cycles_bytes_est": 4194304,
+   "kind": "colour",
+   "method": "box downsample x2; 8-bit PNG (RGB)",
+   "path": "forest/assets/library/textures/vegetation/dry_branches_medium_01_diff_1024.png",
+   "px": [
+    1024,
+    1024
+   ],
+   "sha256": "5bb1d053ecab84e2fe471746d70b1b2c45a71822618dfdb68db6f123cc9cf441",
+   "source": "forest/assets/downloads/poly_haven/dry_branches_medium_01/textures/dry_branches_medium_01_diff_2k.jpg",
+   "source_cycles_bytes_est": 16777216,
+   "source_float_buffer": false,
+   "source_px": [
+    2048,
+    2048
+   ],
+   "source_sha256": "dcabdd1c0c4d801f5c0ce6376f42daba2a632a5433ea679d38bf4e44e5b4ead2"
+  },
+  "dry_branches_medium_01_nor_gl_1024.png": {
+   "asset": "dry_branches_medium_01",
+   "channels": 3,
+   "colorspace": "Non-Color",
+   "cycles_bytes_est": 4194304,
+   "kind": "normal",
+   "method": "box downsample x2; 8-bit PNG (RGB)",
+   "path": "forest/assets/library/textures/vegetation/dry_branches_medium_01_nor_gl_1024.png",
+   "px": [
+    1024,
+    1024
+   ],
+   "sha256": "6b1842755c49f3d108f55c6857253c5b010ffd84e82d968b8b54bdc8bafde402",
+   "source": "forest/assets/downloads/poly_haven/dry_branches_medium_01/textures/dry_branches_medium_01_nor_gl_2k.exr",
+   "source_cycles_bytes_est": 67108864,
+   "source_float_buffer": true,
+   "source_px": [
+    2048,
+    2048
+   ],
+   "source_sha256": "b1bf8cc8aaf648367ddd71b641e32e8e2ce2cf8376171d11e4b5f6c62b2c13b8"
+  },
+  "dry_branches_medium_01_rough_512.png": {
+   "asset": "dry_branches_medium_01",
+   "channels": 1,
+   "colorspace": "Non-Color",
+   "cycles_bytes_est": 262144,
+   "kind": "grey",
+   "method": "box downsample x4; 8-bit PNG (grey)",
+   "path": "forest/assets/library/textures/vegetation/dry_branches_medium_01_rough_512.png",
+   "px": [
+    512,
+    512
+   ],
+   "sha256": "f1d0dfc4e7e1ff567878f3a6b248c7e8519865d886f1195c534f803f67959fc0",
+   "source": "forest/assets/downloads/poly_haven/dry_branches_medium_01/textures/dry_branches_medium_01_rough_2k.exr",
+   "source_cycles_bytes_est": 67108864,
+   "source_float_buffer": true,
+   "source_px": [
+    2048,
+    2048
+   ],
+   "source_sha256": "f7bfa4b67e9102435002f26b3d567112c68fc7291e193874e955b00bfeb022f5"
+  },
+  "fern_02_alpha_1024.png": {
+   "asset": "fern_02",
+   "channels": 1,
+   "colorspace": "Non-Color",
+   "cycles_bytes_est": 1048576,
+   "kind": "grey",
+   "method": "box downsample x2; 8-bit PNG (grey)",
+   "path": "forest/assets/library/textures/vegetation/fern_02_alpha_1024.png",
+   "px": [
+    1024,
+    1024
+   ],
+   "sha256": "fad579c5cf61eee21f4666d30459480de493dd6fbf14630ac520c8bf0a068971",
+   "source": "forest/assets/downloads/poly_haven/fern_02/textures/fern_02_alpha_2k.png",
+   "source_cycles_bytes_est": 67108864,
+   "source_float_buffer": true,
+   "source_px": [
+    2048,
+    2048
+   ],
+   "source_sha256": "f51eb9b8f9f4b25a882f8fe12d1ef53ba69448bac7e71396ec1f05b684e9ea75"
+  },
+  "fern_02_diff_2048.png": {
+   "asset": "fern_02",
+   "channels": 3,
+   "colorspace": "sRGB",
+   "cycles_bytes_est": 16777216,
+   "kind": "colour",
+   "method": "box downsample x1; 8-bit PNG (RGB)",
+   "path": "forest/assets/library/textures/vegetation/fern_02_diff_2048.png",
+   "px": [
+    2048,
+    2048
+   ],
+   "sha256": "4032e82721a33c5a7dcd6824a5c22d5bc678d72c27a0b8f182ad188b39d57e60",
+   "source": "forest/assets/downloads/poly_haven/fern_02/textures/fern_02_diff_2k.jpg",
+   "source_cycles_bytes_est": 16777216,
+   "source_float_buffer": false,
+   "source_px": [
+    2048,
+    2048
+   ],
+   "source_sha256": "9ee18172170728050871772e2cd6d8d37b52f9138e61b49b04486623f9caf84b"
+  },
+  "fern_02_nor_gl_2048.png": {
+   "asset": "fern_02",
+   "channels": 3,
+   "colorspace": "Non-Color",
+   "cycles_bytes_est": 16777216,
+   "kind": "normal",
+   "method": "box downsample x1; 8-bit PNG (RGB)",
+   "path": "forest/assets/library/textures/vegetation/fern_02_nor_gl_2048.png",
+   "px": [
+    2048,
+    2048
+   ],
+   "sha256": "7606a154876246a48841289a9acd1a2bb942e1525f0418e2af5a04d393fcbea5",
+   "source": "forest/assets/downloads/poly_haven/fern_02/textures/fern_02_nor_gl_2k.exr",
+   "source_cycles_bytes_est": 67108864,
+   "source_float_buffer": true,
+   "source_px": [
+    2048,
+    2048
+   ],
+   "source_sha256": "2787b69707c37a4b90627085f36e818b13816c6587aa0d06c5c6d004ccde7557"
+  },
+  "fern_02_rough_1024.png": {
+   "asset": "fern_02",
+   "channels": 1,
+   "colorspace": "Non-Color",
+   "cycles_bytes_est": 1048576,
+   "kind": "grey",
+   "method": "box downsample x2; 8-bit PNG (grey)",
+   "path": "forest/assets/library/textures/vegetation/fern_02_rough_1024.png",
+   "px": [
+    1024,
+    1024
+   ],
+   "sha256": "7d658ddbd9aa6ac4fd0daefa49a0d7ed5edc58a42154ca4989beb6ff1b380f98",
+   "source": "forest/assets/downloads/poly_haven/fern_02/textures/fern_02_rough_2k.exr",
+   "source_cycles_bytes_est": 67108864,
+   "source_float_buffer": true,
+   "source_px": [
+    2048,
+    2048
+   ],
+   "source_sha256": "877fd64af4d815a2522700c676b2c32c6f075ce8bca59c6a2d267309b2fca550"
+  },
+  "fir_sapling_branches_diff_2048.png": {
+   "asset": "fir_sapling",
+   "channels": 3,
+   "colorspace": "sRGB",
+   "cycles_bytes_est": 16777216,
+   "kind": "colour",
+   "method": "box downsample x1; 8-bit PNG (RGB); linear->sRGB re-encode",
+   "path": "forest/assets/library/textures/vegetation/fir_sapling_branches_diff_2048.png",
+   "px": [
+    2048,
+    2048
+   ],
+   "sha256": "12c0816447b3b9e287809cbf131e2ef570eb5d0f5000d3267d6709fa14eaaaca",
+   "source": "forest/assets/downloads/poly_haven/fir_sapling/textures/fir_sapling_branches_diff_2k.png",
+   "source_cycles_bytes_est": 67108864,
+   "source_float_buffer": true,
+   "source_px": [
+    2048,
+    2048
+   ],
+   "source_sha256": "8f16ccb2fa6e4684150aa5bf61a21f38199413915843be8952a4192c9312658d"
+  },
+  "fir_sapling_branches_disp_1024.png": {
+   "asset": "fir_sapling",
+   "channels": 1,
+   "colorspace": "Non-Color",
+   "cycles_bytes_est": 1048576,
+   "kind": "grey",
+   "method": "box downsample x2; 8-bit PNG (grey)",
+   "path": "forest/assets/library/textures/vegetation/fir_sapling_branches_disp_1024.png",
+   "px": [
+    1024,
+    1024
+   ],
+   "sha256": "8e12f8ebedc5a9b9c4c3dcce6f453cafd6883b72c89473b1a2916f4801bdb4c1",
+   "source": "forest/assets/downloads/poly_haven/fir_sapling/textures/fir_sapling_branches_disp_2k.png",
+   "source_cycles_bytes_est": 67108864,
+   "source_float_buffer": true,
+   "source_px": [
+    2048,
+    2048
+   ],
+   "source_sha256": "2d2b6e0c3837d20df174cad2d703939f55b4961437f0a5ed9b8a06c2c926d731"
+  },
+  "fir_sapling_branches_nor_gl_2048.png": {
+   "asset": "fir_sapling",
+   "channels": 3,
+   "colorspace": "Non-Color",
+   "cycles_bytes_est": 16777216,
+   "kind": "normal",
+   "method": "box downsample x1; 8-bit PNG (RGB)",
+   "path": "forest/assets/library/textures/vegetation/fir_sapling_branches_nor_gl_2048.png",
+   "px": [
+    2048,
+    2048
+   ],
+   "sha256": "e03cdec0c63a5a92bee2ae524b8c258b90a762d499c3a2fb9cda1f8e211e1411",
+   "source": "forest/assets/downloads/poly_haven/fir_sapling/textures/fir_sapling_branches_nor_gl_2k.png",
+   "source_cycles_bytes_est": 67108864,
+   "source_float_buffer": true,
+   "source_px": [
+    2048,
+    2048
+   ],
+   "source_sha256": "8ae1681d48a1ab3ff6486c9abc0fd155ed848f86bcb2c60894b2b72828d062d5"
+  },
+  "fir_sapling_branches_rough_1024.png": {
+   "asset": "fir_sapling",
+   "channels": 1,
+   "colorspace": "Non-Color",
+   "cycles_bytes_est": 1048576,
+   "kind": "grey",
+   "method": "box downsample x2; 8-bit PNG (grey)",
+   "path": "forest/assets/library/textures/vegetation/fir_sapling_branches_rough_1024.png",
+   "px": [
+    1024,
+    1024
+   ],
+   "sha256": "fb9b36be7d861041095ef27b835cd3d224de205bd3684170971f4448c5ee20c9",
+   "source": "forest/assets/downloads/poly_haven/fir_sapling/textures/fir_sapling_branches_rough_2k.png",
+   "source_cycles_bytes_est": 67108864,
+   "source_float_buffer": true,
+   "source_px": [
+    2048,
+    2048
+   ],
+   "source_sha256": "f3902daf0f6551ddae136e85813ec8dbb2002465c60e354584c24bde60a8bc00"
+  },
+  "fir_sapling_twigs_alpha_1024.png": {
+   "asset": "fir_sapling",
+   "channels": 1,
+   "colorspace": "Non-Color",
+   "cycles_bytes_est": 1048576,
+   "kind": "grey",
+   "method": "box downsample x2; 8-bit PNG (grey)",
+   "path": "forest/assets/library/textures/vegetation/fir_sapling_twigs_alpha_1024.png",
+   "px": [
+    1024,
+    1024
+   ],
+   "sha256": "788b27db1b362554c2cfa71eea3fddde8399709b724e475e00f95974903d6ffb",
+   "source": "forest/assets/downloads/poly_haven/fir_sapling/textures/fir_sapling_twigs_alpha_2k.png",
+   "source_cycles_bytes_est": 67108864,
+   "source_float_buffer": true,
+   "source_px": [
+    2048,
+    2048
+   ],
+   "source_sha256": "c26331c7e53e911c49e587c6108c1b97f63fa6bc86c9d090cee3e9892783bf08"
+  },
+  "fir_sapling_twigs_diff_2048.png": {
+   "asset": "fir_sapling",
+   "channels": 3,
+   "colorspace": "sRGB",
+   "cycles_bytes_est": 16777216,
+   "kind": "colour",
+   "method": "box downsample x1; 8-bit PNG (RGB); linear->sRGB re-encode",
+   "path": "forest/assets/library/textures/vegetation/fir_sapling_twigs_diff_2048.png",
+   "px": [
+    2048,
+    2048
+   ],
+   "sha256": "5c43dd75cb603ddf1c52cad34aeec324016f0d519c2a74e6793414c962a675fb",
+   "source": "forest/assets/downloads/poly_haven/fir_sapling/textures/fir_sapling_twigs_diff_2k.png",
+   "source_cycles_bytes_est": 67108864,
+   "source_float_buffer": true,
+   "source_px": [
+    2048,
+    2048
+   ],
+   "source_sha256": "bd08bb493bdb4168b2eed8470ad861ca97f98d36a66a6afcc383976403ee989e"
+  },
+  "fir_sapling_twigs_mask_1024.png": {
+   "asset": "fir_sapling",
+   "channels": 1,
+   "colorspace": "Non-Color",
+   "cycles_bytes_est": 1048576,
+   "kind": "grey",
+   "method": "box downsample x2; 8-bit PNG (grey)",
+   "path": "forest/assets/library/textures/vegetation/fir_sapling_twigs_mask_1024.png",
+   "px": [
+    1024,
+    1024
+   ],
+   "sha256": "b68797445b656df96fdcc47490859dea709dcb3651af0d470289f345ebaf2252",
+   "source": "forest/assets/downloads/poly_haven/fir_sapling/textures/fir_sapling_twigs_mask_2k.png",
+   "source_cycles_bytes_est": 67108864,
+   "source_float_buffer": true,
+   "source_px": [
+    2048,
+    2048
+   ],
+   "source_sha256": "3cd721adce888cfcdedba7a2f242cfbc9ba387cbbcf83f06af22f0df3f616e54"
+  },
+  "fir_sapling_twigs_nor_gl_2048.png": {
+   "asset": "fir_sapling",
+   "channels": 3,
+   "colorspace": "Non-Color",
+   "cycles_bytes_est": 16777216,
+   "kind": "normal",
+   "method": "box downsample x1; 8-bit PNG (RGB)",
+   "path": "forest/assets/library/textures/vegetation/fir_sapling_twigs_nor_gl_2048.png",
+   "px": [
+    2048,
+    2048
+   ],
+   "sha256": "d2492caac3964f6412a0dfd9e9ccdce0032633751df86efd215d080d0281e590",
+   "source": "forest/assets/downloads/poly_haven/fir_sapling/textures/fir_sapling_twigs_nor_gl_2k.png",
+   "source_cycles_bytes_est": 67108864,
+   "source_float_buffer": true,
+   "source_px": [
+    2048,
+    2048
+   ],
+   "source_sha256": "d225c2e9f10f5836fb478e8503dd8ff4cfebea578aad8f725cd040bb924c3715"
+  },
+  "fir_sapling_twigs_rough_1024.png": {
+   "asset": "fir_sapling",
+   "channels": 1,
+   "colorspace": "Non-Color",
+   "cycles_bytes_est": 1048576,
+   "kind": "grey",
+   "method": "box downsample x2; 8-bit PNG (grey)",
+   "path": "forest/assets/library/textures/vegetation/fir_sapling_twigs_rough_1024.png",
+   "px": [
+    1024,
+    1024
+   ],
+   "sha256": "b6e95992b127537f00f48b4bd580e7bd1b55ad12df3100d4535f0fc0feb49f19",
+   "source": "forest/assets/downloads/poly_haven/fir_sapling/textures/fir_sapling_twigs_rough_2k.png",
+   "source_cycles_bytes_est": 67108864,
+   "source_float_buffer": true,
+   "source_px": [
+    2048,
+    2048
+   ],
+   "source_sha256": "10e867fc55e3a7bd1d1985e401c756ccbd09a90279ef4971694bd18b9dee11f6"
+  },
+  "moss_01_alpha_1024.png": {
+   "asset": "moss_01",
+   "channels": 1,
+   "colorspace": "Non-Color",
+   "cycles_bytes_est": 1048576,
+   "kind": "grey",
+   "method": "box downsample x2; 8-bit PNG (grey)",
+   "path": "forest/assets/library/textures/vegetation/moss_01_alpha_1024.png",
+   "px": [
+    1024,
+    1024
+   ],
+   "sha256": "f4e2b445d46be410b8c73d39aa0e6979211adadc6b2c988e8a085ff1c30e17f2",
+   "source": "forest/assets/downloads/poly_haven/moss_01/textures/moss_01_alpha_2k.png",
+   "source_cycles_bytes_est": 67108864,
+   "source_float_buffer": true,
+   "source_px": [
+    2048,
+    2048
+   ],
+   "source_sha256": "43b8d86ec306f39bc9c896906d16aadfb20d00c1c773c9bcdc3122b6eff8a6d0"
+  },
+  "moss_01_diff_1024.png": {
+   "asset": "moss_01",
+   "channels": 3,
+   "colorspace": "sRGB",
+   "cycles_bytes_est": 4194304,
+   "kind": "colour",
+   "method": "box downsample x2; 8-bit PNG (RGB)",
+   "path": "forest/assets/library/textures/vegetation/moss_01_diff_1024.png",
+   "px": [
+    1024,
+    1024
+   ],
+   "sha256": "a05196657b8c7ef05acd987fb14e79843e423cff1b66767fda83695da8fedf1f",
+   "source": "forest/assets/downloads/poly_haven/moss_01/textures/moss_01_diff_2k.jpg",
+   "source_cycles_bytes_est": 16777216,
+   "source_float_buffer": false,
+   "source_px": [
+    2048,
+    2048
+   ],
+   "source_sha256": "75acf965b37418e1f35401a307d759bb2f7171f231e88e0c327f94d142d2499a"
+  },
+  "moss_01_nor_gl_1024.png": {
+   "asset": "moss_01",
+   "channels": 3,
+   "colorspace": "Non-Color",
+   "cycles_bytes_est": 4194304,
+   "kind": "normal",
+   "method": "box downsample x2; 8-bit PNG (RGB)",
+   "path": "forest/assets/library/textures/vegetation/moss_01_nor_gl_1024.png",
+   "px": [
+    1024,
+    1024
+   ],
+   "sha256": "224f67c3bf99d68b8b645ebe94ecc63846644c682a2c9b82f1969bb66827b3e3",
+   "source": "forest/assets/downloads/poly_haven/moss_01/textures/moss_01_nor_gl_2k.exr",
+   "source_cycles_bytes_est": 67108864,
+   "source_float_buffer": true,
+   "source_px": [
+    2048,
+    2048
+   ],
+   "source_sha256": "13792b9699824eb86188deabb6d71df99721c699eef478cec473ff33ae20b253"
+  },
+  "moss_01_rough_512.png": {
+   "asset": "moss_01",
+   "channels": 1,
+   "colorspace": "Non-Color",
+   "cycles_bytes_est": 262144,
+   "kind": "grey",
+   "method": "box downsample x4; 8-bit PNG (grey)",
+   "path": "forest/assets/library/textures/vegetation/moss_01_rough_512.png",
+   "px": [
+    512,
+    512
+   ],
+   "sha256": "c3bec293f47718a2f265a087bcee18c42960b7229030de805eb7e2569f8205dd",
+   "source": "forest/assets/downloads/poly_haven/moss_01/textures/moss_01_rough_2k.exr",
+   "source_cycles_bytes_est": 67108864,
+   "source_float_buffer": true,
+   "source_px": [
+    2048,
+    2048
+   ],
+   "source_sha256": "8a89a210140aeeddd71d25646f09fdb7e96566a5cc14dd959c7abd1d54c7dc6a"
+  },
+  "nettle_plant_alpha_1024.png": {
+   "asset": "nettle_plant",
+   "channels": 1,
+   "colorspace": "Non-Color",
+   "cycles_bytes_est": 1048576,
+   "kind": "grey",
+   "method": "box downsample x2; 8-bit PNG (grey)",
+   "path": "forest/assets/library/textures/vegetation/nettle_plant_alpha_1024.png",
+   "px": [
+    1024,
+    1024
+   ],
+   "sha256": "7e2471a30a630c4c6e350dd7fdda4fd42fa99b9e2a53ac252b1447ee0ad93761",
+   "source": "forest/assets/downloads/poly_haven/nettle_plant/textures/nettle_plant_alpha_2k.png",
+   "source_cycles_bytes_est": 67108864,
+   "source_float_buffer": true,
+   "source_px": [
+    2048,
+    2048
+   ],
+   "source_sha256": "0efece04fcc2780e7a13cd92ad3acd8eb7ad5f84fc4b66beb4402af06b229434"
+  },
+  "nettle_plant_diff_1024.png": {
+   "asset": "nettle_plant",
+   "channels": 3,
+   "colorspace": "sRGB",
+   "cycles_bytes_est": 4194304,
+   "kind": "colour",
+   "method": "box downsample x2; 8-bit PNG (RGB)",
+   "path": "forest/assets/library/textures/vegetation/nettle_plant_diff_1024.png",
+   "px": [
+    1024,
+    1024
+   ],
+   "sha256": "2c5561986cbf7840efb377abbc703310aa9daf50f255ebeeb8ef49b39485c95f",
+   "source": "forest/assets/downloads/poly_haven/nettle_plant/textures/nettle_plant_diff_2k.jpg",
+   "source_cycles_bytes_est": 16777216,
+   "source_float_buffer": false,
+   "source_px": [
+    2048,
+    2048
+   ],
+   "source_sha256": "7baf0c5bf0695ddbba590baba686e284803244703959092526eb2bc226724351"
+  },
+  "nettle_plant_dry_diff_1024.png": {
+   "asset": "nettle_plant",
+   "channels": 3,
+   "colorspace": "sRGB",
+   "cycles_bytes_est": 4194304,
+   "kind": "colour",
+   "method": "box downsample x2; 8-bit PNG (RGB); linear->sRGB re-encode",
+   "path": "forest/assets/library/textures/vegetation/nettle_plant_dry_diff_1024.png",
+   "px": [
+    1024,
+    1024
+   ],
+   "sha256": "3c2b03016926c7822e20d658e5aa73f25f4c54c3c577a9b606debce97fac32f1",
+   "source": "forest/assets/downloads/poly_haven/nettle_plant/textures/nettle_plant_dry_diff_2k.png",
+   "source_cycles_bytes_est": 67108864,
+   "source_float_buffer": true,
+   "source_px": [
+    2048,
+    2048
+   ],
+   "source_sha256": "2c8152959e4a843d4104c7e26e4aa0db8e2939f5ac03ddf7823abe52d477fe66"
+  },
+  "nettle_plant_nor_gl_1024.png": {
+   "asset": "nettle_plant",
+   "channels": 3,
+   "colorspace": "Non-Color",
+   "cycles_bytes_est": 4194304,
+   "kind": "normal",
+   "method": "box downsample x2; 8-bit PNG (RGB)",
+   "path": "forest/assets/library/textures/vegetation/nettle_plant_nor_gl_1024.png",
+   "px": [
+    1024,
+    1024
+   ],
+   "sha256": "5d7052490f198a909656a68f37ffa56ca832b08b603a19f3e10e47f536618d67",
+   "source": "forest/assets/downloads/poly_haven/nettle_plant/textures/nettle_plant_nor_gl_2k.exr",
+   "source_cycles_bytes_est": 67108864,
+   "source_float_buffer": true,
+   "source_px": [
+    2048,
+    2048
+   ],
+   "source_sha256": "20495585a0b8d6a0f55f74398718b0ede72fbbd670cd30c78a3e9f95820b7985"
+  },
+  "nettle_plant_rough_512.png": {
+   "asset": "nettle_plant",
+   "channels": 1,
+   "colorspace": "Non-Color",
+   "cycles_bytes_est": 262144,
+   "kind": "grey",
+   "method": "box downsample x4; 8-bit PNG (grey)",
+   "path": "forest/assets/library/textures/vegetation/nettle_plant_rough_512.png",
+   "px": [
+    512,
+    512
+   ],
+   "sha256": "b7b0e182670074e970e9e6b0e2f7ea6cd339fe166ee3f705844f199b37b79452",
+   "source": "forest/assets/downloads/poly_haven/nettle_plant/textures/nettle_plant_rough_2k.exr",
+   "source_cycles_bytes_est": 67108864,
+   "source_float_buffer": true,
+   "source_px": [
+    2048,
+    2048
+   ],
+   "source_sha256": "f662d74222338320c6863b04e54b3e808bf367cb837c9b94594f8cff57e78409"
+  },
+  "pine_sapling_small_bark_diff_2048.png": {
+   "asset": "pine_sapling_small",
+   "channels": 3,
+   "colorspace": "sRGB",
+   "cycles_bytes_est": 16777216,
+   "kind": "colour",
+   "method": "box downsample x1; 8-bit PNG (RGB); linear->sRGB re-encode",
+   "path": "forest/assets/library/textures/vegetation/pine_sapling_small_bark_diff_2048.png",
+   "px": [
+    2048,
+    2048
+   ],
+   "sha256": "137b31157508917cd93e905baefb3281c39cf31ae6334ec3132a99fe019b6abf",
+   "source": "forest/assets/downloads/poly_haven/pine_sapling_small/textures/pine_sapling_small_bark_diff_2k.png",
+   "source_cycles_bytes_est": 67108864,
+   "source_float_buffer": true,
+   "source_px": [
+    2048,
+    2048
+   ],
+   "source_sha256": "334e2775d30fd9085ee67dc93c135de577f4213f5aa2a4e4ca5c992246338f3a"
+  },
+  "pine_sapling_small_bark_disp_1024.png": {
+   "asset": "pine_sapling_small",
+   "channels": 1,
+   "colorspace": "Non-Color",
+   "cycles_bytes_est": 1048576,
+   "kind": "grey",
+   "method": "box downsample x2; 8-bit PNG (grey)",
+   "path": "forest/assets/library/textures/vegetation/pine_sapling_small_bark_disp_1024.png",
+   "px": [
+    1024,
+    1024
+   ],
+   "sha256": "195749927cc82c81e26b1d6ccbb1ba6a7864bcfd9fcfdb5e69a796704a98c41b",
+   "source": "forest/assets/downloads/poly_haven/pine_sapling_small/textures/pine_sapling_small_bark_disp_2k.png",
+   "source_cycles_bytes_est": 67108864,
+   "source_float_buffer": true,
+   "source_px": [
+    2048,
+    2048
+   ],
+   "source_sha256": "ef3e36ca7993276608f9a1ac5bd08d70986b515b9d8c81c6e700e36369930ecc"
+  },
+  "pine_sapling_small_bark_nor_gl_2048.png": {
+   "asset": "pine_sapling_small",
+   "channels": 3,
+   "colorspace": "Non-Color",
+   "cycles_bytes_est": 16777216,
+   "kind": "normal",
+   "method": "box downsample x1; 8-bit PNG (RGB)",
+   "path": "forest/assets/library/textures/vegetation/pine_sapling_small_bark_nor_gl_2048.png",
+   "px": [
+    2048,
+    2048
+   ],
+   "sha256": "7cd244511edbc5921aa0a9d047c89130ed4ec6c92d30db5d1ed82a6c9e1241f0",
+   "source": "forest/assets/downloads/poly_haven/pine_sapling_small/textures/pine_sapling_small_bark_nor_gl_2k.png",
+   "source_cycles_bytes_est": 67108864,
+   "source_float_buffer": true,
+   "source_px": [
+    2048,
+    2048
+   ],
+   "source_sha256": "c0ea7c6c7624661f4b7fee87c8275999504d9a1f42d5b666a7a84e0c8902ce38"
+  },
+  "pine_sapling_small_bark_rough_1024.png": {
+   "asset": "pine_sapling_small",
+   "channels": 1,
+   "colorspace": "Non-Color",
+   "cycles_bytes_est": 1048576,
+   "kind": "grey",
+   "method": "box downsample x2; 8-bit PNG (grey)",
+   "path": "forest/assets/library/textures/vegetation/pine_sapling_small_bark_rough_1024.png",
+   "px": [
+    1024,
+    1024
+   ],
+   "sha256": "9629e7e4249adab2dc8caf17b9bb1b5ff49e8ab3ee9486a4851a473b92d30a6c",
+   "source": "forest/assets/downloads/poly_haven/pine_sapling_small/textures/pine_sapling_small_bark_rough_2k.png",
+   "source_cycles_bytes_est": 67108864,
+   "source_float_buffer": true,
+   "source_px": [
+    2048,
+    2048
+   ],
+   "source_sha256": "23bd2ea7f94f2885cc0980dfe87e87ba2bc11b31ecfc03d23479bdf222b808d6"
+  },
+  "pine_sapling_small_twig_alpha_1024.png": {
+   "asset": "pine_sapling_small",
+   "channels": 1,
+   "colorspace": "Non-Color",
+   "cycles_bytes_est": 1048576,
+   "kind": "grey",
+   "method": "box downsample x2; 8-bit PNG (grey)",
+   "path": "forest/assets/library/textures/vegetation/pine_sapling_small_twig_alpha_1024.png",
+   "px": [
+    1024,
+    1024
+   ],
+   "sha256": "54e7454595ac68cb6f752b19df514fc43196edf49eb0b40e14faf24abdefd3f0",
+   "source": "forest/assets/downloads/poly_haven/pine_sapling_small/textures/pine_sapling_small_twig_alpha_2k.png",
+   "source_cycles_bytes_est": 67108864,
+   "source_float_buffer": true,
+   "source_px": [
+    2048,
+    2048
+   ],
+   "source_sha256": "0d471fe538f67d85fb5d4d19b02ad88a5c31b18f83bdb5b9c40eb2f3e16e98f6"
+  },
+  "pine_sapling_small_twig_diff_2048.png": {
+   "asset": "pine_sapling_small",
+   "channels": 3,
+   "colorspace": "sRGB",
+   "cycles_bytes_est": 16777216,
+   "kind": "colour",
+   "method": "box downsample x1; 8-bit PNG (RGB); linear->sRGB re-encode",
+   "path": "forest/assets/library/textures/vegetation/pine_sapling_small_twig_diff_2048.png",
+   "px": [
+    2048,
+    2048
+   ],
+   "sha256": "869cc934bf7cceb09ea133ed0942748cce794cabfd4533e4a50646251e9fd33e",
+   "source": "forest/assets/downloads/poly_haven/pine_sapling_small/textures/pine_sapling_small_twig_diff_2k.png",
+   "source_cycles_bytes_est": 67108864,
+   "source_float_buffer": true,
+   "source_px": [
+    2048,
+    2048
+   ],
+   "source_sha256": "a0ba87b057f2dcf13f1b3daeaff34bb9d43a44ad2605b245172d4c3fab2d3883"
+  },
+  "pine_sapling_small_twig_mask_1024.png": {
+   "asset": "pine_sapling_small",
+   "channels": 1,
+   "colorspace": "sRGB",
+   "cycles_bytes_est": 1048576,
+   "kind": "grey",
+   "method": "box downsample x2; 8-bit PNG (grey)",
+   "path": "forest/assets/library/textures/vegetation/pine_sapling_small_twig_mask_1024.png",
+   "px": [
+    1024,
+    1024
+   ],
+   "sha256": "a97cb8b8fa9eed0bd8ece5638da547b3ee699acb02112a0d6f34a81ce7493586",
+   "source": "forest/assets/downloads/poly_haven/pine_sapling_small/textures/pine_sapling_small_twig_mask_2k.png",
+   "source_cycles_bytes_est": 67108864,
+   "source_float_buffer": true,
+   "source_px": [
+    2048,
+    2048
+   ],
+   "source_sha256": "b78c1d3d7d0d476fe31126a57771c542e52631e8b2c21e13cd03f82a204a5cce"
+  },
+  "pine_sapling_small_twig_nor_gl_2048.png": {
+   "asset": "pine_sapling_small",
+   "channels": 3,
+   "colorspace": "Non-Color",
+   "cycles_bytes_est": 16777216,
+   "kind": "normal",
+   "method": "box downsample x1; 8-bit PNG (RGB)",
+   "path": "forest/assets/library/textures/vegetation/pine_sapling_small_twig_nor_gl_2048.png",
+   "px": [
+    2048,
+    2048
+   ],
+   "sha256": "83061d66242cbf6907d1cf4aec1ccdc2f5c4d7e822cd010faea95756b3f00bb8",
+   "source": "forest/assets/downloads/poly_haven/pine_sapling_small/textures/pine_sapling_small_twig_nor_gl_2k.png",
+   "source_cycles_bytes_est": 67108864,
+   "source_float_buffer": true,
+   "source_px": [
+    2048,
+    2048
+   ],
+   "source_sha256": "3fb18392a0e6b7d215e5bd364c0d5dc88bd91a861de77891a9ac3a247e847c2d"
+  },
+  "pine_sapling_small_twig_rough_1024.png": {
+   "asset": "pine_sapling_small",
+   "channels": 1,
+   "colorspace": "Non-Color",
+   "cycles_bytes_est": 1048576,
+   "kind": "grey",
+   "method": "box downsample x2; 8-bit PNG (grey)",
+   "path": "forest/assets/library/textures/vegetation/pine_sapling_small_twig_rough_1024.png",
+   "px": [
+    1024,
+    1024
+   ],
+   "sha256": "a2cb633963680e0c1f0c7fc05cc294f2783a3390cad4949c9bfa6fe1508b1e5c",
+   "source": "forest/assets/downloads/poly_haven/pine_sapling_small/textures/pine_sapling_small_twig_rough_2k.png",
+   "source_cycles_bytes_est": 67108864,
+   "source_float_buffer": true,
+   "source_px": [
+    2048,
+    2048
+   ],
+   "source_sha256": "e389042d1afa490e264012f6e07ad09c91664039d2fac3baf82cc540dfe9a53d"
+  },
+  "root_cluster_02_diff_1024.png": {
+   "asset": "root_cluster_02",
+   "channels": 3,
+   "colorspace": "sRGB",
+   "cycles_bytes_est": 4194304,
+   "kind": "colour",
+   "method": "box downsample x2; 8-bit PNG (RGB)",
+   "path": "forest/assets/library/textures/vegetation/root_cluster_02_diff_1024.png",
+   "px": [
+    1024,
+    1024
+   ],
+   "sha256": "582c75345324c0313a3f791159c24bbc6bf4f2509fb81140f2edd13650e4ecc9",
+   "source": "forest/assets/downloads/poly_haven/root_cluster_02/textures/root_cluster_02_diff_2k.jpg",
+   "source_cycles_bytes_est": 16777216,
+   "source_float_buffer": false,
+   "source_px": [
+    2048,
+    2048
+   ],
+   "source_sha256": "8f42112adbebd62f33ef022d6f1deec6bcf93053c62eb3c4cd4fc406a70dd944"
+  },
+  "root_cluster_02_nor_gl_1024.png": {
+   "asset": "root_cluster_02",
+   "channels": 3,
+   "colorspace": "Non-Color",
+   "cycles_bytes_est": 4194304,
+   "kind": "normal",
+   "method": "box downsample x2; 8-bit PNG (RGB)",
+   "path": "forest/assets/library/textures/vegetation/root_cluster_02_nor_gl_1024.png",
+   "px": [
+    1024,
+    1024
+   ],
+   "sha256": "2b1abb3b89b644f98a396b757d5d4a962c9af5b4a783a999731b6fa656018937",
+   "source": "forest/assets/downloads/poly_haven/root_cluster_02/textures/root_cluster_02_nor_gl_2k.exr",
+   "source_cycles_bytes_est": 67108864,
+   "source_float_buffer": true,
+   "source_px": [
+    2048,
+    2048
+   ],
+   "source_sha256": "e446cce058ac834ab52c75252f53ab1e420899cc1e1f9cb440d89b89eee19c03"
+  },
+  "root_cluster_02_rough_512.png": {
+   "asset": "root_cluster_02",
+   "channels": 1,
+   "colorspace": "Non-Color",
+   "cycles_bytes_est": 262144,
+   "kind": "grey",
+   "method": "box downsample x4; 8-bit PNG (grey)",
+   "path": "forest/assets/library/textures/vegetation/root_cluster_02_rough_512.png",
+   "px": [
+    512,
+    512
+   ],
+   "sha256": "808cf117c3ecd4d0385a81fac2b6cfa164f926158094a24d6e0d11fa68143833",
+   "source": "forest/assets/downloads/poly_haven/root_cluster_02/textures/root_cluster_02_rough_2k.exr",
+   "source_cycles_bytes_est": 67108864,
+   "source_float_buffer": true,
+   "source_px": [
+    2048,
+    2048
+   ],
+   "source_sha256": "980c4deb1122284d0029907968fb0a4a0bff9f9bf9ad246532991d1de8b75bd3"
+  },
+  "shrub_02_alpha_1024.png": {
+   "asset": "shrub_02",
+   "channels": 1,
+   "colorspace": "Non-Color",
+   "cycles_bytes_est": 1048576,
+   "kind": "grey",
+   "method": "box downsample x2; 8-bit PNG (grey)",
+   "path": "forest/assets/library/textures/vegetation/shrub_02_alpha_1024.png",
+   "px": [
+    1024,
+    1024
+   ],
+   "sha256": "60cba06f7370b85443a581b1c0ad862f549bcf5942e6dcc74197ab4618f1905c",
+   "source": "forest/assets/downloads/poly_haven/shrub_02/textures/shrub_02_alpha_2k.png",
+   "source_cycles_bytes_est": 67108864,
+   "source_float_buffer": true,
+   "source_px": [
+    2048,
+    2048
+   ],
+   "source_sha256": "e4b3970611262ab4869794bba127067774d0cdc4b7b6beb3293153f9eeeff72c"
+  },
+  "shrub_02_diff_2048.png": {
+   "asset": "shrub_02",
+   "channels": 3,
+   "colorspace": "sRGB",
+   "cycles_bytes_est": 16777216,
+   "kind": "colour",
+   "method": "box downsample x1; 8-bit PNG (RGB)",
+   "path": "forest/assets/library/textures/vegetation/shrub_02_diff_2048.png",
+   "px": [
+    2048,
+    2048
+   ],
+   "sha256": "a37abb95d60a7e2cae86146cce0616de232af1a8bc2d9e062836c4237bd094c8",
+   "source": "forest/assets/downloads/poly_haven/shrub_02/textures/shrub_02_diff_2k.jpg",
+   "source_cycles_bytes_est": 16777216,
+   "source_float_buffer": false,
+   "source_px": [
+    2048,
+    2048
+   ],
+   "source_sha256": "ac1f0a16eef67a6e4884f3a5e913d7562f310c7a7a73d1f6039fbcd120445ca5"
+  },
+  "shrub_02_mask_1024.png": {
+   "asset": "shrub_02",
+   "channels": 1,
+   "colorspace": "Non-Color",
+   "cycles_bytes_est": 1048576,
+   "kind": "grey",
+   "method": "box downsample x2; 8-bit PNG (grey)",
+   "path": "forest/assets/library/textures/vegetation/shrub_02_mask_1024.png",
+   "px": [
+    1024,
+    1024
+   ],
+   "sha256": "dbf7d3dbdbedde5ac150b0e5a0110ee90631dec53dbb4c89661f03e4305256c6",
+   "source": "forest/assets/downloads/poly_haven/shrub_02/textures/shrub_02_mask_2k.png",
+   "source_cycles_bytes_est": 67108864,
+   "source_float_buffer": true,
+   "source_px": [
+    2048,
+    2048
+   ],
+   "source_sha256": "981e6acf153cc1732751b0742ab372f8c1f77e72f386033b66f44eef4b024c11"
+  },
+  "shrub_02_nor_gl_2048.png": {
+   "asset": "shrub_02",
+   "channels": 3,
+   "colorspace": "Non-Color",
+   "cycles_bytes_est": 16777216,
+   "kind": "normal",
+   "method": "box downsample x1; 8-bit PNG (RGB)",
+   "path": "forest/assets/library/textures/vegetation/shrub_02_nor_gl_2048.png",
+   "px": [
+    2048,
+    2048
+   ],
+   "sha256": "aa81805d52e9d94b00afe23027e0869f3b54307a634123660ba30ca6fdee9c5e",
+   "source": "forest/assets/downloads/poly_haven/shrub_02/textures/shrub_02_nor_gl_2k.exr",
+   "source_cycles_bytes_est": 67108864,
+   "source_float_buffer": true,
+   "source_px": [
+    2048,
+    2048
+   ],
+   "source_sha256": "2700ab1641f18605eabd04b69335560d7a6241916b63e6601577ef1802b8c5c6"
+  },
+  "shrub_02_rough_1024.png": {
+   "asset": "shrub_02",
+   "channels": 1,
+   "colorspace": "Non-Color",
+   "cycles_bytes_est": 1048576,
+   "kind": "grey",
+   "method": "box downsample x2; 8-bit PNG (grey)",
+   "path": "forest/assets/library/textures/vegetation/shrub_02_rough_1024.png",
+   "px": [
+    1024,
+    1024
+   ],
+   "sha256": "8e3da384073b21040750bfbe078d3f54006ac276b0a04ce69a4f9bbb372ef56f",
+   "source": "forest/assets/downloads/poly_haven/shrub_02/textures/shrub_02_rough_2k.exr",
+   "source_cycles_bytes_est": 67108864,
+   "source_float_buffer": true,
+   "source_px": [
+    2048,
+    2048
+   ],
+   "source_sha256": "3d063014b5b52fb242bb55bc5f3521e3f36a0cadb7b887d24c9f596dcdfb5eef"
+  },
+  "shrub_03_alpha_1024.png": {
+   "asset": "shrub_03",
+   "channels": 1,
+   "colorspace": "Non-Color",
+   "cycles_bytes_est": 1048576,
+   "kind": "grey",
+   "method": "box downsample x2; 8-bit PNG (grey)",
+   "path": "forest/assets/library/textures/vegetation/shrub_03_alpha_1024.png",
+   "px": [
+    1024,
+    1024
+   ],
+   "sha256": "230102344e67984721b4d3ec62beadbc97de38d1a4cc757763462ab2e3ef5aac",
+   "source": "forest/assets/downloads/poly_haven/shrub_03/textures/shrub_03_alpha_2k.png",
+   "source_cycles_bytes_est": 67108864,
+   "source_float_buffer": true,
+   "source_px": [
+    2048,
+    2048
+   ],
+   "source_sha256": "250606877093a81e791cc52e434f271a843838e6bed460a1c88a1955f52af50c"
+  },
+  "shrub_03_diff_1024.png": {
+   "asset": "shrub_03",
+   "channels": 3,
+   "colorspace": "sRGB",
+   "cycles_bytes_est": 4194304,
+   "kind": "colour",
+   "method": "box downsample x2; 8-bit PNG (RGB)",
+   "path": "forest/assets/library/textures/vegetation/shrub_03_diff_1024.png",
+   "px": [
+    1024,
+    1024
+   ],
+   "sha256": "722bd5ccba765c66fc3fdb4ad5520956c4a3db37d2c8897c9291c449146452dd",
+   "source": "forest/assets/downloads/poly_haven/shrub_03/textures/shrub_03_diff_2k.jpg",
+   "source_cycles_bytes_est": 16777216,
+   "source_float_buffer": false,
+   "source_px": [
+    2048,
+    2048
+   ],
+   "source_sha256": "66290b6c5366dd0259f5a2a7d84deaac1dfe35f6be661c97752d98dbcdb427ed"
+  },
+  "shrub_03_nor_gl_1024.png": {
+   "asset": "shrub_03",
+   "channels": 3,
+   "colorspace": "Non-Color",
+   "cycles_bytes_est": 4194304,
+   "kind": "normal",
+   "method": "box downsample x2; 8-bit PNG (RGB)",
+   "path": "forest/assets/library/textures/vegetation/shrub_03_nor_gl_1024.png",
+   "px": [
+    1024,
+    1024
+   ],
+   "sha256": "ae8cac94e848a4ba8b18ca14150b6006f46e506f907b4971507b38e1cccde2ec",
+   "source": "forest/assets/downloads/poly_haven/shrub_03/textures/shrub_03_nor_gl_2k.exr",
+   "source_cycles_bytes_est": 67108864,
+   "source_float_buffer": true,
+   "source_px": [
+    2048,
+    2048
+   ],
+   "source_sha256": "b08fdc361b7b63db0cc6c708c414e95470a636aa0a11789ee3c40d9ed36920ec"
+  },
+  "shrub_03_rough_512.png": {
+   "asset": "shrub_03",
+   "channels": 1,
+   "colorspace": "Non-Color",
+   "cycles_bytes_est": 262144,
+   "kind": "grey",
+   "method": "box downsample x4; 8-bit PNG (grey)",
+   "path": "forest/assets/library/textures/vegetation/shrub_03_rough_512.png",
+   "px": [
+    512,
+    512
+   ],
+   "sha256": "94e2389eca5c4bbb245e972eb81a42364d2aa7b732d0914ae87060dd00856c1d",
+   "source": "forest/assets/downloads/poly_haven/shrub_03/textures/shrub_03_rough_2k.exr",
+   "source_cycles_bytes_est": 67108864,
+   "source_float_buffer": true,
+   "source_px": [
+    2048,
+    2048
+   ],
+   "source_sha256": "c35c354227c7cc367f758eb9f6fac29b3ed500eb9be14c3cec3417e5be796f54"
+  },
+  "shrub_04_alpha_1024.png": {
+   "asset": "shrub_04",
+   "channels": 1,
+   "colorspace": "Non-Color",
+   "cycles_bytes_est": 1048576,
+   "kind": "grey",
+   "method": "box downsample x2; 8-bit PNG (grey)",
+   "path": "forest/assets/library/textures/vegetation/shrub_04_alpha_1024.png",
+   "px": [
+    1024,
+    1024
+   ],
+   "sha256": "32c3f0c50e23b2085d178a0358364060c6a53baf8dcb4053ebf9275ef6c88c60",
+   "source": "forest/assets/downloads/poly_haven/shrub_04/textures/shrub_04_alpha_2k.png",
+   "source_cycles_bytes_est": 67108864,
+   "source_float_buffer": true,
+   "source_px": [
+    2048,
+    2048
+   ],
+   "source_sha256": "6c30e2ffb781b3d54b246a2b1f9bf128e0c814fa9314b8d842e253f4914ac4de"
+  },
+  "shrub_04_diff_1024.png": {
+   "asset": "shrub_04",
+   "channels": 3,
+   "colorspace": "sRGB",
+   "cycles_bytes_est": 4194304,
+   "kind": "colour",
+   "method": "box downsample x2; 8-bit PNG (RGB)",
+   "path": "forest/assets/library/textures/vegetation/shrub_04_diff_1024.png",
+   "px": [
+    1024,
+    1024
+   ],
+   "sha256": "71dd36346bcf5350b8697f7dcf4d52bbb7cee33cfc96f0809eeafd9d2fed4a90",
+   "source": "forest/assets/downloads/poly_haven/shrub_04/textures/shrub_04_diff_2k.jpg",
+   "source_cycles_bytes_est": 16777216,
+   "source_float_buffer": false,
+   "source_px": [
+    2048,
+    2048
+   ],
+   "source_sha256": "a45e95f3c78c31a1d411c58232089bd472bb31ebe146ba4237c3f1a930f49fc9"
+  },
+  "shrub_04_mask_512.png": {
+   "asset": "shrub_04",
+   "channels": 1,
+   "colorspace": "sRGB",
+   "cycles_bytes_est": 262144,
+   "kind": "grey",
+   "method": "box downsample x4; 8-bit PNG (grey)",
+   "path": "forest/assets/library/textures/vegetation/shrub_04_mask_512.png",
+   "px": [
+    512,
+    512
+   ],
+   "sha256": "6cf26b0cd734826fa004221a0f54c828c67fd9e851663ca1b9730fdcf6c029ee",
+   "source": "forest/assets/downloads/poly_haven/shrub_04/textures/shrub_04_mask_2k.png",
+   "source_cycles_bytes_est": 67108864,
+   "source_float_buffer": true,
+   "source_px": [
+    2048,
+    2048
+   ],
+   "source_sha256": "1dab74521b98685653257259897d0ea2062a2f9f34f493b23300537d5ccced64"
+  },
+  "shrub_04_nor_gl_1024.png": {
+   "asset": "shrub_04",
+   "channels": 3,
+   "colorspace": "Non-Color",
+   "cycles_bytes_est": 4194304,
+   "kind": "normal",
+   "method": "box downsample x2; 8-bit PNG (RGB)",
+   "path": "forest/assets/library/textures/vegetation/shrub_04_nor_gl_1024.png",
+   "px": [
+    1024,
+    1024
+   ],
+   "sha256": "280b4062e92f80f9773f0f965151c492a86888278f75b4611d17199ccaf88fab",
+   "source": "forest/assets/downloads/poly_haven/shrub_04/textures/shrub_04_nor_gl_2k.exr",
+   "source_cycles_bytes_est": 67108864,
+   "source_float_buffer": true,
+   "source_px": [
+    2048,
+    2048
+   ],
+   "source_sha256": "84234b8e698a4f355877722c755adaa4d53f37b5f7be81d2bd2d8d38fa657adb"
+  },
+  "shrub_04_rough_512.png": {
+   "asset": "shrub_04",
+   "channels": 1,
+   "colorspace": "Non-Color",
+   "cycles_bytes_est": 262144,
+   "kind": "grey",
+   "method": "box downsample x4; 8-bit PNG (grey)",
+   "path": "forest/assets/library/textures/vegetation/shrub_04_rough_512.png",
+   "px": [
+    512,
+    512
+   ],
+   "sha256": "eb2569483ecad46a318669405078eb4287f0ce65dcce0eccc5a62dd02ca92d9c",
+   "source": "forest/assets/downloads/poly_haven/shrub_04/textures/shrub_04_rough_2k.exr",
+   "source_cycles_bytes_est": 67108864,
+   "source_float_buffer": true,
+   "source_px": [
+    2048,
+    2048
+   ],
+   "source_sha256": "7926caa1d9b61ac8ac9ad4a6561684f9ddb29b081f2dcd7b0bd3defb106b481a"
+  },
+  "weed_plant_02_alpha_1024.png": {
+   "asset": "weed_plant_02",
+   "channels": 1,
+   "colorspace": "Non-Color",
+   "cycles_bytes_est": 1048576,
+   "kind": "grey",
+   "method": "box downsample x2; 8-bit PNG (grey)",
+   "path": "forest/assets/library/textures/vegetation/weed_plant_02_alpha_1024.png",
+   "px": [
+    1024,
+    1024
+   ],
+   "sha256": "86caf3abd8fbdb3a4f5926d11dfaf340be5608e742800ba7f7b0c2fec715d21d",
+   "source": "forest/assets/downloads/poly_haven/weed_plant_02/textures/weed_plant_02_alpha_2k.png",
+   "source_cycles_bytes_est": 67108864,
+   "source_float_buffer": true,
+   "source_px": [
+    2048,
+    2048
+   ],
+   "source_sha256": "8349b29915497305b2e69b45a5f663e37f6c398379514dfb7ffd3003b07827a9"
+  },
+  "weed_plant_02_diff_1024.png": {
+   "asset": "weed_plant_02",
+   "channels": 3,
+   "colorspace": "sRGB",
+   "cycles_bytes_est": 4194304,
+   "kind": "colour",
+   "method": "box downsample x2; 8-bit PNG (RGB)",
+   "path": "forest/assets/library/textures/vegetation/weed_plant_02_diff_1024.png",
+   "px": [
+    1024,
+    1024
+   ],
+   "sha256": "dc4658c08cd636b9553fd90840ec952afacbc6258ef55d8b431d8d2cb863a8c1",
+   "source": "forest/assets/downloads/poly_haven/weed_plant_02/textures/weed_plant_02_diff_2k.jpg",
+   "source_cycles_bytes_est": 16777216,
+   "source_float_buffer": false,
+   "source_px": [
+    2048,
+    2048
+   ],
+   "source_sha256": "25e4190cddce367d0e161b24de44873425c2179862faf7878aea49cbdc72c0e7"
+  },
+  "weed_plant_02_nor_gl_1024.png": {
+   "asset": "weed_plant_02",
+   "channels": 3,
+   "colorspace": "Non-Color",
+   "cycles_bytes_est": 4194304,
+   "kind": "normal",
+   "method": "box downsample x2; 8-bit PNG (RGB)",
+   "path": "forest/assets/library/textures/vegetation/weed_plant_02_nor_gl_1024.png",
+   "px": [
+    1024,
+    1024
+   ],
+   "sha256": "04df4d20c1470e0393806323eb3c70c4af1f48822d00456dcf33faae915bf46a",
+   "source": "forest/assets/downloads/poly_haven/weed_plant_02/textures/weed_plant_02_nor_gl_2k.exr",
+   "source_cycles_bytes_est": 67108864,
+   "source_float_buffer": true,
+   "source_px": [
+    2048,
+    2048
+   ],
+   "source_sha256": "4942276b9529857d9e3e592f212be73022d0268f419504621486ca88a8c56b69"
+  },
+  "weed_plant_02_rough_512.png": {
+   "asset": "weed_plant_02",
+   "channels": 1,
+   "colorspace": "Non-Color",
+   "cycles_bytes_est": 262144,
+   "kind": "grey",
+   "method": "box downsample x4; 8-bit PNG (grey)",
+   "path": "forest/assets/library/textures/vegetation/weed_plant_02_rough_512.png",
+   "px": [
+    512,
+    512
+   ],
+   "sha256": "fb669bd77af61bd2d202b0c2d95aa7b0ec94d6d34457fd9517420083dfc4d90f",
+   "source": "forest/assets/downloads/poly_haven/weed_plant_02/textures/weed_plant_02_rough_2k.exr",
+   "source_cycles_bytes_est": 67108864,
+   "source_float_buffer": true,
+   "source_px": [
+    2048,
+    2048
+   ],
+   "source_sha256": "e04e614e765a0d79f84923f403bf51e58ea2a62c34814db700a71cff0cf0d5e0"
+  }
+ }
+}

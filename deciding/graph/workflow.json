@@ -1,0 +1,379 @@
+{
+ "version": 3,
+ "meta": {
+  "name": "saving_forest",
+  "description": "Clean the forest floor: decide, then scan, approach and grasp, or go home and unload; repeat until nothing is left to do."
+ },
+ "nodes": {
+  "decide": {
+   "type": "subgraph",
+   "ref": "decide_sg"
+  },
+  "approach": {
+   "type": "subgraph",
+   "ref": "approach_sg"
+  },
+  "grasp": {
+   "type": "subgraph",
+   "ref": "grasp_sg"
+  },
+  "scan": {
+   "type": "subgraph",
+   "ref": "scan_sg"
+  },
+  "home": {
+   "type": "subgraph",
+   "ref": "home_sg"
+  },
+  "unload": {
+   "type": "subgraph",
+   "ref": "unload_sg"
+  },
+  "done": {
+   "type": "end",
+   "status": "success"
+  },
+  "halted": {
+   "type": "end",
+   "status": "failure"
+  }
+ },
+ "edges": [
+  [
+   "START",
+   "decide"
+  ]
+ ],
+ "conditional_edges": {
+  "decide": {
+   "router_field": "exit",
+   "mapping": {
+    "collect": "approach",
+    "explore": "scan",
+    "home": "home",
+    "done": "done",
+    "error": "halted"
+   }
+  },
+  "approach": {
+   "router_field": "exit",
+   "mapping": {
+    "ready": "grasp",
+    "refused": "decide",
+    "lost": "decide",
+    "budget": "decide",
+    "stopped": "halted",
+    "error": "halted"
+   }
+  },
+  "grasp": {
+   "router_field": "exit",
+   "mapping": {
+    "held": "decide",
+    "refused": "decide",
+    "refused_loaded": "decide",
+    "stopped": "halted",
+    "error": "halted"
+   }
+  },
+  "scan": {
+   "router_field": "exit",
+   "mapping": {
+    "scanned": "decide",
+    "actionable": "decide",
+    "blocked": "decide",
+    "budget": "decide",
+    "stopped": "halted",
+    "error": "halted"
+   }
+  },
+  "home": {
+   "router_field": "exit",
+   "mapping": {
+    "docked": "unload",
+    "failed": "halted",
+    "error": "halted"
+   }
+  },
+  "unload": {
+   "router_field": "exit",
+   "mapping": {
+    "delivered": "decide",
+    "not_delivered": "decide",
+    "nothing": "decide",
+    "stopped": "halted",
+    "error": "halted"
+   }
+  }
+ },
+ "subgraphs": {
+  "decide_sg": {
+   "nodes": {
+    "choose": {
+     "type": "script",
+     "script": "scripts/choose.py",
+     "inputs": {
+      "policy": {
+       "gentle_slope_deg": 1.85,
+       "steep_slope_deg": 4.0,
+       "loaded_leg_max_m": 30.0,
+       "verify_looks": 2,
+       "max_decisions": 300,
+       "unblock_bonus_m": 1.5,
+       "explore_min_gain_m2": 1.0
+      }
+     }
+    },
+    "emit": {
+     "type": "script",
+     "script": "scripts/emit.py",
+     "inputs": {
+      "action": {
+       "$ref": "choose.action"
+      }
+     }
+    },
+    "finish": {
+     "type": "tool",
+     "tool": "forest.finish",
+     "inputs": {
+      "reason": {
+       "$ref": "choose.end"
+      }
+     }
+    }
+   },
+   "edges": [
+    [
+     "START",
+     "choose"
+    ],
+    [
+     "emit",
+     "END"
+    ],
+    [
+     "finish",
+     "END"
+    ]
+   ],
+   "conditional_edges": {
+    "choose": {
+     "router_field": "route",
+     "mapping": {
+      "go": "emit",
+      "stop": "finish"
+     }
+    }
+   },
+   "exit": {
+    "router_field": "outcome",
+    "success_values": [
+     "collect",
+     "explore",
+     "home",
+     "done"
+    ]
+   },
+   "on_error": "error",
+   "outputs": {
+    "can": {
+     "$ref": "choose.can"
+    },
+    "viewpoint": {
+     "$ref": "choose.viewpoint"
+    },
+    "looks": {
+     "$ref": "choose.looks"
+    },
+    "slope_max": {
+     "$ref": "choose.slope_max"
+    }
+   }
+  },
+  "approach_sg": {
+   "nodes": {
+    "run": {
+     "type": "tool",
+     "tool": "forest.approach_can",
+     "inputs": {
+      "can": {
+       "$ref": "in.can"
+      },
+      "looks": {
+       "$ref": "in.looks"
+      }
+     }
+    }
+   },
+   "edges": [
+    [
+     "START",
+     "run"
+    ],
+    [
+     "run",
+     "END"
+    ]
+   ],
+   "exit": {
+    "router_field": "outcome",
+    "success_values": [
+     "ready",
+     "refused",
+     "lost",
+     "budget",
+     "stopped"
+    ]
+   },
+   "on_error": "error",
+   "inputs": {
+    "can": "int",
+    "looks": "int"
+   },
+   "outputs": {
+    "handle": {
+     "$ref": "run.handle"
+    }
+   }
+  },
+  "grasp_sg": {
+   "nodes": {
+    "run": {
+     "type": "tool",
+     "tool": "forest.grasp_store",
+     "inputs": {
+      "handle": {
+       "$ref": "in.handle"
+      }
+     }
+    }
+   },
+   "edges": [
+    [
+     "START",
+     "run"
+    ],
+    [
+     "run",
+     "END"
+    ]
+   ],
+   "exit": {
+    "router_field": "outcome",
+    "success_values": [
+     "held",
+     "refused",
+     "refused_loaded",
+     "stopped"
+    ]
+   },
+   "on_error": "error",
+   "inputs": {
+    "handle": "str"
+   }
+  },
+  "scan_sg": {
+   "nodes": {
+    "run": {
+     "type": "tool",
+     "tool": "forest.goto_scan",
+     "inputs": {
+      "viewpoint": {
+       "$ref": "in.viewpoint"
+      },
+      "looks": {
+       "$ref": "in.looks"
+      },
+      "stop_on_actionable": true,
+      "stop_slope_max_deg": {
+       "$ref": "in.slope_max"
+      }
+     }
+    }
+   },
+   "edges": [
+    [
+     "START",
+     "run"
+    ],
+    [
+     "run",
+     "END"
+    ]
+   ],
+   "exit": {
+    "router_field": "outcome",
+    "success_values": [
+     "scanned",
+     "actionable",
+     "blocked",
+     "budget",
+     "stopped"
+    ]
+   },
+   "on_error": "error",
+   "inputs": {
+    "viewpoint": "str",
+    "looks": "int",
+    "slope_max": "float"
+   }
+  },
+  "home_sg": {
+   "nodes": {
+    "run": {
+     "type": "tool",
+     "tool": "forest.return_home",
+     "inputs": {}
+    }
+   },
+   "edges": [
+    [
+     "START",
+     "run"
+    ],
+    [
+     "run",
+     "END"
+    ]
+   ],
+   "exit": {
+    "router_field": "outcome",
+    "success_values": [
+     "docked",
+     "failed"
+    ]
+   },
+   "on_error": "error"
+  },
+  "unload_sg": {
+   "nodes": {
+    "run": {
+     "type": "tool",
+     "tool": "forest.unload",
+     "inputs": {}
+    }
+   },
+   "edges": [
+    [
+     "START",
+     "run"
+    ],
+    [
+     "run",
+     "END"
+    ]
+   ],
+   "exit": {
+    "router_field": "outcome",
+    "success_values": [
+     "delivered",
+     "not_delivered",
+     "nothing",
+     "stopped"
+    ]
+   },
+   "on_error": "error"
+  }
+ }
+}

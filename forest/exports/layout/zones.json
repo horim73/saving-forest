@@ -1,0 +1,246 @@
+{
+  "cabin": {
+    "annex": {
+      "name": "annex",
+      "xmax": 6.5,
+      "xmin": 3.5,
+      "ymax": 1.25,
+      "ymin": -1.25
+    },
+    "dock": [
+      9.790379,
+      0.0
+    ],
+    "door_clear_width_m": 1.2,
+    "floor_height_m": 0.35,
+    "main": {
+      "name": "main",
+      "xmax": 3.5,
+      "xmin": -3.5,
+      "ymax": 2.75,
+      "ymin": -2.75
+    },
+    "pad": {
+      "name": "pad",
+      "xmax": 10.990379,
+      "xmin": -5.5,
+      "ymax": 4.75,
+      "ymin": -7.65
+    },
+    "pad_corner_radius_m": 2.5,
+    "porch": {
+      "name": "porch",
+      "xmax": 3.5,
+      "xmin": -3.5,
+      "ymax": -2.75,
+      "ymin": -4.75
+    },
+    "porch_front": [
+      0.0,
+      -6.45
+    ],
+    "ramp": {
+      "name": "ramp",
+      "xmax": 8.990379,
+      "xmin": 6.5,
+      "ymax": 0.7,
+      "ymin": -0.7
+    },
+    "ramp_angle_deg": 8.0,
+    "ramp_front": [
+      9.790379,
+      0.0
+    ],
+    "steps": {
+      "name": "steps",
+      "xmax": 1.0,
+      "xmin": -1.0,
+      "ymax": -4.75,
+      "ymin": -5.65
+    }
+  },
+  "robot_envelope": {
+    "clearance_margin_m": 0.15,
+    "footprint_m": 1.0,
+    "height_m": 0.7,
+    "length_m": 1.1,
+    "max_slope_deg": 20.0,
+    "step_height_m": 0.15,
+    "width_m": 0.5
+  },
+  "zone_codes": {
+    "0": "general",
+    "1": "challenge",
+    "2": "clearing",
+    "3": "trail",
+    "4": "cabin_pad"
+  },
+  "zones": {
+    "challenge": [
+      {
+        "center": [
+          -31.0,
+          43.0
+        ],
+        "name": "NW_hill_north_flank",
+        "radius_m": [
+          7.0,
+          4.5
+        ],
+        "rotation_deg": 15.0
+      },
+      {
+        "center": [
+          22.0,
+          -31.0
+        ],
+        "name": "SE_hill_west_flank",
+        "radius_m": [
+          6.0,
+          9.5
+        ],
+        "rotation_deg": 0.0
+      },
+      {
+        "center": [
+          43.0,
+          26.0
+        ],
+        "name": "NE_hill_east_flank",
+        "radius_m": [
+          4.5,
+          7.0
+        ],
+        "rotation_deg": -20.0
+      }
+    ],
+    "glades": [
+      {
+        "center": [
+          -28.0,
+          5.0
+        ],
+        "name": "west_glade",
+        "radius_m": 6.0
+      },
+      {
+        "center": [
+          2.5,
+          -28.5
+        ],
+        "name": "south_glade",
+        "radius_m": 6.5
+      },
+      {
+        "center": [
+          31.0,
+          1.0
+        ],
+        "name": "east_glade",
+        "radius_m": 5.5
+      }
+    ],
+    "home_clearing": {
+      "blend_m": 8.0,
+      "center": [
+        2.0,
+        -1.5
+      ],
+      "edge_noise": 0.12,
+      "harmonics": [
+        {
+          "amp": 0.31773,
+          "k": 2,
+          "phase": 5.322978
+        },
+        {
+          "amp": 0.345236,
+          "k": 3,
+          "phase": 0.06994
+        },
+        {
+          "amp": 0.238571,
+          "k": 4,
+          "phase": 5.408217
+        },
+        {
+          "amp": 0.098462,
+          "k": 5,
+          "phase": 4.255734
+        }
+      ],
+      "name": "home_clearing",
+      "radius_m": [
+        14.5,
+        12.5
+      ],
+      "rotation_deg": 8.0
+    },
+    "litter": [
+      {
+        "center": [
+          -25.172414,
+          4.482759
+        ],
+        "name": "litter_zone_01",
+        "radius_m": 4.0
+      },
+      {
+        "center": [
+          21.37931,
+          8.62069
+        ],
+        "name": "litter_zone_02",
+        "radius_m": 4.0
+      },
+      {
+        "center": [
+          3.103448,
+          -18.275862
+        ],
+        "name": "litter_zone_03",
+        "radius_m": 4.0
+      },
+      {
+        "center": [
+          -38.965517,
+          0.0
+        ],
+        "name": "litter_zone_04",
+        "radius_m": 4.0
+      },
+      {
+        "center": [
+          -1.37931,
+          26.551724
+        ],
+        "name": "litter_zone_05",
+        "radius_m": 4.0
+      },
+      {
+        "center": [
+          -17.586207,
+          -23.793103
+        ],
+        "name": "litter_zone_06",
+        "radius_m": 4.0
+      },
+      {
+        "center": [
+          32.758621,
+          -7.586207
+        ],
+        "name": "litter_zone_07",
+        "radius_m": 4.0
+      },
+      {
+        "center": [
+          17.241379,
+          22.758621
+        ],
+        "name": "litter_zone_08",
+        "radius_m": 4.0
+      }
+    ]
+  }
+}

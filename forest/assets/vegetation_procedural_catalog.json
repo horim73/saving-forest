@@ -1,0 +1,1663 @@
+{
+ "budget": {
+  "build_s": 2.5,
+  "library_mb": 4.66,
+  "unique_tris_L0": 119168,
+  "unique_tris_L1": 42431,
+  "variants": 38
+ },
+ "images": {
+  "LeafSet006_2K-JPG_Color.jpg": {
+   "path": "forest/assets/downloads/ambientcg/LeafSet006/LeafSet006_2K-JPG_Color.jpg",
+   "px": [
+    2048,
+    2048
+   ],
+   "sha256": "a43c9e52295e03174cdc8f1cfa467073d54e4c4f92d91f9b8f2f0089575c808d"
+  },
+  "LeafSet006_2K-JPG_Opacity.jpg": {
+   "path": "forest/assets/downloads/ambientcg/LeafSet006/LeafSet006_2K-JPG_Opacity.jpg",
+   "px": [
+    2048,
+    2048
+   ],
+   "sha256": "7ea83d5f4364add6b1765a1c3a4899e22031f64b5839935c062503310b95463d"
+  },
+  "LeafSet024_2K-JPG_Color.jpg": {
+   "path": "forest/assets/downloads/ambientcg/LeafSet024/LeafSet024_2K-JPG_Color.jpg",
+   "px": [
+    2048,
+    2048
+   ],
+   "sha256": "da791cef092ad05f1409e41b5cfd83fc7cfc068ffc656ef775f1b94e2d9f166d"
+  },
+  "LeafSet024_2K-JPG_Opacity.jpg": {
+   "path": "forest/assets/downloads/ambientcg/LeafSet024/LeafSet024_2K-JPG_Opacity.jpg",
+   "px": [
+    2048,
+    2048
+   ],
+   "sha256": "9b473ec80076da82e1969e3bb898f5fb18643c8c2f9afcddae6f4750b9f098b7"
+  },
+  "moss_01_alpha_1024.png": {
+   "path": "forest/assets/library/textures/vegetation/moss_01_alpha_1024.png",
+   "px": [
+    1024,
+    1024
+   ],
+   "sha256": "f4e2b445d46be410b8c73d39aa0e6979211adadc6b2c988e8a085ff1c30e17f2"
+  },
+  "moss_01_diff_1024.png": {
+   "path": "forest/assets/library/textures/vegetation/moss_01_diff_1024.png",
+   "px": [
+    1024,
+    1024
+   ],
+   "sha256": "a05196657b8c7ef05acd987fb14e79843e423cff1b66767fda83695da8fedf1f"
+  },
+  "moss_01_nor_gl_1024.png": {
+   "path": "forest/assets/library/textures/vegetation/moss_01_nor_gl_1024.png",
+   "px": [
+    1024,
+    1024
+   ],
+   "sha256": "224f67c3bf99d68b8b645ebe94ecc63846644c682a2c9b82f1969bb66827b3e3"
+  },
+  "moss_01_rough_512.png": {
+   "path": "forest/assets/library/textures/vegetation/moss_01_rough_512.png",
+   "px": [
+    512,
+    512
+   ],
+   "sha256": "c3bec293f47718a2f265a087bcee18c42960b7229030de805eb7e2569f8205dd"
+  },
+  "spruce_shoot_atlas_color.png": {
+   "path": "forest/assets/library/textures/spruce_shoot_atlas_color.png",
+   "px": [
+    1024,
+    1892
+   ],
+   "sha256": "dfb5e1194fba21dac323f958f8f1065774be924c8e57f5a05320e4d1bb756f93"
+  },
+  "spruce_shoot_atlas_opacity.png": {
+   "path": "forest/assets/library/textures/spruce_shoot_atlas_opacity.png",
+   "px": [
+    1024,
+    1892
+   ],
+   "sha256": "57a50913b84acc3b284b228847df21c53d4a04d70db3764984c596b9d81127a6"
+  }
+ },
+ "library_blend": "forest/assets/library/vegetation_procedural.blend",
+ "schema": "saving_forest.vegetation_procedural/1",
+ "sources": {
+  "geometry": "procedural, CC0 by construction",
+  "leaf_atlases": "ambientCG LeafSet006 / LeafSet024 (CC0, tree-library downloads)",
+  "moss": "plant-library moss_01 strands (vegetation.blend)",
+  "needle_atlas": "tree-library procedural spruce shoot atlas"
+ },
+ "variants": {
+  "bramble_v01": {
+   "kind": "bramble",
+   "layer": "L6_shrub",
+   "levels": {
+    "L0": {
+     "collection": "SRC_VEGP_bramble_v01_L0",
+     "dims_m": {
+      "height": 0.45,
+      "radius": 0.6514,
+      "z_min": -0.0352
+     },
+     "materials": [
+      "VEGP_leaf_bramble",
+      "VEGP_cane_bramble"
+     ],
+     "mesh_sha256": "eabb36b05595379fb39ee1e2d91d1e4e29ed430e70683fe449bddb4124370c9c",
+     "normalisation": {
+      "scale_xy": 1.0164,
+      "scale_z": 1.0164
+     },
+     "tris": 3164,
+     "verts": 3570
+    },
+    "L1": {
+     "collection": "SRC_VEGP_bramble_v01_L1",
+     "dims_m": {
+      "height": 0.45,
+      "radius": 0.6555,
+      "z_min": -0.0263
+     },
+     "materials": [
+      "VEGP_leaf_bramble",
+      "VEGP_cane_bramble"
+     ],
+     "mesh_sha256": "d4bbb50d3528e7983284aa754d78f669450478b6019c0bbc99d70c4ffc584b59",
+     "normalisation": {
+      "scale_xy": 1.0079,
+      "scale_z": 1.0079
+     },
+     "tris": 1308,
+     "verts": 1500
+    }
+   },
+   "nominal_height_m": 0.45,
+   "nominal_radius_m": 0.6
+  },
+  "bramble_v02": {
+   "kind": "bramble",
+   "layer": "L6_shrub",
+   "levels": {
+    "L0": {
+     "collection": "SRC_VEGP_bramble_v02_L0",
+     "dims_m": {
+      "height": 0.6,
+      "radius": 0.8038,
+      "z_min": -0.0314
+     },
+     "materials": [
+      "VEGP_leaf_bramble",
+      "VEGP_cane_bramble"
+     ],
+     "mesh_sha256": "c2522e2a8b6a2ebac0e4fe952e0bbdd0b8343946e457226db8ea1df1c794f78b",
+     "normalisation": {
+      "scale_xy": 1.0407,
+      "scale_z": 1.0407
+     },
+     "tris": 2732,
+     "verts": 3174
+    },
+    "L1": {
+     "collection": "SRC_VEGP_bramble_v02_L1",
+     "dims_m": {
+      "height": 0.6,
+      "radius": 0.7695,
+      "z_min": -0.033
+     },
+     "materials": [
+      "VEGP_leaf_bramble",
+      "VEGP_cane_bramble"
+     ],
+     "mesh_sha256": "927bcdb787eace4100d9ac5338f8c43269ddd2ae99006fe267cf29220224e0bd",
+     "normalisation": {
+      "scale_xy": 0.999,
+      "scale_z": 0.999
+     },
+     "tris": 1140,
+     "verts": 1347
+    }
+   },
+   "nominal_height_m": 0.6,
+   "nominal_radius_m": 0.7667
+  },
+  "bramble_v03": {
+   "kind": "bramble",
+   "layer": "L6_shrub",
+   "levels": {
+    "L0": {
+     "collection": "SRC_VEGP_bramble_v03_L0",
+     "dims_m": {
+      "height": 0.75,
+      "radius": 0.9627,
+      "z_min": -0.0245
+     },
+     "materials": [
+      "VEGP_leaf_bramble",
+      "VEGP_cane_bramble"
+     ],
+     "mesh_sha256": "5a7510bac547e0c49746e9ed8de5ae79d586e8e1452cfa3f159fb4bb42e03120",
+     "normalisation": {
+      "scale_xy": 1.009,
+      "scale_z": 1.009
+     },
+     "tris": 3760,
+     "verts": 4548
+    },
+    "L1": {
+     "collection": "SRC_VEGP_bramble_v03_L1",
+     "dims_m": {
+      "height": 0.75,
+      "radius": 0.9483,
+      "z_min": -0.0266
+     },
+     "materials": [
+      "VEGP_leaf_bramble",
+      "VEGP_cane_bramble"
+     ],
+     "mesh_sha256": "6c7de347fa940942a8cb3374e6bb17fd590596827ee3521f3c43d484e42a78f7",
+     "normalisation": {
+      "scale_xy": 1.0083,
+      "scale_z": 1.0083
+     },
+     "tris": 1524,
+     "verts": 1857
+    }
+   },
+   "nominal_height_m": 0.75,
+   "nominal_radius_m": 0.9333
+  },
+  "bramble_v04": {
+   "kind": "bramble",
+   "layer": "L6_shrub",
+   "levels": {
+    "L0": {
+     "collection": "SRC_VEGP_bramble_v04_L0",
+     "dims_m": {
+      "height": 0.9,
+      "radius": 1.1032,
+      "z_min": -0.0283
+     },
+     "materials": [
+      "VEGP_leaf_bramble",
+      "VEGP_cane_bramble"
+     ],
+     "mesh_sha256": "9d58c692afd8ddb49ca809fb0a2573a0fb1e0354c5ec8e53c9edab9de66000ca",
+     "normalisation": {
+      "scale_xy": 0.9981,
+      "scale_z": 0.9981
+     },
+     "tris": 4420,
+     "verts": 5538
+    },
+    "L1": {
+     "collection": "SRC_VEGP_bramble_v04_L1",
+     "dims_m": {
+      "height": 0.9,
+      "radius": 1.0352,
+      "z_min": -0.0313
+     },
+     "materials": [
+      "VEGP_leaf_bramble",
+      "VEGP_cane_bramble"
+     ],
+     "mesh_sha256": "c0d27435b4d78cef5ab2a58a95acdf0ac8ead00273b823a028ebb6e9ef3c75a2",
+     "normalisation": {
+      "scale_xy": 1.01,
+      "scale_z": 1.01
+     },
+     "tris": 1812,
+     "verts": 2289
+    }
+   },
+   "nominal_height_m": 0.9,
+   "nominal_radius_m": 1.1
+  },
+  "grass_lawn_v01": {
+   "kind": "lawn",
+   "layer": "L4_grass",
+   "levels": {
+    "L0": {
+     "collection": "SRC_VEGP_grass_lawn_v01_L0",
+     "dims_m": {
+      "height": 0.133,
+      "radius": 0.1926,
+      "z_min": -0.0068
+     },
+     "materials": [
+      "VEGP_grass_lawn"
+     ],
+     "mesh_sha256": "5e81848142426444550d36c015004a88fe9c7ad508aea52daf540e80458f79b8",
+     "normalisation": {
+      "scale_xy": 1.3551,
+      "scale_z": 1.3551
+     },
+     "tris": 294,
+     "verts": 378
+    },
+    "L1": {
+     "collection": "SRC_VEGP_grass_lawn_v01_L1",
+     "dims_m": {
+      "height": 0.133,
+      "radius": 0.1926,
+      "z_min": -0.0068
+     },
+     "materials": [
+      "VEGP_grass_lawn"
+     ],
+     "mesh_sha256": "3ab0b870bcfd675ef61121c8fbc02810eaffd8891b2ac4a533931a95f1bd4258",
+     "normalisation": {
+      "scale_xy": 1.3551,
+      "scale_z": 1.3551
+     },
+     "tris": 105,
+     "verts": 147
+    }
+   },
+   "nominal_height_m": 0.133,
+   "nominal_radius_m": 0.12
+  },
+  "grass_lawn_v02": {
+   "kind": "lawn",
+   "layer": "L4_grass",
+   "levels": {
+    "L0": {
+     "collection": "SRC_VEGP_grass_lawn_v02_L0",
+     "dims_m": {
+      "height": 0.147,
+      "radius": 0.1854,
+      "z_min": -0.0061
+     },
+     "materials": [
+      "VEGP_grass_lawn"
+     ],
+     "mesh_sha256": "35dab614fa5bdbbf134a1ed8fb68f461445dda5109ff50a79adfeb7d00b9c329",
+     "normalisation": {
+      "scale_xy": 1.216,
+      "scale_z": 1.216
+     },
+     "tris": 294,
+     "verts": 378
+    },
+    "L1": {
+     "collection": "SRC_VEGP_grass_lawn_v02_L1",
+     "dims_m": {
+      "height": 0.147,
+      "radius": 0.2156,
+      "z_min": -0.0071
+     },
+     "materials": [
+      "VEGP_grass_lawn"
+     ],
+     "mesh_sha256": "fd51405661c46a9b47d46d048e76a5718f99a8947855d00df426f41d6529df40",
+     "normalisation": {
+      "scale_xy": 1.4142,
+      "scale_z": 1.4142
+     },
+     "tris": 105,
+     "verts": 147
+    }
+   },
+   "nominal_height_m": 0.147,
+   "nominal_radius_m": 0.12
+  },
+  "grass_lawn_v03": {
+   "kind": "lawn",
+   "layer": "L4_grass",
+   "levels": {
+    "L0": {
+     "collection": "SRC_VEGP_grass_lawn_v03_L0",
+     "dims_m": {
+      "height": 0.161,
+      "radius": 0.1967,
+      "z_min": -0.0061
+     },
+     "materials": [
+      "VEGP_grass_lawn"
+     ],
+     "mesh_sha256": "f1f2991a746e110aabd77b863a2151147898d708e9faf1ff0ed62cfc5b2aa395",
+     "normalisation": {
+      "scale_xy": 1.2168,
+      "scale_z": 1.2168
+     },
+     "tris": 294,
+     "verts": 378
+    },
+    "L1": {
+     "collection": "SRC_VEGP_grass_lawn_v03_L1",
+     "dims_m": {
+      "height": 0.161,
+      "radius": 0.2038,
+      "z_min": -0.0063
+     },
+     "materials": [
+      "VEGP_grass_lawn"
+     ],
+     "mesh_sha256": "798fc42528fb1424cc69f89ca7f9ca5e89a39757c848ac87575d71b562bfb9a4",
+     "normalisation": {
+      "scale_xy": 1.2605,
+      "scale_z": 1.2605
+     },
+     "tris": 105,
+     "verts": 147
+    }
+   },
+   "nominal_height_m": 0.161,
+   "nominal_radius_m": 0.12
+  },
+  "grass_tussock_v01": {
+   "kind": "tussock",
+   "layer": "L4_grass",
+   "levels": {
+    "L0": {
+     "collection": "SRC_VEGP_grass_tussock_v01_L0",
+     "dims_m": {
+      "height": 0.285,
+      "radius": 0.4667,
+      "z_min": -0.0059
+     },
+     "materials": [
+      "VEGP_grass_tussock"
+     ],
+     "mesh_sha256": "7d11c254da2f1c37f1754fbb133c54fa8f987d01b0d904bb0186f3804b77011a",
+     "normalisation": {
+      "scale_xy": 1.1776,
+      "scale_z": 1.1776
+     },
+     "tris": 595,
+     "verts": 765
+    },
+    "L1": {
+     "collection": "SRC_VEGP_grass_tussock_v01_L1",
+     "dims_m": {
+      "height": 0.285,
+      "radius": 0.4738,
+      "z_min": -0.006
+     },
+     "materials": [
+      "VEGP_grass_tussock"
+     ],
+     "mesh_sha256": "72890b3b467c90fa00d538d39a626a4e23c7754b7917ed2ffe52ae3ef51e9f08",
+     "normalisation": {
+      "scale_xy": 1.1956,
+      "scale_z": 1.1956
+     },
+     "tris": 210,
+     "verts": 294
+    }
+   },
+   "nominal_height_m": 0.285,
+   "nominal_radius_m": 0.18
+  },
+  "grass_tussock_v02": {
+   "kind": "tussock",
+   "layer": "L4_grass",
+   "levels": {
+    "L0": {
+     "collection": "SRC_VEGP_grass_tussock_v02_L0",
+     "dims_m": {
+      "height": 0.315,
+      "radius": 0.5091,
+      "z_min": -0.0063
+     },
+     "materials": [
+      "VEGP_grass_tussock"
+     ],
+     "mesh_sha256": "3e81767ba4fc1ee1bfbf885314faaf5b1e2bd92012a1bf04588a6a8057dda77d",
+     "normalisation": {
+      "scale_xy": 1.2693,
+      "scale_z": 1.2693
+     },
+     "tris": 595,
+     "verts": 765
+    },
+    "L1": {
+     "collection": "SRC_VEGP_grass_tussock_v02_L1",
+     "dims_m": {
+      "height": 0.315,
+      "radius": 0.4325,
+      "z_min": -0.0064
+     },
+     "materials": [
+      "VEGP_grass_tussock"
+     ],
+     "mesh_sha256": "e3facec7e44f9ae485691f5d83f93b38d863733704648e8a8dda890b489d2b5a",
+     "normalisation": {
+      "scale_xy": 1.2733,
+      "scale_z": 1.2733
+     },
+     "tris": 210,
+     "verts": 294
+    }
+   },
+   "nominal_height_m": 0.315,
+   "nominal_radius_m": 0.18
+  },
+  "grass_woodland_v01": {
+   "kind": "woodland",
+   "layer": "L4_grass",
+   "levels": {
+    "L0": {
+     "collection": "SRC_VEGP_grass_woodland_v01_L0",
+     "dims_m": {
+      "height": 0.361,
+      "radius": 0.4449,
+      "z_min": -0.0064
+     },
+     "materials": [
+      "VEGP_grass_woodland"
+     ],
+     "mesh_sha256": "b6f87b312aaa9e772cb48410a0422fe717ce89acea48ef79d57ce01e60418c1b",
+     "normalisation": {
+      "scale_xy": 1.2823,
+      "scale_z": 1.2823
+     },
+     "tris": 420,
+     "verts": 540
+    },
+    "L1": {
+     "collection": "SRC_VEGP_grass_woodland_v01_L1",
+     "dims_m": {
+      "height": 0.361,
+      "radius": 0.4309,
+      "z_min": -0.0064
+     },
+     "materials": [
+      "VEGP_grass_woodland"
+     ],
+     "mesh_sha256": "1c898fece4350c0bddb96cdf3f232ac2ae7027506875307db7245548312ceef6",
+     "normalisation": {
+      "scale_xy": 1.2823,
+      "scale_z": 1.2823
+     },
+     "tris": 150,
+     "verts": 210
+    }
+   },
+   "nominal_height_m": 0.361,
+   "nominal_radius_m": 0.18
+  },
+  "grass_woodland_v02": {
+   "kind": "woodland",
+   "layer": "L4_grass",
+   "levels": {
+    "L0": {
+     "collection": "SRC_VEGP_grass_woodland_v02_L0",
+     "dims_m": {
+      "height": 0.399,
+      "radius": 0.547,
+      "z_min": -0.0062
+     },
+     "materials": [
+      "VEGP_grass_woodland"
+     ],
+     "mesh_sha256": "83d62b65f5fc83d5cb41e76a110c319a6e387949e5443d0f307414a3cd9b686d",
+     "normalisation": {
+      "scale_xy": 1.2396,
+      "scale_z": 1.2396
+     },
+     "tris": 420,
+     "verts": 540
+    },
+    "L1": {
+     "collection": "SRC_VEGP_grass_woodland_v02_L1",
+     "dims_m": {
+      "height": 0.399,
+      "radius": 0.4998,
+      "z_min": -0.0062
+     },
+     "materials": [
+      "VEGP_grass_woodland"
+     ],
+     "mesh_sha256": "602f8217f815edb1b313c5a0eabeda21f83d73f78e02f5d4fd7f8b86ed483b7c",
+     "normalisation": {
+      "scale_xy": 1.2396,
+      "scale_z": 1.2396
+     },
+     "tris": 150,
+     "verts": 210
+    }
+   },
+   "nominal_height_m": 0.399,
+   "nominal_radius_m": 0.18
+  },
+  "grass_woodland_v03": {
+   "kind": "woodland",
+   "layer": "L4_grass",
+   "levels": {
+    "L0": {
+     "collection": "SRC_VEGP_grass_woodland_v03_L0",
+     "dims_m": {
+      "height": 0.437,
+      "radius": 0.5013,
+      "z_min": -0.0059
+     },
+     "materials": [
+      "VEGP_grass_woodland"
+     ],
+     "mesh_sha256": "ed697d77eefb8061c45aa89e803d927b6640297e3aad31a1aca278621e03c243",
+     "normalisation": {
+      "scale_xy": 1.1879,
+      "scale_z": 1.1879
+     },
+     "tris": 420,
+     "verts": 540
+    },
+    "L1": {
+     "collection": "SRC_VEGP_grass_woodland_v03_L1",
+     "dims_m": {
+      "height": 0.437,
+      "radius": 0.5013,
+      "z_min": -0.0059
+     },
+     "materials": [
+      "VEGP_grass_woodland"
+     ],
+     "mesh_sha256": "bb06fb3daf4bb9f8be9d1da01b7fc50678afd11386758fec01ab20455567b791",
+     "normalisation": {
+      "scale_xy": 1.1879,
+      "scale_z": 1.1879
+     },
+     "tris": 150,
+     "verts": 210
+    }
+   },
+   "nominal_height_m": 0.437,
+   "nominal_radius_m": 0.18
+  },
+  "grass_woodland_v04": {
+   "kind": "woodland",
+   "layer": "L4_grass",
+   "levels": {
+    "L0": {
+     "collection": "SRC_VEGP_grass_woodland_v04_L0",
+     "dims_m": {
+      "height": 0.475,
+      "radius": 0.5814,
+      "z_min": -0.0059
+     },
+     "materials": [
+      "VEGP_grass_woodland"
+     ],
+     "mesh_sha256": "ab447960fd4ebdeaca87460722c765ef227f207b87112f5a1231355072db9c19",
+     "normalisation": {
+      "scale_xy": 1.1761,
+      "scale_z": 1.1761
+     },
+     "tris": 420,
+     "verts": 540
+    },
+    "L1": {
+     "collection": "SRC_VEGP_grass_woodland_v04_L1",
+     "dims_m": {
+      "height": 0.475,
+      "radius": 0.5068,
+      "z_min": -0.0059
+     },
+     "materials": [
+      "VEGP_grass_woodland"
+     ],
+     "mesh_sha256": "41241cf7225d0b81f1d22d07b70edcf25e03cd76aeaa7633f73b4e74d0b43717",
+     "normalisation": {
+      "scale_xy": 1.1761,
+      "scale_z": 1.1761
+     },
+     "tris": 150,
+     "verts": 210
+    }
+   },
+   "nominal_height_m": 0.475,
+   "nominal_radius_m": 0.18
+  },
+  "hazel_v01": {
+   "kind": "hazel",
+   "layer": "L6_shrub",
+   "levels": {
+    "L0": {
+     "collection": "SRC_VEGP_hazel_v01_L0",
+     "dims_m": {
+      "height": 1.8,
+      "radius": 1.2065,
+      "z_min": -0.0368
+     },
+     "materials": [
+      "VEGP_leaf_hazel",
+      "VEGP_bark_hazel"
+     ],
+     "mesh_sha256": "2c778064030017e5e4dba52531446db25e872536b6a721ca88acf370552335c9",
+     "normalisation": {
+      "scale_xy": 0.9911,
+      "scale_z": 0.9911
+     },
+     "tris": 17458,
+     "verts": 22758
+    },
+    "L1": {
+     "collection": "SRC_VEGP_hazel_v01_L1",
+     "dims_m": {
+      "height": 1.8,
+      "radius": 1.1154,
+      "z_min": -0.0386
+     },
+     "materials": [
+      "VEGP_leaf_hazel",
+      "VEGP_bark_hazel"
+     ],
+     "mesh_sha256": "75fe431c080c3cd20f07c125771ef670ab450031164761d90277099442ab04e1",
+     "normalisation": {
+      "scale_xy": 1.0527,
+      "scale_z": 1.0527
+     },
+     "tris": 6072,
+     "verts": 7482
+    }
+   },
+   "nominal_height_m": 1.8,
+   "nominal_radius_m": 1.0
+  },
+  "hazel_v02": {
+   "kind": "hazel",
+   "layer": "L6_shrub",
+   "levels": {
+    "L0": {
+     "collection": "SRC_VEGP_hazel_v02_L0",
+     "dims_m": {
+      "height": 2.2667,
+      "radius": 1.1506,
+      "z_min": -0.0339
+     },
+     "materials": [
+      "VEGP_leaf_hazel",
+      "VEGP_bark_hazel"
+     ],
+     "mesh_sha256": "5327c6f60509bfb72b9d88439586c48a4c28eb8e5ea8d26ef8e48a92e2cac68b",
+     "normalisation": {
+      "scale_xy": 0.9822,
+      "scale_z": 0.9822
+     },
+     "tris": 13762,
+     "verts": 18114
+    },
+    "L1": {
+     "collection": "SRC_VEGP_hazel_v02_L1",
+     "dims_m": {
+      "height": 2.2667,
+      "radius": 1.2752,
+      "z_min": -0.0389
+     },
+     "materials": [
+      "VEGP_leaf_hazel",
+      "VEGP_bark_hazel"
+     ],
+     "mesh_sha256": "8b26713a986a5d74de2544d0a81b625e570c94a2f1914720a8af34f114b4c860",
+     "normalisation": {
+      "scale_xy": 1.0768,
+      "scale_z": 1.0768
+     },
+     "tris": 4292,
+     "verts": 5364
+    }
+   },
+   "nominal_height_m": 2.2667,
+   "nominal_radius_m": 1.2333
+  },
+  "hazel_v03": {
+   "kind": "hazel",
+   "layer": "L6_shrub",
+   "levels": {
+    "L0": {
+     "collection": "SRC_VEGP_hazel_v03_L0",
+     "dims_m": {
+      "height": 2.7333,
+      "radius": 2.2474,
+      "z_min": -0.0384
+     },
+     "materials": [
+      "VEGP_leaf_hazel",
+      "VEGP_bark_hazel"
+     ],
+     "mesh_sha256": "5a5f9130ebf148d88f499ba78a5a37367b119250779ada78b7b5104e052fbe0e",
+     "normalisation": {
+      "scale_xy": 0.987,
+      "scale_z": 0.987
+     },
+     "tris": 20222,
+     "verts": 26736
+    },
+    "L1": {
+     "collection": "SRC_VEGP_hazel_v03_L1",
+     "dims_m": {
+      "height": 2.7333,
+      "radius": 1.6735,
+      "z_min": -0.0358
+     },
+     "materials": [
+      "VEGP_leaf_hazel",
+      "VEGP_bark_hazel"
+     ],
+     "mesh_sha256": "c16b11b24d7ae6dad62fb1f7984bd6af9926772953da973a11c2cde96c893b63",
+     "normalisation": {
+      "scale_xy": 0.9636,
+      "scale_z": 0.9636
+     },
+     "tris": 6984,
+     "verts": 8913
+    }
+   },
+   "nominal_height_m": 2.7333,
+   "nominal_radius_m": 1.4667
+  },
+  "hazel_v04": {
+   "kind": "hazel",
+   "layer": "L6_shrub",
+   "levels": {
+    "L0": {
+     "collection": "SRC_VEGP_hazel_v04_L0",
+     "dims_m": {
+      "height": 3.2,
+      "radius": 2.2133,
+      "z_min": -0.0366
+     },
+     "materials": [
+      "VEGP_leaf_hazel",
+      "VEGP_bark_hazel"
+     ],
+     "mesh_sha256": "07a1bf023f13c572938ce5e73cfa68f38d36667a928216b1ced29ef3e5de7fa9",
+     "normalisation": {
+      "scale_xy": 0.9914,
+      "scale_z": 0.9914
+     },
+     "tris": 22344,
+     "verts": 29750
+    },
+    "L1": {
+     "collection": "SRC_VEGP_hazel_v04_L1",
+     "dims_m": {
+      "height": 3.2,
+      "radius": 2.5686,
+      "z_min": -0.0347
+     },
+     "materials": [
+      "VEGP_leaf_hazel",
+      "VEGP_bark_hazel"
+     ],
+     "mesh_sha256": "457a20fb1dadd3fe558b69d265be28db1c3d4a2fe679ab88107413749007c49a",
+     "normalisation": {
+      "scale_xy": 0.934,
+      "scale_z": 0.934
+     },
+     "tris": 7512,
+     "verts": 9588
+    }
+   },
+   "nominal_height_m": 3.2,
+   "nominal_radius_m": 1.7
+  },
+  "litter_beech_c01": {
+   "kind": "beech",
+   "layer": "L1_litter",
+   "levels": {
+    "L0": {
+     "collection": "SRC_VEGP_litter_beech_c01_L0",
+     "dims_m": {
+      "height": 0.0419,
+      "radius": 0.1448,
+      "z_min": 0.004
+     },
+     "materials": [
+      "VEGP_litter_beech"
+     ],
+     "mesh_sha256": "3bb9f16896765740a670ef073846edb27c194ba14388d17d0116ab40c11ebe9a",
+     "normalisation": null,
+     "tris": 28,
+     "verts": 42
+    },
+    "L1": {
+     "collection": "SRC_VEGP_litter_beech_c01_L1",
+     "dims_m": {
+      "height": 0.0419,
+      "radius": 0.1439,
+      "z_min": 0.004
+     },
+     "materials": [
+      "VEGP_litter_beech"
+     ],
+     "mesh_sha256": "569aeb1cdb0b388696f5991ffbe3ac2ec7ab882ec639ad7156e9acef156066e5",
+     "normalisation": null,
+     "tris": 12,
+     "verts": 18
+    }
+   },
+   "nominal_height_m": 0.05,
+   "nominal_radius_m": 0.11
+  },
+  "litter_beech_c02": {
+   "kind": "beech",
+   "layer": "L1_litter",
+   "levels": {
+    "L0": {
+     "collection": "SRC_VEGP_litter_beech_c02_L0",
+     "dims_m": {
+      "height": 0.0291,
+      "radius": 0.1569,
+      "z_min": 0.0025
+     },
+     "materials": [
+      "VEGP_litter_beech"
+     ],
+     "mesh_sha256": "4c0c8642533daf57f5c41156d4be8d7867b69bbf60fb940605da835f918ab5c1",
+     "normalisation": null,
+     "tris": 16,
+     "verts": 24
+    },
+    "L1": {
+     "collection": "SRC_VEGP_litter_beech_c02_L1",
+     "dims_m": {
+      "height": 0.0115,
+      "radius": 0.1569,
+      "z_min": 0.0025
+     },
+     "materials": [
+      "VEGP_litter_beech"
+     ],
+     "mesh_sha256": "96bd3a3bfe364b43253b8d9c58aea409a4b99aa7f90f9aee29f246565e559e4e",
+     "normalisation": null,
+     "tris": 8,
+     "verts": 12
+    }
+   },
+   "nominal_height_m": 0.05,
+   "nominal_radius_m": 0.11
+  },
+  "litter_beech_c03": {
+   "kind": "beech",
+   "layer": "L1_litter",
+   "levels": {
+    "L0": {
+     "collection": "SRC_VEGP_litter_beech_c03_L0",
+     "dims_m": {
+      "height": 0.0385,
+      "radius": 0.1814,
+      "z_min": 0.0023
+     },
+     "materials": [
+      "VEGP_litter_beech"
+     ],
+     "mesh_sha256": "dfe74e3705eb6d3dbb519743246eb908b913229789efb9945d2bbe1e6410dd43",
+     "normalisation": null,
+     "tris": 16,
+     "verts": 24
+    },
+    "L1": {
+     "collection": "SRC_VEGP_litter_beech_c03_L1",
+     "dims_m": {
+      "height": 0.0115,
+      "radius": 0.1364,
+      "z_min": 0.0023
+     },
+     "materials": [
+      "VEGP_litter_beech"
+     ],
+     "mesh_sha256": "a3557c09071a613cbffcce624643b0448d6242e648edbb0d6609e7b988e5c089",
+     "normalisation": null,
+     "tris": 8,
+     "verts": 12
+    }
+   },
+   "nominal_height_m": 0.05,
+   "nominal_radius_m": 0.11
+  },
+  "litter_beech_c04": {
+   "kind": "beech",
+   "layer": "L1_litter",
+   "levels": {
+    "L0": {
+     "collection": "SRC_VEGP_litter_beech_c04_L0",
+     "dims_m": {
+      "height": 0.0299,
+      "radius": 0.1505,
+      "z_min": 0.0027
+     },
+     "materials": [
+      "VEGP_litter_beech"
+     ],
+     "mesh_sha256": "94778322a1d5e07ce2dd5f9fdf2a1c47ed0c6f76989b28c7174dfd3def513711",
+     "normalisation": null,
+     "tris": 20,
+     "verts": 30
+    },
+    "L1": {
+     "collection": "SRC_VEGP_litter_beech_c04_L1",
+     "dims_m": {
+      "height": 0.0257,
+      "radius": 0.1505,
+      "z_min": 0.0027
+     },
+     "materials": [
+      "VEGP_litter_beech"
+     ],
+     "mesh_sha256": "ee72b2e178447f761e89b6614e7d449a9955d1956a0ba7a52eb60f50d1af0a1e",
+     "normalisation": null,
+     "tris": 8,
+     "verts": 12
+    }
+   },
+   "nominal_height_m": 0.05,
+   "nominal_radius_m": 0.11
+  },
+  "litter_beech_c05": {
+   "kind": "beech",
+   "layer": "L1_litter",
+   "levels": {
+    "L0": {
+     "collection": "SRC_VEGP_litter_beech_c05_L0",
+     "dims_m": {
+      "height": 0.0279,
+      "radius": 0.1518,
+      "z_min": 0.0011
+     },
+     "materials": [
+      "VEGP_litter_beech"
+     ],
+     "mesh_sha256": "9557ebd8f2c4e19a848739b5291ae26f3b5cf3ea82a482e4841500ccddecd99c",
+     "normalisation": null,
+     "tris": 20,
+     "verts": 30
+    },
+    "L1": {
+     "collection": "SRC_VEGP_litter_beech_c05_L1",
+     "dims_m": {
+      "height": 0.0162,
+      "radius": 0.0976,
+      "z_min": 0.0011
+     },
+     "materials": [
+      "VEGP_litter_beech"
+     ],
+     "mesh_sha256": "5fdce9869c2bcf3dab763b227819ca3a10acc0878f2e325a8dc2f79442f27567",
+     "normalisation": null,
+     "tris": 8,
+     "verts": 12
+    }
+   },
+   "nominal_height_m": 0.05,
+   "nominal_radius_m": 0.11
+  },
+  "litter_beech_c06": {
+   "kind": "beech",
+   "layer": "L1_litter",
+   "levels": {
+    "L0": {
+     "collection": "SRC_VEGP_litter_beech_c06_L0",
+     "dims_m": {
+      "height": 0.0465,
+      "radius": 0.1639,
+      "z_min": 0.0024
+     },
+     "materials": [
+      "VEGP_litter_beech"
+     ],
+     "mesh_sha256": "984d4c3d4dc33fc9029ffab0d813281bb6c306171cd83996f8a6536b85d1a3b4",
+     "normalisation": null,
+     "tris": 24,
+     "verts": 36
+    },
+    "L1": {
+     "collection": "SRC_VEGP_litter_beech_c06_L1",
+     "dims_m": {
+      "height": 0.033,
+      "radius": 0.1464,
+      "z_min": 0.0024
+     },
+     "materials": [
+      "VEGP_litter_beech"
+     ],
+     "mesh_sha256": "3cac224359fbe54e3b0b9f025db3173678102210a105789faf6385756411e626",
+     "normalisation": null,
+     "tris": 12,
+     "verts": 18
+    }
+   },
+   "nominal_height_m": 0.05,
+   "nominal_radius_m": 0.11
+  },
+  "litter_birch_c01": {
+   "kind": "birch",
+   "layer": "L1_litter",
+   "levels": {
+    "L0": {
+     "collection": "SRC_VEGP_litter_birch_c01_L0",
+     "dims_m": {
+      "height": 0.0291,
+      "radius": 0.1451,
+      "z_min": 0.0023
+     },
+     "materials": [
+      "VEGP_litter_birch"
+     ],
+     "mesh_sha256": "b51b47ba556cb6e83e9fbb45e988ad58cc7176b5089e3ed1d63f19058cdd21bc",
+     "normalisation": null,
+     "tris": 20,
+     "verts": 30
+    },
+    "L1": {
+     "collection": "SRC_VEGP_litter_birch_c01_L1",
+     "dims_m": {
+      "height": 0.0224,
+      "radius": 0.1451,
+      "z_min": 0.0023
+     },
+     "materials": [
+      "VEGP_litter_birch"
+     ],
+     "mesh_sha256": "b12fc40101048bbfe456046574035d7b214a8257c2e9a360260c4be181ca9455",
+     "normalisation": null,
+     "tris": 8,
+     "verts": 12
+    }
+   },
+   "nominal_height_m": 0.05,
+   "nominal_radius_m": 0.11
+  },
+  "litter_birch_c02": {
+   "kind": "birch",
+   "layer": "L1_litter",
+   "levels": {
+    "L0": {
+     "collection": "SRC_VEGP_litter_birch_c02_L0",
+     "dims_m": {
+      "height": 0.0373,
+      "radius": 0.1489,
+      "z_min": -0.0003
+     },
+     "materials": [
+      "VEGP_litter_birch"
+     ],
+     "mesh_sha256": "20e729d1c67e10590c3dce27586f589a81a34c8a5ead0c55d59c8118c46142e4",
+     "normalisation": null,
+     "tris": 24,
+     "verts": 36
+    },
+    "L1": {
+     "collection": "SRC_VEGP_litter_birch_c02_L1",
+     "dims_m": {
+      "height": 0.0107,
+      "radius": 0.1489,
+      "z_min": -0.0003
+     },
+     "materials": [
+      "VEGP_litter_birch"
+     ],
+     "mesh_sha256": "215bf33ca73d4740e61ec74b5d2f014fc72702753cf89c5d99f9b61ce0f21dba",
+     "normalisation": null,
+     "tris": 12,
+     "verts": 18
+    }
+   },
+   "nominal_height_m": 0.05,
+   "nominal_radius_m": 0.11
+  },
+  "litter_birch_c03": {
+   "kind": "birch",
+   "layer": "L1_litter",
+   "levels": {
+    "L0": {
+     "collection": "SRC_VEGP_litter_birch_c03_L0",
+     "dims_m": {
+      "height": 0.0307,
+      "radius": 0.1179,
+      "z_min": 0.0024
+     },
+     "materials": [
+      "VEGP_litter_birch"
+     ],
+     "mesh_sha256": "860a48ef8f6f975d0c2e4bd87f800cea29600870a8b64f29c41268dc5c363db3",
+     "normalisation": null,
+     "tris": 20,
+     "verts": 30
+    },
+    "L1": {
+     "collection": "SRC_VEGP_litter_birch_c03_L1",
+     "dims_m": {
+      "height": 0.0224,
+      "radius": 0.1166,
+      "z_min": 0.0024
+     },
+     "materials": [
+      "VEGP_litter_birch"
+     ],
+     "mesh_sha256": "36cf326127c720dba90ee03765293a94776301f07e60627119407cbfed033d76",
+     "normalisation": null,
+     "tris": 8,
+     "verts": 12
+    }
+   },
+   "nominal_height_m": 0.05,
+   "nominal_radius_m": 0.11
+  },
+  "litter_birch_c04": {
+   "kind": "birch",
+   "layer": "L1_litter",
+   "levels": {
+    "L0": {
+     "collection": "SRC_VEGP_litter_birch_c04_L0",
+     "dims_m": {
+      "height": 0.0205,
+      "radius": 0.1565,
+      "z_min": -0.0023
+     },
+     "materials": [
+      "VEGP_litter_birch"
+     ],
+     "mesh_sha256": "a6acd748b86734168fc14843442ef91959e3fd34054487d37e90886ee80ad9af",
+     "normalisation": null,
+     "tris": 20,
+     "verts": 30
+    },
+    "L1": {
+     "collection": "SRC_VEGP_litter_birch_c04_L1",
+     "dims_m": {
+      "height": 0.0203,
+      "radius": 0.1402,
+      "z_min": -0.0023
+     },
+     "materials": [
+      "VEGP_litter_birch"
+     ],
+     "mesh_sha256": "ba187025f3e380729c119d396aec9b08e6adec9285e58cc525c5869b3306f2a5",
+     "normalisation": null,
+     "tris": 8,
+     "verts": 12
+    }
+   },
+   "nominal_height_m": 0.05,
+   "nominal_radius_m": 0.11
+  },
+  "litter_birch_c05": {
+   "kind": "birch",
+   "layer": "L1_litter",
+   "levels": {
+    "L0": {
+     "collection": "SRC_VEGP_litter_birch_c05_L0",
+     "dims_m": {
+      "height": 0.0228,
+      "radius": 0.1125,
+      "z_min": 0.0025
+     },
+     "materials": [
+      "VEGP_litter_birch"
+     ],
+     "mesh_sha256": "915c61288061e616a30b0b51fceb4f93481881a285a2a94ad0e379c6e2138c8c",
+     "normalisation": null,
+     "tris": 20,
+     "verts": 30
+    },
+    "L1": {
+     "collection": "SRC_VEGP_litter_birch_c05_L1",
+     "dims_m": {
+      "height": 0.0215,
+      "radius": 0.0851,
+      "z_min": 0.0025
+     },
+     "materials": [
+      "VEGP_litter_birch"
+     ],
+     "mesh_sha256": "a8199183224f8587a76d354000d72d8d680145c058956924b906d2ace9d25ba8",
+     "normalisation": null,
+     "tris": 8,
+     "verts": 12
+    }
+   },
+   "nominal_height_m": 0.05,
+   "nominal_radius_m": 0.11
+  },
+  "litter_birch_c06": {
+   "kind": "birch",
+   "layer": "L1_litter",
+   "levels": {
+    "L0": {
+     "collection": "SRC_VEGP_litter_birch_c06_L0",
+     "dims_m": {
+      "height": 0.0302,
+      "radius": 0.1479,
+      "z_min": -0.0019
+     },
+     "materials": [
+      "VEGP_litter_birch"
+     ],
+     "mesh_sha256": "61a5025876674b71f053e06abf9eeed58fa9425e84bc5ea0c029a8c1807299b8",
+     "normalisation": null,
+     "tris": 24,
+     "verts": 36
+    },
+    "L1": {
+     "collection": "SRC_VEGP_litter_birch_c06_L1",
+     "dims_m": {
+      "height": 0.0225,
+      "radius": 0.1341,
+      "z_min": -0.0019
+     },
+     "materials": [
+      "VEGP_litter_birch"
+     ],
+     "mesh_sha256": "030ee2d739102757119a6171271d386e83cdf1b5d9d9f83510511eea42fe8165",
+     "normalisation": null,
+     "tris": 12,
+     "verts": 18
+    }
+   },
+   "nominal_height_m": 0.05,
+   "nominal_radius_m": 0.11
+  },
+  "litter_needle_c01": {
+   "kind": "needle",
+   "layer": "L1_litter",
+   "levels": {
+    "L0": {
+     "collection": "SRC_VEGP_litter_needle_c01_L0",
+     "dims_m": {
+      "height": 0.0111,
+      "radius": 0.1228,
+      "z_min": -0.0006
+     },
+     "materials": [
+      "VEGP_litter_needle"
+     ],
+     "mesh_sha256": "b6a2fdd7ec993b0eec9bece85791cc07d78a9f2698fe8897e9a1465e7f676164",
+     "normalisation": null,
+     "tris": 12,
+     "verts": 18
+    },
+    "L1": {
+     "collection": "SRC_VEGP_litter_needle_c01_L1",
+     "dims_m": {
+      "height": 0.0111,
+      "radius": 0.1228,
+      "z_min": -0.0006
+     },
+     "materials": [
+      "VEGP_litter_needle"
+     ],
+     "mesh_sha256": "9645dd7e82eb993c9b04fae2c303fb5ec4cb7e1731ff735271dbb2f306196685",
+     "normalisation": null,
+     "tris": 8,
+     "verts": 12
+    }
+   },
+   "nominal_height_m": 0.05,
+   "nominal_radius_m": 0.11
+  },
+  "litter_needle_c02": {
+   "kind": "needle",
+   "layer": "L1_litter",
+   "levels": {
+    "L0": {
+     "collection": "SRC_VEGP_litter_needle_c02_L0",
+     "dims_m": {
+      "height": 0.0378,
+      "radius": 0.1145,
+      "z_min": -0.0001
+     },
+     "materials": [
+      "VEGP_litter_needle"
+     ],
+     "mesh_sha256": "5e6d86c77b1e769d01a5fc6593a1b6ce2e54c80253a16a7ee90edaca3072cb2e",
+     "normalisation": null,
+     "tris": 20,
+     "verts": 30
+    },
+    "L1": {
+     "collection": "SRC_VEGP_litter_needle_c02_L1",
+     "dims_m": {
+      "height": 0.0206,
+      "radius": 0.1145,
+      "z_min": -0.0001
+     },
+     "materials": [
+      "VEGP_litter_needle"
+     ],
+     "mesh_sha256": "8b5f23bc70ba9e9c72a10807531a7d34402b519f79bf6ef8e50fc236ee7f4268",
+     "normalisation": null,
+     "tris": 8,
+     "verts": 12
+    }
+   },
+   "nominal_height_m": 0.05,
+   "nominal_radius_m": 0.11
+  },
+  "litter_needle_c03": {
+   "kind": "needle",
+   "layer": "L1_litter",
+   "levels": {
+    "L0": {
+     "collection": "SRC_VEGP_litter_needle_c03_L0",
+     "dims_m": {
+      "height": 0.0351,
+      "radius": 0.1768,
+      "z_min": -0.0028
+     },
+     "materials": [
+      "VEGP_litter_needle"
+     ],
+     "mesh_sha256": "87cafff4c0bc975fd9d28499f87696dfc615a899ef96ab429dda937c88754041",
+     "normalisation": null,
+     "tris": 16,
+     "verts": 24
+    },
+    "L1": {
+     "collection": "SRC_VEGP_litter_needle_c03_L1",
+     "dims_m": {
+      "height": 0.0162,
+      "radius": 0.0877,
+      "z_min": -0.0028
+     },
+     "materials": [
+      "VEGP_litter_needle"
+     ],
+     "mesh_sha256": "766f750b3a165452655237fc2b78f312a7e23550e5424c5f901ebba25818ce91",
+     "normalisation": null,
+     "tris": 8,
+     "verts": 12
+    }
+   },
+   "nominal_height_m": 0.05,
+   "nominal_radius_m": 0.11
+  },
+  "litter_needle_c04": {
+   "kind": "needle",
+   "layer": "L1_litter",
+   "levels": {
+    "L0": {
+     "collection": "SRC_VEGP_litter_needle_c04_L0",
+     "dims_m": {
+      "height": 0.0262,
+      "radius": 0.1491,
+      "z_min": -0.0028
+     },
+     "materials": [
+      "VEGP_litter_needle"
+     ],
+     "mesh_sha256": "4a39e16f2cad66cc45dd9322768d6f4ca213a858c542cd00a18fdaf42c82a514",
+     "normalisation": null,
+     "tris": 12,
+     "verts": 18
+    },
+    "L1": {
+     "collection": "SRC_VEGP_litter_needle_c04_L1",
+     "dims_m": {
+      "height": 0.0069,
+      "radius": 0.1491,
+      "z_min": -0.0028
+     },
+     "materials": [
+      "VEGP_litter_needle"
+     ],
+     "mesh_sha256": "a983da7d154904c8127dde6d4c2edb3ada0bd4695bba826273547627f0bed9bc",
+     "normalisation": null,
+     "tris": 8,
+     "verts": 12
+    }
+   },
+   "nominal_height_m": 0.05,
+   "nominal_radius_m": 0.11
+  },
+  "litter_needle_c05": {
+   "kind": "needle",
+   "layer": "L1_litter",
+   "levels": {
+    "L0": {
+     "collection": "SRC_VEGP_litter_needle_c05_L0",
+     "dims_m": {
+      "height": 0.0327,
+      "radius": 0.1761,
+      "z_min": -0.0043
+     },
+     "materials": [
+      "VEGP_litter_needle"
+     ],
+     "mesh_sha256": "0e2e180f4bd781fba7076f04f686b5d8ba3f9df584dd1035e7d8a245032d9e93",
+     "normalisation": null,
+     "tris": 16,
+     "verts": 24
+    },
+    "L1": {
+     "collection": "SRC_VEGP_litter_needle_c05_L1",
+     "dims_m": {
+      "height": 0.0078,
+      "radius": 0.1088,
+      "z_min": -0.0043
+     },
+     "materials": [
+      "VEGP_litter_needle"
+     ],
+     "mesh_sha256": "125e010d4ed596e270977da13d9c661a20a9cc99622812c11986c595ccdfe3e6",
+     "normalisation": null,
+     "tris": 8,
+     "verts": 12
+    }
+   },
+   "nominal_height_m": 0.05,
+   "nominal_radius_m": 0.11
+  },
+  "litter_needle_c06": {
+   "kind": "needle",
+   "layer": "L1_litter",
+   "levels": {
+    "L0": {
+     "collection": "SRC_VEGP_litter_needle_c06_L0",
+     "dims_m": {
+      "height": 0.0289,
+      "radius": 0.1941,
+      "z_min": 0.0018
+     },
+     "materials": [
+      "VEGP_litter_needle"
+     ],
+     "mesh_sha256": "1dc3a6e8269d45cd3808e7a75766f24986dc0d6de910c444fb798721523d9633",
+     "normalisation": null,
+     "tris": 12,
+     "verts": 18
+    },
+    "L1": {
+     "collection": "SRC_VEGP_litter_needle_c06_L1",
+     "dims_m": {
+      "height": 0.0289,
+      "radius": 0.1941,
+      "z_min": 0.0018
+     },
+     "materials": [
+      "VEGP_litter_needle"
+     ],
+     "mesh_sha256": "880a2a51424f44bd86e55e4b2f43a256c5653476cc4e503145c043041e9e1bca",
+     "normalisation": null,
+     "tris": 8,
+     "verts": 12
+    }
+   },
+   "nominal_height_m": 0.05,
+   "nominal_radius_m": 0.11
+  },
+  "moss_patch_v01": {
+   "kind": "moss",
+   "layer": "L3_moss",
+   "levels": {
+    "L0": {
+     "collection": "SRC_VEGP_moss_patch_v01_L0",
+     "dims_m": {
+      "height": 0.0377,
+      "radius": 0.1817,
+      "z_min": -0.0072
+     },
+     "materials": [
+      "moss_01"
+     ],
+     "mesh_sha256": "17fdb0c6584e253347b4a9f97c428b39cd94ce3d7b3db15efecc06173247a9f5",
+     "normalisation": null,
+     "tris": 2560,
+     "verts": 2549
+    },
+    "L1": {
+     "collection": "SRC_VEGP_moss_patch_v01_L1",
+     "dims_m": {
+      "height": 0.0335,
+      "radius": 0.1811,
+      "z_min": -0.006
+     },
+     "materials": [
+      "moss_01"
+     ],
+     "mesh_sha256": "1a6a1a22161e26f3393924a78875e8d8e4a2aa40715f9aa6799b50ef7a2a933c",
+     "normalisation": null,
+     "tris": 1080,
+     "verts": 1071
+    }
+   },
+   "nominal_height_m": 0.05,
+   "nominal_radius_m": 0.18
+  },
+  "moss_patch_v02": {
+   "kind": "moss",
+   "layer": "L3_moss",
+   "levels": {
+    "L0": {
+     "collection": "SRC_VEGP_moss_patch_v02_L0",
+     "dims_m": {
+      "height": 0.0392,
+      "radius": 0.3022,
+      "z_min": -0.0072
+     },
+     "materials": [
+      "moss_01"
+     ],
+     "mesh_sha256": "8aa50db8188e8cfe1f3976d76abdade273ce8cd00220a5b9ce5a4650b611fb88",
+     "normalisation": null,
+     "tris": 7340,
+     "verts": 7359
+    },
+    "L1": {
+     "collection": "SRC_VEGP_moss_patch_v02_L1",
+     "dims_m": {
+      "height": 0.0442,
+      "radius": 0.2983,
+      "z_min": -0.0067
+     },
+     "materials": [
+      "moss_01"
+     ],
+     "mesh_sha256": "c8fa178a55fe3aa97abb471b2e17f6b1b67b542870c47b01aa22121b428473ad",
+     "normalisation": null,
+     "tris": 2922,
+     "verts": 2918
+    }
+   },
+   "nominal_height_m": 0.05,
+   "nominal_radius_m": 0.3
+  },
+  "moss_patch_v03": {
+   "kind": "moss",
+   "layer": "L3_moss",
+   "levels": {
+    "L0": {
+     "collection": "SRC_VEGP_moss_patch_v03_L0",
+     "dims_m": {
+      "height": 0.0434,
+      "radius": 0.4588,
+      "z_min": -0.0071
+     },
+     "materials": [
+      "moss_01"
+     ],
+     "mesh_sha256": "e3ceb991f1e77d1410626386747cc1badf3414ecb0c61e3520df1722d05f893e",
+     "normalisation": null,
+     "tris": 17314,
+     "verts": 17334
+    },
+    "L1": {
+     "collection": "SRC_VEGP_moss_patch_v03_L1",
+     "dims_m": {
+      "height": 0.0416,
+      "radius": 0.4536,
+      "z_min": -0.0073
+     },
+     "materials": [
+      "moss_01"
+     ],
+     "mesh_sha256": "f4113780bdcc4ea0c45e6786df6de04745e66f7b5bbf21fc26b9a28fc89c41bf",
+     "normalisation": null,
+     "tris": 6290,
+     "verts": 6291
+    }
+   },
+   "nominal_height_m": 0.05,
+   "nominal_radius_m": 0.45
+  }
+ }
+}

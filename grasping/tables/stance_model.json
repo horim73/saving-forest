@@ -1,0 +1,11 @@
+{
+ "about": "How the robot really ends up standing in front of a can compared with the planned place, measured on earlier approaches: turned by one of these angles, this much too far away, and leaning with the ground.",
+ "yaw_offset_deg": [4.6, 6.0, 10.2],
+ "short_by_m": [0.03, 0.039],
+ "beside_m": 0.0116,
+ "pitch_of_ground_slope": 0.686,
+ "roll_deg": -0.41,
+ "roll_range_deg": [-0.496, -0.269],
+ "height_above_feet_m": 0.3411,
+ "feet_trunk_xy_m": [[0.235, 0.1314], [0.235, -0.1366], [-0.2447, 0.1314], [-0.2447, -0.1366]]
+}

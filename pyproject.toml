@@ -1,0 +1,50 @@
+[project]
+name = "saving-forest"
+version = "1.0.0"
+description = "A simulated four-legged robot with an arm that finds cans in a forest, picks them up and brings them home."
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+license-files = ["LICENSE"]
+dependencies = [
+    "mujoco==4.0.1",
+    "numpy>=2.4.6",
+    "scipy>=1.17",
+    "pillow>=13.0.0",
+    "onnxruntime>=1.32",  # runs BinWalker's walking policy
+    "pyyaml>=6.0",
+    "graph-as-policy",  # runs the decision graph
+    "graph-as-policy-core",
+]
+
+[dependency-groups]
+dev = ["pytest>=9.2.0", "ruff>=0.14"]
+
+# The archive of one commit; a git checkout would also fetch several gigabytes of robot simulators.
+[tool.uv.sources]
+graph-as-policy = { url = "https://github.com/graph-robots/graph-as-policy/archive/e572392cce48475d1ca4ba0f564d306e437a69cc.tar.gz" }
+graph-as-policy-core = { url = "https://github.com/graph-robots/graph-as-policy/archive/e572392cce48475d1ca4ba0f564d306e437a69cc.tar.gz", subdirectory = "gap-core" }
+
+# Graph-as-Policy also brings tools for language models, real robots and GPU planners, and it pins an older MuJoCo. Only its graph
+# runner is used here, and that needs none of them.
+[tool.uv]
+package = false
+override-dependencies = ["mujoco==4.0.1"]
+exclude-dependencies = [
+    "bddl", "cloudpickle", "cuda-core", "easydict", "einops", "fastapi", "future", "gym", "gymnasium", "h5py",
+    "httpx", "imageio", "libero", "matplotlib", "mediapy", "networkx", "nvidia-curobo",
+    "opencv-python-headless", "pydantic", "requests", "robosuite", "robot-descriptions", "termcolor", "torch",
+    "trimesh", "tyro", "uvicorn", "viser", "yourdfpy",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+
+[tool.ruff]
+line-length = 140
+extend-exclude = ["robot/third_party"]
+
+[tool.ruff.lint]
+select = ["E9", "F", "I"]
+ignore = ["F841"]

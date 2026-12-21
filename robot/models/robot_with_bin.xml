@@ -1,0 +1,413 @@
+<!-- The robot: Unitree AlienGo with a Unitree Z1 arm (meshes and robot description from BinWalker, see robot/third_party/binwalker)
+     and, on its back, the bin of this project: it hangs on a hinge at its left edge and tips sideways. -->
+<mujoco model="aliengo_description">
+  <compiler angle="radian" autolimits="true" />
+  <default>
+    <joint damping="0.6" armature="0.01" frictionloss="0.2" />
+    <default class="visual">
+      <geom type="mesh" contype="0" conaffinity="0" group="2" />
+    </default>
+    <default class="collision">
+      <geom group="3" rgba="0.2 0.2 0.2 0.5" />
+    </default>
+    <default class="hip">
+      <motor ctrlrange="-44.4 44.4" />
+    </default>
+    <default class="thigh">
+      <motor ctrlrange="-35.278 35.278" />
+    </default>
+    <default class="calf">
+      <motor ctrlrange="-35.278 35.278" />
+    </default>
+    <default class="collision_arm">
+      <geom type="cylinder" group="3" mass="0" density="0" />
+      <default class="z1_gripper_stator_collision">
+        <geom pos="0.051 0 0" type="mesh" />
+      </default>
+      <default class="z1_gripper_stator_pad_collision_1">
+        <geom type="box" size="0.014 0.015 0.004" pos="0.186 -0.015 -0.0125" />
+      </default>
+      <default class="z1_gripper_stator_pad_collision_2">
+        <geom type="box" size="0.014 0.015 0.004" pos="0.186 0.015 -0.0125" />
+      </default>
+      <default class="z1_gripper_mover_collision">
+        <geom type="mesh" />
+      </default>
+      <default class="z1_gripper_mover_pad_collision_1">
+        <geom type="box" size="0.014 0.015 0.004" pos="0.086 -0.015 -0.0055" />
+      </default>
+      <default class="z1_gripper_mover_pad_collision_2">
+        <geom type="box" size="0.014 0.015 0.004" pos="0.086 0.015 -0.0055" />
+      </default>
+    </default>
+  </default>
+  <asset>
+    <mesh name="wedge_web_mesh" vertex="0.0945313952 -0.00744219024 -0.0303481775 0.0995056207 -0.00744219024 -0.0269930201 0.0945313952 0.0165578098 -0.0303481775 0.0995056207 0.0165578098 -0.0269930201 0.09 -0.012 -0.0095 0.09 0.012 -0.0095 0.1 -0.012 -0.0095 0.1 0.012 -0.0095" />
+    <mesh name="trunk" file="../third_party/binwalker/aliengo/trunk.stl" />
+    <mesh name="hip" file="../third_party/binwalker/aliengo/hip.stl" />
+    <mesh name="thigh_mirror" file="../third_party/binwalker/aliengo/thigh_mirror.stl" />
+    <mesh name="calf" file="../third_party/binwalker/aliengo/calf.stl" />
+    <mesh name="thigh" file="../third_party/binwalker/aliengo/thigh.stl" />
+    <mesh file="../third_party/binwalker/z1/z1_Link00.stl" />
+    <mesh file="../third_party/binwalker/z1/z1_Link01.stl" />
+    <mesh file="../third_party/binwalker/z1/z1_Link02.stl" />
+    <mesh file="../third_party/binwalker/z1/z1_Link03.stl" />
+    <mesh file="../third_party/binwalker/z1/z1_Link04.stl" />
+    <mesh file="../third_party/binwalker/z1/z1_Link05.stl" />
+    <mesh file="../third_party/binwalker/z1/z1_Link06.stl" />
+    <mesh file="../third_party/binwalker/z1/z1_GripperStator.stl" />
+    <mesh file="../third_party/binwalker/z1/z1_GripperStator_col_1.stl" />
+    <mesh file="../third_party/binwalker/z1/z1_GripperStator_col_2.stl" />
+    <mesh file="../third_party/binwalker/z1/z1_GripperStator_col_3.stl" />
+    <mesh file="../third_party/binwalker/z1/z1_GripperStator_col_4.stl" />
+    <mesh file="../third_party/binwalker/z1/z1_GripperStator_col_5.stl" />
+    <mesh file="../third_party/binwalker/z1/z1_GripperStator_col_6.stl" />
+    <mesh file="../third_party/binwalker/z1/z1_GripperMover.stl" />
+    <mesh file="../third_party/binwalker/z1/z1_GripperMover_col_1.stl" />
+    <mesh file="../third_party/binwalker/z1/z1_GripperMover_col_2.stl" />
+    <mesh file="../third_party/binwalker/z1/z1_GripperMover_col_3.stl" />
+    <mesh file="../third_party/binwalker/z1/z1_GripperMover_col_4.stl" />
+    <mesh file="../third_party/binwalker/z1/z1_GripperMover_col_5.stl" />
+    <mesh name="trash_box" file="../third_party/binwalker/trash_box.stl" scale="0.001 0.001 0.001" />
+  </asset>
+  <worldbody>
+    <body name="trunk" pos="0 0 0.4">
+      <inertial pos="0.00846406 0.00404455 -0.000762916" quat="-3.12625e-05 0.708321 0.00247254 0.705886" mass="13.042" diaginertia="0.174706 0.161175 0.033357" />
+      <freejoint />
+      <geom type="mesh" class="visual" rgba="0.2 0.2 0.2 1" mesh="trunk" />
+      <geom type="box" class="collision" size="0.18 0.075 0.056" />
+      <site name="imu" pos="0 0 0" />
+      <camera name="robotcam" pos="0.38 -0.005 0.04" quat="0.887 0 0.462 0" />
+      <body name="FL_hip" pos="0.2399 0.051 0">
+        <inertial pos="-0.022191 0.015144 -1.5e-05" quat="-0.0135493 0.706835 0.0117635 0.707151" mass="1.993" diaginertia="0.00558695 0.00491009 0.00290132" />
+        <joint name="FL_hip_joint" pos="0 0 0" axis="1 0 0" limited="true" range="-1.22173 1.22173" />
+        <geom type="mesh" class="visual" rgba="0.2 0.2 0.2 1" mesh="hip" />
+        <geom type="capsule" class="collision" size="0.046 0.0209" pos="0 0.083 0" quat="0.707107 0.707107 0 0" />
+        <body name="FL_thigh" pos="0 0.083 0">
+          <inertial pos="-0.005607 -0.003877 -0.048199" quat="0.717987 -0.031246 -0.0335669 0.694544" mass="0.639" diaginertia="0.0058474 0.00571186 0.000324584" />
+          <joint name="FL_thigh_joint" pos="0 0 0" axis="0 1 0" />
+          <geom type="mesh" class="visual" rgba="0.2 0.2 0.2 1" mesh="thigh" />
+          <geom type="box" class="collision" size="0.125 0.0187 0.0215" pos="0 0 -0.125" quat="0.707107 0 0.707107 0" />
+          <body name="FL_calf" pos="0 0 -0.25">
+            <inertial pos="0.00215606 4.88427e-05 -0.166671" quat="0.707462 0.00517582 0.00535172 0.706712" mass="0.267" diaginertia="0.00690975 0.00689712 5.4885e-05" />
+            <joint name="FL_calf_joint" pos="0 0 0" axis="0 1 0" limited="true" range="-2.77507 -0.645772" />
+            <geom type="mesh" class="visual" rgba="0 0 0 1" mesh="calf" />
+            <geom type="box" class="collision" size="0.125 0.0104 0.008" pos="0 0 -0.125" quat="0.707107 0 0.707107 0" />
+            <geom name="FL" class="collision" size="0.0265" pos="0 0 -0.25" />
+          </body>
+        </body>
+      </body>
+      <body name="FR_hip" pos="0.2399 -0.051 0">
+        <inertial pos="-0.022191 -0.015144 -1.5e-05" quat="0.0135493 0.706835 -0.0117635 0.707151" mass="1.993" diaginertia="0.00558695 0.00491009 0.00290132" />
+        <joint name="FR_hip_joint" pos="0 0 0" axis="1 0 0" limited="true" range="-1.22173 1.22173" />
+        <geom type="mesh" mesh="hip" class="visual" quat="0 1 0 0" rgba="0.2 0.2 0.2 1" />
+        <geom type="capsule" class="collision" size="0.046 0.0209" pos="0 -0.083 0" quat="0.707107 0.707107 0 0" />
+        <body name="FR_thigh" pos="0 -0.083 0">
+          <inertial pos="-0.005607 0.003877 -0.048199" quat="0.694544 -0.0335669 -0.031246 0.717987" mass="0.639" diaginertia="0.0058474 0.00571186 0.000324584" />
+          <joint name="FR_thigh_joint" pos="0 0 0" axis="0 1 0" />
+          <geom type="mesh" mesh="thigh_mirror" class="visual" rgba="0.2 0.2 0.2 1" />
+          <geom type="box" class="collision" size="0.125 0.0187 0.0215" pos="0 0 -0.125" quat="0.707107 0 0.707107 0" />
+          <body name="FR_calf" pos="0 0 -0.25">
+            <inertial pos="0.00215606 4.88427e-05 -0.166671" quat="0.707462 0.00517582 0.00535172 0.706712" mass="0.267" diaginertia="0.00690975 0.00689712 5.4885e-05" />
+            <joint name="FR_calf_joint" pos="0 0 0" axis="0 1 0" limited="true" range="-2.77507 -0.645772" />
+            <geom type="mesh" mesh="calf" class="visual" rgba="0 0 0 1" />
+            <geom type="box" class="collision" size="0.125 0.0104 0.008" pos="0 0 -0.125" quat="0.707107 0 0.707107 0" />
+            <geom name="FR" class="collision" size="0.0265" pos="0 0 -0.25" />
+          </body>
+        </body>
+      </body>
+      <body name="RL_hip" pos="-0.2399 0.051 0">
+        <inertial pos="0.022191 0.015144 -1.5e-05" quat="0.0117635 0.707151 -0.0135493 0.706835" mass="1.993" diaginertia="0.00558695 0.00491009 0.00290132" />
+        <joint name="RL_hip_joint" pos="0 0 0" axis="1 0 0" limited="true" range="-1.22173 1.22173" />
+        <geom type="mesh" class="visual" quat="0 0 1 0" rgba="0.2 0.2 0.2 1" mesh="hip" />
+        <geom type="capsule" class="collision" size="0.046 0.0209" pos="0 0.083 0" quat="0.707107 0.707107 0 0" />
+        <body name="RL_thigh" pos="0 0.083 0">
+          <inertial pos="-0.005607 -0.003877 -0.048199" quat="0.717987 -0.031246 -0.0335669 0.694544" mass="0.639" diaginertia="0.0058474 0.00571186 0.000324584" />
+          <joint name="RL_thigh_joint" pos="0 0 0" axis="0 1 0" />
+          <geom type="mesh" class="visual" rgba="0.2 0.2 0.2 1" mesh="thigh" />
+          <geom type="box" class="collision" size="0.125 0.0187 0.0215" pos="0 0 -0.125" quat="0.707107 0 0.707107 0" />
+          <body name="RL_calf" pos="0 0 -0.25">
+            <inertial pos="0.00215606 4.88427e-05 -0.166671" quat="0.707462 0.00517582 0.00535172 0.706712" mass="0.267" diaginertia="0.00690975 0.00689712 5.4885e-05" />
+            <joint name="RL_calf_joint" pos="0 0 0" axis="0 1 0" limited="true" range="-2.77507 -0.645772" />
+            <geom type="mesh" class="visual" rgba="0 0 0 1" mesh="calf" />
+            <geom type="box" class="collision" size="0.125 0.0104 0.008" pos="0 0 -0.125" quat="0.707107 0 0.707107 0" />
+            <geom name="RL" class="collision" size="0.0265" pos="0 0 -0.25" />
+          </body>
+        </body>
+      </body>
+      <body name="RR_hip" pos="-0.2399 -0.051 0">
+        <inertial pos="0.022191 -0.015144 -1.5e-05" quat="-0.0117635 0.707151 0.0135493 0.706835" mass="1.993" diaginertia="0.00558695 0.00491009 0.00290132" />
+        <joint name="RR_hip_joint" pos="0 0 0" axis="1 0 0" limited="true" range="-1.22173 1.22173" />
+        <geom type="mesh" class="visual" quat="0 0 0 -1" rgba="0.2 0.2 0.2 1" mesh="hip" />
+        <geom type="capsule" class="collision" size="0.046 0.0209" pos="0 -0.083 0" quat="0.707107 0.707107 0 0" />
+        <body name="RR_thigh" pos="0 -0.083 0">
+          <inertial pos="-0.005607 0.003877 -0.048199" quat="0.694544 -0.0335669 -0.031246 0.717987" mass="0.639" diaginertia="0.0058474 0.00571186 0.000324584" />
+          <joint name="RR_thigh_joint" pos="0 0 0" axis="0 1 0" />
+          <geom type="mesh" class="visual" rgba="0.2 0.2 0.2 1" mesh="thigh_mirror" />
+          <geom type="box" class="collision" size="0.125 0.0187 0.0215" pos="0 0 -0.125" quat="0.707107 0 0.707107 0" />
+          <body name="RR_calf" pos="0 0 -0.25">
+            <inertial pos="0.00215606 4.88427e-05 -0.166671" quat="0.707462 0.00517582 0.00535172 0.706712" mass="0.267" diaginertia="0.00690975 0.00689712 5.4885e-05" />
+            <joint name="RR_calf_joint" pos="0 0 0" axis="0 1 0" limited="true" range="-2.77507 -0.645772" />
+            <geom type="mesh" class="visual" rgba="0 0 0 1" mesh="calf" />
+            <geom type="box" class="collision" size="0.125 0.0104 0.008" pos="0 0 -0.125" quat="0.707107 0 0.707107 0" />
+            <geom name="RR" class="collision" size="0.0265" pos="0 0 -0.25" />
+          </body>
+        </body>
+      </body>
+      <body name="link00" pos="0.22 0 0.055">
+        <inertial pos="-0.00334984 -0.00013615 0.0249584" quat="-0.00692194 0.682592 0.00133293 0.730766" mass="0.472475" diaginertia="0.000531375 0.000415207 0.000378658" />
+        <geom class="visual" mesh="z1_Link00" />
+        <geom size="0.0325 0.0255" pos="0 0 0.0255" class="collision_arm" name="derived_link00_cylinder_0" />
+        <body name="link01" pos="0 0 0.0585" quat="0.707107 0 0.0 0.707107">
+          <inertial pos="2.47e-06 -0.00025198 0.0231717" quat="0.708578 0.705633 0.000281462 -0.000355927" mass="0.673326" diaginertia="0.00128328 0.000839362 0.000719308" />
+          <joint name="joint1" axis="0 0 1" range="-2.61799 2.61799" />
+          <geom class="visual" mesh="z1_Link01" />
+          <body name="link02" pos="0 0 0.045">
+            <inertial pos="-0.110126 0.00240029 0.00158266" quat="0.00748058 0.707092 -0.0114473 0.70699" mass="1.19132" diaginertia="0.0246612 0.0243113 0.00100468" />
+            <joint name="joint2" axis="0 1 0" range="0 2.96706" damping="2" />
+            <geom class="visual" mesh="z1_Link02" />
+            <geom size="0.0325 0.051" quat="1 1 0 0" class="collision_arm" name="derived_link02_cylinder_0" />
+            <geom size="0.0225 0.1175" pos="-0.1625 0 0" quat="1 0 1 0" class="collision_arm" name="derived_link02_cylinder_1" />
+            <geom size="0.0325 0.0255" pos="-0.35 0 0" quat="1 1 0 0" class="collision_arm" name="derived_link02_cylinder_2" />
+            <body name="link03" pos="-0.35 0 0">
+              <inertial pos="0.106092 -0.00541815 0.0347638" quat="0.540557 0.443575 0.426319 0.573839" mass="0.839409" diaginertia="0.00954365 0.00938711 0.000558432" />
+              <joint name="joint3" axis="0 1 0" range="-2.87979 0" />
+              <geom class="visual" mesh="z1_Link03" />
+              <geom size="0.02 0.058" pos="0.128 0 0.055" quat="1 0 1 0" class="collision_arm" name="derived_link03_cylinder_0" />
+              <geom size="0.0325 0.0295" pos="0.2205 0 0.055" quat="0.5 -0.5 0.5 0.5" class="collision_arm" name="derived_link03_cylinder_1" />
+              <body name="link04" pos="0.218 0 0.057">
+                <inertial pos="0.0436668 0.00364738 -0.00170192" quat="0.0390835 0.726445 -0.0526787 0.684087" mass="0.564046" diaginertia="0.000981656 0.00094053 0.000302655" />
+                <joint name="joint4" axis="0 1 0" range="-1.51844 1.51844" />
+                <geom class="visual" mesh="z1_Link04" />
+                <geom size="0.0325 0.0335" pos="0.072 0 0" class="collision_arm" name="derived_link04_cylinder_0" />
+                <body name="link05" pos="0.07 0 0">
+                  <inertial pos="0.0312153 0 0.00646316" quat="0.462205 0.535209 0.53785 0.45895" mass="0.389385" diaginertia="0.000558961 0.000547317 0.000167332" />
+                  <joint name="joint5" axis="0 0 1" range="-1.3439 1.3439" />
+                  <geom class="visual" mesh="z1_Link05" />
+                  <body name="link06" pos="0.0492 0 0">
+                    <inertial pos="0.0241569 -0.00017355 -0.00143876" quat="0.998779 0.0457735 -0.00663717 0.0173548" mass="0.288758" diaginertia="0.00018333 0.000147464 0.000146786" />
+                    <joint name="joint6" axis="1 0 0" range="-2.79253 2.79253" />
+                    <geom class="visual" mesh="z1_Link06" />
+                    <geom size="0.0325 0.0255" pos="0.0255 0 0" quat="1 0 1 0" class="collision_arm" name="derived_link06_cylinder_0" />
+                    <site name="attachment_site" size="0.01" pos="0.15 0 0" rgba="1 0 0 1" group="1" />
+                    <geom pos="0.051 0 0" type="mesh" mesh="z1_GripperStator" class="visual" />
+                    <geom class="z1_gripper_stator_pad_collision_1" />
+                    <geom class="z1_gripper_stator_pad_collision_2" />
+                    <geom type="box" size="0.02 0.03 0.004" pos="0.15 -0.015 -0.0125" />
+                    <body name="gripperMover" pos="0.1 0 0">
+                      <inertial pos="0.0159161586 0.00472574465 0.00279530203" mass="0.285343895" fullinertia="0.000187407964 0.000341144093 0.000421264968 1.77687118e-05 5.97354056e-06 2.39982018e-06" />
+                      <joint name="jointGripper" axis="0 1 0" range="-1.51844 0" />
+                      <geom type="mesh" mesh="z1_GripperMover" class="visual" />
+                      <geom class="z1_gripper_mover_pad_collision_1" />
+                      <geom class="z1_gripper_mover_pad_collision_2" />
+                      <geom name="wedge_pad" type="box" size="0.00799959159 0.012 0.005" pos="0.0998337477 0.00455780976 -0.0364209466" quat="0.882947593 0 0.469471563 0" group="3" mass="0" rgba="0.1 0.6 0.9 0.8" />
+                      <geom name="wedge_web" type="mesh" mesh="wedge_web_mesh" group="3" mass="0" rgba="0.1 0.5 0.8 0.6" />
+                      <geom class="z1_gripper_mover_collision" mesh="z1_GripperMover_col_1" name="derived_z1_GripperMover_col_1" />
+                      <geom class="z1_gripper_mover_collision" mesh="z1_GripperMover_col_2" name="derived_z1_GripperMover_col_2" />
+                      <geom class="z1_gripper_mover_collision" mesh="z1_GripperMover_col_3" name="derived_z1_GripperMover_col_3" />
+                      <geom class="z1_gripper_mover_collision" mesh="z1_GripperMover_col_4" name="derived_z1_GripperMover_col_4" />
+                      <geom class="z1_gripper_mover_collision" mesh="z1_GripperMover_col_5" name="derived_z1_GripperMover_col_5" />
+                    </body>
+                    <geom class="z1_gripper_stator_collision" mesh="z1_GripperStator_col_1" name="derived_z1_GripperStator_col_1" />
+                    <geom class="z1_gripper_stator_collision" mesh="z1_GripperStator_col_2" name="derived_z1_GripperStator_col_2" />
+                    <geom class="z1_gripper_stator_collision" mesh="z1_GripperStator_col_3" name="derived_z1_GripperStator_col_3" />
+                    <geom class="z1_gripper_stator_collision" mesh="z1_GripperStator_col_4" name="derived_z1_GripperStator_col_4" />
+                    <geom class="z1_gripper_stator_collision" mesh="z1_GripperStator_col_5" name="derived_z1_GripperStator_col_5" />
+                    <geom class="z1_gripper_stator_collision" mesh="z1_GripperStator_col_6" name="derived_z1_GripperStator_col_6" />
+                  </body>
+                </body>
+              </body>
+            </body>
+          </body>
+        </body>
+      </body>
+      <body name="bin_col" pos="0 0.22 0.1">
+        <joint name="bin_tilt_joint" type="hinge" axis="-1 0 0" pos="0 0 0" range="0 2.3562" damping="0.5" armature="0.01" frictionloss="0.1" />
+        <geom name="bin_col_floor" class="collision" type="box" size="0.14775 0.1255 0.0025" pos="-0.05275 -0.22 -0.027" mass="0.0820939" friction="0.6 0.005 0.0001" />
+        <geom name="bin_col_chamfer_xneg" class="collision" type="box" size="0.015397 0.1518 0.0025" pos="-0.21484 -0.2198 -0.018361" quat="0.27899 0.0 -0.960294 0.0" mass="0.0103478" friction="0.6 0.005 0.0001" />
+        <geom name="bin_col_chamfer_xpos" class="collision" type="box" size="0.013911 0.1518 0.0025" pos="0.107683 -0.2198 -0.018263" quat="0.950038 0.0 -0.312133 0.0" mass="0.0093491" friction="0.6 0.005 0.0001" />
+        <geom name="bin_col_chamfer_yneg" class="collision" type="box" size="0.17195 0.015439 0.0025" pos="-0.05455 -0.359886 -0.018363" quat="0.278156 0.960536 0.0 0.0" mass="0.0117533" friction="0.6 0.005 0.0001" />
+        <geom name="bin_col_chamfer_ypos" class="collision" type="box" size="0.17195 0.015608 0.0025" pos="-0.05455 -0.079929 -0.018372" quat="0.961482 0.274866 0.0 0.0" mass="0.011882" friction="0.6 0.005 0.0001" />
+        <geom name="bin_col_wall_yneg" class="collision" type="box" size="0.17695 0.0025 0.084252" pos="-0.05455 -0.3741 0.076252" mass="0.066004" friction="0.6 0.005 0.0001" />
+        <geom name="bin_col_wall_ypos" class="collision" type="box" size="0.17695 0.0025 0.092037" pos="-0.05455 -0.0655 0.084037" mass="0.0721029" friction="0.6 0.005 0.0001" />
+        <geom name="bin_col_wall_xneg_0" class="collision" type="box" size="0.0025 0.002 0.076752" pos="-0.229 -0.3696 0.068752" mass="0.00067961" friction="0.6 0.005 0.0001" />
+        <geom name="bin_col_chamf_xneg_0" class="collision" type="box" size="0.010607 0.002 0.0025" pos="-0.220768 -0.3696 0.154771" quat="0.92388 0.0 -0.382683 0.0" mass="9.39209e-05" friction="0.6 0.005 0.0001" />
+        <geom name="bin_col_wall_xneg_1" class="collision" type="box" size="0.0025 0.001 0.076752" pos="-0.229 -0.3666 0.068752" mass="0.000339805" friction="0.6 0.005 0.0001" />
+        <geom name="bin_col_chamf_xneg_1" class="collision" type="box" size="0.010607 0.001 0.0025" pos="-0.220768 -0.3666 0.154771" quat="0.92388 0.0 -0.382683 0.0" mass="4.69605e-05" friction="0.6 0.005 0.0001" />
+        <geom name="bin_col_wall_xneg_2" class="collision" type="box" size="0.0025 0.001 0.08704" pos="-0.229 -0.3646 0.07904" mass="0.000385353" friction="0.6 0.005 0.0001" />
+        <geom name="bin_col_chamf_xneg_2" class="collision" type="box" size="0.010607 0.001 0.0025" pos="-0.220768 -0.3646 0.175348" quat="0.92388 0.0 -0.382683 0.0" mass="4.69605e-05" friction="0.6 0.005 0.0001" />
+        <geom name="bin_col_wall_xneg_3" class="collision" type="box" size="0.0025 0.001 0.090148" pos="-0.229 -0.3626 0.082148" mass="0.000399113" friction="0.6 0.005 0.0001" />
+        <geom name="bin_col_chamf_xneg_3" class="collision" type="box" size="0.010607 0.001 0.0025" pos="-0.220768 -0.3626 0.181563" quat="0.92388 0.0 -0.382683 0.0" mass="4.69605e-05" friction="0.6 0.005 0.0001" />
+        <geom name="bin_col_wall_xneg_4" class="collision" type="box" size="0.0025 0.002 0.092873" pos="-0.229 -0.3596 0.084873" mass="0.000822355" friction="0.6 0.005 0.0001" />
+        <geom name="bin_col_chamf_xneg_4" class="collision" type="box" size="0.010607 0.002 0.0025" pos="-0.220768 -0.3596 0.187014" quat="0.92388 0.0 -0.382683 0.0" mass="9.39209e-05" friction="0.6 0.005 0.0001" />
+        <geom name="bin_col_wall_xneg_5" class="collision" type="box" size="0.0025 0.002 0.097536" pos="-0.229 -0.3556 0.089536" mass="0.000863644" friction="0.6 0.005 0.0001" />
+        <geom name="bin_col_chamf_xneg_5" class="collision" type="box" size="0.010607 0.002 0.0025" pos="-0.220768 -0.3556 0.19634" quat="0.92388 0.0 -0.382683 0.0" mass="9.39209e-05" friction="0.6 0.005 0.0001" />
+        <geom name="bin_col_wall_xneg_6" class="collision" type="box" size="0.0025 0.002 0.101473" pos="-0.229 -0.3516 0.093473" mass="0.000898504" friction="0.6 0.005 0.0001" />
+        <geom name="bin_col_chamf_xneg_6" class="collision" type="box" size="0.010607 0.002 0.0025" pos="-0.220768 -0.3516 0.204215" quat="0.92388 0.0 -0.382683 0.0" mass="9.39209e-05" friction="0.6 0.005 0.0001" />
+        <geom name="bin_col_wall_xneg_7" class="collision" type="box" size="0.0025 0.003 0.104943" pos="-0.229 -0.3466 0.096943" mass="0.00139385" friction="0.6 0.005 0.0001" />
+        <geom name="bin_col_chamf_xneg_7" class="collision" type="box" size="0.010607 0.003 0.0025" pos="-0.220768 -0.3466 0.211155" quat="0.92388 0.0 -0.382683 0.0" mass="0.000140881" friction="0.6 0.005 0.0001" />
+        <geom name="bin_col_wall_xneg_8" class="collision" type="box" size="0.0025 0.004 0.109464" pos="-0.229 -0.3396 0.101464" mass="0.00193852" friction="0.6 0.005 0.0001" />
+        <geom name="bin_col_chamf_xneg_8" class="collision" type="box" size="0.010607 0.004 0.0025" pos="-0.220768 -0.3396 0.220196" quat="0.92388 0.0 -0.382683 0.0" mass="0.000187842" friction="0.6 0.005 0.0001" />
+        <geom name="bin_col_wall_xneg_9" class="collision" type="box" size="0.0025 0.002 0.112252" pos="-0.229 -0.3336 0.104252" mass="0.000993948" friction="0.6 0.005 0.0001" />
+        <geom name="bin_col_chamf_xneg_9" class="collision" type="box" size="0.010607 0.002 0.0025" pos="-0.220768 -0.3336 0.225773" quat="0.92388 0.0 -0.382683 0.0" mass="9.39209e-05" friction="0.6 0.005 0.0001" />
+        <geom name="bin_col_wall_xneg_10" class="collision" type="box" size="0.0025 0.005 0.116847" pos="-0.229 -0.3266 0.108847" mass="0.00258659" friction="0.6 0.005 0.0001" />
+        <geom name="bin_col_chamf_xneg_10" class="collision" type="box" size="0.010607 0.005 0.0025" pos="-0.220768 -0.3266 0.234961" quat="0.92388 0.0 -0.382683 0.0" mass="0.000234802" friction="0.6 0.005 0.0001" />
+        <geom name="bin_col_wall_xneg_11" class="collision" type="box" size="0.0025 0.006 0.121761" pos="-0.229 -0.3156 0.113761" mass="0.00323444" friction="0.6 0.005 0.0001" />
+        <geom name="bin_col_chamf_xneg_11" class="collision" type="box" size="0.010607 0.006 0.0025" pos="-0.220768 -0.3156 0.24479" quat="0.92388 0.0 -0.382683 0.0" mass="0.000281763" friction="0.6 0.005 0.0001" />
+        <geom name="bin_col_wall_xneg_12" class="collision" type="box" size="0.0025 0.007 0.126633" pos="-0.229 -0.3026 0.118633" mass="0.0039245" friction="0.6 0.005 0.0001" />
+        <geom name="bin_col_chamf_xneg_12" class="collision" type="box" size="0.010607 0.007 0.0025" pos="-0.220768 -0.3026 0.254534" quat="0.92388 0.0 -0.382683 0.0" mass="0.000328723" friction="0.6 0.005 0.0001" />
+        <geom name="bin_col_wall_xneg_13" class="collision" type="box" size="0.0025 0.012 0.131172" pos="-0.229 -0.2836 0.123172" mass="0.00696887" friction="0.6 0.005 0.0001" />
+        <geom name="bin_col_chamf_xneg_13" class="collision" type="box" size="0.010607 0.012 0.0025" pos="-0.220768 -0.2836 0.263611" quat="0.92388 0.0 -0.382683 0.0" mass="0.000563525" friction="0.6 0.005 0.0001" />
+        <geom name="bin_col_wall_xneg_14" class="collision" type="box" size="0.0025 0.019 0.135865" pos="-0.229 -0.2526 0.127865" mass="0.0114288" friction="0.6 0.005 0.0001" />
+        <geom name="bin_col_chamf_xneg_14" class="collision" type="box" size="0.010607 0.019 0.0025" pos="-0.220768 -0.2526 0.272998" quat="0.92388 0.0 -0.382683 0.0" mass="0.000892249" friction="0.6 0.005 0.0001" />
+        <geom name="bin_col_wall_xneg_15" class="collision" type="box" size="0.0025 0.02 0.14003" pos="-0.229 -0.2136 0.13203" mass="0.0123991" friction="0.6 0.005 0.0001" />
+        <geom name="bin_col_chamf_xneg_15" class="collision" type="box" size="0.010607 0.02 0.0025" pos="-0.220768 -0.2136 0.281329" quat="0.92388 0.0 -0.382683 0.0" mass="0.000939209" friction="0.6 0.005 0.0001" />
+        <geom name="bin_col_wall_xneg_16" class="collision" type="box" size="0.0025 0.016 0.13533" pos="-0.229 -0.1776 0.12733" mass="0.00958636" friction="0.6 0.005 0.0001" />
+        <geom name="bin_col_chamf_xneg_16" class="collision" type="box" size="0.010607 0.016 0.0025" pos="-0.220768 -0.1776 0.271928" quat="0.92388 0.0 -0.382683 0.0" mass="0.000751367" friction="0.6 0.005 0.0001" />
+        <geom name="bin_col_wall_xneg_17" class="collision" type="box" size="0.0025 0.008 0.131449" pos="-0.229 -0.1536 0.123449" mass="0.00465572" friction="0.6 0.005 0.0001" />
+        <geom name="bin_col_chamf_xneg_17" class="collision" type="box" size="0.010607 0.008 0.0025" pos="-0.220768 -0.1536 0.264165" quat="0.92388 0.0 -0.382683 0.0" mass="0.000375684" friction="0.6 0.005 0.0001" />
+        <geom name="bin_col_wall_xneg_18" class="collision" type="box" size="0.0025 0.002 0.1295" pos="-0.229 -0.1436 0.1215" mass="0.00114667" friction="0.6 0.005 0.0001" />
+        <geom name="bin_col_chamf_xneg_18" class="collision" type="box" size="0.010607 0.002 0.0025" pos="-0.220768 -0.1436 0.260268" quat="0.92388 0.0 -0.382683 0.0" mass="9.39209e-05" friction="0.6 0.005 0.0001" />
+        <geom name="bin_col_wall_xneg_19" class="collision" type="box" size="0.0025 0.006 0.124688" pos="-0.229 -0.1356 0.116688" mass="0.00331219" friction="0.6 0.005 0.0001" />
+        <geom name="bin_col_chamf_xneg_19" class="collision" type="box" size="0.010607 0.006 0.0025" pos="-0.220768 -0.1356 0.250644" quat="0.92388 0.0 -0.382683 0.0" mass="0.000281763" friction="0.6 0.005 0.0001" />
+        <geom name="bin_col_wall_xneg_20" class="collision" type="box" size="0.0025 0.007 0.120499" pos="-0.229 -0.1226 0.112499" mass="0.0037344" friction="0.6 0.005 0.0001" />
+        <geom name="bin_col_chamf_xneg_20" class="collision" type="box" size="0.010607 0.007 0.0025" pos="-0.220768 -0.1226 0.242266" quat="0.92388 0.0 -0.382683 0.0" mass="0.000328723" friction="0.6 0.005 0.0001" />
+        <geom name="bin_col_wall_xneg_21" class="collision" type="box" size="0.0025 0.004 0.116412" pos="-0.229 -0.1116 0.108412" mass="0.00206157" friction="0.6 0.005 0.0001" />
+        <geom name="bin_col_chamf_xneg_21" class="collision" type="box" size="0.010607 0.004 0.0025" pos="-0.220768 -0.1116 0.234092" quat="0.92388 0.0 -0.382683 0.0" mass="0.000187842" friction="0.6 0.005 0.0001" />
+        <geom name="bin_col_wall_xneg_22" class="collision" type="box" size="0.0025 0.001 0.111444" pos="-0.229 -0.1066 0.103444" mass="0.000493397" friction="0.6 0.005 0.0001" />
+        <geom name="bin_col_chamf_xneg_22" class="collision" type="box" size="0.010607 0.001 0.0025" pos="-0.220768 -0.1066 0.224155" quat="0.92388 0.0 -0.382683 0.0" mass="4.69605e-05" friction="0.6 0.005 0.0001" />
+        <geom name="bin_col_wall_xneg_23" class="collision" type="box" size="0.0025 0.006 0.10748" pos="-0.229 -0.0996 0.09948" mass="0.00285508" friction="0.6 0.005 0.0001" />
+        <geom name="bin_col_chamf_xneg_23" class="collision" type="box" size="0.010607 0.006 0.0025" pos="-0.220768 -0.0996 0.216228" quat="0.92388 0.0 -0.382683 0.0" mass="0.000281763" friction="0.6 0.005 0.0001" />
+        <geom name="bin_col_wall_xneg_24" class="collision" type="box" size="0.0025 0.002 0.102923" pos="-0.229 -0.0916 0.094923" mass="0.000911344" friction="0.6 0.005 0.0001" />
+        <geom name="bin_col_chamf_xneg_24" class="collision" type="box" size="0.010607 0.002 0.0025" pos="-0.220768 -0.0916 0.207114" quat="0.92388 0.0 -0.382683 0.0" mass="9.39209e-05" friction="0.6 0.005 0.0001" />
+        <geom name="bin_col_wall_xneg_25" class="collision" type="box" size="0.0025 0.001 0.101158" pos="-0.229 -0.0886 0.093158" mass="0.000447858" friction="0.6 0.005 0.0001" />
+        <geom name="bin_col_chamf_xneg_25" class="collision" type="box" size="0.010607 0.001 0.0025" pos="-0.220768 -0.0886 0.203583" quat="0.92388 0.0 -0.382683 0.0" mass="4.69605e-05" friction="0.6 0.005 0.0001" />
+        <geom name="bin_col_wall_xneg_26" class="collision" type="box" size="0.0025 0.001 0.097269" pos="-0.229 -0.0866 0.089269" mass="0.00043064" friction="0.6 0.005 0.0001" />
+        <geom name="bin_col_chamf_xneg_26" class="collision" type="box" size="0.010607 0.001 0.0025" pos="-0.220768 -0.0866 0.195805" quat="0.92388 0.0 -0.382683 0.0" mass="4.69605e-05" friction="0.6 0.005 0.0001" />
+        <geom name="bin_col_wall_xneg_27" class="collision" type="box" size="0.0025 0.001 0.094191" pos="-0.229 -0.0846 0.086191" mass="0.000417013" friction="0.6 0.005 0.0001" />
+        <geom name="bin_col_chamf_xneg_27" class="collision" type="box" size="0.010607 0.001 0.0025" pos="-0.220768 -0.0846 0.189649" quat="0.92388 0.0 -0.382683 0.0" mass="4.69605e-05" friction="0.6 0.005 0.0001" />
+        <geom name="bin_col_wall_xneg_28" class="collision" type="box" size="0.0025 0.001 0.087735" pos="-0.229 -0.0826 0.079735" mass="0.00038843" friction="0.6 0.005 0.0001" />
+        <geom name="bin_col_chamf_xneg_28" class="collision" type="box" size="0.010607 0.001 0.0025" pos="-0.220768 -0.0826 0.176738" quat="0.92388 0.0 -0.382683 0.0" mass="4.69605e-05" friction="0.6 0.005 0.0001" />
+        <geom name="bin_col_wall_xneg_29" class="collision" type="box" size="0.0025 0.0068 0.084537" pos="-0.229 -0.0748 0.076537" mass="0.00254505" friction="0.6 0.005 0.0001" />
+        <geom name="bin_col_chamf_xneg_29" class="collision" type="box" size="0.010607 0.0068 0.0025" pos="-0.220768 -0.0748 0.170342" quat="0.92388 0.0 -0.382683 0.0" mass="0.000319331" friction="0.6 0.005 0.0001" />
+        <geom name="bin_col_wall_xpos_0" class="collision" type="box" size="0.0025 0.002 0.076752" pos="0.1199 -0.3696 0.068752" mass="0.00067961" friction="0.6 0.005 0.0001" />
+        <geom name="bin_col_chamf_xpos_0" class="collision" type="box" size="0.010607 0.002 0.0025" pos="0.111668 -0.3696 0.154771" quat="0.382683 0.0 -0.92388 0.0" mass="9.39209e-05" friction="0.6 0.005 0.0001" />
+        <geom name="bin_col_wall_xpos_1" class="collision" type="box" size="0.0025 0.001 0.076752" pos="0.1199 -0.3666 0.068752" mass="0.000339805" friction="0.6 0.005 0.0001" />
+        <geom name="bin_col_chamf_xpos_1" class="collision" type="box" size="0.010607 0.001 0.0025" pos="0.111668 -0.3666 0.154771" quat="0.382683 0.0 -0.92388 0.0" mass="4.69605e-05" friction="0.6 0.005 0.0001" />
+        <geom name="bin_col_wall_xpos_2" class="collision" type="box" size="0.0025 0.001 0.08704" pos="0.1199 -0.3646 0.07904" mass="0.000385353" friction="0.6 0.005 0.0001" />
+        <geom name="bin_col_chamf_xpos_2" class="collision" type="box" size="0.010607 0.001 0.0025" pos="0.111668 -0.3646 0.175348" quat="0.382683 0.0 -0.92388 0.0" mass="4.69605e-05" friction="0.6 0.005 0.0001" />
+        <geom name="bin_col_wall_xpos_3" class="collision" type="box" size="0.0025 0.001 0.090145" pos="0.1199 -0.3626 0.082145" mass="0.0003991" friction="0.6 0.005 0.0001" />
+        <geom name="bin_col_chamf_xpos_3" class="collision" type="box" size="0.010607 0.001 0.0025" pos="0.111668 -0.3626 0.181557" quat="0.382683 0.0 -0.92388 0.0" mass="4.69605e-05" friction="0.6 0.005 0.0001" />
+        <geom name="bin_col_wall_xpos_4" class="collision" type="box" size="0.0025 0.002 0.092873" pos="0.1199 -0.3596 0.084873" mass="0.000822355" friction="0.6 0.005 0.0001" />
+        <geom name="bin_col_chamf_xpos_4" class="collision" type="box" size="0.010607 0.002 0.0025" pos="0.111668 -0.3596 0.187014" quat="0.382683 0.0 -0.92388 0.0" mass="9.39209e-05" friction="0.6 0.005 0.0001" />
+        <geom name="bin_col_wall_xpos_5" class="collision" type="box" size="0.0025 0.002 0.097536" pos="0.1199 -0.3556 0.089536" mass="0.000863644" friction="0.6 0.005 0.0001" />
+        <geom name="bin_col_chamf_xpos_5" class="collision" type="box" size="0.010607 0.002 0.0025" pos="0.111668 -0.3556 0.19634" quat="0.382683 0.0 -0.92388 0.0" mass="9.39209e-05" friction="0.6 0.005 0.0001" />
+        <geom name="bin_col_wall_xpos_6" class="collision" type="box" size="0.0025 0.002 0.101156" pos="0.1199 -0.3516 0.093156" mass="0.000895698" friction="0.6 0.005 0.0001" />
+        <geom name="bin_col_chamf_xpos_6" class="collision" type="box" size="0.010607 0.002 0.0025" pos="0.111668 -0.3516 0.20358" quat="0.382683 0.0 -0.92388 0.0" mass="9.39209e-05" friction="0.6 0.005 0.0001" />
+        <geom name="bin_col_wall_xpos_7" class="collision" type="box" size="0.0025 0.003 0.104649" pos="0.1199 -0.3466 0.096649" mass="0.00138994" friction="0.6 0.005 0.0001" />
+        <geom name="bin_col_chamf_xpos_7" class="collision" type="box" size="0.010607 0.003 0.0025" pos="0.111668 -0.3466 0.210565" quat="0.382683 0.0 -0.92388 0.0" mass="0.000140881" friction="0.6 0.005 0.0001" />
+        <geom name="bin_col_wall_xpos_8" class="collision" type="box" size="0.0025 0.004 0.109197" pos="0.1199 -0.3396 0.101197" mass="0.0019338" friction="0.6 0.005 0.0001" />
+        <geom name="bin_col_chamf_xpos_8" class="collision" type="box" size="0.010607 0.004 0.0025" pos="0.111668 -0.3396 0.219662" quat="0.382683 0.0 -0.92388 0.0" mass="0.000187842" friction="0.6 0.005 0.0001" />
+        <geom name="bin_col_wall_xpos_9" class="collision" type="box" size="0.0025 0.002 0.112252" pos="0.1199 -0.3336 0.104252" mass="0.000993948" friction="0.6 0.005 0.0001" />
+        <geom name="bin_col_chamf_xpos_9" class="collision" type="box" size="0.010607 0.002 0.0025" pos="0.111668 -0.3336 0.225773" quat="0.382683 0.0 -0.92388 0.0" mass="9.39209e-05" friction="0.6 0.005 0.0001" />
+        <geom name="bin_col_wall_xpos_10" class="collision" type="box" size="0.0025 0.005 0.116772" pos="0.1199 -0.3266 0.108772" mass="0.00258493" friction="0.6 0.005 0.0001" />
+        <geom name="bin_col_chamf_xpos_10" class="collision" type="box" size="0.010607 0.005 0.0025" pos="0.111668 -0.3266 0.234811" quat="0.382683 0.0 -0.92388 0.0" mass="0.000234802" friction="0.6 0.005 0.0001" />
+        <geom name="bin_col_wall_xpos_11" class="collision" type="box" size="0.0025 0.006 0.121743" pos="0.1199 -0.3156 0.113743" mass="0.00323396" friction="0.6 0.005 0.0001" />
+        <geom name="bin_col_chamf_xpos_11" class="collision" type="box" size="0.010607 0.006 0.0025" pos="0.111668 -0.3156 0.244754" quat="0.382683 0.0 -0.92388 0.0" mass="0.000281763" friction="0.6 0.005 0.0001" />
+        <geom name="bin_col_wall_xpos_12" class="collision" type="box" size="0.0025 0.007 0.126613" pos="0.1199 -0.3026 0.118613" mass="0.00392388" friction="0.6 0.005 0.0001" />
+        <geom name="bin_col_chamf_xpos_12" class="collision" type="box" size="0.010607 0.007 0.0025" pos="0.111668 -0.3026 0.254494" quat="0.382683 0.0 -0.92388 0.0" mass="0.000328723" friction="0.6 0.005 0.0001" />
+        <geom name="bin_col_wall_xpos_13" class="collision" type="box" size="0.0025 0.012 0.131163" pos="0.1199 -0.2836 0.123163" mass="0.00696839" friction="0.6 0.005 0.0001" />
+        <geom name="bin_col_chamf_xpos_13" class="collision" type="box" size="0.010607 0.012 0.0025" pos="0.111668 -0.2836 0.263595" quat="0.382683 0.0 -0.92388 0.0" mass="0.000563525" friction="0.6 0.005 0.0001" />
+        <geom name="bin_col_wall_xpos_14" class="collision" type="box" size="0.0025 0.019 0.135865" pos="0.1199 -0.2526 0.127865" mass="0.0114288" friction="0.6 0.005 0.0001" />
+        <geom name="bin_col_chamf_xpos_14" class="collision" type="box" size="0.010607 0.019 0.0025" pos="0.111668 -0.2526 0.272998" quat="0.382683 0.0 -0.92388 0.0" mass="0.000892249" friction="0.6 0.005 0.0001" />
+        <geom name="bin_col_wall_xpos_15" class="collision" type="box" size="0.0025 0.02 0.14003" pos="0.1199 -0.2136 0.13203" mass="0.0123991" friction="0.6 0.005 0.0001" />
+        <geom name="bin_col_chamf_xpos_15" class="collision" type="box" size="0.010607 0.02 0.0025" pos="0.111668 -0.2136 0.281329" quat="0.382683 0.0 -0.92388 0.0" mass="0.000939209" friction="0.6 0.005 0.0001" />
+        <geom name="bin_col_wall_xpos_16" class="collision" type="box" size="0.0025 0.016 0.135324" pos="0.1199 -0.1776 0.127324" mass="0.00958594" friction="0.6 0.005 0.0001" />
+        <geom name="bin_col_chamf_xpos_16" class="collision" type="box" size="0.010607 0.016 0.0025" pos="0.111668 -0.1776 0.271915" quat="0.382683 0.0 -0.92388 0.0" mass="0.000751367" friction="0.6 0.005 0.0001" />
+        <geom name="bin_col_wall_xpos_17" class="collision" type="box" size="0.0025 0.008 0.131449" pos="0.1199 -0.1536 0.123449" mass="0.00465572" friction="0.6 0.005 0.0001" />
+        <geom name="bin_col_chamf_xpos_17" class="collision" type="box" size="0.010607 0.008 0.0025" pos="0.111668 -0.1536 0.264165" quat="0.382683 0.0 -0.92388 0.0" mass="0.000375684" friction="0.6 0.005 0.0001" />
+        <geom name="bin_col_wall_xpos_18" class="collision" type="box" size="0.0025 0.002 0.1295" pos="0.1199 -0.1436 0.1215" mass="0.00114667" friction="0.6 0.005 0.0001" />
+        <geom name="bin_col_chamf_xpos_18" class="collision" type="box" size="0.010607 0.002 0.0025" pos="0.111668 -0.1436 0.260268" quat="0.382683 0.0 -0.92388 0.0" mass="9.39209e-05" friction="0.6 0.005 0.0001" />
+        <geom name="bin_col_wall_xpos_19" class="collision" type="box" size="0.0025 0.006 0.124688" pos="0.1199 -0.1356 0.116688" mass="0.00331219" friction="0.6 0.005 0.0001" />
+        <geom name="bin_col_chamf_xpos_19" class="collision" type="box" size="0.010607 0.006 0.0025" pos="0.111668 -0.1356 0.250644" quat="0.382683 0.0 -0.92388 0.0" mass="0.000281763" friction="0.6 0.005 0.0001" />
+        <geom name="bin_col_wall_xpos_20" class="collision" type="box" size="0.0025 0.007 0.120499" pos="0.1199 -0.1226 0.112499" mass="0.0037344" friction="0.6 0.005 0.0001" />
+        <geom name="bin_col_chamf_xpos_20" class="collision" type="box" size="0.010607 0.007 0.0025" pos="0.111668 -0.1226 0.242266" quat="0.382683 0.0 -0.92388 0.0" mass="0.000328723" friction="0.6 0.005 0.0001" />
+        <geom name="bin_col_wall_xpos_21" class="collision" type="box" size="0.0025 0.004 0.116385" pos="0.1199 -0.1116 0.108385" mass="0.00206109" friction="0.6 0.005 0.0001" />
+        <geom name="bin_col_chamf_xpos_21" class="collision" type="box" size="0.010607 0.004 0.0025" pos="0.111668 -0.1116 0.234039" quat="0.382683 0.0 -0.92388 0.0" mass="0.000187842" friction="0.6 0.005 0.0001" />
+        <geom name="bin_col_wall_xpos_22" class="collision" type="box" size="0.0025 0.004 0.111517" pos="0.1199 -0.1036 0.103517" mass="0.00197488" friction="0.6 0.005 0.0001" />
+        <geom name="bin_col_chamf_xpos_22" class="collision" type="box" size="0.010607 0.004 0.0025" pos="0.111668 -0.1036 0.224302" quat="0.382683 0.0 -0.92388 0.0" mass="0.000187842" friction="0.6 0.005 0.0001" />
+        <geom name="bin_col_wall_xpos_23" class="collision" type="box" size="0.0025 0.003 0.107447" pos="0.1199 -0.0966 0.099447" mass="0.0014271" friction="0.6 0.005 0.0001" />
+        <geom name="bin_col_chamf_xpos_23" class="collision" type="box" size="0.010607 0.003 0.0025" pos="0.111668 -0.0966 0.216162" quat="0.382683 0.0 -0.92388 0.0" mass="0.000140881" friction="0.6 0.005 0.0001" />
+        <geom name="bin_col_wall_xpos_24" class="collision" type="box" size="0.0025 0.001 0.102532" pos="0.1199 -0.0926 0.094532" mass="0.000453941" friction="0.6 0.005 0.0001" />
+        <geom name="bin_col_chamf_xpos_24" class="collision" type="box" size="0.010607 0.001 0.0025" pos="0.111668 -0.0926 0.206331" quat="0.382683 0.0 -0.92388 0.0" mass="4.69605e-05" friction="0.6 0.005 0.0001" />
+        <geom name="bin_col_wall_xpos_25" class="collision" type="box" size="0.0025 0.002 0.098814" pos="0.1199 -0.0896 0.090814" mass="0.00087496" friction="0.6 0.005 0.0001" />
+        <geom name="bin_col_chamf_xpos_25" class="collision" type="box" size="0.010607 0.002 0.0025" pos="0.111668 -0.0896 0.198895" quat="0.382683 0.0 -0.92388 0.0" mass="9.39209e-05" friction="0.6 0.005 0.0001" />
+        <geom name="bin_col_wall_xpos_26" class="collision" type="box" size="0.0025 0.001 0.096748" pos="0.1199 -0.0866 0.088748" mass="0.000428333" friction="0.6 0.005 0.0001" />
+        <geom name="bin_col_chamf_xpos_26" class="collision" type="box" size="0.010607 0.001 0.0025" pos="0.111668 -0.0866 0.194763" quat="0.382683 0.0 -0.92388 0.0" mass="4.69605e-05" friction="0.6 0.005 0.0001" />
+        <geom name="bin_col_wall_xpos_27" class="collision" type="box" size="0.0025 0.001 0.090107" pos="0.1199 -0.0846 0.082107" mass="0.000398931" friction="0.6 0.005 0.0001" />
+        <geom name="bin_col_chamf_xpos_27" class="collision" type="box" size="0.010607 0.001 0.0025" pos="0.111668 -0.0846 0.181482" quat="0.382683 0.0 -0.92388 0.0" mass="4.69605e-05" friction="0.6 0.005 0.0001" />
+        <geom name="bin_col_wall_xpos_28" class="collision" type="box" size="0.0025 0.001 0.087175" pos="0.1199 -0.0826 0.079175" mass="0.000385951" friction="0.6 0.005 0.0001" />
+        <geom name="bin_col_chamf_xpos_28" class="collision" type="box" size="0.010607 0.001 0.0025" pos="0.111668 -0.0826 0.175617" quat="0.382683 0.0 -0.92388 0.0" mass="4.69605e-05" friction="0.6 0.005 0.0001" />
+        <geom name="bin_col_wall_xpos_29" class="collision" type="box" size="0.0025 0.0068 0.084356" pos="0.1199 -0.0748 0.076356" mass="0.0025396" friction="0.6 0.005 0.0001" />
+        <geom name="bin_col_chamf_xpos_29" class="collision" type="box" size="0.010607 0.0068 0.0025" pos="0.111668 -0.0748 0.169981" quat="0.382683 0.0 -0.92388 0.0" mass="0.000319331" friction="0.6 0.005 0.0001" />
+        <geom name="bin_col_lid_B1_yneg_0" class="collision" type="box" size="0.02825 0.016879 0.0025" pos="-0.18325 -0.368988 0.177365" quat="0.805056 0.593199 0.0 0.0" mass="0.00211108" friction="0.6 0.005 0.0001" />
+        <geom name="bin_col_lid_B1_yneg_1" class="collision" type="box" size="0.02825 0.015358 0.0025" pos="-0.18325 -0.356825 0.207556" quat="0.853164 0.521642 0.0 0.0" mass="0.00192085" friction="0.6 0.005 0.0001" />
+        <geom name="bin_col_lid_B1_yneg_2" class="collision" type="box" size="0.02825 0.015915 0.0025" pos="-0.18325 -0.339545 0.234039" quat="0.902309 0.431091 0.0 0.0" mass="0.00199051" friction="0.6 0.005 0.0001" />
+        <geom name="bin_col_lid_B1_yneg_3" class="collision" type="box" size="0.02825 0.01404 0.0025" pos="-0.18325 -0.318397 0.255743" quat="0.940544 0.339671 0.0 0.0" mass="0.001756" friction="0.6 0.005 0.0001" />
+        <geom name="bin_col_lid_B2_yneg_0" class="collision" type="box" size="0.1065 0.021915 0.0025" pos="-0.0485 -0.366969 0.182069" quat="0.812225 0.583345 0.0 0.0" mass="0.0103331" friction="0.6 0.005 0.0001" />
+        <geom name="bin_col_lid_B2_yneg_1" class="collision" type="box" size="0.1065 0.012112 0.0025" pos="-0.0485 -0.353772 0.213796" quat="0.864695 0.502297 0.0 0.0" mass="0.00571091" friction="0.6 0.005 0.0001" />
+        <geom name="bin_col_lid_B2_yneg_2" class="collision" type="box" size="0.1065 0.012695 0.0025" pos="-0.0485 -0.339541 0.234511" quat="0.902819 0.430022 0.0 0.0" mass="0.0059858" friction="0.6 0.005 0.0001" />
+        <geom name="bin_col_lid_B2_yneg_3" class="collision" type="box" size="0.1065 0.012176 0.0025" pos="-0.0485 -0.329023 0.25521" quat="0.789428 0.613843 0.0 0.0" mass="0.00574109" friction="0.6 0.005 0.0001" />
+        <geom name="bin_col_lid_B2_yneg_4" class="collision" type="box" size="0.1065 0.008801 0.0025" pos="-0.0485 -0.314833 0.269009" quat="0.999979 0.006529 0.0 0.0" mass="0.00414974" friction="0.6 0.005 0.0001" />
+        <geom name="bin_col_lid_B3_yneg_0" class="collision" type="box" size="0.0222 0.019473 0.0025" pos="0.0802 -0.367978 0.179799" quat="0.808741 0.588166 0.0 0.0" mass="0.00191393" friction="0.6 0.005 0.0001" />
+        <geom name="bin_col_lid_B3_yneg_1" class="collision" type="box" size="0.0222 0.014317 0.0025" pos="0.0802 -0.354836 0.211285" quat="0.861811 0.507229 0.0 0.0" mass="0.00140716" friction="0.6 0.005 0.0001" />
+        <geom name="bin_col_lid_B3_yneg_2" class="collision" type="box" size="0.0222 0.015742 0.0025" pos="0.0802 -0.337574 0.2363" quat="0.905101 0.425197 0.0 0.0" mass="0.00154722" friction="0.6 0.005 0.0001" />
+        <geom name="bin_col_lid_B3_yneg_3" class="collision" type="box" size="0.0222 0.012641 0.0025" pos="0.0802 -0.317379 0.256744" quat="0.942137 0.335227 0.0 0.0" mass="0.00124244" friction="0.6 0.005 0.0001" />
+        <geom name="bin_col_lid_xneg_0" class="collision" type="box" size="0.01675 0.020471 0.0025" pos="-0.19475 -0.28882 0.2742" quat="0.973128 0.230266 0.0 0.0" mass="0.00151808" friction="0.6 0.005 0.0001" />
+        <geom name="bin_col_lid_xneg_1" class="collision" type="box" size="0.01675 0.020193 0.0025" pos="-0.19475 -0.250091 0.287553" quat="0.995126 0.098611 0.0 0.0" mass="0.00149746" friction="0.6 0.005 0.0001" />
+        <geom name="bin_col_lid_xneg_2" class="collision" type="box" size="0.01675 0.020097 0.0025" pos="-0.19475 -0.209579 0.290186" quat="0.999415 -0.034189 0.0 0.0" mass="0.00149034" friction="0.6 0.005 0.0001" />
+        <geom name="bin_col_lid_xneg_3" class="collision" type="box" size="0.01675 0.021053 0.0025" pos="-0.19475 -0.169017 0.281662" quat="0.985614 -0.169012 0.0 0.0" mass="0.00156124" friction="0.6 0.005 0.0001" />
+        <geom name="bin_col_lid_xpos_0" class="collision" type="box" size="0.0162 0.020471 0.0025" pos="0.0862 -0.28882 0.2742" quat="0.973128 0.230266 0.0 0.0" mass="0.00146823" friction="0.6 0.005 0.0001" />
+        <geom name="bin_col_lid_xpos_1" class="collision" type="box" size="0.0162 0.020193 0.0025" pos="0.0862 -0.250091 0.287553" quat="0.995126 0.098611 0.0 0.0" mass="0.00144829" friction="0.6 0.005 0.0001" />
+        <geom name="bin_col_lid_xpos_2" class="collision" type="box" size="0.0162 0.019237 0.0025" pos="0.0862 -0.210444 0.29036" quat="0.999513 -0.031201 0.0 0.0" mass="0.00137972" friction="0.6 0.005 0.0001" />
+        <geom name="bin_col_lid_xpos_3" class="collision" type="box" size="0.0162 0.021914 0.0025" pos="0.0862 -0.169879 0.281833" quat="0.986049 -0.166457 0.0 0.0" mass="0.00157172" friction="0.6 0.005 0.0001" />
+        <geom pos="-0.2 -0.22 -0.15" quat="0.7071 0 0 0.7071" type="mesh" class="visual" rgba="1. 1. 1. 1" mesh="trash_box" mass="0" />
+        <geom name="bin_hinge_barrel" type="cylinder" fromto="-0.20 0 0 0.10 0 0" size="0.008" contype="0" conaffinity="0" group="2" rgba=".25 .25 .28 1" mass="0.15" />
+        <geom name="bin_hinge_arm" type="box" pos="-0.05 -0.0315 -0.004" size="0.15 0.0315 0.003" contype="0" conaffinity="0" group="2" rgba=".25 .25 .28 1" mass="0" />
+      </body>
+    </body>
+  </worldbody>
+  <actuator>
+    <motor name="FL_hip" class="hip" gear="1" joint="FL_hip_joint" />
+    <motor name="FL_thigh" class="thigh" gear="1" joint="FL_thigh_joint" />
+    <motor name="FL_calf" class="calf" gear="1" joint="FL_calf_joint" />
+    <motor name="FR_hip" class="hip" gear="1" joint="FR_hip_joint" />
+    <motor name="FR_thigh" class="thigh" gear="1" joint="FR_thigh_joint" />
+    <motor name="FR_calf" class="calf" gear="1" joint="FR_calf_joint" />
+    <motor name="RL_hip" class="hip" gear="1" joint="RL_hip_joint" />
+    <motor name="RL_thigh" class="thigh" gear="1" joint="RL_thigh_joint" />
+    <motor name="RL_calf" class="calf" gear="1" joint="RL_calf_joint" />
+    <motor name="RR_hip" class="hip" gear="1" joint="RR_hip_joint" />
+    <motor name="RR_thigh" class="thigh" gear="1" joint="RR_thigh_joint" />
+    <motor name="RR_calf" class="calf" gear="1" joint="RR_calf_joint" />
+    <motor name="motor1" joint="joint1" ctrlrange="-30.0 30.0" />
+    <motor name="motor2" joint="joint2" ctrlrange="-60.0 60.0" />
+    <motor name="motor3" joint="joint3" ctrlrange="-30.0 30.0" />
+    <motor name="motor4" joint="joint4" ctrlrange="-30.0 30.0" />
+    <motor name="motor5" joint="joint5" ctrlrange="-30.0 30.0" />
+    <motor name="motor6" joint="joint6" ctrlrange="-30.0 30.0" />
+    <motor name="motorGripper" joint="jointGripper" ctrlrange="-1.51844 1.51844" />
+    <position name="bin_tilt_act" joint="bin_tilt_joint" kp="100.0" kv="4.5" ctrlrange="0 2.3562" forcerange="-6.0 6.0" />
+  </actuator>
+  <sensor>
+    <accelerometer name="Body_Acc" site="imu" />
+    <gyro name="Body_Gyro" site="imu" />
+    <framepos name="Body_Pos" objtype="site" objname="imu" />
+    <framequat name="Body_Quat" objtype="site" objname="imu" />
+  </sensor>
+  <keyframe>
+    <key name="home" qpos="0.0 0.0 0.3517822845965719 0.9999605936764717 -0.004213139096722104 0.007814055875537934 3.292300168766804e-05 0.0 0.9 -1.8 0.0 0.9 -1.8 0.0 0.9 -1.8 0.0 0.9 -1.8 0.0 0.785 -0.261 -0.523 0.0 0.0 -0.4 0" />
+    <key name="down" qpos="0 0 0.05 1 0 0 0 0.0 1.21 -2.794 0.0 1.21 -2.794 0.0 1.21 -2.794 0.0 1.21 -2.794 0 0 0 0 0 0 0" />
+    <key name="legacy_home_diagnostic_only" qpos="0 0 0.35 1 0 0 0 0 0.9 -1.8 0 0.9 -1.8 0 0.9 -1.8 0 0.9 -1.8 0 0 0 0 0 0 0" />
+  </keyframe>
+</mujoco>

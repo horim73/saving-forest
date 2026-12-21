@@ -1,0 +1,30 @@
+{
+  "hinge": {"pos_trunk_m": [0.0, 0.22, 0.1], "dump_rad": 2.2689},
+  "can": {"radius_m": 0.033, "half_length_m": 0.0575},
+  "interior_trunk_m": {"x": [-0.2265, 0.1174], "y": [-0.1516, 0.152], "z": [0.0755, 0.2605]},
+  "station": {
+    "opening_x_m": 0.6,
+    "opening_y_m": 0.45,
+    "rim_z_m": 0.31,
+    "floor_z_m": 0.02,
+    "centre_in_trunk_at_dock_m": [-0.0545, 0.51]
+  },
+  "dock_tolerance": {"x_m": 0.1, "y_closer_m": 0.04, "y_farther_m": 0.04, "yaw_rad": 0.087, "roll_rad": 0.052},
+  "sequence": {
+    "arm_home_q": [0.0, 0.785, -0.261, -0.523, 0.0, 0.0],
+    "arm_park_q": [0.0, 0.785, -0.261, -0.523, 0.0, 0.0],
+    "arm_speed_rad_s": 0.25,
+    "arm_tol_rad": 0.03,
+    "tilt_up_s": 3.5,
+    "dwell_s": 2.0,
+    "tilt_down_s": 3.5,
+    "phase_timeout_factor": 2.0,
+    "bin_closed_rad": 0.02,
+    "bin_closed_rate_rad_s": 0.05,
+    "closed_hold_s": 0.5,
+    "walk_stop_bin_rad": 0.05,
+    "max_trunk_tilt_rad": 0.1745,
+    "max_trunk_speed_m_s": 0.05
+  },
+  "settle": {"lin_m_s": 0.005, "ang_rad_s": 0.1, "window_s": 0.5}
+}

@@ -1,0 +1,1562 @@
+{
+ "ambientcg/Bark001": {
+  "author": "ambientCG",
+  "group": "trees",
+  "files": {
+   "Bark001.png": {
+    "bytes": 448809,
+    "sha256": "33460c425c4f6a8f86bee457d766766f420bafde46f0d28a0a29dde2ca21db6e"
+   },
+   "Bark001_2K-JPG.blend": {
+    "bytes": 1098996,
+    "sha256": "51e98f62050fe5ed1cd16f2557a91e4233f8926955417c66fde2b69ce5e065b2"
+   },
+   "Bark001_2K-JPG.mtlx": {
+    "bytes": 2242,
+    "sha256": "206ed88c91724181b835d54d1472e6f3de1d56257c9dca7523d8ac7fde2547da"
+   },
+   "Bark001_2K-JPG.tres": {
+    "bytes": 800,
+    "sha256": "6aceb5be32b4d41973e0f7b580332fe1121c438346c223520b8222ead556b66a"
+   },
+   "Bark001_2K-JPG.usdc": {
+    "bytes": 2877,
+    "sha256": "38e3a724f346687ebaf07c51490e8dd97830a45521e74f9439a0a1e0453cd49f"
+   },
+   "Bark001_2K-JPG.zip": {
+    "bytes": 18138376,
+    "sha256": "bb7b274ed01fa4ec0a5df3d6ce6aa2bd613831f88fe6a747c54f7f3f9a92cc85"
+   },
+   "Bark001_2K-JPG_Color.jpg": {
+    "bytes": 3037410,
+    "sha256": "81398acd5b1bfedc2194a4c8ec2637ee276d41a9a586b63c125ab68177c8e9a9"
+   },
+   "Bark001_2K-JPG_Displacement.jpg": {
+    "bytes": 1498594,
+    "sha256": "26be6a51c4a1d7af3a66a6ef40587ae144bd6617d28216f34aeada39ac6bd359"
+   },
+   "Bark001_2K-JPG_NormalDX.jpg": {
+    "bytes": 5296126,
+    "sha256": "3fad3a4312e681a861bd7de1d0c0d49133fdf394f616d5e6b6f75ab2530920ba"
+   },
+   "Bark001_2K-JPG_NormalGL.jpg": {
+    "bytes": 5303970,
+    "sha256": "2fbb448073ddda0fbfeb49e6214e6624419420d669aad07f75bdbdb24b5d5fc6"
+   },
+   "Bark001_2K-JPG_Roughness.jpg": {
+    "bytes": 1446752,
+    "sha256": "23424fa512fe6bdf111a6db925fa51604b01a52cf1f4e5cfc77a3a45771530bc"
+   }
+  },
+  "license": "CC0",
+  "resolution": "2K-JPG"
+ },
+ "ambientcg/Bark005": {
+  "author": "ambientCG",
+  "group": "trees",
+  "files": {
+   "Bark005.png": {
+    "bytes": 266580,
+    "sha256": "fd7927c150eb363041a75d124f38504b0fd06d9c0d093c64cb7f68d90ea894a5"
+   },
+   "Bark005_2K-JPG.blend": {
+    "bytes": 1109012,
+    "sha256": "2b3d9337cd7780a2953b74295a89a21ec3aedbbf24d940579f6c111879ba7361"
+   },
+   "Bark005_2K-JPG.mtlx": {
+    "bytes": 2242,
+    "sha256": "5f2baf74ea70c00041765fcc1795e823079b021c1b679a6a450aef476be30c19"
+   },
+   "Bark005_2K-JPG.tres": {
+    "bytes": 1010,
+    "sha256": "974e1e732e8f86c88cafbd8e3f683b7e6838b76905928a43e3b159425981ee70"
+   },
+   "Bark005_2K-JPG.usdc": {
+    "bytes": 2965,
+    "sha256": "786e52eb7b278a86dd49d9e6fc5c5b38695326bac5c4396c3f8f450ac0e6586f"
+   },
+   "Bark005_2K-JPG.zip": {
+    "bytes": 12299180,
+    "sha256": "8d48cc49ed3f1a655455ae2e746a8a1cfdd6447562d8127fd89f82acff527a96"
+   },
+   "Bark005_2K-JPG_AmbientOcclusion.jpg": {
+    "bytes": 746322,
+    "sha256": "91f4bf8d416fee9ebdb73d517c62a1c535bbf10e0aa34d36353a940759597ada"
+   },
+   "Bark005_2K-JPG_Color.jpg": {
+    "bytes": 2157553,
+    "sha256": "22819c715d1fd22cc51516ec5cdc9843cb3940de2b3a63d483cc11139754acef"
+   },
+   "Bark005_2K-JPG_Displacement.jpg": {
+    "bytes": 465365,
+    "sha256": "55070020a6febed8c0f1e1d0fee0e8eb0e6db38b945171c35216ec826ccd86d2"
+   },
+   "Bark005_2K-JPG_NormalDX.jpg": {
+    "bytes": 3126870,
+    "sha256": "9cee61d0581d74b01524c413481bc67b255a7a8fcf4a5c136563bc402d34d7d9"
+   },
+   "Bark005_2K-JPG_NormalGL.jpg": {
+    "bytes": 3122961,
+    "sha256": "12f29d8b6e61e301a0526c282ba78f2a9075081b16478c0410d571daff6ef661"
+   },
+   "Bark005_2K-JPG_Roughness.jpg": {
+    "bytes": 1296018,
+    "sha256": "779d047503511e832cc5447131a63842de09ed0b254102c75fffe43353c9f64b"
+   }
+  },
+  "license": "CC0",
+  "resolution": "2K-JPG"
+ },
+ "ambientcg/Bark014": {
+  "author": "ambientCG",
+  "group": "trees",
+  "files": {
+   "Bark014.png": {
+    "bytes": 471925,
+    "sha256": "fb67b339f5936a29d4bd553b538c602271ec49c841ed3c2ad76d6d5b4ba8b13c"
+   },
+   "Bark014_2K-JPG.blend": {
+    "bytes": 1109636,
+    "sha256": "38097a9a3c63419c2ff86e444eb2dd0b900779eb7dcf54b7efe807150851fa4f"
+   },
+   "Bark014_2K-JPG.mtlx": {
+    "bytes": 2242,
+    "sha256": "ad2d90552f9e4a0fabffe2e35ff7ff4f3da53fe139c9b942c9227533c0db2aff"
+   },
+   "Bark014_2K-JPG.tres": {
+    "bytes": 1010,
+    "sha256": "7342ef4278c7ef8a62cb7d7b2225518ee50afea56c8a688e3cf0f30347e5b66d"
+   },
+   "Bark014_2K-JPG.usdc": {
+    "bytes": 3002,
+    "sha256": "dec6ea56d1ce5638bb5623b0372a8c38b8994df9195511409432889024b827ea"
+   },
+   "Bark014_2K-JPG.zip": {
+    "bytes": 29750598,
+    "sha256": "2ae21b265b55512521b0c1f161ebaa5bbc9867d8e47327974027d38fb711d7eb"
+   },
+   "Bark014_2K-JPG_AmbientOcclusion.jpg": {
+    "bytes": 2891247,
+    "sha256": "6de877bd48867374d85e8b31df6bf897da5a89aad8c7505eb5e9b128dbbdd2fb"
+   },
+   "Bark014_2K-JPG_Color.jpg": {
+    "bytes": 6447627,
+    "sha256": "bf9a043aa46155c8cdbf2f539386b77a7af3f91ac0e57b4896eae349f6092140"
+   },
+   "Bark014_2K-JPG_Displacement.jpg": {
+    "bytes": 1230337,
+    "sha256": "6b0894a76653f1dea0cd933e60b54387f78b274b78dcd4c2ed5d289774cbe8ba"
+   },
+   "Bark014_2K-JPG_NormalDX.jpg": {
+    "bytes": 7241503,
+    "sha256": "75b2b052ab7b328b557afe90f075a035fd290e6c9e0affe62d8f35abe9a31c59"
+   },
+   "Bark014_2K-JPG_NormalGL.jpg": {
+    "bytes": 7211366,
+    "sha256": "6c281325af3c2ed58dbd511d1d7753ef6be2228ca47d2ba3d840f09cbcd6be69"
+   },
+   "Bark014_2K-JPG_Roughness.jpg": {
+    "bytes": 3138819,
+    "sha256": "397cfd3e56b427f1176be6eac3db9ee412cc32c1afeba5a0b3441bd30c31e3f2"
+   }
+  },
+  "license": "CC0",
+  "resolution": "2K-JPG"
+ },
+ "ambientcg/LeafSet004": {
+  "author": "ambientCG",
+  "group": "trees",
+  "files": {
+   "LeafSet004.png": {
+    "bytes": 105667,
+    "sha256": "37a4ec8310c701caf251812f3b812268abbba15008731b4ec7a15b724f73e2ed"
+   },
+   "LeafSet004_2K-JPG.blend": {
+    "bytes": 1120228,
+    "sha256": "73cc460cf0ed89ac32a752e46a4b5e1252f71f4a5288f2da24561d8fbb42da3e"
+   },
+   "LeafSet004_2K-JPG.mtlx": {
+    "bytes": 2626,
+    "sha256": "14980477c6b439c4bcd0e952beb9a2ea081ce2c89d9c5938360050ec2a8f219f"
+   },
+   "LeafSet004_2K-JPG.tres": {
+    "bytes": 1025,
+    "sha256": "c0af6c900e562723a1823cbd75b78e7597b4fd95c50a33ad37c3852390d75910"
+   },
+   "LeafSet004_2K-JPG.usdc": {
+    "bytes": 3102,
+    "sha256": "0118d9cfe36eb216d980c13c1dbfcfcf0db01b6e8351a48b11c41c2f1b91d9d3"
+   },
+   "LeafSet004_2K-JPG.zip": {
+    "bytes": 12003456,
+    "sha256": "cb121b1e6d26022226a5d9c3c618f6d0322d487e43ba79eb13a106af9aadfb44"
+   },
+   "LeafSet004_2K-JPG_AmbientOcclusion.jpg": {
+    "bytes": 530839,
+    "sha256": "a0f91d6aa49ee1966eec839dc6d8f61dd2c1e49a1551863689de9eef29df2f31"
+   },
+   "LeafSet004_2K-JPG_Color.jpg": {
+    "bytes": 1614618,
+    "sha256": "a7801303a70c6d75445ee14cad8b108c980b094f352132fd7a3276d8a5f70d3c"
+   },
+   "LeafSet004_2K-JPG_Displacement.jpg": {
+    "bytes": 496374,
+    "sha256": "22353893b8b3a2cb699f3bbfbc7469af81f40f30c373b38a76e2ee823fad39da"
+   },
+   "LeafSet004_2K-JPG_NormalDX.jpg": {
+    "bytes": 3385573,
+    "sha256": "77c808a32e188b939c04ae01fd5b792f4f4960141aad1a3fd0721bd26c911fcd"
+   },
+   "LeafSet004_2K-JPG_NormalGL.jpg": {
+    "bytes": 3386099,
+    "sha256": "9ea12f5035aec25bb64311c341f6ea6eb26e4055bba5722614b911c906e4b50a"
+   },
+   "LeafSet004_2K-JPG_Opacity.jpg": {
+    "bytes": 166959,
+    "sha256": "d25ba8d90e644912e3afc1115f8a285823d60c53df554bc6ecd56ff944acfe74"
+   },
+   "LeafSet004_2K-JPG_Roughness.jpg": {
+    "bytes": 1188134,
+    "sha256": "93fab0aa1995f50c17b938d76358f25c450b3e579f83973f51ad719362516321"
+   }
+  },
+  "license": "CC0",
+  "resolution": "2K-JPG"
+ },
+ "ambientcg/LeafSet006": {
+  "author": "ambientCG",
+  "group": "trees",
+  "files": {
+   "LeafSet006.png": {
+    "bytes": 151441,
+    "sha256": "c7c74e14a8b3da3090c109e5aad57ffd9bbc74039f123ca316a259a73f312505"
+   },
+   "LeafSet006_2K-JPG.blend": {
+    "bytes": 1110004,
+    "sha256": "a1c297570e114efc55c1bd220e7c8287f64fb2d3c41c2d76b57f57831324de20"
+   },
+   "LeafSet006_2K-JPG.mtlx": {
+    "bytes": 2626,
+    "sha256": "6093f69ce4a340e42dd933d1f961d0cc10ac73fcad4f3014b5e29278fa0acd1a"
+   },
+   "LeafSet006_2K-JPG.tres": {
+    "bytes": 812,
+    "sha256": "497b727578b8f4313c5b3912df7c9d158461885595aa3695d10fd751f342c7fb"
+   },
+   "LeafSet006_2K-JPG.usdc": {
+    "bytes": 3002,
+    "sha256": "ef64ac1401b3b4b4d2e8ba514f72b4d5ce4b1443322b59ff3ab81528191246f1"
+   },
+   "LeafSet006_2K-JPG.zip": {
+    "bytes": 10675623,
+    "sha256": "3f6a199ff859e3fe1d8734c7a3c22157e22e6af84c2fd78fe770cc8b6f95570c"
+   },
+   "LeafSet006_2K-JPG_Color.jpg": {
+    "bytes": 2008189,
+    "sha256": "a43c9e52295e03174cdc8f1cfa467073d54e4c4f92d91f9b8f2f0089575c808d"
+   },
+   "LeafSet006_2K-JPG_Displacement.jpg": {
+    "bytes": 517635,
+    "sha256": "d1c0e1db0719a9fe61d62d8fda1923f48418d65ed05a72c2e799171297282ec3"
+   },
+   "LeafSet006_2K-JPG_NormalDX.jpg": {
+    "bytes": 2937461,
+    "sha256": "d8b78f44f10ff0a2d6b18d43c8f1bcd5e4a9ead35276a2f5ae127a007275e8a0"
+   },
+   "LeafSet006_2K-JPG_NormalGL.jpg": {
+    "bytes": 2936130,
+    "sha256": "fb2f16e8ea0fbaf96f30abd2106ea00683a5d4c99dc2e385680b62c404649a8f"
+   },
+   "LeafSet006_2K-JPG_Opacity.jpg": {
+    "bytes": 226479,
+    "sha256": "7ea83d5f4364add6b1765a1c3a4899e22031f64b5839935c062503310b95463d"
+   },
+   "LeafSet006_2K-JPG_Roughness.jpg": {
+    "bytes": 779694,
+    "sha256": "308621ee17a4f0e75642d27df749b723820fe9ef7674c43c48417fe027caeede"
+   }
+  },
+  "license": "CC0",
+  "resolution": "2K-JPG"
+ },
+ "ambientcg/LeafSet007": {
+  "author": "ambientCG",
+  "group": "trees",
+  "files": {
+   "LeafSet007.png": {
+    "bytes": 84689,
+    "sha256": "24f39b9b61cd07bd5209e49174b9ee0eef3f96b3749d3e85764ea562eaacdb96"
+   },
+   "LeafSet007_2K-JPG.blend": {
+    "bytes": 1110004,
+    "sha256": "1933d3e0f9ba9d9326b9ac953722ba26b0b8209c1ed353b4f1a19e28745426d6"
+   },
+   "LeafSet007_2K-JPG.mtlx": {
+    "bytes": 2626,
+    "sha256": "1b7b50327cbb1d95c0f752a50b6a716edd0087b9d9cecebe59268f6e96e8ad56"
+   },
+   "LeafSet007_2K-JPG.tres": {
+    "bytes": 812,
+    "sha256": "ccdf4c05d93c12eff9a07b49daf78ef9af32fbeaed067bc96358690a5151f933"
+   },
+   "LeafSet007_2K-JPG.usdc": {
+    "bytes": 3002,
+    "sha256": "fa9fc359c8cb4e819748905ee132238a2a9546d87c8e77d38ccec0fa45488556"
+   },
+   "LeafSet007_2K-JPG.zip": {
+    "bytes": 12554933,
+    "sha256": "73f2c7db18fe444fd5050576f4b98403365907547679254304dda2518a629e2f"
+   },
+   "LeafSet007_2K-JPG_Color.jpg": {
+    "bytes": 2054928,
+    "sha256": "24557b19b7b3133b06fb83cd1c1fa437f72174a49d9962219be71507bf9ffaa5"
+   },
+   "LeafSet007_2K-JPG_Displacement.jpg": {
+    "bytes": 510801,
+    "sha256": "6723c8f3d4cfb5e5a7172245afca3b20c3a1fce6317de508bcaa48977acf5503"
+   },
+   "LeafSet007_2K-JPG_NormalDX.jpg": {
+    "bytes": 3778442,
+    "sha256": "45e3ab73fc0b7d853022dbd5f208e1ac64e2cbd3972d896ba87824b92c1ab9e7"
+   },
+   "LeafSet007_2K-JPG_NormalGL.jpg": {
+    "bytes": 3764525,
+    "sha256": "347cdb90a157ce911de4154fcf431f1680dca16c6017d3de8c3077396eb2415a"
+   },
+   "LeafSet007_2K-JPG_Opacity.jpg": {
+    "bytes": 184945,
+    "sha256": "14edaf2f940e5c5c7c9883adc50d23fc97e98e71d2b94c8d6cfa387409a1c7e1"
+   },
+   "LeafSet007_2K-JPG_Roughness.jpg": {
+    "bytes": 1058109,
+    "sha256": "a45670346dd3faa4438a4d0521bc827f161ac63a984602645e15e6f6ae8fa297"
+   }
+  },
+  "license": "CC0",
+  "resolution": "2K-JPG"
+ },
+ "ambientcg/LeafSet019": {
+  "author": "ambientCG",
+  "group": "trees",
+  "files": {
+   "LeafSet019.png": {
+    "bytes": 247224,
+    "sha256": "ab50ccbbb9cc1d88b1bdef4c8433591e13898cce1c4bbf5aff65c2c8fd5bd705"
+   },
+   "LeafSet019_2K-JPG.blend": {
+    "bytes": 1109588,
+    "sha256": "967e56747bb79113e348996baa88fa88ca7b029b54a1360b38addb55708548a5"
+   },
+   "LeafSet019_2K-JPG.mtlx": {
+    "bytes": 2626,
+    "sha256": "fa278672fcba7f9ca53d9b6b9676d89e36cf0c2762965cf5cc27edb5c34b9939"
+   },
+   "LeafSet019_2K-JPG.tres": {
+    "bytes": 812,
+    "sha256": "25f233bdf5e718aab655ae26c5de8bbd1c4c8a9899da777d2448dc78fc98ad54"
+   },
+   "LeafSet019_2K-JPG.usdc": {
+    "bytes": 2972,
+    "sha256": "ee589402e843c7d06bfdc6c45266461c0d484f3060333dd39f46271010d04464"
+   },
+   "LeafSet019_2K-JPG.zip": {
+    "bytes": 16532794,
+    "sha256": "3b2b26b9120fa29b495714f6f496ac6c51066cf0bd4bd453dd2bf587987480b5"
+   },
+   "LeafSet019_2K-JPG_Color.jpg": {
+    "bytes": 2169615,
+    "sha256": "fb710279acab55ffc135014857ca24369e63c6224871608def297bd93c392fad"
+   },
+   "LeafSet019_2K-JPG_Displacement.jpg": {
+    "bytes": 825061,
+    "sha256": "67b82dc31b919a425a6638c1579a7f1b7730da17810c4ab4fdf7f4d2ddcfcdbd"
+   },
+   "LeafSet019_2K-JPG_NormalDX.jpg": {
+    "bytes": 4719944,
+    "sha256": "466c30575dc48ff74dfd2aa08df39c88cd497b97f28d124ffb023883210f18fe"
+   },
+   "LeafSet019_2K-JPG_NormalGL.jpg": {
+    "bytes": 4713169,
+    "sha256": "f6def3f1c0d51aab88b632db7df7318de213b1b59f4f2239fbce4ca133b3d13b"
+   },
+   "LeafSet019_2K-JPG_Opacity.jpg": {
+    "bytes": 1166841,
+    "sha256": "1ced7951d7efae9894855f4d551c125ffcf469d14838ed0f31790992b9843f7f"
+   },
+   "LeafSet019_2K-JPG_Roughness.jpg": {
+    "bytes": 1572704,
+    "sha256": "a008faecd8f0810b3581efa8f99b074bf89c9be540eb6ddab5cc1ece90b43528"
+   }
+  },
+  "license": "CC0",
+  "resolution": "2K-JPG"
+ },
+ "ambientcg/LeafSet024": {
+  "author": "ambientCG",
+  "group": "trees",
+  "files": {
+   "LeafSet024.png": {
+    "bytes": 195145,
+    "sha256": "08f79a68bbfc0fb120a24fbec20beb8f00ec4ed71807e5bb37bd6369778a6a54"
+   },
+   "LeafSet024_2K-JPG.blend": {
+    "bytes": 1109796,
+    "sha256": "30d293a6e01f373578fac1f4f5feab32952a54b9bbdb4f2b50da1760375f4175"
+   },
+   "LeafSet024_2K-JPG.mtlx": {
+    "bytes": 2626,
+    "sha256": "b3a2a5c925321cc311d47ddcdd746850b7f7002c23e1dc76fc8dcdc1c04a7799"
+   },
+   "LeafSet024_2K-JPG.tres": {
+    "bytes": 812,
+    "sha256": "a8d1d67149e757c60ebd5eebff18936d0ae4f351019bcde142537ba70d68e87c"
+   },
+   "LeafSet024_2K-JPG.usdc": {
+    "bytes": 2992,
+    "sha256": "329bd4c479e5e23a12911adce566cda7e40138505952aad9bce298c6df15e0e3"
+   },
+   "LeafSet024_2K-JPG.zip": {
+    "bytes": 15211530,
+    "sha256": "5e750c97b02717b94284128704039563acdd40e3b01a2b4a852c08eff61f5621"
+   },
+   "LeafSet024_2K-JPG_Color.jpg": {
+    "bytes": 3616155,
+    "sha256": "da791cef092ad05f1409e41b5cfd83fc7cfc068ffc656ef775f1b94e2d9f166d"
+   },
+   "LeafSet024_2K-JPG_Displacement.jpg": {
+    "bytes": 756989,
+    "sha256": "29a35bc1e3df5da8589c75cb256aad39d7c6ab5c07fee58c9161496ffc1bd7e7"
+   },
+   "LeafSet024_2K-JPG_NormalDX.jpg": {
+    "bytes": 3984713,
+    "sha256": "d90668f91e8b521b49978e7301f01f5deae0226de704d11747a3eaa423d56680"
+   },
+   "LeafSet024_2K-JPG_NormalGL.jpg": {
+    "bytes": 3981077,
+    "sha256": "db4078cb793e3495c435a9822975e3dc9242e6a832ce74764ce94fe63384842a"
+   },
+   "LeafSet024_2K-JPG_Opacity.jpg": {
+    "bytes": 193355,
+    "sha256": "9b473ec80076da82e1969e3bb898f5fb18643c8c2f9afcddae6f4750b9f098b7"
+   },
+   "LeafSet024_2K-JPG_Roughness.jpg": {
+    "bytes": 1365762,
+    "sha256": "b7352826886f45cc50e9823bf9c81effd58aa4dea06bd0f86d7e509876879062"
+   }
+  },
+  "license": "CC0",
+  "resolution": "2K-JPG"
+ },
+ "poly_haven/ArmChair_01": {
+  "author": "Kirill Sannikov",
+  "group": "cabin",
+  "files": {
+   "ArmChair_01_2k.blend": {
+    "bytes": 344664,
+    "sha256": "451e9372f3a6839689add38d1b441792915e3b5f90077d3f59e6285dd2a4c382"
+   },
+   "textures/Armchair_01_diff_2k.jpg": {
+    "bytes": 723200,
+    "sha256": "d45d6f6328a924b5099deb7ed88023ab066128a376ee2d16f48149872cec47de"
+   },
+   "textures/Armchair_01_metallic_2k.exr": {
+    "bytes": 13296,
+    "sha256": "5473bc1b6118fe24331c31ef801ba6feb85ffaef9d0000ceedbd3059969704a6"
+   },
+   "textures/Armchair_01_nor_gl_2k.exr": {
+    "bytes": 8865448,
+    "sha256": "ce10d3e360ea3ad4ade15488b996c2e9f56cd2a4e0736adb8b6869e16f1bf8fb"
+   },
+   "textures/Armchair_01_roughness_2k.jpg": {
+    "bytes": 372858,
+    "sha256": "08ed960815c0292e086b5dd240c5c27fcd95df1185be02128292d44367d22f31"
+   }
+  },
+  "license": "CC0",
+  "resolution": "2k"
+ },
+ "poly_haven/Lantern_01": {
+  "author": "Rajil Jose Macatangay",
+  "group": "cabin",
+  "files": {
+   "Lantern_01_2k.blend": {
+    "bytes": 940114,
+    "sha256": "8b4cd2be79d558ab40ea95716acd64f0850a3dcf91a8f82f5313b85a1e97fd94"
+   },
+   "textures/Lantern_01_brass_diff_2k.png": {
+    "bytes": 18057584,
+    "sha256": "2c6764db6fdeb6678cf5bf58c1e536885c11ab92a45dad424faeda3df77aebc0"
+   },
+   "textures/Lantern_01_brass_metallic_2k.png": {
+    "bytes": 5442040,
+    "sha256": "c6cde0c8d1f993790d4ba4b183f12553aa03e8866ae98c17f1911033ee1de8a1"
+   },
+   "textures/Lantern_01_brass_nor_gl_2k.png": {
+    "bytes": 20193805,
+    "sha256": "3ce142dfefc925dee1ce8def5cc7830bce6098b7f419392365eaee3c8b178865"
+   },
+   "textures/Lantern_01_brass_opacity_2k.png": {
+    "bytes": 162005,
+    "sha256": "63cc668f6850e5dadb1fff797aa1fd173eb955693a8261702b7cb6af8d337b8f"
+   },
+   "textures/Lantern_01_brass_roughness_2k.png": {
+    "bytes": 5594736,
+    "sha256": "430857f788bf06a0740117942f28085af2838f2e36c760192a4ce45c729c0f33"
+   }
+  },
+  "license": "CC0",
+  "resolution": "2k"
+ },
+ "poly_haven/Rockingchair_01": {
+  "author": "Jorge Camacho",
+  "group": "cabin",
+  "files": {
+   "Rockingchair_01_2k.blend": {
+    "bytes": 443318,
+    "sha256": "200ef0ef49ddeb8f2f99e8f79bb1bde322ae77d9ffbaa26cb004ca524ce2519f"
+   },
+   "textures/Rockingchair_01_diff_2k.jpg": {
+    "bytes": 476830,
+    "sha256": "dbfac1542de3426b62753596f699a861c9e88c22b1a896ad4ddf5b617f8d0cba"
+   },
+   "textures/Rockingchair_01_metallic_2k.exr": {
+    "bytes": 13296,
+    "sha256": "c31931be0457c69d6625b550f7e461ab4e54485d3c5595f804967ebc7a8b9215"
+   },
+   "textures/Rockingchair_01_nor_gl_2k.exr": {
+    "bytes": 4462304,
+    "sha256": "39156a05977c6bf88abb486e7ea4ab48a41438ef5e7357ee6420afe1ae0a10f4"
+   },
+   "textures/Rockingchair_01_roughness_2k.jpg": {
+    "bytes": 418902,
+    "sha256": "bcd2bc3c77bb7874a0561f5237003f4157d0fe7e9183f35a5e5796778eb2e3e2"
+   }
+  },
+  "license": "CC0",
+  "resolution": "2k"
+ },
+ "poly_haven/Shelf_01": {
+  "author": "Gabriel Radi\u0107",
+  "group": "cabin",
+  "files": {
+   "Shelf_01_2k.blend": {
+    "bytes": 125360,
+    "sha256": "de99b1f54a64021774532a5b1ab358c05a3165efe18c3393cb2830605ce9c938"
+   },
+   "textures/Shelf_01_diff_2k.jpg": {
+    "bytes": 569169,
+    "sha256": "0378d3294f1bee70a63ddee2a732987ae7845af27936dec012610e22d983fd0a"
+   },
+   "textures/Shelf_01_metallic_2k.exr": {
+    "bytes": 13296,
+    "sha256": "26ebd98b4e763058c49852b3aeb176846bf9b9d3e800a2e5f505f096082436ac"
+   },
+   "textures/Shelf_01_nor_gl_2k.exr": {
+    "bytes": 8466827,
+    "sha256": "0b54154c043f1477e4ad2058f6ff2839e8cc469a5dbeb98b4de6b8ba1f75b11d"
+   },
+   "textures/Shelf_01_roughness_2k.jpg": {
+    "bytes": 903768,
+    "sha256": "0b4da45170f964fe2b67759d2f8418800907c95babb8bfec583e99d162d17df8"
+   }
+  },
+  "license": "CC0",
+  "resolution": "2k"
+ },
+ "poly_haven/Sofa_01": {
+  "author": "Kirill Sannikov",
+  "group": "cabin",
+  "files": {
+   "Sofa_01_2k.blend": {
+    "bytes": 275611,
+    "sha256": "1e4f156ac516bef0078c81e02d67f41f48b0b7df0e668a5868763b790dd3272b"
+   },
+   "textures/Sofa_01_diff_2k.jpg": {
+    "bytes": 794361,
+    "sha256": "e830521f68141feddb828d95d16c6e860992c3c8373247c23f1f046c86abaecd"
+   },
+   "textures/Sofa_01_metallic_2k.exr": {
+    "bytes": 13296,
+    "sha256": "a0343efb09c3c414970b3fd907df7dc6cd1506c71232579ebd3efa5592d452bd"
+   },
+   "textures/Sofa_01_nor_gl_2k.exr": {
+    "bytes": 6481701,
+    "sha256": "953424fc2b233058ef8c2331e7d3a7add34733cac2ef2478d67c80812ea13b72"
+   },
+   "textures/Sofa_01_roughness_2k.jpg": {
+    "bytes": 596197,
+    "sha256": "cf184b932c51f2212678e205429c3a1987a312eee4d5878914733ef4722769f5"
+   }
+  },
+  "license": "CC0",
+  "resolution": "2k"
+ },
+ "poly_haven/WoodenTable_01": {
+  "author": "Ethan Place",
+  "group": "cabin",
+  "files": {
+   "WoodenTable_01_2k.blend": {
+    "bytes": 147801,
+    "sha256": "b0599c4fe7e20e03ebb8bd0e730035ed5cf32060b4e284bec8e7a8e13e4e704c"
+   },
+   "textures/WoodenTable_01_diff_2k.jpg": {
+    "bytes": 537903,
+    "sha256": "3bde4f1a9af22eea8a00a6137dd6054839146a6fb1efea98bdd3a81f2c829946"
+   },
+   "textures/WoodenTable_01_metallic_2k.exr": {
+    "bytes": 13296,
+    "sha256": "bff4897fe365f8d30222d6726ad9dd59f515bf6feb6bb6c6d875ed99829b5acd"
+   },
+   "textures/WoodenTable_01_nor_gl_2k.exr": {
+    "bytes": 4219594,
+    "sha256": "77339fd71b20c7837033604e55209aa32f2ef01635a841c198785344aceb5ac0"
+   },
+   "textures/WoodenTable_01_roughness_2k.jpg": {
+    "bytes": 829671,
+    "sha256": "2b58a4581cbca727308ec34721d282943a36b71b3f8cf0a3f47094c8aeb1c2e2"
+   }
+  },
+  "license": "CC0",
+  "resolution": "2k"
+ },
+ "poly_haven/book_encyclopedia_set_01": {
+  "author": "John Malcolm",
+  "group": "cabin",
+  "files": {
+   "book_encyclopedia_set_01_2k.blend": {
+    "bytes": 1619208,
+    "sha256": "76019d7de4f90fc12aa82c6d9b9b6c89e03e773a3954100910883ed94f55171f"
+   },
+   "textures/book_encyclopedia_set_01_cover_diff_2k.png": {
+    "bytes": 3727355,
+    "sha256": "9f93800db579470c7ab2f198890d191973b94593a8c797ed825aaa10bc030ad0"
+   },
+   "textures/book_encyclopedia_set_01_cover_metallic_2k.png": {
+    "bytes": 70467,
+    "sha256": "d1f9aca3d619f3e7b1b824c6709cc566fc7dd70469442c6dac57b4c8b3655a59"
+   },
+   "textures/book_encyclopedia_set_01_cover_nor_gl_2k.png": {
+    "bytes": 62824,
+    "sha256": "a734f1dd24a262f29486433469fb1c8d38066ccfe1a2095ac94c19f4c541e519"
+   },
+   "textures/book_encyclopedia_set_01_cover_roughness_2k.png": {
+    "bytes": 2059998,
+    "sha256": "027ee5965aa46766b6ed1f3a9e8b7e2d912c7056b950bcde09f956cc7b6fc8b5"
+   },
+   "textures/book_encyclopedia_set_01_paper_diff_2k.png": {
+    "bytes": 1041521,
+    "sha256": "9ef4c115773d0b3a403b5c887b29cc39277ea7b045608d1343a736dba9a38d91"
+   },
+   "textures/book_encyclopedia_set_01_paper_nor_gl_2k.png": {
+    "bytes": 1374815,
+    "sha256": "fc467eb9a4ea4ffc0222513594768c881dbf147cd7a2294814c9cd8deb3c8d3f"
+   },
+   "textures/book_encyclopedia_set_01_paper_roughness_2k.png": {
+    "bytes": 8597,
+    "sha256": "034cb60d6a3b75a9ffafd12522837ada345f3a5c9eb189b7414819a6be088982"
+   }
+  },
+  "license": "CC0",
+  "resolution": "2k"
+ },
+ "poly_haven/boulder_01": {
+  "author": "Rico Cilliers",
+  "group": "obstacles",
+  "files": {
+   "boulder_01_2k.blend": {
+    "bytes": 5370331,
+    "sha256": "13d651c28c309476cd89bbf8fbc722327b8a8597a467a70fc1f7c46454a38a04"
+   },
+   "textures/boulder_01_diff_2k.jpg": {
+    "bytes": 3672483,
+    "sha256": "90bbaa17c1fe0254d2b0b6e5148264fa834953a72724d566f14af029eebe3ca3"
+   },
+   "textures/boulder_01_nor_gl_2k.exr": {
+    "bytes": 9451901,
+    "sha256": "73683b485cf8e5768a62a3d56ddc5a511b4f8cf90348d9064755824a5207c060"
+   },
+   "textures/boulder_01_rough_2k.exr": {
+    "bytes": 1767701,
+    "sha256": "8d295ee0bcbebecfc1c92ab159828a33a69095fada961a7d6ae46df3cc986aca"
+   }
+  },
+  "license": "CC0",
+  "resolution": "2k"
+ },
+ "poly_haven/chinese_hackberry_bark": {
+  "author": "Charlotte Baglioni",
+  "group": "trees",
+  "files": {
+   "chinese_hackberry_bark_arm_2k.jpg": {
+    "bytes": 4265720,
+    "sha256": "a2e62c60502c781c0710ab8e2d4b201e2eaca07613b1326776ca15b512f88fd5"
+   },
+   "chinese_hackberry_bark_diff_2k.jpg": {
+    "bytes": 5943988,
+    "sha256": "cd2480dfb768cde70a480b93f13a0b94913ca452cc93ac41d04fc253a3af52be"
+   },
+   "chinese_hackberry_bark_disp_2k.png": {
+    "bytes": 12443552,
+    "sha256": "b03d844901197c58fe38ddca39173460dc01f7d5c2bd9bdf025afade453c1088"
+   },
+   "chinese_hackberry_bark_nor_gl_2k.jpg": {
+    "bytes": 6401375,
+    "sha256": "43cac4758cea838b054daac646306c1dfaddf01a76fe6219761b27b3354d628a"
+   },
+   "chinese_hackberry_bark_rough_2k.jpg": {
+    "bytes": 1529237,
+    "sha256": "a1e0cc8bee597c4f4e3577804d2489aca7ec312a0be1322fe37f8177ab5a1208"
+   }
+  },
+  "license": "CC0",
+  "resolution": "2k"
+ },
+ "poly_haven/dandelion_01": {
+  "author": "Rob Tuytel (photography), Rico Cilliers (modeling)",
+  "group": "vegetation",
+  "files": {
+   "dandelion_01_2k.blend": {
+    "bytes": 1416013,
+    "sha256": "73465cc57f6ab116beef77b003842a8bd4b82eafa4e73564533a24077ec67e36"
+   },
+   "textures/dandelion_01_alpha_2k.png": {
+    "bytes": 295015,
+    "sha256": "e38b2012cf9ab473ccbafb23fbc7a2667ecb0aa1cbc7b5de4b85f721a3ec0c2e"
+   },
+   "textures/dandelion_01_diff_2k.jpg": {
+    "bytes": 1466191,
+    "sha256": "565a926562a7a2e7b4af99b85da2a7aabff70d7e2238511245a601901fab182f"
+   },
+   "textures/dandelion_01_mask_2k.png": {
+    "bytes": 29725,
+    "sha256": "0ca834bd00bec2ca34d88d5221777e28371d6f81349ce063c39ec2a73540b44b"
+   },
+   "textures/dandelion_01_nor_gl_2k.exr": {
+    "bytes": 3626042,
+    "sha256": "0df95b986c786d9a3483179a52df0272b7f9f418a838688cd97d5b97e45e51f0"
+   },
+   "textures/dandelion_01_rough_2k.exr": {
+    "bytes": 1344648,
+    "sha256": "8550f55713ecf756ece5009e3aba10e2b0a39a92839d196c59973d985fe150c5"
+   }
+  },
+  "license": "CC0",
+  "resolution": "2k"
+ },
+ "poly_haven/dead_tree_trunk": {
+  "author": "Rob Tuytel",
+  "group": "obstacles",
+  "files": {
+   "dead_tree_trunk_2k.blend": {
+    "bytes": 4790671,
+    "sha256": "1053bd17021eb3c0d2c23cc607823d05818bc4ccf25e537bd55888f9dfe671b2"
+   },
+   "textures/dead_tree_trunk_diff_2k.jpg": {
+    "bytes": 2580084,
+    "sha256": "57b3f04a2b9b1017abfefbbca1b5d4f5421960fefd964a0b9dd4036be4d58d0c"
+   },
+   "textures/dead_tree_trunk_nor_gl_2k.exr": {
+    "bytes": 7943845,
+    "sha256": "ca76a95d5b2b8340b4d485cc98eceda8d49422fe96fd15bed02929f329eb3ec7"
+   },
+   "textures/dead_tree_trunk_rough_2k.exr": {
+    "bytes": 3944387,
+    "sha256": "f72ac7b64b3c2c5fc82aabace676fd328e05d2902f9e3e8602821b67a4dd6b66"
+   }
+  },
+  "license": "CC0",
+  "resolution": "2k"
+ },
+ "poly_haven/dead_tree_trunk_02": {
+  "author": "Jenelle van Heerden (photography), Rico Cilliers (processing)",
+  "group": "obstacles",
+  "files": {
+   "dead_tree_trunk_02_2k.blend": {
+    "bytes": 5754548,
+    "sha256": "e88b4aaa4c66c033665f80f7c1d5e6e8bba343077811b30f4ce0f1485b503eac"
+   },
+   "textures/dead_tree_trunk_02_diff_2k.jpg": {
+    "bytes": 3484654,
+    "sha256": "d5b928c12885249e5a5fbe13619ac9693a67f6196137cc9eadedd5a6b90a87de"
+   },
+   "textures/dead_tree_trunk_02_nor_gl_2k.exr": {
+    "bytes": 9841126,
+    "sha256": "3ed2e850c1ef0ad7130c96c004a605097a97575cd928d23ed214d0fc26c4de24"
+   },
+   "textures/dead_tree_trunk_02_rough_2k.exr": {
+    "bytes": 1671348,
+    "sha256": "f26ea9ee02227c0c58c0508979554d245d9a0503e185cc42a2e8b97c40ee3451"
+   }
+  },
+  "license": "CC0",
+  "resolution": "2k"
+ },
+ "poly_haven/dry_branches_medium_01": {
+  "author": "Rico Cilliers",
+  "group": "vegetation",
+  "files": {
+   "dry_branches_medium_01_2k.blend": {
+    "bytes": 768242,
+    "sha256": "0cb5b0623501dfbc3158db391574cf720815b40608d557922654ef19527359d2"
+   },
+   "textures/dry_branches_medium_01_diff_2k.jpg": {
+    "bytes": 2815859,
+    "sha256": "dcabdd1c0c4d801f5c0ce6376f42daba2a632a5433ea679d38bf4e44e5b4ead2"
+   },
+   "textures/dry_branches_medium_01_nor_gl_2k.exr": {
+    "bytes": 9155024,
+    "sha256": "b1bf8cc8aaf648367ddd71b641e32e8e2ce2cf8376171d11e4b5f6c62b2c13b8"
+   },
+   "textures/dry_branches_medium_01_rough_2k.exr": {
+    "bytes": 3874550,
+    "sha256": "f7bfa4b67e9102435002f26b3d567112c68fc7291e193874e955b00bfeb022f5"
+   }
+  },
+  "license": "CC0",
+  "resolution": "2k"
+ },
+ "poly_haven/fern_02": {
+  "author": "Rob Tuytel (scanning), Rico Cilliers (modeling)",
+  "group": "vegetation",
+  "files": {
+   "fern_02_2k.blend": {
+    "bytes": 262018,
+    "sha256": "cf721e00ed5bb72f0b9c3fb59b8febc7b2b9b2082f162d5a80ba3a11e4e7028d"
+   },
+   "textures/fern_02_alpha_2k.png": {
+    "bytes": 230089,
+    "sha256": "f51eb9b8f9f4b25a882f8fe12d1ef53ba69448bac7e71396ec1f05b684e9ea75"
+   },
+   "textures/fern_02_diff_2k.jpg": {
+    "bytes": 993703,
+    "sha256": "9ee18172170728050871772e2cd6d8d37b52f9138e61b49b04486623f9caf84b"
+   },
+   "textures/fern_02_nor_gl_2k.exr": {
+    "bytes": 2895843,
+    "sha256": "2787b69707c37a4b90627085f36e818b13816c6587aa0d06c5c6d004ccde7557"
+   },
+   "textures/fern_02_rough_2k.exr": {
+    "bytes": 901394,
+    "sha256": "877fd64af4d815a2522700c676b2c32c6f075ce8bca59c6a2d267309b2fca550"
+   }
+  },
+  "license": "CC0",
+  "resolution": "2k"
+ },
+ "poly_haven/fir_sapling": {
+  "author": "Rob Tuytel (photography), Rico Cilliers (modeling)",
+  "group": "vegetation",
+  "files": {
+   "fir_sapling_2k.blend": {
+    "bytes": 12383763,
+    "sha256": "80e41096cffc50caf229e6f1bb7d35cc3de82c9b026945b52f7c5cebe6451985"
+   },
+   "textures/fir_sapling_branches_diff_2k.png": {
+    "bytes": 22203878,
+    "sha256": "8f16ccb2fa6e4684150aa5bf61a21f38199413915843be8952a4192c9312658d"
+   },
+   "textures/fir_sapling_branches_disp_2k.png": {
+    "bytes": 5850922,
+    "sha256": "2d2b6e0c3837d20df174cad2d703939f55b4961437f0a5ed9b8a06c2c926d731"
+   },
+   "textures/fir_sapling_branches_nor_gl_2k.png": {
+    "bytes": 22422632,
+    "sha256": "8ae1681d48a1ab3ff6486c9abc0fd155ed848f86bcb2c60894b2b72828d062d5"
+   },
+   "textures/fir_sapling_branches_rough_2k.png": {
+    "bytes": 6980878,
+    "sha256": "f3902daf0f6551ddae136e85813ec8dbb2002465c60e354584c24bde60a8bc00"
+   },
+   "textures/fir_sapling_twigs_alpha_2k.png": {
+    "bytes": 267841,
+    "sha256": "c26331c7e53e911c49e587c6108c1b97f63fa6bc86c9d090cee3e9892783bf08"
+   },
+   "textures/fir_sapling_twigs_diff_2k.png": {
+    "bytes": 3875485,
+    "sha256": "bd08bb493bdb4168b2eed8470ad861ca97f98d36a66a6afcc383976403ee989e"
+   },
+   "textures/fir_sapling_twigs_mask_2k.png": {
+    "bytes": 325618,
+    "sha256": "3cd721adce888cfcdedba7a2f242cfbc9ba387cbbcf83f06af22f0df3f616e54"
+   },
+   "textures/fir_sapling_twigs_nor_gl_2k.png": {
+    "bytes": 4463733,
+    "sha256": "d225c2e9f10f5836fb478e8503dd8ff4cfebea578aad8f725cd040bb924c3715"
+   },
+   "textures/fir_sapling_twigs_rough_2k.png": {
+    "bytes": 1274278,
+    "sha256": "10e867fc55e3a7bd1d1985e401c756ccbd09a90279ef4971694bd18b9dee11f6"
+   }
+  },
+  "license": "CC0",
+  "resolution": "2k"
+ },
+ "poly_haven/hatchet": {
+  "author": "James Ray Cock, Ulan Cabanilla",
+  "group": "cabin",
+  "files": {
+   "hatchet_2k.blend": {
+    "bytes": 1746109,
+    "sha256": "f8f8dcf77d75a25905ceb900ee784f69d74263edd744f8e8da252d48b2424b1f"
+   },
+   "textures/hatchet_diff_2k.jpg": {
+    "bytes": 1935318,
+    "sha256": "35e86f492e4247108e09c2cd3c8488f01a2eaba5f58b882e8b59edc85983548b"
+   },
+   "textures/hatchet_metal_2k.exr": {
+    "bytes": 1618568,
+    "sha256": "46d443285f352c21841c5291f6e8fc7e13ef63d315ac1212d6fc27aabd7d73b4"
+   },
+   "textures/hatchet_nor_gl_2k.exr": {
+    "bytes": 5780306,
+    "sha256": "bff5438014c357a9c525ae8a6481fea1c693869ccc25d32acaa39792aae4619f"
+   },
+   "textures/hatchet_rough_2k.exr": {
+    "bytes": 3956286,
+    "sha256": "2a6bfb33c71e00daa93f247d717860f13af7ecb388956e8392ee6836298a1bb8"
+   }
+  },
+  "license": "CC0",
+  "resolution": "2k"
+ },
+ "poly_haven/moss_01": {
+  "author": "Rob Tuytel",
+  "group": "vegetation",
+  "files": {
+   "moss_01_2k.blend": {
+    "bytes": 174175,
+    "sha256": "a4a81da265df7285997a84be09b93ff9db404ab33e32a3e76764ec184a3920a8"
+   },
+   "textures/moss_01_alpha_2k.png": {
+    "bytes": 167941,
+    "sha256": "43b8d86ec306f39bc9c896906d16aadfb20d00c1c773c9bcdc3122b6eff8a6d0"
+   },
+   "textures/moss_01_diff_2k.jpg": {
+    "bytes": 511727,
+    "sha256": "75acf965b37418e1f35401a307d759bb2f7171f231e88e0c327f94d142d2499a"
+   },
+   "textures/moss_01_nor_gl_2k.exr": {
+    "bytes": 3625820,
+    "sha256": "13792b9699824eb86188deabb6d71df99721c699eef478cec473ff33ae20b253"
+   },
+   "textures/moss_01_rough_2k.exr": {
+    "bytes": 1621872,
+    "sha256": "8a89a210140aeeddd71d25646f09fdb7e96566a5cc14dd959c7abd1d54c7dc6a"
+   }
+  },
+  "license": "CC0",
+  "resolution": "2k"
+ },
+ "poly_haven/nettle_plant": {
+  "author": "Rob Tuytel (photography), Rico Cilliers (modeling)",
+  "group": "vegetation",
+  "files": {
+   "nettle_plant_2k.blend": {
+    "bytes": 1074340,
+    "sha256": "879fbd37718fce5fd33183e236e9482c3e48428517a43b565188103808f6028c"
+   },
+   "textures/nettle_plant_alpha_2k.png": {
+    "bytes": 421402,
+    "sha256": "0efece04fcc2780e7a13cd92ad3acd8eb7ad5f84fc4b66beb4402af06b229434"
+   },
+   "textures/nettle_plant_diff_2k.jpg": {
+    "bytes": 1197929,
+    "sha256": "7baf0c5bf0695ddbba590baba686e284803244703959092526eb2bc226724351"
+   },
+   "textures/nettle_plant_dry_diff_2k.png": {
+    "bytes": 11624694,
+    "sha256": "2c8152959e4a843d4104c7e26e4aa0db8e2939f5ac03ddf7823abe52d477fe66"
+   },
+   "textures/nettle_plant_nor_gl_2k.exr": {
+    "bytes": 4967934,
+    "sha256": "20495585a0b8d6a0f55f74398718b0ede72fbbd670cd30c78a3e9f95820b7985"
+   },
+   "textures/nettle_plant_rough_2k.exr": {
+    "bytes": 1459528,
+    "sha256": "f662d74222338320c6863b04e54b3e808bf367cb837c9b94594f8cff57e78409"
+   }
+  },
+  "license": "CC0",
+  "resolution": "2k"
+ },
+ "poly_haven/old_wood_floor": {
+  "author": "Guillaume Monsergent",
+  "group": "cabin",
+  "files": {
+   "old_wood_floor_arm_2k.jpg": {
+    "bytes": 2766097,
+    "sha256": "001022a3a6727e62a81c694eda15d64f690631f2dbc48251f3a3cb4814cff68e"
+   },
+   "old_wood_floor_diff_2k.jpg": {
+    "bytes": 3116403,
+    "sha256": "5f07d01e98599d2cd90355145ef71733afda8f3756c94e0d0de26aa92f826400"
+   },
+   "old_wood_floor_disp_2k.png": {
+    "bytes": 6965140,
+    "sha256": "15466f76904edec5ea93fb99ae9dd935491bec2e347a0a99b0bb0c36eb8c5adc"
+   },
+   "old_wood_floor_nor_gl_2k.jpg": {
+    "bytes": 2927156,
+    "sha256": "17765f0cfc94a8e38cba2e8de29de25f0b0bd7dd6e940b385ea15989751fbfe3"
+   },
+   "old_wood_floor_rough_2k.jpg": {
+    "bytes": 2370202,
+    "sha256": "74f3301d7788f943af5209164a5bfdf1722f7beaac68a34ee6041e7bd0ffd0db"
+   }
+  },
+  "license": "CC0",
+  "resolution": "2k"
+ },
+ "poly_haven/pine_bark": {
+  "author": "Dimitrios Savva",
+  "group": "trees",
+  "files": {
+   "pine_bark_arm_2k.jpg": {
+    "bytes": 3084928,
+    "sha256": "34b678403ce3d069d590c407b2bef54ab5b0da1a55a8a7b64f420861b3986e2b"
+   },
+   "pine_bark_diff_2k.jpg": {
+    "bytes": 3167561,
+    "sha256": "741f333ab9f8a0996d8a53905b5ac792fab77d7ccb8cac5fbaed8c99b9f6abd5"
+   },
+   "pine_bark_disp_2k.png": {
+    "bytes": 6454207,
+    "sha256": "3cab0dd9efa1972168d6ad7245a5b561f7a700a039f9c1313d882b638d5d0925"
+   },
+   "pine_bark_nor_gl_2k.jpg": {
+    "bytes": 4637035,
+    "sha256": "e91d024441a698523472ef2001be2eade2f73005d798466c7acd3ec5d585667f"
+   },
+   "pine_bark_rough_2k.jpg": {
+    "bytes": 2085022,
+    "sha256": "a86618f6358a97410b15d226d0b3d52bb203aed8d9a29cfa355769b95df94d03"
+   }
+  },
+  "license": "CC0",
+  "resolution": "2k"
+ },
+ "poly_haven/pine_sapling_small": {
+  "author": "Rob Tuytel (photography), Rico Cilliers (modeling)",
+  "group": "vegetation",
+  "files": {
+   "pine_sapling_small_2k.blend": {
+    "bytes": 11966664,
+    "sha256": "be93e781626ac672e8e5c8b52953dd41db7c135cdec85abd5a8b2d9cae02966a"
+   },
+   "textures/pine_sapling_small_bark_diff_2k.png": {
+    "bytes": 21914708,
+    "sha256": "334e2775d30fd9085ee67dc93c135de577f4213f5aa2a4e4ca5c992246338f3a"
+   },
+   "textures/pine_sapling_small_bark_disp_2k.png": {
+    "bytes": 6162156,
+    "sha256": "ef3e36ca7993276608f9a1ac5bd08d70986b515b9d8c81c6e700e36369930ecc"
+   },
+   "textures/pine_sapling_small_bark_nor_gl_2k.png": {
+    "bytes": 21747048,
+    "sha256": "c0ea7c6c7624661f4b7fee87c8275999504d9a1f42d5b666a7a84e0c8902ce38"
+   },
+   "textures/pine_sapling_small_bark_rough_2k.png": {
+    "bytes": 9821164,
+    "sha256": "23bd2ea7f94f2885cc0980dfe87e87ba2bc11b31ecfc03d23479bdf222b808d6"
+   },
+   "textures/pine_sapling_small_twig_alpha_2k.png": {
+    "bytes": 334535,
+    "sha256": "0d471fe538f67d85fb5d4d19b02ad88a5c31b18f83bdb5b9c40eb2f3e16e98f6"
+   },
+   "textures/pine_sapling_small_twig_diff_2k.png": {
+    "bytes": 7495830,
+    "sha256": "a0ba87b057f2dcf13f1b3daeaff34bb9d43a44ad2605b245172d4c3fab2d3883"
+   },
+   "textures/pine_sapling_small_twig_mask_2k.png": {
+    "bytes": 318955,
+    "sha256": "b78c1d3d7d0d476fe31126a57771c542e52631e8b2c21e13cd03f82a204a5cce"
+   },
+   "textures/pine_sapling_small_twig_nor_gl_2k.png": {
+    "bytes": 7992986,
+    "sha256": "3fb18392a0e6b7d215e5bd364c0d5dc88bd91a861de77891a9ac3a247e847c2d"
+   },
+   "textures/pine_sapling_small_twig_rough_2k.png": {
+    "bytes": 2287334,
+    "sha256": "e389042d1afa490e264012f6e07ad09c91664039d2fac3baf82cc540dfe9a53d"
+   }
+  },
+  "license": "CC0",
+  "resolution": "2k"
+ },
+ "poly_haven/potted_plant_01": {
+  "author": "Rico Cilliers",
+  "group": "cabin",
+  "files": {
+   "potted_plant_01_2k.blend": {
+    "bytes": 2784329,
+    "sha256": "2dfc6297b611f991e1847ffc20514dee561aa23b8fa064870a8cce48c3d52627"
+   },
+   "textures/potted_plant_01_leaves_alpha_2k.png": {
+    "bytes": 199855,
+    "sha256": "06f49590ff6e0480528ded4b69c3e19eb4009cb81b3031e28b52c5a6e662bd8f"
+   },
+   "textures/potted_plant_01_leaves_diff_2k.png": {
+    "bytes": 12648810,
+    "sha256": "43970f143fb35553bd78f048acfce149b8152c5b9fdbcd90897403b519494192"
+   },
+   "textures/potted_plant_01_leaves_nor_gl_2k.png": {
+    "bytes": 14782653,
+    "sha256": "aa0d16ce0a0880370f37844408ca2d62af9a90cc30e29851bf8fabeb73bfac5c"
+   },
+   "textures/potted_plant_01_leaves_rough_2k.png": {
+    "bytes": 3726462,
+    "sha256": "dcbc6c5783fe82107d8634d427270621eadad73ddebaf6d8a997ebd547ae4421"
+   },
+   "textures/potted_plant_01_pot_diff_2k.png": {
+    "bytes": 17994581,
+    "sha256": "9d31469c28c987e2ef9acb75b0e69de21d01ff172aa78745b0872a95cfd98166"
+   },
+   "textures/potted_plant_01_pot_nor_gl_2k.png": {
+    "bytes": 18083982,
+    "sha256": "e82e83dcfa821c8824e7a5b4f04f1a21739010d98f362ae88ed7e91bb840b561"
+   },
+   "textures/potted_plant_01_pot_rough_2k.png": {
+    "bytes": 5865763,
+    "sha256": "5198ca9cc09898c86c00af23d54ea331480bf1c4cfc19f4a92821fb96a2bd96d"
+   }
+  },
+  "license": "CC0",
+  "resolution": "2k"
+ },
+ "poly_haven/raw_plank_wall": {
+  "author": "Dimitrios Savva",
+  "group": "cabin",
+  "files": {
+   "raw_plank_wall_arm_2k.jpg": {
+    "bytes": 2432109,
+    "sha256": "ed9afe2fb246149f5c5f75ccede0a8db16db91089e0d33a157e4e9b019a8dd03"
+   },
+   "raw_plank_wall_diff_2k.jpg": {
+    "bytes": 2522671,
+    "sha256": "dd9099dfffc98d897739d03714f863d5e55ac3ea95b5185914d03d789307c354"
+   },
+   "raw_plank_wall_disp_2k.png": {
+    "bytes": 5873618,
+    "sha256": "16aa5d7f3c12640b6b059f73a80e346dfb9b8d41f91f2a634cd2207be8639271"
+   },
+   "raw_plank_wall_nor_gl_2k.jpg": {
+    "bytes": 3223836,
+    "sha256": "554a8c1cc95d86f0aa8844c4897a7dc5e269e40eac2f3254c22efb1b84599347"
+   },
+   "raw_plank_wall_rough_2k.jpg": {
+    "bytes": 1637646,
+    "sha256": "145b98ae61d992dc9cc76a5348c49f9180611a96cb5384d99ab1839626838ccc"
+   }
+  },
+  "license": "CC0",
+  "resolution": "2k"
+ },
+ "poly_haven/rock_moss_set_01": {
+  "author": "Kless Gyzen",
+  "group": "obstacles",
+  "files": {
+   "rock_moss_set_01_2k.blend": {
+    "bytes": 2698020,
+    "sha256": "43c0d123aa154d999a1a3117137f5a6282f50d9410d7e73decc409fd330d216f"
+   },
+   "textures/rock_moss_set_01_diff_2k.jpg": {
+    "bytes": 649415,
+    "sha256": "bdee6da8baba67bd7e85e414e669cd46aab9afaf755114fb5163f0e68775c3d6"
+   },
+   "textures/rock_moss_set_01_nor_gl_2k.exr": {
+    "bytes": 6882427,
+    "sha256": "2cb4ccc16e8099c925c849128e5b3d4e2487f8cb4404f753963859e965f2031f"
+   },
+   "textures/rock_moss_set_01_rough_2k.jpg": {
+    "bytes": 293827,
+    "sha256": "a05a8bd9f2563cf55b738484b894671df7b2391aa02d66451366c5ad38077cd2"
+   }
+  },
+  "license": "CC0",
+  "resolution": "2k"
+ },
+ "poly_haven/rock_moss_set_02": {
+  "author": "Kless Gyzen",
+  "group": "obstacles",
+  "files": {
+   "rock_moss_set_02_2k.blend": {
+    "bytes": 2470587,
+    "sha256": "bb52fd5d45a0cad7d27710bca4389528bcba90a25d5045a79c69da34d522d9f4"
+   },
+   "textures/rock_moss_set_02_diff_2k.jpg": {
+    "bytes": 750955,
+    "sha256": "796cbab6ee2708f443f5a57e9081ac8747c703ab035e9cf3a438147bcde187f0"
+   },
+   "textures/rock_moss_set_02_nor_gl_2k.exr": {
+    "bytes": 7647846,
+    "sha256": "143fe4425fc320cf0af0b3212c2a88d567fbc5b7559eaf2d4417686edb5ca469"
+   },
+   "textures/rock_moss_set_02_rough_2k.jpg": {
+    "bytes": 501755,
+    "sha256": "89a178fc23de0c3df2f316a869bcd74a3c17bc646405a3ba66e4c6c51230a9e6"
+   }
+  },
+  "license": "CC0",
+  "resolution": "2k"
+ },
+ "poly_haven/roof_slates_02": {
+  "author": "Rob Tuytel",
+  "group": "cabin",
+  "files": {
+   "roof_slates_02_arm_2k.jpg": {
+    "bytes": 788012,
+    "sha256": "2696f42f9d3d021ce32fa7999bbb0b1e33dab673a5df2a334214526d1d456193"
+   },
+   "roof_slates_02_diff_2k.jpg": {
+    "bytes": 1838933,
+    "sha256": "5be7e739997e9f5560b07ee42f335d7ad70213359d48cbffc9c04ad129e9a2c4"
+   },
+   "roof_slates_02_disp_2k.png": {
+    "bytes": 7150037,
+    "sha256": "8f7cfe01b296aac3b53b7851a3f3ce6fb4d33f98acae6ed31fc44380bac735a5"
+   },
+   "roof_slates_02_nor_gl_2k.jpg": {
+    "bytes": 2919261,
+    "sha256": "4ff2618aa5f2eac52f728b8b4f7e715d87c410719effc66eb6f528378ef9f49e"
+   },
+   "roof_slates_02_rough_2k.jpg": {
+    "bytes": 1126001,
+    "sha256": "641b51370745e7e990c93542716bf46219e7415808a4cea999bb3f0683ec01bf"
+   }
+  },
+  "license": "CC0",
+  "resolution": "2k"
+ },
+ "poly_haven/root_cluster_02": {
+  "author": "Jenelle van Heerden",
+  "group": "vegetation",
+  "files": {
+   "root_cluster_02_2k.blend": {
+    "bytes": 13183373,
+    "sha256": "4f298dd65899622724eb74deecaf283eddf5e6cbd2929345de96dd7548a806ea"
+   },
+   "textures/root_cluster_02_diff_2k.jpg": {
+    "bytes": 2016493,
+    "sha256": "8f42112adbebd62f33ef022d6f1deec6bcf93053c62eb3c4cd4fc406a70dd944"
+   },
+   "textures/root_cluster_02_nor_gl_2k.exr": {
+    "bytes": 7360280,
+    "sha256": "e446cce058ac834ab52c75252f53ab1e420899cc1e1f9cb440d89b89eee19c03"
+   },
+   "textures/root_cluster_02_rough_2k.exr": {
+    "bytes": 2185848,
+    "sha256": "980c4deb1122284d0029907968fb0a4a0bff9f9bf9ad246532991d1de8b75bd3"
+   }
+  },
+  "license": "CC0",
+  "resolution": "2k"
+ },
+ "poly_haven/rustic_stone_wall": {
+  "author": "Dimitrios Savva",
+  "group": "cabin",
+  "files": {
+   "rustic_stone_wall_arm_2k.jpg": {
+    "bytes": 3108662,
+    "sha256": "67f6ff7195435da7f0d95fa7320842e570e67b5942e35eb02cd4eec3adcb6a35"
+   },
+   "rustic_stone_wall_diff_2k.jpg": {
+    "bytes": 3525377,
+    "sha256": "7f562fdf6b685e15a736f18b34b8f435f04a1065d2734a85ea1b9d9847f860dc"
+   },
+   "rustic_stone_wall_disp_2k.png": {
+    "bytes": 5989847,
+    "sha256": "8bc57516620f7077efb8474dc1fdb31a4eb01561dca719e32a8bbbdb3b43b3fc"
+   },
+   "rustic_stone_wall_nor_gl_2k.jpg": {
+    "bytes": 4739942,
+    "sha256": "9367541088efd9e60752f9de400a719fa811bb7bb6334e6be2df3e9af7534847"
+   },
+   "rustic_stone_wall_rough_2k.jpg": {
+    "bytes": 2649266,
+    "sha256": "517a3d1bc589313b849e8ddf46c0256f17edde11f81d553bbd46f8bbd345b3c7"
+   }
+  },
+  "license": "CC0",
+  "resolution": "2k"
+ },
+ "poly_haven/shrub_02": {
+  "author": "Rico Cilliers",
+  "group": "vegetation",
+  "files": {
+   "shrub_02_2k.blend": {
+    "bytes": 1096232,
+    "sha256": "e6e06c7bb4e867c4b025dd0961d087425acfc257716b9a1031a41081615b1f15"
+   },
+   "textures/shrub_02_alpha_2k.png": {
+    "bytes": 198771,
+    "sha256": "e4b3970611262ab4869794bba127067774d0cdc4b7b6beb3293153f9eeeff72c"
+   },
+   "textures/shrub_02_diff_2k.jpg": {
+    "bytes": 1319985,
+    "sha256": "ac1f0a16eef67a6e4884f3a5e913d7562f310c7a7a73d1f6039fbcd120445ca5"
+   },
+   "textures/shrub_02_mask_2k.png": {
+    "bytes": 33820,
+    "sha256": "981e6acf153cc1732751b0742ab372f8c1f77e72f386033b66f44eef4b024c11"
+   },
+   "textures/shrub_02_nor_gl_2k.exr": {
+    "bytes": 3565485,
+    "sha256": "2700ab1641f18605eabd04b69335560d7a6241916b63e6601577ef1802b8c5c6"
+   },
+   "textures/shrub_02_rough_2k.exr": {
+    "bytes": 975541,
+    "sha256": "3d063014b5b52fb242bb55bc5f3521e3f36a0cadb7b887d24c9f596dcdfb5eef"
+   }
+  },
+  "license": "CC0",
+  "resolution": "2k"
+ },
+ "poly_haven/shrub_03": {
+  "author": "Rico Cilliers",
+  "group": "vegetation",
+  "files": {
+   "shrub_03_2k.blend": {
+    "bytes": 346512,
+    "sha256": "23b5e7f9b6c6312930b474bc5e5c4b76b0c589a08a414c03001d480820cdfc37"
+   },
+   "textures/shrub_03_alpha_2k.png": {
+    "bytes": 183836,
+    "sha256": "250606877093a81e791cc52e434f271a843838e6bed460a1c88a1955f52af50c"
+   },
+   "textures/shrub_03_diff_2k.jpg": {
+    "bytes": 1520137,
+    "sha256": "66290b6c5366dd0259f5a2a7d84deaac1dfe35f6be661c97752d98dbcdb427ed"
+   },
+   "textures/shrub_03_nor_gl_2k.exr": {
+    "bytes": 2885663,
+    "sha256": "b08fdc361b7b63db0cc6c708c414e95470a636aa0a11789ee3c40d9ed36920ec"
+   },
+   "textures/shrub_03_rough_2k.exr": {
+    "bytes": 931451,
+    "sha256": "c35c354227c7cc367f758eb9f6fac29b3ed500eb9be14c3cec3417e5be796f54"
+   }
+  },
+  "license": "CC0",
+  "resolution": "2k"
+ },
+ "poly_haven/shrub_04": {
+  "author": "Rico Cilliers",
+  "group": "vegetation",
+  "files": {
+   "shrub_04_2k.blend": {
+    "bytes": 1547935,
+    "sha256": "89469bce9d46beabcadcd41a6296ab38f79be864d8328ded0384e14de70d297c"
+   },
+   "textures/shrub_04_alpha_2k.png": {
+    "bytes": 91048,
+    "sha256": "6c30e2ffb781b3d54b246a2b1f9bf128e0c814fa9314b8d842e253f4914ac4de"
+   },
+   "textures/shrub_04_diff_2k.jpg": {
+    "bytes": 1202317,
+    "sha256": "a45e95f3c78c31a1d411c58232089bd472bb31ebe146ba4237c3f1a930f49fc9"
+   },
+   "textures/shrub_04_mask_2k.png": {
+    "bytes": 19483,
+    "sha256": "1dab74521b98685653257259897d0ea2062a2f9f34f493b23300537d5ccced64"
+   },
+   "textures/shrub_04_nor_gl_2k.exr": {
+    "bytes": 2998775,
+    "sha256": "84234b8e698a4f355877722c755adaa4d53f37b5f7be81d2bd2d8d38fa657adb"
+   },
+   "textures/shrub_04_rough_2k.exr": {
+    "bytes": 841015,
+    "sha256": "7926caa1d9b61ac8ac9ad4a6561684f9ddb29b081f2dcd7b0bd3defb106b481a"
+   }
+  },
+  "license": "CC0",
+  "resolution": "2k"
+ },
+ "poly_haven/tree_stump_01": {
+  "author": "Rob Tuytel",
+  "group": "obstacles",
+  "files": {
+   "textures/tree_stump_01_diff_2k.jpg": {
+    "bytes": 3189746,
+    "sha256": "77d5238bc40168bcff0833dcf6510aecea4a2b6746968fed7879c5ca7864e6f5"
+   },
+   "textures/tree_stump_01_nor_gl_2k.exr": {
+    "bytes": 8915869,
+    "sha256": "c808512bb1ae42b46824946b5ac2059bc40efe703ee4cb8e1b6430fd3ea03003"
+   },
+   "textures/tree_stump_01_rough_2k.exr": {
+    "bytes": 3649215,
+    "sha256": "42a51ee8ac39d52c358688d723f9b15ad4802493b79f8bac508aa133b85b6e22"
+   },
+   "tree_stump_01_2k.blend": {
+    "bytes": 1861200,
+    "sha256": "145c562079226ab56314b34c32fe5e6a205f28f4727d5f4b7fc9e7639e812bcd"
+   }
+  },
+  "license": "CC0",
+  "resolution": "2k"
+ },
+ "poly_haven/tree_stump_02": {
+  "author": "Rob Tuytel",
+  "group": "obstacles",
+  "files": {
+   "textures/tree_stump_02_diff_2k.jpg": {
+    "bytes": 3435356,
+    "sha256": "8078862e35578a8f7ea1e82072cb7e6f5d7f137290c2d0da6c783b3080a782b0"
+   },
+   "textures/tree_stump_02_nor_gl_2k.exr": {
+    "bytes": 10119788,
+    "sha256": "bd7d1e181a74454bb2e8320b2e305ddcc171b684e8e02a2a08ab9008f1efda11"
+   },
+   "textures/tree_stump_02_rough_2k.exr": {
+    "bytes": 4119428,
+    "sha256": "9c9d96fb6dff0fde66d7f4ab8456c94001d0f4703fd3e345621380a4f6da287a"
+   },
+   "tree_stump_02_2k.blend": {
+    "bytes": 2851039,
+    "sha256": "48bb58c5e5c15c688e4f8be86272fcd5cb122347e960698c0a6a58887f84afe1"
+   }
+  },
+  "license": "CC0",
+  "resolution": "2k"
+ },
+ "poly_haven/vintage_oil_lamp": {
+  "author": "Monsta3D",
+  "group": "cabin",
+  "files": {
+   "textures/vintage_oil_lamp_diff_2k.jpg": {
+    "bytes": 1882113,
+    "sha256": "69acc359b77946a88da6a3f186cd612ee6e929861c441da317f47ed4682c405a"
+   },
+   "textures/vintage_oil_lamp_flame_alpha_2k.png": {
+    "bytes": 129191,
+    "sha256": "cb6da0d02b5b53a8b5f117c6f806da4dcae5987961c5d429e4a46f907b982db4"
+   },
+   "textures/vintage_oil_lamp_flame_diff_2k.png": {
+    "bytes": 652928,
+    "sha256": "9c5576d250275a0ac1f7faf5c4f83e39504005e244a08bab2c36a0895cd7d17d"
+   },
+   "textures/vintage_oil_lamp_glass_alpha_2k.png": {
+    "bytes": 40666,
+    "sha256": "8e365a4f48a7ef5649c4df9e01a540e4aa7c773ab71a3127dee7bef0dac19d32"
+   },
+   "textures/vintage_oil_lamp_glass_diff_2k.png": {
+    "bytes": 111877,
+    "sha256": "8c27b656ea0f039d88cab1fbccd1eea173d36c473915279b1eac9539ca77491b"
+   },
+   "textures/vintage_oil_lamp_glass_metal_2k.png": {
+    "bytes": 8073,
+    "sha256": "ec11fcc3a2a2951b668214418ee21444409eec780e24cbb77f6cf1d857e8e702"
+   },
+   "textures/vintage_oil_lamp_glass_nor_gl_2k.png": {
+    "bytes": 81486,
+    "sha256": "081e0895a2e80af14f58498736c030042fce8562e78e4cd880e5da3b6a914cf9"
+   },
+   "textures/vintage_oil_lamp_glass_rough_2k.png": {
+    "bytes": 332824,
+    "sha256": "8e3c75e41c897d8c3f0dbef613b3443b3b1be304fb7ec51921da7fb046173b0b"
+   },
+   "textures/vintage_oil_lamp_metal_2k.exr": {
+    "bytes": 923570,
+    "sha256": "f54364f1ba515f89cbf080fcc82f2dbdab5729fc16e327c32fb9d7f3ab279995"
+   },
+   "textures/vintage_oil_lamp_nor_gl_2k.exr": {
+    "bytes": 1340287,
+    "sha256": "d74aa23d0aa31690f0a715408f162035888532ed374b5c294ad371b7684fb8a9"
+   },
+   "textures/vintage_oil_lamp_rough_2k.exr": {
+    "bytes": 2868893,
+    "sha256": "718496051b04c035d22dbb1466f4aaed2416dfb6644479a3a336ac9c6f36cb6d"
+   },
+   "vintage_oil_lamp_2k.blend": {
+    "bytes": 334424,
+    "sha256": "fd4dc854e9b416fa784b9befadaf78480d1962a0c927c5b5e9fc41eca47f6f67"
+   }
+  },
+  "license": "CC0",
+  "resolution": "2k"
+ },
+ "poly_haven/weed_plant_02": {
+  "author": "Rob Tuytel (photography), Rico Cilliers (modeling)",
+  "group": "vegetation",
+  "files": {
+   "textures/weed_plant_02_alpha_2k.png": {
+    "bytes": 420666,
+    "sha256": "8349b29915497305b2e69b45a5f663e37f6c398379514dfb7ffd3003b07827a9"
+   },
+   "textures/weed_plant_02_diff_2k.jpg": {
+    "bytes": 1566453,
+    "sha256": "25e4190cddce367d0e161b24de44873425c2179862faf7878aea49cbdc72c0e7"
+   },
+   "textures/weed_plant_02_nor_gl_2k.exr": {
+    "bytes": 5631811,
+    "sha256": "4942276b9529857d9e3e592f212be73022d0268f419504621486ca88a8c56b69"
+   },
+   "textures/weed_plant_02_rough_2k.exr": {
+    "bytes": 1980037,
+    "sha256": "e04e614e765a0d79f84923f403bf51e58ea2a62c34814db700a71cff0cf0d5e0"
+   },
+   "weed_plant_02_2k.blend": {
+    "bytes": 464684,
+    "sha256": "a958ea51f16cf5e3cd69fe8e7e62cff2d098e2599f55aed597b171c4853250cd"
+   }
+  },
+  "license": "CC0",
+  "resolution": "2k"
+ },
+ "poly_haven/wood_floor_deck": {
+  "author": "Dimitrios Savva",
+  "group": "cabin",
+  "files": {
+   "wood_floor_deck_arm_2k.jpg": {
+    "bytes": 3185193,
+    "sha256": "d1b6894ccba6a296ea7d3b7a6807d245353541f62c773537407295b4dc719b6e"
+   },
+   "wood_floor_deck_diff_2k.jpg": {
+    "bytes": 3804436,
+    "sha256": "1b55c67104cf6398ab976ee7fe4f0d0831c8c9808c13ab286dfc1cf0e4fcf2d0"
+   },
+   "wood_floor_deck_disp_2k.png": {
+    "bytes": 6071058,
+    "sha256": "bac01d56e356669057626dc7374ed512249e4334dabe644e4305a83ad00df612"
+   },
+   "wood_floor_deck_nor_gl_2k.jpg": {
+    "bytes": 3121998,
+    "sha256": "6d452c7511ca6797e9bb6809a1ae054d7448725b966d7d2f85ff139648ddd7ec"
+   },
+   "wood_floor_deck_rough_2k.jpg": {
+    "bytes": 2881541,
+    "sha256": "c82ee0705926f7d0a235bb5d6a5879a666040a4d1438980f4ed5387935cba786"
+   }
+  },
+  "license": "CC0",
+  "resolution": "2k"
+ },
+ "poly_haven/wood_trunk_wall": {
+  "author": "Amal Kumar",
+  "group": "cabin",
+  "files": {
+   "wood_trunk_wall_arm_2k.jpg": {
+    "bytes": 1903207,
+    "sha256": "d4381ba2f4215bb9ae02e55e1b45ebe66c9db5953e3ea2869e0bc73227ad93e5"
+   },
+   "wood_trunk_wall_diff_2k.jpg": {
+    "bytes": 2082901,
+    "sha256": "eb1e6e60137f84bb50b6eb1158b8a8aa66ff22a6c89a410d40755b5be04d6a10"
+   },
+   "wood_trunk_wall_disp_2k.png": {
+    "bytes": 5090699,
+    "sha256": "50cbc65bf21749291512d4a769771f498fac34c90afd2aeed9e08754b2c33fdd"
+   },
+   "wood_trunk_wall_nor_gl_2k.jpg": {
+    "bytes": 3551981,
+    "sha256": "3246486f50bf26664b153a28c80aa5060d82430640ef9f428caeb498c3dcb034"
+   },
+   "wood_trunk_wall_rough_2k.jpg": {
+    "bytes": 1544604,
+    "sha256": "5cc0d9519b1a2ce7c1c4f8678f8b4187203a9a6532431bf19500f4d2bffae335"
+   }
+  },
+  "license": "CC0",
+  "resolution": "2k"
+ }
+}

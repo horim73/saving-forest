@@ -1,0 +1,3377 @@
+{
+ "conventions": {
+  "colliders": "per variant, LOD-independent, tree-local frame",
+  "naming": "instances TREE_<species>_v<NN>_<NNNN> (placement)",
+  "origin": "trunk axis at nominal ground contact (z=0); trunk continues to -base_sink_m",
+  "units": "m",
+  "up": "+Z"
+ },
+ "library_blend": "forest/assets/library/trees.blend",
+ "variants": {
+  "beech_v01": {
+   "age_class": "mature",
+   "build_s": 12.41,
+   "collection": "SRC_TREE_beech_v01",
+   "collider_check_mesh": {
+    "collider_max_outside_m": -0.0014,
+    "collider_mean_overcoverage_m": 0.0242,
+    "trunk_band_vertices": 377
+   },
+   "colliders": [
+    {
+     "fromto": [
+      0.0,
+      0.0,
+      -0.17248,
+      -0.00011,
+      0.00228,
+      0.25
+     ],
+     "radius": 0.32083,
+     "role": "trunk_base",
+     "type": "capsule"
+    },
+    {
+     "fromto": [
+      -0.00011,
+      0.00228,
+      0.25,
+      -0.00371,
+      0.00434,
+      0.66667
+     ],
+     "radius": 0.27355,
+     "role": "trunk_band",
+     "type": "capsule"
+    },
+    {
+     "fromto": [
+      -0.00371,
+      0.00434,
+      0.66667,
+      -0.01301,
+      0.00089,
+      1.08333
+     ],
+     "radius": 0.23535,
+     "role": "trunk_band",
+     "type": "capsule"
+    },
+    {
+     "fromto": [
+      -0.01301,
+      0.00089,
+      1.08333,
+      -0.02613,
+      -0.01218,
+      1.5
+     ],
+     "radius": 0.21794,
+     "role": "trunk_band",
+     "type": "capsule"
+    },
+    {
+     "fromto": [
+      -0.02613,
+      -0.01218,
+      1.5,
+      -0.03309,
+      0.05451,
+      9.1
+     ],
+     "radius": 0.26639,
+     "role": "trunk",
+     "type": "capsule"
+    }
+   ],
+   "dimensions_mesh": {
+    "base_sink_m": 0.1725,
+    "dbh_m": 0.4245,
+    "height_m": 25.345,
+    "z_min_m": -0.173
+   },
+   "dimensions_stage_a": {
+    "base_sink_m": 0.1725,
+    "crown_base_m": 10.735,
+    "crown_diameter_m": 11.641,
+    "crown_radius_m": 5.82,
+    "dbh_m": 0.426,
+    "first_live_branch_m": 9.112,
+    "height_m": 25.343,
+    "n_dead_stubs": 4,
+    "n_leaf_cards": 46000,
+    "n_stems": 15988,
+    "n_stems_by_level": {
+     "0": 1,
+     "1": 33,
+     "2": 724,
+     "3": 15230
+    }
+   },
+   "form": "single stem",
+   "generator_version": "c3a-1",
+   "id": "beech_v01",
+   "instance_collections": "instance SRC_TREE_<id>_LOD<k>, never the parent",
+   "latin": "Fagus sylvatica",
+   "lod_bands_m": [
+    20.0,
+    45.0,
+    100.0
+   ],
+   "lods": {
+    "LOD0": {
+     "budget_tris": 250000,
+     "collection": "SRC_TREE_beech_v01_LOD0",
+     "foliage_cards": 46000,
+     "foliage_tris": 184000,
+     "tris": 245054,
+     "within_budget": true,
+     "wood_tris": 61054
+    },
+    "LOD1": {
+     "budget_tris": 50000,
+     "card_reduction": 5.0,
+     "card_scale": 2.124,
+     "collection": "SRC_TREE_beech_v01_LOD1",
+     "foliage_cards": 9200,
+     "tris": 44036,
+     "within_budget": true
+    },
+    "LOD2": {
+     "budget_tris": 10000,
+     "card_reduction": 14.0,
+     "card_scale": 3.097,
+     "collection": "SRC_TREE_beech_v01_LOD2",
+     "foliage_cards": 3286,
+     "tris": 8174,
+     "within_budget": true
+    },
+    "LOD3": {
+     "budget_tris": 64,
+     "collection": "SRC_TREE_beech_v01_LOD3",
+     "impostor": {
+      "bake": "Cycles 48 spp, uniform white sky, Standard view transform, LOD1 geometry",
+      "baked_from": "LOD0",
+      "center_z_m": 13.0864,
+      "ortho_scale_m": 26.7727,
+      "tiles": "6 vertical 384x768 + top 384x384 in a 2688x768 atlas",
+      "top_card_z_m": 15.206,
+      "top_scale_m": 13.3871,
+      "views_deg": [
+       0.0,
+       30.0,
+       60.0,
+       90.0,
+       120.0,
+       150.0
+      ]
+     },
+     "texture": "forest/assets/library/textures/impostors/beech_v01_impostor.png",
+     "tris": 14,
+     "within_budget": true
+    }
+   },
+   "materials": {
+    "bark": "SF_Bark_beech",
+    "foliage": "SF_Leaf_beech"
+   },
+   "obstructions_summary": {
+    "detail": "forest/exports/trees/beech_v01/tree.json#obstructions",
+    "n_substantial": 0,
+    "n_woody": 0
+   },
+   "sf_semantic_id": 21,
+   "skeleton_sha256": "2c5b07683f9f9fc71cfe23def81b1d2622706029495b9a5830e4b20c1bf00daf",
+   "species": "beech",
+   "texture_memory": {
+    "images": {
+     "beech_spray_atlas_color.png": {
+      "channels": 4,
+      "colorspace": "sRGB",
+      "cycles_bytes_byte4": 18874368,
+      "path": "forest/assets/library/textures/beech_spray_atlas_color.png",
+      "px": [
+       2048,
+       2304
+      ]
+     },
+     "beech_spray_atlas_leafid.png": {
+      "channels": 4,
+      "colorspace": "Non-Color",
+      "cycles_bytes_byte4": 18874368,
+      "path": "forest/assets/library/textures/beech_spray_atlas_leafid.png",
+      "px": [
+       2048,
+       2304
+      ]
+     },
+     "beech_spray_atlas_normal.png": {
+      "channels": 4,
+      "colorspace": "Non-Color",
+      "cycles_bytes_byte4": 18874368,
+      "path": "forest/assets/library/textures/beech_spray_atlas_normal.png",
+      "px": [
+       2048,
+       2304
+      ]
+     },
+     "beech_spray_atlas_opacity.png": {
+      "channels": 4,
+      "colorspace": "Non-Color",
+      "cycles_bytes_byte4": 18874368,
+      "path": "forest/assets/library/textures/beech_spray_atlas_opacity.png",
+      "px": [
+       2048,
+       2304
+      ]
+     },
+     "chinese_hackberry_bark_diff_2k.jpg": {
+      "channels": 4,
+      "colorspace": "sRGB",
+      "cycles_bytes_byte4": 33554432,
+      "path": "forest/assets/downloads/poly_haven/chinese_hackberry_bark/chinese_hackberry_bark_diff_2k.jpg",
+      "px": [
+       2048,
+       4096
+      ]
+     },
+     "chinese_hackberry_bark_nor_gl_2k.jpg": {
+      "channels": 4,
+      "colorspace": "Non-Color",
+      "cycles_bytes_byte4": 33554432,
+      "path": "forest/assets/downloads/poly_haven/chinese_hackberry_bark/chinese_hackberry_bark_nor_gl_2k.jpg",
+      "px": [
+       2048,
+       4096
+      ]
+     },
+     "chinese_hackberry_bark_rough_2k.jpg": {
+      "channels": 4,
+      "colorspace": "Non-Color",
+      "cycles_bytes_byte4": 33554432,
+      "path": "forest/assets/downloads/poly_haven/chinese_hackberry_bark/chinese_hackberry_bark_rough_2k.jpg",
+      "px": [
+       2048,
+       4096
+      ]
+     }
+    },
+    "total_mb_byte4": 168.0
+   }
+  },
+  "beech_v02": {
+   "age_class": "mature",
+   "build_s": 13.97,
+   "collection": "SRC_TREE_beech_v02",
+   "collider_check_mesh": {
+    "collider_max_outside_m": -0.0017,
+    "collider_mean_overcoverage_m": 0.0227,
+    "trunk_band_vertices": 377
+   },
+   "colliders": [
+    {
+     "fromto": [
+      0.0,
+      0.0,
+      -0.17357,
+      -0.00176,
+      0.00048,
+      0.25
+     ],
+     "radius": 0.32449,
+     "role": "trunk_base",
+     "type": "capsule"
+    },
+    {
+     "fromto": [
+      -0.00176,
+      0.00048,
+      0.25,
+      -0.00267,
+      -0.00202,
+      0.66667
+     ],
+     "radius": 0.2764,
+     "role": "trunk_band",
+     "type": "capsule"
+    },
+    {
+     "fromto": [
+      -0.00267,
+      -0.00202,
+      0.66667,
+      -0.00241,
+      -0.00932,
+      1.08333
+     ],
+     "radius": 0.23769,
+     "role": "trunk_band",
+     "type": "capsule"
+    },
+    {
+     "fromto": [
+      -0.00241,
+      -0.00932,
+      1.08333,
+      -0.00602,
+      -0.01878,
+      1.5
+     ],
+     "radius": 0.22,
+     "role": "trunk_band",
+     "type": "capsule"
+    },
+    {
+     "fromto": [
+      -0.00602,
+      -0.01878,
+      1.5,
+      -0.16915,
+      0.12789,
+      5.8
+     ],
+     "radius": 0.24165,
+     "role": "trunk",
+     "type": "capsule"
+    },
+    {
+     "fromto": [
+      -0.16915,
+      0.12789,
+      5.8,
+      -0.07185,
+      0.00234,
+      8.8
+     ],
+     "radius": 0.23657,
+     "role": "trunk",
+     "type": "capsule"
+    },
+    {
+     "fromto": [
+      -0.08511,
+      0.03848,
+      8.57643,
+      -0.10695,
+      0.08457,
+      8.77643
+     ],
+     "radius": 0.1329,
+     "role": "trunk_fork",
+     "type": "capsule"
+    }
+   ],
+   "dimensions_mesh": {
+    "base_sink_m": 0.1736,
+    "dbh_m": 0.4283,
+    "height_m": 23.103,
+    "z_min_m": -0.174
+   },
+   "dimensions_stage_a": {
+    "base_sink_m": 0.1736,
+    "crown_base_m": 10.405,
+    "crown_diameter_m": 11.44,
+    "crown_radius_m": 5.72,
+    "dbh_m": 0.4298,
+    "first_live_branch_m": 8.897,
+    "height_m": 23.12,
+    "n_dead_stubs": 4,
+    "n_leaf_cards": 46000,
+    "n_stems": 13359,
+    "n_stems_by_level": {
+     "0": 2,
+     "1": 29,
+     "2": 652,
+     "3": 12676
+    }
+   },
+   "form": "forked leader",
+   "generator_version": "c3a-1",
+   "id": "beech_v02",
+   "instance_collections": "instance SRC_TREE_<id>_LOD<k>, never the parent",
+   "latin": "Fagus sylvatica",
+   "lod_bands_m": [
+    20.0,
+    45.0,
+    100.0
+   ],
+   "lods": {
+    "LOD0": {
+     "budget_tris": 250000,
+     "collection": "SRC_TREE_beech_v02_LOD0",
+     "foliage_cards": 46000,
+     "foliage_tris": 184000,
+     "tris": 242424,
+     "within_budget": true,
+     "wood_tris": 58424
+    },
+    "LOD1": {
+     "budget_tris": 50000,
+     "card_reduction": 5.0,
+     "card_scale": 2.124,
+     "collection": "SRC_TREE_beech_v02_LOD1",
+     "foliage_cards": 9200,
+     "tris": 43928,
+     "within_budget": true
+    },
+    "LOD2": {
+     "budget_tris": 10000,
+     "card_reduction": 14.0,
+     "card_scale": 3.113,
+     "collection": "SRC_TREE_beech_v02_LOD2",
+     "foliage_cards": 3296,
+     "tris": 8312,
+     "within_budget": true
+    },
+    "LOD3": {
+     "budget_tris": 64,
+     "collection": "SRC_TREE_beech_v02_LOD3",
+     "impostor": {
+      "bake": "Cycles 48 spp, uniform white sky, Standard view transform, LOD1 geometry",
+      "baked_from": "LOD0",
+      "center_z_m": 11.9304,
+      "ortho_scale_m": 24.4608,
+      "tiles": "6 vertical 384x768 + top 384x384 in a 2688x768 atlas",
+      "top_card_z_m": 13.872,
+      "top_scale_m": 13.156,
+      "views_deg": [
+       0.0,
+       30.0,
+       60.0,
+       90.0,
+       120.0,
+       150.0
+      ]
+     },
+     "texture": "forest/assets/library/textures/impostors/beech_v02_impostor.png",
+     "tris": 14,
+     "within_budget": true
+    }
+   },
+   "materials": {
+    "bark": "SF_Bark_beech",
+    "foliage": "SF_Leaf_beech"
+   },
+   "obstructions_summary": {
+    "detail": "forest/exports/trees/beech_v02/tree.json#obstructions",
+    "n_substantial": 0,
+    "n_woody": 0
+   },
+   "sf_semantic_id": 21,
+   "skeleton_sha256": "b73673c751dbf3c92dd2e61d48901f1523e07dd76b68b199b72bcebf6b71e061",
+   "species": "beech",
+   "texture_memory": {
+    "images": {
+     "beech_spray_atlas_color.png": {
+      "channels": 4,
+      "colorspace": "sRGB",
+      "cycles_bytes_byte4": 18874368,
+      "path": "forest/assets/library/textures/beech_spray_atlas_color.png",
+      "px": [
+       2048,
+       2304
+      ]
+     },
+     "beech_spray_atlas_leafid.png": {
+      "channels": 4,
+      "colorspace": "Non-Color",
+      "cycles_bytes_byte4": 18874368,
+      "path": "forest/assets/library/textures/beech_spray_atlas_leafid.png",
+      "px": [
+       2048,
+       2304
+      ]
+     },
+     "beech_spray_atlas_normal.png": {
+      "channels": 4,
+      "colorspace": "Non-Color",
+      "cycles_bytes_byte4": 18874368,
+      "path": "forest/assets/library/textures/beech_spray_atlas_normal.png",
+      "px": [
+       2048,
+       2304
+      ]
+     },
+     "beech_spray_atlas_opacity.png": {
+      "channels": 4,
+      "colorspace": "Non-Color",
+      "cycles_bytes_byte4": 18874368,
+      "path": "forest/assets/library/textures/beech_spray_atlas_opacity.png",
+      "px": [
+       2048,
+       2304
+      ]
+     },
+     "chinese_hackberry_bark_diff_2k.jpg": {
+      "channels": 4,
+      "colorspace": "sRGB",
+      "cycles_bytes_byte4": 33554432,
+      "path": "forest/assets/downloads/poly_haven/chinese_hackberry_bark/chinese_hackberry_bark_diff_2k.jpg",
+      "px": [
+       2048,
+       4096
+      ]
+     },
+     "chinese_hackberry_bark_nor_gl_2k.jpg": {
+      "channels": 4,
+      "colorspace": "Non-Color",
+      "cycles_bytes_byte4": 33554432,
+      "path": "forest/assets/downloads/poly_haven/chinese_hackberry_bark/chinese_hackberry_bark_nor_gl_2k.jpg",
+      "px": [
+       2048,
+       4096
+      ]
+     },
+     "chinese_hackberry_bark_rough_2k.jpg": {
+      "channels": 4,
+      "colorspace": "Non-Color",
+      "cycles_bytes_byte4": 33554432,
+      "path": "forest/assets/downloads/poly_haven/chinese_hackberry_bark/chinese_hackberry_bark_rough_2k.jpg",
+      "px": [
+       2048,
+       4096
+      ]
+     }
+    },
+    "total_mb_byte4": 168.0
+   }
+  },
+  "beech_v03": {
+   "age_class": "mature",
+   "build_s": 14.54,
+   "collection": "SRC_TREE_beech_v03",
+   "collider_check_mesh": {
+    "collider_max_outside_m": -0.0013,
+    "collider_mean_overcoverage_m": 0.0202,
+    "trunk_band_vertices": 377
+   },
+   "colliders": [
+    {
+     "fromto": [
+      0.0,
+      0.0,
+      -0.1517,
+      -0.00257,
+      -0.00032,
+      0.25
+     ],
+     "radius": 0.26653,
+     "role": "trunk_base",
+     "type": "capsule"
+    },
+    {
+     "fromto": [
+      -0.00257,
+      -0.00032,
+      0.25,
+      -0.00433,
+      -0.00232,
+      0.66667
+     ],
+     "radius": 0.22719,
+     "role": "trunk_band",
+     "type": "capsule"
+    },
+    {
+     "fromto": [
+      -0.00433,
+      -0.00232,
+      0.66667,
+      -0.00567,
+      -0.00569,
+      1.08333
+     ],
+     "radius": 0.19542,
+     "role": "trunk_band",
+     "type": "capsule"
+    },
+    {
+     "fromto": [
+      -0.00567,
+      -0.00569,
+      1.08333,
+      -0.01543,
+      -0.00865,
+      1.5
+     ],
+     "radius": 0.18106,
+     "role": "trunk_band",
+     "type": "capsule"
+    },
+    {
+     "fromto": [
+      -0.01543,
+      -0.00865,
+      1.5,
+      -0.03391,
+      0.05499,
+      5.1
+     ],
+     "radius": 0.23364,
+     "role": "trunk",
+     "type": "capsule"
+    },
+    {
+     "fromto": [
+      -0.03391,
+      0.05499,
+      5.1,
+      -0.17452,
+      -0.02031,
+      7.3
+     ],
+     "radius": 0.17887,
+     "role": "trunk",
+     "type": "capsule"
+    },
+    {
+     "fromto": [
+      -0.17452,
+      -0.02031,
+      7.3,
+      -0.11576,
+      0.04304,
+      8.7
+     ],
+     "radius": 0.17777,
+     "role": "trunk",
+     "type": "capsule"
+    }
+   ],
+   "dimensions_mesh": {
+    "base_sink_m": 0.1517,
+    "dbh_m": 0.3535,
+    "height_m": 25.013,
+    "z_min_m": -0.153
+   },
+   "dimensions_stage_a": {
+    "base_sink_m": 0.1517,
+    "crown_base_m": 10.382,
+    "crown_diameter_m": 11.174,
+    "crown_radius_m": 5.587,
+    "dbh_m": 0.3537,
+    "first_live_branch_m": 8.751,
+    "height_m": 25.03,
+    "n_dead_stubs": 4,
+    "n_leaf_cards": 46000,
+    "n_stems": 16894,
+    "n_stems_by_level": {
+     "0": 1,
+     "1": 34,
+     "2": 761,
+     "3": 16098
+    }
+   },
+   "form": "single stem",
+   "generator_version": "c3a-1",
+   "id": "beech_v03",
+   "instance_collections": "instance SRC_TREE_<id>_LOD<k>, never the parent",
+   "latin": "Fagus sylvatica",
+   "lod_bands_m": [
+    20.0,
+    45.0,
+    100.0
+   ],
+   "lods": {
+    "LOD0": {
+     "budget_tris": 250000,
+     "collection": "SRC_TREE_beech_v03_LOD0",
+     "foliage_cards": 46000,
+     "foliage_tris": 184000,
+     "tris": 239398,
+     "within_budget": true,
+     "wood_tris": 55398
+    },
+    "LOD1": {
+     "budget_tris": 50000,
+     "card_reduction": 5.0,
+     "card_scale": 2.124,
+     "collection": "SRC_TREE_beech_v03_LOD1",
+     "foliage_cards": 9200,
+     "tris": 44180,
+     "within_budget": true
+    },
+    "LOD2": {
+     "budget_tris": 10000,
+     "card_reduction": 14.0,
+     "card_scale": 3.093,
+     "collection": "SRC_TREE_beech_v03_LOD2",
+     "foliage_cards": 3268,
+     "tris": 8012,
+     "within_budget": true
+    },
+    "LOD3": {
+     "budget_tris": 64,
+     "collection": "SRC_TREE_beech_v03_LOD3",
+     "impostor": {
+      "bake": "Cycles 48 spp, uniform white sky, Standard view transform, LOD1 geometry",
+      "baked_from": "LOD0",
+      "center_z_m": 12.9236,
+      "ortho_scale_m": 26.4472,
+      "tiles": "6 vertical 384x768 + top 384x384 in a 2688x768 atlas",
+      "top_card_z_m": 15.018,
+      "top_scale_m": 12.8501,
+      "views_deg": [
+       0.0,
+       30.0,
+       60.0,
+       90.0,
+       120.0,
+       150.0
+      ]
+     },
+     "texture": "forest/assets/library/textures/impostors/beech_v03_impostor.png",
+     "tris": 14,
+     "within_budget": true
+    }
+   },
+   "materials": {
+    "bark": "SF_Bark_beech",
+    "foliage": "SF_Leaf_beech"
+   },
+   "obstructions_summary": {
+    "detail": "forest/exports/trees/beech_v03/tree.json#obstructions",
+    "n_substantial": 1,
+    "n_woody": 1
+   },
+   "sf_semantic_id": 21,
+   "skeleton_sha256": "2994da6caf0bc2d23eef8099129f5d5e654a1004442d415d51fa5dd58bdcf941",
+   "species": "beech",
+   "texture_memory": {
+    "images": {
+     "beech_spray_atlas_color.png": {
+      "channels": 4,
+      "colorspace": "sRGB",
+      "cycles_bytes_byte4": 18874368,
+      "path": "forest/assets/library/textures/beech_spray_atlas_color.png",
+      "px": [
+       2048,
+       2304
+      ]
+     },
+     "beech_spray_atlas_leafid.png": {
+      "channels": 4,
+      "colorspace": "Non-Color",
+      "cycles_bytes_byte4": 18874368,
+      "path": "forest/assets/library/textures/beech_spray_atlas_leafid.png",
+      "px": [
+       2048,
+       2304
+      ]
+     },
+     "beech_spray_atlas_normal.png": {
+      "channels": 4,
+      "colorspace": "Non-Color",
+      "cycles_bytes_byte4": 18874368,
+      "path": "forest/assets/library/textures/beech_spray_atlas_normal.png",
+      "px": [
+       2048,
+       2304
+      ]
+     },
+     "beech_spray_atlas_opacity.png": {
+      "channels": 4,
+      "colorspace": "Non-Color",
+      "cycles_bytes_byte4": 18874368,
+      "path": "forest/assets/library/textures/beech_spray_atlas_opacity.png",
+      "px": [
+       2048,
+       2304
+      ]
+     },
+     "chinese_hackberry_bark_diff_2k.jpg": {
+      "channels": 4,
+      "colorspace": "sRGB",
+      "cycles_bytes_byte4": 33554432,
+      "path": "forest/assets/downloads/poly_haven/chinese_hackberry_bark/chinese_hackberry_bark_diff_2k.jpg",
+      "px": [
+       2048,
+       4096
+      ]
+     },
+     "chinese_hackberry_bark_nor_gl_2k.jpg": {
+      "channels": 4,
+      "colorspace": "Non-Color",
+      "cycles_bytes_byte4": 33554432,
+      "path": "forest/assets/downloads/poly_haven/chinese_hackberry_bark/chinese_hackberry_bark_nor_gl_2k.jpg",
+      "px": [
+       2048,
+       4096
+      ]
+     },
+     "chinese_hackberry_bark_rough_2k.jpg": {
+      "channels": 4,
+      "colorspace": "Non-Color",
+      "cycles_bytes_byte4": 33554432,
+      "path": "forest/assets/downloads/poly_haven/chinese_hackberry_bark/chinese_hackberry_bark_rough_2k.jpg",
+      "px": [
+       2048,
+       4096
+      ]
+     }
+    },
+    "total_mb_byte4": 168.0
+   }
+  },
+  "beech_v11": {
+   "age_class": "young",
+   "build_s": 11.93,
+   "collection": "SRC_TREE_beech_v11",
+   "collider_check_mesh": {
+    "collider_max_outside_m": 0.0001,
+    "collider_mean_overcoverage_m": 0.0016,
+    "trunk_band_vertices": 260
+   },
+   "colliders": [
+    {
+     "fromto": [
+      0.0,
+      0.0,
+      -0.06857,
+      0.00713,
+      0.00272,
+      0.25
+     ],
+     "radius": 0.05183,
+     "role": "trunk_base",
+     "type": "capsule"
+    },
+    {
+     "fromto": [
+      0.00713,
+      0.00272,
+      0.25,
+      0.0186,
+      0.00634,
+      0.66667
+     ],
+     "radius": 0.04709,
+     "role": "trunk_band",
+     "type": "capsule"
+    },
+    {
+     "fromto": [
+      0.0186,
+      0.00634,
+      0.66667,
+      0.02995,
+      0.00755,
+      1.08333
+     ],
+     "radius": 0.04298,
+     "role": "trunk_band",
+     "type": "capsule"
+    },
+    {
+     "fromto": [
+      0.02995,
+      0.00755,
+      1.08333,
+      0.0423,
+      0.00655,
+      1.5
+     ],
+     "radius": 0.04088,
+     "role": "trunk_band",
+     "type": "capsule"
+    },
+    {
+     "fromto": [
+      0.0423,
+      0.00655,
+      1.5,
+      0.09552,
+      0.0115,
+      3.0
+     ],
+     "radius": 0.04751,
+     "role": "trunk",
+     "type": "capsule"
+    }
+   ],
+   "dimensions_mesh": {
+    "base_sink_m": 0.0686,
+    "dbh_m": 0.08,
+    "height_m": 10.282,
+    "z_min_m": -0.07
+   },
+   "dimensions_stage_a": {
+    "base_sink_m": 0.0686,
+    "crown_base_m": 2.561,
+    "crown_diameter_m": 3.917,
+    "crown_radius_m": 1.958,
+    "dbh_m": 0.0803,
+    "first_live_branch_m": 1.982,
+    "height_m": 10.368,
+    "n_dead_stubs": 1,
+    "n_leaf_cards": 5351,
+    "n_stems": 2040,
+    "n_stems_by_level": {
+     "0": 1,
+     "1": 21,
+     "2": 201,
+     "3": 1817
+    }
+   },
+   "form": "single stem",
+   "generator_version": "c3a-1",
+   "id": "beech_v11",
+   "instance_collections": "instance SRC_TREE_<id>_LOD<k>, never the parent",
+   "latin": "Fagus sylvatica",
+   "lod_bands_m": [
+    20.0,
+    45.0,
+    100.0
+   ],
+   "lods": {
+    "LOD0": {
+     "budget_tris": 250000,
+     "collection": "SRC_TREE_beech_v11_LOD0",
+     "foliage_cards": 5351,
+     "foliage_tris": 21404,
+     "tris": 26978,
+     "within_budget": true,
+     "wood_tris": 5574
+    },
+    "LOD1": {
+     "budget_tris": 50000,
+     "card_reduction": 5.0,
+     "card_scale": 2.124,
+     "collection": "SRC_TREE_beech_v11_LOD1",
+     "foliage_cards": 1071,
+     "tris": 5052,
+     "within_budget": true
+    },
+    "LOD2": {
+     "budget_tris": 10000,
+     "card_reduction": 14.0,
+     "card_scale": 3.074,
+     "collection": "SRC_TREE_beech_v11_LOD2",
+     "foliage_cards": 381,
+     "tris": 1018,
+     "within_budget": true
+    },
+    "LOD3": {
+     "budget_tris": 64,
+     "collection": "SRC_TREE_beech_v11_LOD3",
+     "impostor": {
+      "bake": "Cycles 48 spp, uniform white sky, Standard view transform, LOD1 geometry",
+      "baked_from": "LOD0",
+      "center_z_m": 5.2994,
+      "ortho_scale_m": 11.1987,
+      "tiles": "6 vertical 384x768 + top 384x384 in a 2688x768 atlas",
+      "top_card_z_m": 6.221,
+      "top_scale_m": 4.5045,
+      "views_deg": [
+       0.0,
+       30.0,
+       60.0,
+       90.0,
+       120.0,
+       150.0
+      ]
+     },
+     "texture": "forest/assets/library/textures/impostors/beech_v11_impostor.png",
+     "tris": 14,
+     "within_budget": true
+    }
+   },
+   "materials": {
+    "bark": "SF_Bark_beech",
+    "foliage": "SF_Leaf_beech"
+   },
+   "obstructions_summary": {
+    "detail": "forest/exports/trees/beech_v11/tree.json#obstructions",
+    "n_substantial": 0,
+    "n_woody": 1
+   },
+   "sf_semantic_id": 21,
+   "skeleton_sha256": "ea240c1bb24456a26df88c9cea84de51fb7d3dc54aebf824d2238ae3d57f338d",
+   "species": "beech",
+   "texture_memory": {
+    "images": {
+     "beech_spray_atlas_color.png": {
+      "channels": 4,
+      "colorspace": "sRGB",
+      "cycles_bytes_byte4": 18874368,
+      "path": "forest/assets/library/textures/beech_spray_atlas_color.png",
+      "px": [
+       2048,
+       2304
+      ]
+     },
+     "beech_spray_atlas_leafid.png": {
+      "channels": 4,
+      "colorspace": "Non-Color",
+      "cycles_bytes_byte4": 18874368,
+      "path": "forest/assets/library/textures/beech_spray_atlas_leafid.png",
+      "px": [
+       2048,
+       2304
+      ]
+     },
+     "beech_spray_atlas_normal.png": {
+      "channels": 4,
+      "colorspace": "Non-Color",
+      "cycles_bytes_byte4": 18874368,
+      "path": "forest/assets/library/textures/beech_spray_atlas_normal.png",
+      "px": [
+       2048,
+       2304
+      ]
+     },
+     "beech_spray_atlas_opacity.png": {
+      "channels": 4,
+      "colorspace": "Non-Color",
+      "cycles_bytes_byte4": 18874368,
+      "path": "forest/assets/library/textures/beech_spray_atlas_opacity.png",
+      "px": [
+       2048,
+       2304
+      ]
+     },
+     "chinese_hackberry_bark_diff_2k.jpg": {
+      "channels": 4,
+      "colorspace": "sRGB",
+      "cycles_bytes_byte4": 33554432,
+      "path": "forest/assets/downloads/poly_haven/chinese_hackberry_bark/chinese_hackberry_bark_diff_2k.jpg",
+      "px": [
+       2048,
+       4096
+      ]
+     },
+     "chinese_hackberry_bark_nor_gl_2k.jpg": {
+      "channels": 4,
+      "colorspace": "Non-Color",
+      "cycles_bytes_byte4": 33554432,
+      "path": "forest/assets/downloads/poly_haven/chinese_hackberry_bark/chinese_hackberry_bark_nor_gl_2k.jpg",
+      "px": [
+       2048,
+       4096
+      ]
+     },
+     "chinese_hackberry_bark_rough_2k.jpg": {
+      "channels": 4,
+      "colorspace": "Non-Color",
+      "cycles_bytes_byte4": 33554432,
+      "path": "forest/assets/downloads/poly_haven/chinese_hackberry_bark/chinese_hackberry_bark_rough_2k.jpg",
+      "px": [
+       2048,
+       4096
+      ]
+     }
+    },
+    "total_mb_byte4": 168.0
+   }
+  },
+  "birch_v01": {
+   "age_class": "mature",
+   "build_s": 12.29,
+   "collection": "SRC_TREE_birch_v01",
+   "collider_check_mesh": {
+    "collider_max_outside_m": 0.0005,
+    "collider_mean_overcoverage_m": 0.0114,
+    "trunk_band_vertices": 377
+   },
+   "colliders": [
+    {
+     "fromto": [
+      0.0,
+      0.0,
+      -0.11617,
+      -0.01172,
+      -0.00522,
+      0.25
+     ],
+     "radius": 0.18235,
+     "role": "trunk_base",
+     "type": "capsule"
+    },
+    {
+     "fromto": [
+      -0.01172,
+      -0.00522,
+      0.25,
+      -0.04703,
+      -0.02157,
+      0.66667
+     ],
+     "radius": 0.15686,
+     "role": "trunk_band",
+     "type": "capsule"
+    },
+    {
+     "fromto": [
+      -0.04703,
+      -0.02157,
+      0.66667,
+      -0.10574,
+      -0.0414,
+      1.08333
+     ],
+     "radius": 0.14205,
+     "role": "trunk_band",
+     "type": "capsule"
+    },
+    {
+     "fromto": [
+      -0.10574,
+      -0.0414,
+      1.08333,
+      -0.16152,
+      -0.04486,
+      1.5
+     ],
+     "radius": 0.13976,
+     "role": "trunk_band",
+     "type": "capsule"
+    },
+    {
+     "fromto": [
+      -0.16152,
+      -0.04486,
+      1.5,
+      -0.05387,
+      -0.02298,
+      3.4
+     ],
+     "radius": 0.19774,
+     "role": "trunk",
+     "type": "capsule"
+    },
+    {
+     "fromto": [
+      -0.05387,
+      -0.02298,
+      3.4,
+      -0.19076,
+      -0.22959,
+      5.4
+     ],
+     "radius": 0.18261,
+     "role": "trunk",
+     "type": "capsule"
+    },
+    {
+     "fromto": [
+      -0.19076,
+      -0.22959,
+      5.4,
+      -0.136,
+      -0.04264,
+      6.9
+     ],
+     "radius": 0.16957,
+     "role": "trunk",
+     "type": "capsule"
+    }
+   ],
+   "dimensions_mesh": {
+    "base_sink_m": 0.1162,
+    "dbh_m": 0.2699,
+    "height_m": 17.375,
+    "z_min_m": -0.12
+   },
+   "dimensions_stage_a": {
+    "base_sink_m": 0.1162,
+    "crown_base_m": 7.866,
+    "crown_diameter_m": 6.061,
+    "crown_radius_m": 3.03,
+    "dbh_m": 0.2734,
+    "first_live_branch_m": 6.948,
+    "height_m": 17.374,
+    "n_dead_stubs": 8,
+    "n_leaf_cards": 19000,
+    "n_stems": 5764,
+    "n_stems_by_level": {
+     "0": 1,
+     "1": 28,
+     "2": 372,
+     "3": 5363
+    }
+   },
+   "form": "single stem",
+   "generator_version": "c3a-1",
+   "id": "birch_v01",
+   "instance_collections": "instance SRC_TREE_<id>_LOD<k>, never the parent",
+   "latin": "Betula pendula",
+   "lod_bands_m": [
+    20.0,
+    45.0,
+    100.0
+   ],
+   "lods": {
+    "LOD0": {
+     "budget_tris": 180000,
+     "collection": "SRC_TREE_birch_v01_LOD0",
+     "foliage_cards": 19000,
+     "foliage_tris": 76000,
+     "tris": 102866,
+     "within_budget": true,
+     "wood_tris": 26866
+    },
+    "LOD1": {
+     "budget_tris": 50000,
+     "card_reduction": 3.0,
+     "card_scale": 1.645,
+     "collection": "SRC_TREE_birch_v01_LOD1",
+     "foliage_cards": 6335,
+     "tris": 28664,
+     "within_budget": true
+    },
+    "LOD2": {
+     "budget_tris": 10000,
+     "card_reduction": 6.0,
+     "card_scale": 2.267,
+     "collection": "SRC_TREE_birch_v01_LOD2",
+     "foliage_cards": 3158,
+     "tris": 6982,
+     "within_budget": true
+    },
+    "LOD3": {
+     "budget_tris": 64,
+     "collection": "SRC_TREE_birch_v01_LOD3",
+     "impostor": {
+      "bake": "Cycles 48 spp, uniform white sky, Standard view transform, LOD1 geometry",
+      "baked_from": "LOD0",
+      "center_z_m": 8.9425,
+      "ortho_scale_m": 18.485,
+      "tiles": "6 vertical 384x768 + top 384x384 in a 2688x768 atlas",
+      "top_card_z_m": 10.424,
+      "top_scale_m": 6.9701,
+      "views_deg": [
+       0.0,
+       30.0,
+       60.0,
+       90.0,
+       120.0,
+       150.0
+      ]
+     },
+     "texture": "forest/assets/library/textures/impostors/birch_v01_impostor.png",
+     "tris": 14,
+     "within_budget": true
+    }
+   },
+   "materials": {
+    "bark": "SF_Bark_birch",
+    "foliage": "SF_Leaf_birch"
+   },
+   "obstructions_summary": {
+    "detail": "forest/exports/trees/birch_v01/tree.json#obstructions",
+    "n_substantial": 1,
+    "n_woody": 1
+   },
+   "sf_semantic_id": 20,
+   "skeleton_sha256": "25a0495c4a9d5e31e4721ac8be8af09b9ecfac1fc989ab23e576331655a84b63",
+   "species": "birch",
+   "texture_memory": {
+    "images": {
+     "Bark001_2K-JPG_Color.jpg": {
+      "channels": 4,
+      "colorspace": "sRGB",
+      "cycles_bytes_byte4": 8388608,
+      "path": "forest/assets/downloads/ambientcg/Bark001/Bark001_2K-JPG_Color.jpg",
+      "px": [
+       1024,
+       2048
+      ]
+     },
+     "Bark001_2K-JPG_NormalGL.jpg": {
+      "channels": 4,
+      "colorspace": "Non-Color",
+      "cycles_bytes_byte4": 8388608,
+      "path": "forest/assets/downloads/ambientcg/Bark001/Bark001_2K-JPG_NormalGL.jpg",
+      "px": [
+       1024,
+       2048
+      ]
+     },
+     "Bark001_2K-JPG_Roughness.jpg": {
+      "channels": 4,
+      "colorspace": "Non-Color",
+      "cycles_bytes_byte4": 8388608,
+      "path": "forest/assets/downloads/ambientcg/Bark001/Bark001_2K-JPG_Roughness.jpg",
+      "px": [
+       1024,
+       2048
+      ]
+     },
+     "birch_spray_atlas_color.png": {
+      "channels": 4,
+      "colorspace": "sRGB",
+      "cycles_bytes_byte4": 18874368,
+      "path": "forest/assets/library/textures/birch_spray_atlas_color.png",
+      "px": [
+       2048,
+       2304
+      ]
+     },
+     "birch_spray_atlas_leafid.png": {
+      "channels": 4,
+      "colorspace": "Non-Color",
+      "cycles_bytes_byte4": 18874368,
+      "path": "forest/assets/library/textures/birch_spray_atlas_leafid.png",
+      "px": [
+       2048,
+       2304
+      ]
+     },
+     "birch_spray_atlas_normal.png": {
+      "channels": 4,
+      "colorspace": "Non-Color",
+      "cycles_bytes_byte4": 18874368,
+      "path": "forest/assets/library/textures/birch_spray_atlas_normal.png",
+      "px": [
+       2048,
+       2304
+      ]
+     },
+     "birch_spray_atlas_opacity.png": {
+      "channels": 4,
+      "colorspace": "Non-Color",
+      "cycles_bytes_byte4": 18874368,
+      "path": "forest/assets/library/textures/birch_spray_atlas_opacity.png",
+      "px": [
+       2048,
+       2304
+      ]
+     }
+    },
+    "total_mb_byte4": 96.0
+   }
+  },
+  "birch_v02": {
+   "age_class": "mature",
+   "build_s": 11.93,
+   "collection": "SRC_TREE_birch_v02",
+   "collider_check_mesh": {
+    "collider_max_outside_m": 0.0003,
+    "collider_mean_overcoverage_m": 0.0069,
+    "trunk_band_vertices": 377
+   },
+   "colliders": [
+    {
+     "fromto": [
+      0.0,
+      0.0,
+      -0.10433,
+      0.00205,
+      -0.00643,
+      0.25
+     ],
+     "radius": 0.14943,
+     "role": "trunk_base",
+     "type": "capsule"
+    },
+    {
+     "fromto": [
+      0.00205,
+      -0.00643,
+      0.25,
+      0.00607,
+      -0.01979,
+      0.66667
+     ],
+     "radius": 0.12865,
+     "role": "trunk_band",
+     "type": "capsule"
+    },
+    {
+     "fromto": [
+      0.00607,
+      -0.01979,
+      0.66667,
+      0.01342,
+      -0.04002,
+      1.08333
+     ],
+     "radius": 0.11686,
+     "role": "trunk_band",
+     "type": "capsule"
+    },
+    {
+     "fromto": [
+      0.01342,
+      -0.04002,
+      1.08333,
+      0.0268,
+      -0.06778,
+      1.5
+     ],
+     "radius": 0.1134,
+     "role": "trunk_band",
+     "type": "capsule"
+    },
+    {
+     "fromto": [
+      0.0268,
+      -0.06778,
+      1.5,
+      0.15635,
+      -0.21188,
+      4.4
+     ],
+     "radius": 0.13895,
+     "role": "trunk",
+     "type": "capsule"
+    },
+    {
+     "fromto": [
+      0.15635,
+      -0.21188,
+      4.4,
+      0.1664,
+      -0.17495,
+      7.8
+     ],
+     "radius": 0.13042,
+     "role": "trunk",
+     "type": "capsule"
+    }
+   ],
+   "dimensions_mesh": {
+    "base_sink_m": 0.1043,
+    "dbh_m": 0.2241,
+    "height_m": 18.291,
+    "z_min_m": -0.107
+   },
+   "dimensions_stage_a": {
+    "base_sink_m": 0.1043,
+    "crown_base_m": 8.915,
+    "crown_diameter_m": 6.724,
+    "crown_radius_m": 3.362,
+    "dbh_m": 0.2245,
+    "first_live_branch_m": 7.851,
+    "height_m": 18.29,
+    "n_dead_stubs": 9,
+    "n_leaf_cards": 19000,
+    "n_stems": 7822,
+    "n_stems_by_level": {
+     "0": 1,
+     "1": 28,
+     "2": 448,
+     "3": 7345
+    }
+   },
+   "form": "single stem",
+   "generator_version": "c3a-1",
+   "id": "birch_v02",
+   "instance_collections": "instance SRC_TREE_<id>_LOD<k>, never the parent",
+   "latin": "Betula pendula",
+   "lod_bands_m": [
+    20.0,
+    45.0,
+    100.0
+   ],
+   "lods": {
+    "LOD0": {
+     "budget_tris": 180000,
+     "collection": "SRC_TREE_birch_v02_LOD0",
+     "foliage_cards": 19000,
+     "foliage_tris": 76000,
+     "tris": 106090,
+     "within_budget": true,
+     "wood_tris": 30090
+    },
+    "LOD1": {
+     "budget_tris": 50000,
+     "card_reduction": 3.0,
+     "card_scale": 1.645,
+     "collection": "SRC_TREE_birch_v02_LOD1",
+     "foliage_cards": 6335,
+     "tris": 28880,
+     "within_budget": true
+    },
+    "LOD2": {
+     "budget_tris": 10000,
+     "card_reduction": 6.0,
+     "card_scale": 2.274,
+     "collection": "SRC_TREE_birch_v02_LOD2",
+     "foliage_cards": 3154,
+     "tris": 6918,
+     "within_budget": true
+    },
+    "LOD3": {
+     "budget_tris": 64,
+     "collection": "SRC_TREE_birch_v02_LOD3",
+     "impostor": {
+      "bake": "Cycles 48 spp, uniform white sky, Standard view transform, LOD1 geometry",
+      "baked_from": "LOD0",
+      "center_z_m": 9.4188,
+      "ortho_scale_m": 19.4376,
+      "tiles": "6 vertical 384x768 + top 384x384 in a 2688x768 atlas",
+      "top_card_z_m": 10.974,
+      "top_scale_m": 7.7326,
+      "views_deg": [
+       0.0,
+       30.0,
+       60.0,
+       90.0,
+       120.0,
+       150.0
+      ]
+     },
+     "texture": "forest/assets/library/textures/impostors/birch_v02_impostor.png",
+     "tris": 14,
+     "within_budget": true
+    }
+   },
+   "materials": {
+    "bark": "SF_Bark_birch",
+    "foliage": "SF_Leaf_birch"
+   },
+   "obstructions_summary": {
+    "detail": "forest/exports/trees/birch_v02/tree.json#obstructions",
+    "n_substantial": 0,
+    "n_woody": 1
+   },
+   "sf_semantic_id": 20,
+   "skeleton_sha256": "13096f4ed670709da2c2903f21102638029b6dce5ce428cd5f990854cf1785bb",
+   "species": "birch",
+   "texture_memory": {
+    "images": {
+     "Bark001_2K-JPG_Color.jpg": {
+      "channels": 4,
+      "colorspace": "sRGB",
+      "cycles_bytes_byte4": 8388608,
+      "path": "forest/assets/downloads/ambientcg/Bark001/Bark001_2K-JPG_Color.jpg",
+      "px": [
+       1024,
+       2048
+      ]
+     },
+     "Bark001_2K-JPG_NormalGL.jpg": {
+      "channels": 4,
+      "colorspace": "Non-Color",
+      "cycles_bytes_byte4": 8388608,
+      "path": "forest/assets/downloads/ambientcg/Bark001/Bark001_2K-JPG_NormalGL.jpg",
+      "px": [
+       1024,
+       2048
+      ]
+     },
+     "Bark001_2K-JPG_Roughness.jpg": {
+      "channels": 4,
+      "colorspace": "Non-Color",
+      "cycles_bytes_byte4": 8388608,
+      "path": "forest/assets/downloads/ambientcg/Bark001/Bark001_2K-JPG_Roughness.jpg",
+      "px": [
+       1024,
+       2048
+      ]
+     },
+     "birch_spray_atlas_color.png": {
+      "channels": 4,
+      "colorspace": "sRGB",
+      "cycles_bytes_byte4": 18874368,
+      "path": "forest/assets/library/textures/birch_spray_atlas_color.png",
+      "px": [
+       2048,
+       2304
+      ]
+     },
+     "birch_spray_atlas_leafid.png": {
+      "channels": 4,
+      "colorspace": "Non-Color",
+      "cycles_bytes_byte4": 18874368,
+      "path": "forest/assets/library/textures/birch_spray_atlas_leafid.png",
+      "px": [
+       2048,
+       2304
+      ]
+     },
+     "birch_spray_atlas_normal.png": {
+      "channels": 4,
+      "colorspace": "Non-Color",
+      "cycles_bytes_byte4": 18874368,
+      "path": "forest/assets/library/textures/birch_spray_atlas_normal.png",
+      "px": [
+       2048,
+       2304
+      ]
+     },
+     "birch_spray_atlas_opacity.png": {
+      "channels": 4,
+      "colorspace": "Non-Color",
+      "cycles_bytes_byte4": 18874368,
+      "path": "forest/assets/library/textures/birch_spray_atlas_opacity.png",
+      "px": [
+       2048,
+       2304
+      ]
+     }
+    },
+    "total_mb_byte4": 96.0
+   }
+  },
+  "birch_v03": {
+   "age_class": "mature",
+   "build_s": 10.16,
+   "collection": "SRC_TREE_birch_v03",
+   "collider_check_mesh": {
+    "collider_max_outside_m": -0.0001,
+    "collider_mean_overcoverage_m": 0.0435,
+    "trunk_band_vertices": 574
+   },
+   "colliders": [
+    {
+     "fromto": [
+      0.0,
+      0.0,
+      -0.09964,
+      0.00528,
+      0.00502,
+      0.25
+     ],
+     "radius": 0.16624,
+     "role": "trunk_base",
+     "type": "capsule"
+    },
+    {
+     "fromto": [
+      0.00528,
+      0.00502,
+      0.25,
+      -0.00596,
+      0.00817,
+      0.66667
+     ],
+     "radius": 0.14385,
+     "role": "trunk_band",
+     "type": "capsule"
+    },
+    {
+     "fromto": [
+      -0.00596,
+      0.00817,
+      0.66667,
+      -0.05153,
+      0.00391,
+      1.08333
+     ],
+     "radius": 0.13054,
+     "role": "trunk_band",
+     "type": "capsule"
+    },
+    {
+     "fromto": [
+      -0.05153,
+      0.00391,
+      1.08333,
+      -0.11306,
+      -0.00028,
+      1.5
+     ],
+     "radius": 0.10764,
+     "role": "trunk_band",
+     "type": "capsule"
+    },
+    {
+     "fromto": [
+      -0.11306,
+      -0.00028,
+      1.5,
+      0.58379,
+      -0.13779,
+      5.1
+     ],
+     "radius": 0.28686,
+     "role": "trunk",
+     "type": "capsule"
+    },
+    {
+     "fromto": [
+      0.58379,
+      -0.13779,
+      5.1,
+      0.16981,
+      0.47132,
+      8.2
+     ],
+     "radius": 0.23957,
+     "role": "trunk",
+     "type": "capsule"
+    },
+    {
+     "fromto": [
+      0.16981,
+      0.47132,
+      8.2,
+      0.74959,
+      0.28939,
+      10.0
+     ],
+     "radius": 0.20849,
+     "role": "trunk",
+     "type": "capsule"
+    },
+    {
+     "fromto": [
+      -0.02972,
+      0.00631,
+      0.90036,
+      -0.41623,
+      -0.02049,
+      3.40036
+     ],
+     "radius": 0.12021,
+     "role": "trunk_fork",
+     "type": "capsule"
+    },
+    {
+     "fromto": [
+      -0.41623,
+      -0.02049,
+      3.40036,
+      -0.75193,
+      -0.1632,
+      6.80036
+     ],
+     "radius": 0.15767,
+     "role": "trunk_fork",
+     "type": "capsule"
+    },
+    {
+     "fromto": [
+      -0.75193,
+      -0.1632,
+      6.80036,
+      -1.11902,
+      -0.37339,
+      9.90036
+     ],
+     "radius": 0.12258,
+     "role": "trunk_fork",
+     "type": "capsule"
+    }
+   ],
+   "dimensions_mesh": {
+    "base_sink_m": 0.0996,
+    "dbh_m": 0.2011,
+    "height_m": 21.842,
+    "z_min_m": -0.103
+   },
+   "dimensions_stage_a": {
+    "base_sink_m": 0.0996,
+    "crown_base_m": 10.619,
+    "crown_diameter_m": 6.346,
+    "crown_radius_m": 3.173,
+    "dbh_m": 0.2051,
+    "first_live_branch_m": 10.018,
+    "height_m": 21.863,
+    "n_dead_stubs": 11,
+    "n_leaf_cards": 13188,
+    "n_stems": 3205,
+    "n_stems_by_level": {
+     "0": 2,
+     "1": 33,
+     "2": 351,
+     "3": 2819
+    }
+   },
+   "form": "twin stem",
+   "generator_version": "c3a-1",
+   "id": "birch_v03",
+   "instance_collections": "instance SRC_TREE_<id>_LOD<k>, never the parent",
+   "latin": "Betula pendula",
+   "lod_bands_m": [
+    20.0,
+    45.0,
+    100.0
+   ],
+   "lods": {
+    "LOD0": {
+     "budget_tris": 180000,
+     "collection": "SRC_TREE_birch_v03_LOD0",
+     "foliage_cards": 13188,
+     "foliage_tris": 52752,
+     "tris": 85906,
+     "within_budget": true,
+     "wood_tris": 33154
+    },
+    "LOD1": {
+     "budget_tris": 50000,
+     "card_reduction": 3.0,
+     "card_scale": 1.645,
+     "collection": "SRC_TREE_birch_v03_LOD1",
+     "foliage_cards": 4398,
+     "tris": 22308,
+     "within_budget": true
+    },
+    "LOD2": {
+     "budget_tris": 10000,
+     "card_reduction": 6.0,
+     "card_scale": 2.296,
+     "collection": "SRC_TREE_birch_v03_LOD2",
+     "foliage_cards": 2211,
+     "tris": 5610,
+     "within_budget": true
+    },
+    "LOD3": {
+     "budget_tris": 64,
+     "collection": "SRC_TREE_birch_v03_LOD3",
+     "impostor": {
+      "bake": "Cycles 48 spp, uniform white sky, Standard view transform, LOD1 geometry",
+      "baked_from": "LOD0",
+      "center_z_m": 11.2768,
+      "ortho_scale_m": 23.1535,
+      "tiles": "6 vertical 384x768 + top 384x384 in a 2688x768 atlas",
+      "top_card_z_m": 13.118,
+      "top_scale_m": 7.2979,
+      "views_deg": [
+       0.0,
+       30.0,
+       60.0,
+       90.0,
+       120.0,
+       150.0
+      ]
+     },
+     "texture": "forest/assets/library/textures/impostors/birch_v03_impostor.png",
+     "tris": 14,
+     "within_budget": true
+    }
+   },
+   "materials": {
+    "bark": "SF_Bark_birch",
+    "foliage": "SF_Leaf_birch"
+   },
+   "obstructions_summary": {
+    "detail": "forest/exports/trees/birch_v03/tree.json#obstructions",
+    "n_substantial": 0,
+    "n_woody": 1
+   },
+   "sf_semantic_id": 20,
+   "skeleton_sha256": "134a91ba81c4912f02d6c2c951c844e266966593804b53f34c60e4aade5d02a4",
+   "species": "birch",
+   "texture_memory": {
+    "images": {
+     "Bark001_2K-JPG_Color.jpg": {
+      "channels": 4,
+      "colorspace": "sRGB",
+      "cycles_bytes_byte4": 8388608,
+      "path": "forest/assets/downloads/ambientcg/Bark001/Bark001_2K-JPG_Color.jpg",
+      "px": [
+       1024,
+       2048
+      ]
+     },
+     "Bark001_2K-JPG_NormalGL.jpg": {
+      "channels": 4,
+      "colorspace": "Non-Color",
+      "cycles_bytes_byte4": 8388608,
+      "path": "forest/assets/downloads/ambientcg/Bark001/Bark001_2K-JPG_NormalGL.jpg",
+      "px": [
+       1024,
+       2048
+      ]
+     },
+     "Bark001_2K-JPG_Roughness.jpg": {
+      "channels": 4,
+      "colorspace": "Non-Color",
+      "cycles_bytes_byte4": 8388608,
+      "path": "forest/assets/downloads/ambientcg/Bark001/Bark001_2K-JPG_Roughness.jpg",
+      "px": [
+       1024,
+       2048
+      ]
+     },
+     "birch_spray_atlas_color.png": {
+      "channels": 4,
+      "colorspace": "sRGB",
+      "cycles_bytes_byte4": 18874368,
+      "path": "forest/assets/library/textures/birch_spray_atlas_color.png",
+      "px": [
+       2048,
+       2304
+      ]
+     },
+     "birch_spray_atlas_leafid.png": {
+      "channels": 4,
+      "colorspace": "Non-Color",
+      "cycles_bytes_byte4": 18874368,
+      "path": "forest/assets/library/textures/birch_spray_atlas_leafid.png",
+      "px": [
+       2048,
+       2304
+      ]
+     },
+     "birch_spray_atlas_normal.png": {
+      "channels": 4,
+      "colorspace": "Non-Color",
+      "cycles_bytes_byte4": 18874368,
+      "path": "forest/assets/library/textures/birch_spray_atlas_normal.png",
+      "px": [
+       2048,
+       2304
+      ]
+     },
+     "birch_spray_atlas_opacity.png": {
+      "channels": 4,
+      "colorspace": "Non-Color",
+      "cycles_bytes_byte4": 18874368,
+      "path": "forest/assets/library/textures/birch_spray_atlas_opacity.png",
+      "px": [
+       2048,
+       2304
+      ]
+     }
+    },
+    "total_mb_byte4": 96.0
+   }
+  },
+  "birch_v04": {
+   "age_class": "mature",
+   "build_s": 11.22,
+   "collection": "SRC_TREE_birch_v04",
+   "collider_check_mesh": {
+    "collider_max_outside_m": 0.0003,
+    "collider_mean_overcoverage_m": 0.0073,
+    "trunk_band_vertices": 392
+   },
+   "colliders": [
+    {
+     "fromto": [
+      0.0,
+      0.0,
+      -0.09989,
+      -0.00536,
+      0.00131,
+      0.25
+     ],
+     "radius": 0.13646,
+     "role": "trunk_base",
+     "type": "capsule"
+    },
+    {
+     "fromto": [
+      -0.00536,
+      0.00131,
+      0.25,
+      -0.02223,
+      0.00025,
+      0.66667
+     ],
+     "radius": 0.11764,
+     "role": "trunk_band",
+     "type": "capsule"
+    },
+    {
+     "fromto": [
+      -0.02223,
+      0.00025,
+      0.66667,
+      -0.04538,
+      -0.00489,
+      1.08333
+     ],
+     "radius": 0.10697,
+     "role": "trunk_band",
+     "type": "capsule"
+    },
+    {
+     "fromto": [
+      -0.04538,
+      -0.00489,
+      1.08333,
+      -0.05581,
+      -0.01015,
+      1.5
+     ],
+     "radius": 0.10548,
+     "role": "trunk_band",
+     "type": "capsule"
+    },
+    {
+     "fromto": [
+      -0.05581,
+      -0.01015,
+      1.5,
+      -0.00411,
+      -0.03586,
+      3.6
+     ],
+     "radius": 0.13787,
+     "role": "trunk",
+     "type": "capsule"
+    },
+    {
+     "fromto": [
+      -0.00411,
+      -0.03586,
+      3.6,
+      -0.03762,
+      0.15024,
+      6.4
+     ],
+     "radius": 0.16102,
+     "role": "trunk",
+     "type": "capsule"
+    },
+    {
+     "fromto": [
+      -0.03762,
+      0.15024,
+      6.4,
+      -0.17356,
+      -0.01271,
+      9.5
+     ],
+     "radius": 0.19177,
+     "role": "trunk",
+     "type": "capsule"
+    }
+   ],
+   "dimensions_mesh": {
+    "base_sink_m": 0.0999,
+    "dbh_m": 0.2059,
+    "height_m": 22.029,
+    "z_min_m": -0.101
+   },
+   "dimensions_stage_a": {
+    "base_sink_m": 0.0999,
+    "crown_base_m": 11.263,
+    "crown_diameter_m": 6.548,
+    "crown_radius_m": 3.274,
+    "dbh_m": 0.2061,
+    "first_live_branch_m": 9.505,
+    "height_m": 22.029,
+    "n_dead_stubs": 11,
+    "n_leaf_cards": 19000,
+    "n_stems": 7512,
+    "n_stems_by_level": {
+     "0": 1,
+     "1": 34,
+     "2": 475,
+     "3": 7002
+    }
+   },
+   "form": "single stem",
+   "generator_version": "c3a-1",
+   "id": "birch_v04",
+   "instance_collections": "instance SRC_TREE_<id>_LOD<k>, never the parent",
+   "latin": "Betula pendula",
+   "lod_bands_m": [
+    20.0,
+    45.0,
+    100.0
+   ],
+   "lods": {
+    "LOD0": {
+     "budget_tris": 180000,
+     "collection": "SRC_TREE_birch_v04_LOD0",
+     "foliage_cards": 19000,
+     "foliage_tris": 76000,
+     "tris": 107370,
+     "within_budget": true,
+     "wood_tris": 31370
+    },
+    "LOD1": {
+     "budget_tris": 50000,
+     "card_reduction": 3.0,
+     "card_scale": 1.645,
+     "collection": "SRC_TREE_birch_v04_LOD1",
+     "foliage_cards": 6335,
+     "tris": 29192,
+     "within_budget": true
+    },
+    "LOD2": {
+     "budget_tris": 10000,
+     "card_reduction": 6.0,
+     "card_scale": 2.267,
+     "collection": "SRC_TREE_birch_v04_LOD2",
+     "foliage_cards": 3187,
+     "tris": 6954,
+     "within_budget": true
+    },
+    "LOD3": {
+     "budget_tris": 64,
+     "collection": "SRC_TREE_birch_v04_LOD3",
+     "impostor": {
+      "bake": "Cycles 48 spp, uniform white sky, Standard view transform, LOD1 geometry",
+      "baked_from": "LOD0",
+      "center_z_m": 11.3631,
+      "ortho_scale_m": 23.3262,
+      "tiles": "6 vertical 384x768 + top 384x384 in a 2688x768 atlas",
+      "top_card_z_m": 13.217,
+      "top_scale_m": 7.5302,
+      "views_deg": [
+       0.0,
+       30.0,
+       60.0,
+       90.0,
+       120.0,
+       150.0
+      ]
+     },
+     "texture": "forest/assets/library/textures/impostors/birch_v04_impostor.png",
+     "tris": 14,
+     "within_budget": true
+    }
+   },
+   "materials": {
+    "bark": "SF_Bark_birch",
+    "foliage": "SF_Leaf_birch"
+   },
+   "obstructions_summary": {
+    "detail": "forest/exports/trees/birch_v04/tree.json#obstructions",
+    "n_substantial": 1,
+    "n_woody": 1
+   },
+   "sf_semantic_id": 20,
+   "skeleton_sha256": "2c81b3da03e4c52b305fc5871ad165075c03d2642c120eedf75df1414f14c510",
+   "species": "birch",
+   "texture_memory": {
+    "images": {
+     "Bark001_2K-JPG_Color.jpg": {
+      "channels": 4,
+      "colorspace": "sRGB",
+      "cycles_bytes_byte4": 8388608,
+      "path": "forest/assets/downloads/ambientcg/Bark001/Bark001_2K-JPG_Color.jpg",
+      "px": [
+       1024,
+       2048
+      ]
+     },
+     "Bark001_2K-JPG_NormalGL.jpg": {
+      "channels": 4,
+      "colorspace": "Non-Color",
+      "cycles_bytes_byte4": 8388608,
+      "path": "forest/assets/downloads/ambientcg/Bark001/Bark001_2K-JPG_NormalGL.jpg",
+      "px": [
+       1024,
+       2048
+      ]
+     },
+     "Bark001_2K-JPG_Roughness.jpg": {
+      "channels": 4,
+      "colorspace": "Non-Color",
+      "cycles_bytes_byte4": 8388608,
+      "path": "forest/assets/downloads/ambientcg/Bark001/Bark001_2K-JPG_Roughness.jpg",
+      "px": [
+       1024,
+       2048
+      ]
+     },
+     "birch_spray_atlas_color.png": {
+      "channels": 4,
+      "colorspace": "sRGB",
+      "cycles_bytes_byte4": 18874368,
+      "path": "forest/assets/library/textures/birch_spray_atlas_color.png",
+      "px": [
+       2048,
+       2304
+      ]
+     },
+     "birch_spray_atlas_leafid.png": {
+      "channels": 4,
+      "colorspace": "Non-Color",
+      "cycles_bytes_byte4": 18874368,
+      "path": "forest/assets/library/textures/birch_spray_atlas_leafid.png",
+      "px": [
+       2048,
+       2304
+      ]
+     },
+     "birch_spray_atlas_normal.png": {
+      "channels": 4,
+      "colorspace": "Non-Color",
+      "cycles_bytes_byte4": 18874368,
+      "path": "forest/assets/library/textures/birch_spray_atlas_normal.png",
+      "px": [
+       2048,
+       2304
+      ]
+     },
+     "birch_spray_atlas_opacity.png": {
+      "channels": 4,
+      "colorspace": "Non-Color",
+      "cycles_bytes_byte4": 18874368,
+      "path": "forest/assets/library/textures/birch_spray_atlas_opacity.png",
+      "px": [
+       2048,
+       2304
+      ]
+     }
+    },
+    "total_mb_byte4": 96.0
+   }
+  },
+  "birch_v11": {
+   "age_class": "young",
+   "build_s": 11.29,
+   "collection": "SRC_TREE_birch_v11",
+   "collider_check_mesh": {
+    "collider_max_outside_m": 0.0001,
+    "collider_mean_overcoverage_m": 0.0014,
+    "trunk_band_vertices": 182
+   },
+   "colliders": [
+    {
+     "fromto": [
+      0.0,
+      0.0,
+      -0.06294,
+      -0.00189,
+      0.0148,
+      0.25
+     ],
+     "radius": 0.03665,
+     "role": "trunk_base",
+     "type": "capsule"
+    },
+    {
+     "fromto": [
+      -0.00189,
+      0.0148,
+      0.25,
+      -0.00253,
+      0.03796,
+      0.66667
+     ],
+     "radius": 0.03151,
+     "role": "trunk_band",
+     "type": "capsule"
+    },
+    {
+     "fromto": [
+      -0.00253,
+      0.03796,
+      0.66667,
+      -0.00129,
+      0.05853,
+      1.08333
+     ],
+     "radius": 0.02832,
+     "role": "trunk_band",
+     "type": "capsule"
+    },
+    {
+     "fromto": [
+      -0.00129,
+      0.05853,
+      1.08333,
+      -0.00399,
+      0.07809,
+      1.5
+     ],
+     "radius": 0.02758,
+     "role": "trunk_band",
+     "type": "capsule"
+    },
+    {
+     "fromto": [
+      -0.00399,
+      0.07809,
+      1.5,
+      -0.0859,
+      0.16547,
+      3.0
+     ],
+     "radius": 0.0422,
+     "role": "trunk",
+     "type": "capsule"
+    }
+   ],
+   "dimensions_mesh": {
+    "base_sink_m": 0.0629,
+    "dbh_m": 0.0531,
+    "height_m": 7.443,
+    "z_min_m": -0.065
+   },
+   "dimensions_stage_a": {
+    "base_sink_m": 0.0629,
+    "crown_base_m": 2.725,
+    "crown_diameter_m": 4.131,
+    "crown_radius_m": 2.066,
+    "dbh_m": 0.0534,
+    "first_live_branch_m": 2.128,
+    "height_m": 7.476,
+    "n_dead_stubs": 2,
+    "n_leaf_cards": 3459,
+    "n_stems": 1180,
+    "n_stems_by_level": {
+     "0": 1,
+     "1": 16,
+     "2": 145,
+     "3": 1018
+    }
+   },
+   "form": "single stem",
+   "generator_version": "c3a-1",
+   "id": "birch_v11",
+   "instance_collections": "instance SRC_TREE_<id>_LOD<k>, never the parent",
+   "latin": "Betula pendula",
+   "lod_bands_m": [
+    20.0,
+    45.0,
+    100.0
+   ],
+   "lods": {
+    "LOD0": {
+     "budget_tris": 180000,
+     "collection": "SRC_TREE_birch_v11_LOD0",
+     "foliage_cards": 3459,
+     "foliage_tris": 13836,
+     "tris": 16588,
+     "within_budget": true,
+     "wood_tris": 2752
+    },
+    "LOD1": {
+     "budget_tris": 50000,
+     "card_reduction": 3.0,
+     "card_scale": 1.645,
+     "collection": "SRC_TREE_birch_v11_LOD1",
+     "foliage_cards": 1155,
+     "tris": 5172,
+     "within_budget": true
+    },
+    "LOD2": {
+     "budget_tris": 10000,
+     "card_reduction": 6.0,
+     "card_scale": 2.254,
+     "collection": "SRC_TREE_birch_v11_LOD2",
+     "foliage_cards": 574,
+     "tris": 1340,
+     "within_budget": true
+    },
+    "LOD3": {
+     "budget_tris": 64,
+     "collection": "SRC_TREE_birch_v11_LOD3",
+     "impostor": {
+      "bake": "Cycles 48 spp, uniform white sky, Standard view transform, LOD1 geometry",
+      "baked_from": "LOD0",
+      "center_z_m": 3.9962,
+      "ortho_scale_m": 8.5925,
+      "tiles": "6 vertical 384x768 + top 384x384 in a 2688x768 atlas",
+      "top_card_z_m": 4.486,
+      "top_scale_m": 4.7507,
+      "views_deg": [
+       0.0,
+       30.0,
+       60.0,
+       90.0,
+       120.0,
+       150.0
+      ]
+     },
+     "texture": "forest/assets/library/textures/impostors/birch_v11_impostor.png",
+     "tris": 14,
+     "within_budget": true
+    }
+   },
+   "materials": {
+    "bark": "SF_Bark_birch",
+    "foliage": "SF_Leaf_birch"
+   },
+   "obstructions_summary": {
+    "detail": "forest/exports/trees/birch_v11/tree.json#obstructions",
+    "n_substantial": 0,
+    "n_woody": 0
+   },
+   "sf_semantic_id": 20,
+   "skeleton_sha256": "7c682d1e89b41c879e4c81077cdfb7681bf81ac18b27921ae17113166f7157a2",
+   "species": "birch",
+   "texture_memory": {
+    "images": {
+     "Bark001_2K-JPG_Color.jpg": {
+      "channels": 4,
+      "colorspace": "sRGB",
+      "cycles_bytes_byte4": 8388608,
+      "path": "forest/assets/downloads/ambientcg/Bark001/Bark001_2K-JPG_Color.jpg",
+      "px": [
+       1024,
+       2048
+      ]
+     },
+     "Bark001_2K-JPG_NormalGL.jpg": {
+      "channels": 4,
+      "colorspace": "Non-Color",
+      "cycles_bytes_byte4": 8388608,
+      "path": "forest/assets/downloads/ambientcg/Bark001/Bark001_2K-JPG_NormalGL.jpg",
+      "px": [
+       1024,
+       2048
+      ]
+     },
+     "Bark001_2K-JPG_Roughness.jpg": {
+      "channels": 4,
+      "colorspace": "Non-Color",
+      "cycles_bytes_byte4": 8388608,
+      "path": "forest/assets/downloads/ambientcg/Bark001/Bark001_2K-JPG_Roughness.jpg",
+      "px": [
+       1024,
+       2048
+      ]
+     },
+     "birch_spray_atlas_color.png": {
+      "channels": 4,
+      "colorspace": "sRGB",
+      "cycles_bytes_byte4": 18874368,
+      "path": "forest/assets/library/textures/birch_spray_atlas_color.png",
+      "px": [
+       2048,
+       2304
+      ]
+     },
+     "birch_spray_atlas_leafid.png": {
+      "channels": 4,
+      "colorspace": "Non-Color",
+      "cycles_bytes_byte4": 18874368,
+      "path": "forest/assets/library/textures/birch_spray_atlas_leafid.png",
+      "px": [
+       2048,
+       2304
+      ]
+     },
+     "birch_spray_atlas_normal.png": {
+      "channels": 4,
+      "colorspace": "Non-Color",
+      "cycles_bytes_byte4": 18874368,
+      "path": "forest/assets/library/textures/birch_spray_atlas_normal.png",
+      "px": [
+       2048,
+       2304
+      ]
+     },
+     "birch_spray_atlas_opacity.png": {
+      "channels": 4,
+      "colorspace": "Non-Color",
+      "cycles_bytes_byte4": 18874368,
+      "path": "forest/assets/library/textures/birch_spray_atlas_opacity.png",
+      "px": [
+       2048,
+       2304
+      ]
+     }
+    },
+    "total_mb_byte4": 96.0
+   }
+  },
+  "spruce_v01": {
+   "age_class": "mature",
+   "build_s": 14.32,
+   "collection": "SRC_TREE_spruce_v01",
+   "collider_check_mesh": {
+    "collider_max_outside_m": -0.0001,
+    "collider_mean_overcoverage_m": 0.0086,
+    "trunk_band_vertices": 377
+   },
+   "colliders": [
+    {
+     "fromto": [
+      0.0,
+      0.0,
+      -0.12394,
+      -0.0006,
+      3e-05,
+      0.25
+     ],
+     "radius": 0.19965,
+     "role": "trunk_base",
+     "type": "capsule"
+    },
+    {
+     "fromto": [
+      -0.0006,
+      3e-05,
+      0.25,
+      -0.00103,
+      -0.00144,
+      0.66667
+     ],
+     "radius": 0.17351,
+     "role": "trunk_band",
+     "type": "capsule"
+    },
+    {
+     "fromto": [
+      -0.00103,
+      -0.00144,
+      0.66667,
+      0.0008,
+      -0.00532,
+      1.08333
+     ],
+     "radius": 0.15703,
+     "role": "trunk_band",
+     "type": "capsule"
+    },
+    {
+     "fromto": [
+      0.0008,
+      -0.00532,
+      1.08333,
+      0.00606,
+      -0.00968,
+      1.5
+     ],
+     "radius": 0.15143,
+     "role": "trunk_band",
+     "type": "capsule"
+    },
+    {
+     "fromto": [
+      0.00606,
+      -0.00968,
+      1.5,
+      -0.00094,
+      0.00892,
+      6.1
+     ],
+     "radius": 0.17093,
+     "role": "trunk",
+     "type": "capsule"
+    }
+   ],
+   "dimensions_mesh": {
+    "base_sink_m": 0.1239,
+    "dbh_m": 0.3001,
+    "height_m": 26.398,
+    "z_min_m": -0.124
+   },
+   "dimensions_stage_a": {
+    "base_sink_m": 0.1239,
+    "crown_base_m": 5.225,
+    "crown_diameter_m": 5.718,
+    "crown_radius_m": 2.859,
+    "dbh_m": 0.3001,
+    "first_live_branch_m": 6.167,
+    "height_m": 26.398,
+    "n_dead_stubs": 17,
+    "n_shoot_cards": 31911,
+    "n_stems": 16638,
+    "n_stems_by_level": {
+     "0": 1,
+     "1": 244,
+     "2": 8378,
+     "3": 8015
+    }
+   },
+   "form": "single stem",
+   "generator_version": "c3a-1",
+   "id": "spruce_v01",
+   "instance_collections": "instance SRC_TREE_<id>_LOD<k>, never the parent",
+   "latin": "Picea abies",
+   "lod_bands_m": [
+    20.0,
+    45.0,
+    100.0
+   ],
+   "lods": {
+    "LOD0": {
+     "budget_tris": 220000,
+     "collection": "SRC_TREE_spruce_v01_LOD0",
+     "foliage_cards": 63822,
+     "foliage_tris": 127644,
+     "tris": 165544,
+     "within_budget": true,
+     "wood_tris": 37900
+    },
+    "LOD1": {
+     "budget_tris": 50000,
+     "card_reduction": 3.4,
+     "card_scale": 1.752,
+     "collection": "SRC_TREE_spruce_v01_LOD1",
+     "foliage_cards": 18774,
+     "tris": 45672,
+     "within_budget": true
+    },
+    "LOD2": {
+     "budget_tris": 10000,
+     "card_reduction": 14.0,
+     "card_scale": 3.133,
+     "collection": "SRC_TREE_spruce_v01_LOD2",
+     "foliage_cards": 4552,
+     "tris": 9824,
+     "within_budget": true
+    },
+    "LOD3": {
+     "budget_tris": 64,
+     "collection": "SRC_TREE_spruce_v01_LOD3",
+     "impostor": {
+      "bake": "Cycles 48 spp, uniform white sky, Standard view transform, LOD1 geometry",
+      "baked_from": "LOD0",
+      "center_z_m": 13.635,
+      "ortho_scale_m": 27.8699,
+      "tiles": "6 vertical 384x768 + top 384x384 in a 2688x768 atlas",
+      "top_card_z_m": 15.839,
+      "top_scale_m": 6.5757,
+      "views_deg": [
+       0.0,
+       30.0,
+       60.0,
+       90.0,
+       120.0,
+       150.0
+      ]
+     },
+     "texture": "forest/assets/library/textures/impostors/spruce_v01_impostor.png",
+     "tris": 14,
+     "within_budget": true
+    }
+   },
+   "materials": {
+    "bark": "SF_Bark_spruce",
+    "foliage": "SF_Shoot_spruce"
+   },
+   "obstructions_summary": {
+    "detail": "forest/exports/trees/spruce_v01/tree.json#obstructions",
+    "n_substantial": 2,
+    "n_woody": 3
+   },
+   "sf_semantic_id": 22,
+   "skeleton_sha256": "219afaf04a0b6b24cf1044a82517cdb5ee182b8feb8584acd36e1a848f732f28",
+   "species": "spruce",
+   "texture_memory": {
+    "images": {
+     "pine_bark_diff_2k.jpg": {
+      "channels": 4,
+      "colorspace": "sRGB",
+      "cycles_bytes_byte4": 16777216,
+      "path": "forest/assets/downloads/poly_haven/pine_bark/pine_bark_diff_2k.jpg",
+      "px": [
+       2048,
+       2048
+      ]
+     },
+     "pine_bark_nor_gl_2k.jpg": {
+      "channels": 4,
+      "colorspace": "Non-Color",
+      "cycles_bytes_byte4": 16777216,
+      "path": "forest/assets/downloads/poly_haven/pine_bark/pine_bark_nor_gl_2k.jpg",
+      "px": [
+       2048,
+       2048
+      ]
+     },
+     "pine_bark_rough_2k.jpg": {
+      "channels": 4,
+      "colorspace": "Non-Color",
+      "cycles_bytes_byte4": 16777216,
+      "path": "forest/assets/downloads/poly_haven/pine_bark/pine_bark_rough_2k.jpg",
+      "px": [
+       2048,
+       2048
+      ]
+     },
+     "spruce_shoot_atlas_color.png": {
+      "channels": 4,
+      "colorspace": "sRGB",
+      "cycles_bytes_byte4": 7749632,
+      "path": "forest/assets/library/textures/spruce_shoot_atlas_color.png",
+      "px": [
+       1024,
+       1892
+      ]
+     },
+     "spruce_shoot_atlas_opacity.png": {
+      "channels": 4,
+      "colorspace": "Non-Color",
+      "cycles_bytes_byte4": 7749632,
+      "path": "forest/assets/library/textures/spruce_shoot_atlas_opacity.png",
+      "px": [
+       1024,
+       1892
+      ]
+     }
+    },
+    "total_mb_byte4": 62.8
+   }
+  },
+  "spruce_v02": {
+   "age_class": "mature",
+   "build_s": 12.76,
+   "collection": "SRC_TREE_spruce_v02",
+   "collider_check_mesh": {
+    "collider_max_outside_m": -0.0001,
+    "collider_mean_overcoverage_m": 0.0111,
+    "trunk_band_vertices": 377
+   },
+   "colliders": [
+    {
+     "fromto": [
+      0.0,
+      0.0,
+      -0.14947,
+      -0.00079,
+      -0.0012,
+      0.25
+     ],
+     "radius": 0.26877,
+     "role": "trunk_base",
+     "type": "capsule"
+    },
+    {
+     "fromto": [
+      -0.00079,
+      -0.0012,
+      0.25,
+      -0.00213,
+      -0.00352,
+      0.66667
+     ],
+     "radius": 0.23364,
+     "role": "trunk_band",
+     "type": "capsule"
+    },
+    {
+     "fromto": [
+      -0.00213,
+      -0.00352,
+      0.66667,
+      -0.00386,
+      -0.00598,
+      1.08333
+     ],
+     "radius": 0.21137,
+     "role": "trunk_band",
+     "type": "capsule"
+    },
+    {
+     "fromto": [
+      -0.00386,
+      -0.00598,
+      1.08333,
+      -0.00651,
+      -0.00764,
+      1.5
+     ],
+     "radius": 0.20371,
+     "role": "trunk_band",
+     "type": "capsule"
+    },
+    {
+     "fromto": [
+      -0.00651,
+      -0.00764,
+      1.5,
+      -0.01266,
+      -0.01456,
+      6.2
+     ],
+     "radius": 0.2105,
+     "role": "trunk",
+     "type": "capsule"
+    }
+   ],
+   "dimensions_mesh": {
+    "base_sink_m": 0.1495,
+    "dbh_m": 0.4034,
+    "height_m": 25.461,
+    "z_min_m": -0.15
+   },
+   "dimensions_stage_a": {
+    "base_sink_m": 0.1495,
+    "crown_base_m": 5.75,
+    "crown_diameter_m": 4.754,
+    "crown_radius_m": 2.377,
+    "dbh_m": 0.4037,
+    "first_live_branch_m": 6.261,
+    "height_m": 25.452,
+    "n_dead_stubs": 17,
+    "n_shoot_cards": 22025,
+    "n_stems": 12117,
+    "n_stems_by_level": {
+     "0": 1,
+     "1": 231,
+     "2": 6556,
+     "3": 5329
+    }
+   },
+   "form": "single stem",
+   "generator_version": "c3a-1",
+   "id": "spruce_v02",
+   "instance_collections": "instance SRC_TREE_<id>_LOD<k>, never the parent",
+   "latin": "Picea abies",
+   "lod_bands_m": [
+    20.0,
+    45.0,
+    100.0
+   ],
+   "lods": {
+    "LOD0": {
+     "budget_tris": 220000,
+     "collection": "SRC_TREE_spruce_v02_LOD0",
+     "foliage_cards": 44050,
+     "foliage_tris": 88100,
+     "tris": 125262,
+     "within_budget": true,
+     "wood_tris": 37162
+    },
+    "LOD1": {
+     "budget_tris": 50000,
+     "card_reduction": 3.4,
+     "card_scale": 1.752,
+     "collection": "SRC_TREE_spruce_v02_LOD1",
+     "foliage_cards": 12956,
+     "tris": 34300,
+     "within_budget": true
+    },
+    "LOD2": {
+     "budget_tris": 10000,
+     "card_reduction": 14.0,
+     "card_scale": 3.154,
+     "collection": "SRC_TREE_spruce_v02_LOD2",
+     "foliage_cards": 3168,
+     "tris": 7024,
+     "within_budget": true
+    },
+    "LOD3": {
+     "budget_tris": 64,
+     "collection": "SRC_TREE_spruce_v02_LOD3",
+     "impostor": {
+      "bake": "Cycles 48 spp, uniform white sky, Standard view transform, LOD1 geometry",
+      "baked_from": "LOD0",
+      "center_z_m": 13.143,
+      "ortho_scale_m": 26.8861,
+      "tiles": "6 vertical 384x768 + top 384x384 in a 2688x768 atlas",
+      "top_card_z_m": 15.271,
+      "top_scale_m": 5.4671,
+      "views_deg": [
+       0.0,
+       30.0,
+       60.0,
+       90.0,
+       120.0,
+       150.0
+      ]
+     },
+     "texture": "forest/assets/library/textures/impostors/spruce_v02_impostor.png",
+     "tris": 14,
+     "within_budget": true
+    }
+   },
+   "materials": {
+    "bark": "SF_Bark_spruce",
+    "foliage": "SF_Shoot_spruce"
+   },
+   "obstructions_summary": {
+    "detail": "forest/exports/trees/spruce_v02/tree.json#obstructions",
+    "n_substantial": 1,
+    "n_woody": 3
+   },
+   "sf_semantic_id": 22,
+   "skeleton_sha256": "edbc61bfd312a75ecc3e9ce6756f184df7204256f7288dcf828f40c5cfb7781a",
+   "species": "spruce",
+   "texture_memory": {
+    "images": {
+     "pine_bark_diff_2k.jpg": {
+      "channels": 4,
+      "colorspace": "sRGB",
+      "cycles_bytes_byte4": 16777216,
+      "path": "forest/assets/downloads/poly_haven/pine_bark/pine_bark_diff_2k.jpg",
+      "px": [
+       2048,
+       2048
+      ]
+     },
+     "pine_bark_nor_gl_2k.jpg": {
+      "channels": 4,
+      "colorspace": "Non-Color",
+      "cycles_bytes_byte4": 16777216,
+      "path": "forest/assets/downloads/poly_haven/pine_bark/pine_bark_nor_gl_2k.jpg",
+      "px": [
+       2048,
+       2048
+      ]
+     },
+     "pine_bark_rough_2k.jpg": {
+      "channels": 4,
+      "colorspace": "Non-Color",
+      "cycles_bytes_byte4": 16777216,
+      "path": "forest/assets/downloads/poly_haven/pine_bark/pine_bark_rough_2k.jpg",
+      "px": [
+       2048,
+       2048
+      ]
+     },
+     "spruce_shoot_atlas_color.png": {
+      "channels": 4,
+      "colorspace": "sRGB",
+      "cycles_bytes_byte4": 7749632,
+      "path": "forest/assets/library/textures/spruce_shoot_atlas_color.png",
+      "px": [
+       1024,
+       1892
+      ]
+     },
+     "spruce_shoot_atlas_opacity.png": {
+      "channels": 4,
+      "colorspace": "Non-Color",
+      "cycles_bytes_byte4": 7749632,
+      "path": "forest/assets/library/textures/spruce_shoot_atlas_opacity.png",
+      "px": [
+       1024,
+       1892
+      ]
+     }
+    },
+    "total_mb_byte4": 62.8
+   }
+  },
+  "spruce_v03": {
+   "age_class": "mature",
+   "build_s": 11.36,
+   "collection": "SRC_TREE_spruce_v03",
+   "collider_check_mesh": {
+    "collider_max_outside_m": -0.0002,
+    "collider_mean_overcoverage_m": 0.009,
+    "trunk_band_vertices": 377
+   },
+   "colliders": [
+    {
+     "fromto": [
+      0.0,
+      0.0,
+      -0.13668,
+      -0.00387,
+      0.00144,
+      0.25
+     ],
+     "radius": 0.23459,
+     "role": "trunk_base",
+     "type": "capsule"
+    },
+    {
+     "fromto": [
+      -0.00387,
+      0.00144,
+      0.25,
+      -0.00952,
+      0.00323,
+      0.66667
+     ],
+     "radius": 0.20371,
+     "role": "trunk_band",
+     "type": "capsule"
+    },
+    {
+     "fromto": [
+      -0.00952,
+      0.00323,
+      0.66667,
+      -0.01369,
+      0.00373,
+      1.08333
+     ],
+     "radius": 0.18422,
+     "role": "trunk_band",
+     "type": "capsule"
+    },
+    {
+     "fromto": [
+      -0.01369,
+      0.00373,
+      1.08333,
+      -0.01683,
+      0.00294,
+      1.5
+     ],
+     "radius": 0.17752,
+     "role": "trunk_band",
+     "type": "capsule"
+    },
+    {
+     "fromto": [
+      -0.01683,
+      0.00294,
+      1.5,
+      -0.13582,
+      0.0531,
+      7.9
+     ],
+     "radius": 0.18788,
+     "role": "trunk",
+     "type": "capsule"
+    }
+   ],
+   "dimensions_mesh": {
+    "base_sink_m": 0.1367,
+    "dbh_m": 0.348,
+    "height_m": 24.422,
+    "z_min_m": -0.139
+   },
+   "dimensions_stage_a": {
+    "base_sink_m": 0.1367,
+    "crown_base_m": 7.437,
+    "crown_diameter_m": 4.013,
+    "crown_radius_m": 2.007,
+    "dbh_m": 0.3518,
+    "first_live_branch_m": 7.907,
+    "height_m": 24.392,
+    "n_dead_stubs": 22,
+    "n_shoot_cards": 11644,
+    "n_stems": 7296,
+    "n_stems_by_level": {
+     "0": 1,
+     "1": 204,
+     "2": 4317,
+     "3": 2774
+    }
+   },
+   "form": "suppressed",
+   "generator_version": "c3a-1",
+   "id": "spruce_v03",
+   "instance_collections": "instance SRC_TREE_<id>_LOD<k>, never the parent",
+   "latin": "Picea abies",
+   "lod_bands_m": [
+    20.0,
+    45.0,
+    100.0
+   ],
+   "lods": {
+    "LOD0": {
+     "budget_tris": 220000,
+     "collection": "SRC_TREE_spruce_v03_LOD0",
+     "foliage_cards": 23288,
+     "foliage_tris": 46576,
+     "tris": 75346,
+     "within_budget": true,
+     "wood_tris": 28770
+    },
+    "LOD1": {
+     "budget_tris": 50000,
+     "card_reduction": 3.4,
+     "card_scale": 1.752,
+     "collection": "SRC_TREE_spruce_v03_LOD1",
+     "foliage_cards": 6852,
+     "tris": 19800,
+     "within_budget": true
+    },
+    "LOD2": {
+     "budget_tris": 10000,
+     "card_reduction": 14.0,
+     "card_scale": 3.139,
+     "collection": "SRC_TREE_spruce_v03_LOD2",
+     "foliage_cards": 1636,
+     "tris": 3928,
+     "within_budget": true
+    },
+    "LOD3": {
+     "budget_tris": 64,
+     "collection": "SRC_TREE_spruce_v03_LOD3",
+     "impostor": {
+      "bake": "Cycles 48 spp, uniform white sky, Standard view transform, LOD1 geometry",
+      "baked_from": "LOD0",
+      "center_z_m": 12.5918,
+      "ortho_scale_m": 25.7837,
+      "tiles": "6 vertical 384x768 + top 384x384 in a 2688x768 atlas",
+      "top_card_z_m": 14.635,
+      "top_scale_m": 4.6149,
+      "views_deg": [
+       0.0,
+       30.0,
+       60.0,
+       90.0,
+       120.0,
+       150.0
+      ]
+     },
+     "texture": "forest/assets/library/textures/impostors/spruce_v03_impostor.png",
+     "tris": 14,
+     "within_budget": true
+    }
+   },
+   "materials": {
+    "bark": "SF_Bark_spruce",
+    "foliage": "SF_Shoot_spruce"
+   },
+   "obstructions_summary": {
+    "detail": "forest/exports/trees/spruce_v03/tree.json#obstructions",
+    "n_substantial": 1,
+    "n_woody": 2
+   },
+   "sf_semantic_id": 22,
+   "skeleton_sha256": "c8538437f70db541e2b5b4b6b2a3460f811c4fcd7ce843875b76fc6c401469ca",
+   "species": "spruce",
+   "texture_memory": {
+    "images": {
+     "pine_bark_diff_2k.jpg": {
+      "channels": 4,
+      "colorspace": "sRGB",
+      "cycles_bytes_byte4": 16777216,
+      "path": "forest/assets/downloads/poly_haven/pine_bark/pine_bark_diff_2k.jpg",
+      "px": [
+       2048,
+       2048
+      ]
+     },
+     "pine_bark_nor_gl_2k.jpg": {
+      "channels": 4,
+      "colorspace": "Non-Color",
+      "cycles_bytes_byte4": 16777216,
+      "path": "forest/assets/downloads/poly_haven/pine_bark/pine_bark_nor_gl_2k.jpg",
+      "px": [
+       2048,
+       2048
+      ]
+     },
+     "pine_bark_rough_2k.jpg": {
+      "channels": 4,
+      "colorspace": "Non-Color",
+      "cycles_bytes_byte4": 16777216,
+      "path": "forest/assets/downloads/poly_haven/pine_bark/pine_bark_rough_2k.jpg",
+      "px": [
+       2048,
+       2048
+      ]
+     },
+     "spruce_shoot_atlas_color.png": {
+      "channels": 4,
+      "colorspace": "sRGB",
+      "cycles_bytes_byte4": 7749632,
+      "path": "forest/assets/library/textures/spruce_shoot_atlas_color.png",
+      "px": [
+       1024,
+       1892
+      ]
+     },
+     "spruce_shoot_atlas_opacity.png": {
+      "channels": 4,
+      "colorspace": "Non-Color",
+      "cycles_bytes_byte4": 7749632,
+      "path": "forest/assets/library/textures/spruce_shoot_atlas_opacity.png",
+      "px": [
+       1024,
+       1892
+      ]
+     }
+    },
+    "total_mb_byte4": 62.8
+   }
+  },
+  "spruce_v11": {
+   "age_class": "young",
+   "build_s": 13.51,
+   "collection": "SRC_TREE_spruce_v11",
+   "collider_check_mesh": {
+    "collider_max_outside_m": -0.0,
+    "collider_mean_overcoverage_m": 0.0017,
+    "trunk_band_vertices": 286
+   },
+   "colliders": [
+    {
+     "fromto": [
+      0.0,
+      0.0,
+      -0.06642,
+      0.00367,
+      -0.0004,
+      0.25
+     ],
+     "radius": 0.05211,
+     "role": "trunk_base",
+     "type": "capsule"
+    },
+    {
+     "fromto": [
+      0.00367,
+      -0.0004,
+      0.25,
+      0.01013,
+      -0.00113,
+      0.66667
+     ],
+     "radius": 0.04734,
+     "role": "trunk_band",
+     "type": "capsule"
+    },
+    {
+     "fromto": [
+      0.01013,
+      -0.00113,
+      0.66667,
+      0.01708,
+      -0.0011,
+      1.08333
+     ],
+     "radius": 0.04257,
+     "role": "trunk_band",
+     "type": "capsule"
+    },
+    {
+     "fromto": [
+      0.01708,
+      -0.0011,
+      1.08333,
+      0.0241,
+      0.00098,
+      1.5
+     ],
+     "radius": 0.03967,
+     "role": "trunk_band",
+     "type": "capsule"
+    },
+    {
+     "fromto": [
+      0.0241,
+      0.00098,
+      1.5,
+      0.04426,
+      0.02456,
+      3.0
+     ],
+     "radius": 0.04316,
+     "role": "trunk",
+     "type": "capsule"
+    }
+   ],
+   "dimensions_mesh": {
+    "base_sink_m": 0.0664,
+    "dbh_m": 0.0774,
+    "height_m": 7.486,
+    "z_min_m": -0.591
+   },
+   "dimensions_stage_a": {
+    "base_sink_m": 0.0664,
+    "crown_base_m": 0.163,
+    "crown_diameter_m": 2.746,
+    "crown_radius_m": 1.373,
+    "dbh_m": 0.0777,
+    "first_live_branch_m": 0.15,
+    "height_m": 7.486,
+    "n_dead_stubs": 0,
+    "n_shoot_cards": 5006,
+    "n_stems": 3871,
+    "n_stems_by_level": {
+     "0": 1,
+     "1": 113,
+     "2": 2375,
+     "3": 1382
+    }
+   },
+   "form": "single stem",
+   "generator_version": "c3a-1",
+   "id": "spruce_v11",
+   "instance_collections": "instance SRC_TREE_<id>_LOD<k>, never the parent",
+   "latin": "Picea abies",
+   "lod_bands_m": [
+    20.0,
+    45.0,
+    100.0
+   ],
+   "lods": {
+    "LOD0": {
+     "budget_tris": 220000,
+     "collection": "SRC_TREE_spruce_v11_LOD0",
+     "foliage_cards": 10012,
+     "foliage_tris": 20024,
+     "tris": 25218,
+     "within_budget": true,
+     "wood_tris": 5194
+    },
+    "LOD1": {
+     "budget_tris": 50000,
+     "card_reduction": 3.4,
+     "card_scale": 1.752,
+     "collection": "SRC_TREE_spruce_v11_LOD1",
+     "foliage_cards": 2948,
+     "tris": 6520,
+     "within_budget": true
+    },
+    "LOD2": {
+     "budget_tris": 10000,
+     "card_reduction": 14.0,
+     "card_scale": 3.139,
+     "collection": "SRC_TREE_spruce_v11_LOD2",
+     "foliage_cards": 726,
+     "tris": 1660,
+     "within_budget": true
+    },
+    "LOD3": {
+     "budget_tris": 64,
+     "collection": "SRC_TREE_spruce_v11_LOD3",
+     "impostor": {
+      "bake": "Cycles 48 spp, uniform white sky, Standard view transform, LOD1 geometry",
+      "baked_from": "LOD0",
+      "center_z_m": 3.8007,
+      "ortho_scale_m": 8.2014,
+      "tiles": "6 vertical 384x768 + top 384x384 in a 2688x768 atlas",
+      "top_card_z_m": 4.492,
+      "top_scale_m": 3.1579,
+      "views_deg": [
+       0.0,
+       30.0,
+       60.0,
+       90.0,
+       120.0,
+       150.0
+      ]
+     },
+     "texture": "forest/assets/library/textures/impostors/spruce_v11_impostor.png",
+     "tris": 14,
+     "within_budget": true
+    }
+   },
+   "materials": {
+    "bark": "SF_Bark_spruce",
+    "foliage": "SF_Shoot_spruce"
+   },
+   "obstructions_summary": {
+    "detail": "forest/exports/trees/spruce_v11/tree.json#obstructions",
+    "n_substantial": 0,
+    "n_woody": 1
+   },
+   "sf_semantic_id": 22,
+   "skeleton_sha256": "3aeeb20871d2a4a4511b036d77f8267b0a8e7974ebfd5e74c2098ffd16f514ec",
+   "species": "spruce",
+   "texture_memory": {
+    "images": {
+     "pine_bark_diff_2k.jpg": {
+      "channels": 4,
+      "colorspace": "sRGB",
+      "cycles_bytes_byte4": 16777216,
+      "path": "forest/assets/downloads/poly_haven/pine_bark/pine_bark_diff_2k.jpg",
+      "px": [
+       2048,
+       2048
+      ]
+     },
+     "pine_bark_nor_gl_2k.jpg": {
+      "channels": 4,
+      "colorspace": "Non-Color",
+      "cycles_bytes_byte4": 16777216,
+      "path": "forest/assets/downloads/poly_haven/pine_bark/pine_bark_nor_gl_2k.jpg",
+      "px": [
+       2048,
+       2048
+      ]
+     },
+     "pine_bark_rough_2k.jpg": {
+      "channels": 4,
+      "colorspace": "Non-Color",
+      "cycles_bytes_byte4": 16777216,
+      "path": "forest/assets/downloads/poly_haven/pine_bark/pine_bark_rough_2k.jpg",
+      "px": [
+       2048,
+       2048
+      ]
+     },
+     "spruce_shoot_atlas_color.png": {
+      "channels": 4,
+      "colorspace": "sRGB",
+      "cycles_bytes_byte4": 7749632,
+      "path": "forest/assets/library/textures/spruce_shoot_atlas_color.png",
+      "px": [
+       1024,
+       1892
+      ]
+     },
+     "spruce_shoot_atlas_opacity.png": {
+      "channels": 4,
+      "colorspace": "Non-Color",
+      "cycles_bytes_byte4": 7749632,
+      "path": "forest/assets/library/textures/spruce_shoot_atlas_opacity.png",
+      "px": [
+       1024,
+       1892
+      ]
+     }
+    },
+    "total_mb_byte4": 62.8
+   }
+  }
+ }
+}

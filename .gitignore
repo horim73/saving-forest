@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[oc]
+.venv/
+.pytest_cache/
+.ruff_cache/
+
+# macOS
+.DS_Store
+
+# Blender
+*.blend
+*.blend[0-9]*
+
+# MuJoCo
+MUJOCO_LOG.TXT
+
+# Records of missions
+runs/
+
+# Downloaded CC0 assets (scripts/fetch_assets.py)
+forest/assets/downloads/
+forest/assets/library/
+
+# Built by scripts/build_physics.py; the small files the mission reads are kept
+forest/exports/*
+!forest/exports/layout/
+!forest/exports/cabin/
+!forest/exports/litter/
+forest/exports/layout/masks/
+forest/exports/layout/samples/
+forest/exports/**/*.png
+physics/exports/*
+!physics/exports/world/
+physics/exports/world/*.bin

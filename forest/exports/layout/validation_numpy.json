@@ -1,0 +1,420 @@
+{
+  "all_pass": true,
+  "challenge_zones": [
+    {
+      "area_m2": 98.88,
+      "area_over_general_m2": 42.6,
+      "max_deg": 18.469963,
+      "name": "NW_hill_north_flank"
+    },
+    {
+      "area_m2": 179.04,
+      "area_over_general_m2": 85.48,
+      "max_deg": 18.051147,
+      "name": "SE_hill_west_flank"
+    },
+    {
+      "area_m2": 98.88,
+      "area_over_general_m2": 44.48,
+      "max_deg": 18.585944,
+      "name": "NE_hill_east_flank"
+    }
+  ],
+  "criteria": [
+    {
+      "limit": [
+        4.0,
+        6.0
+      ],
+      "name": "elevation_range_m",
+      "op": "in",
+      "pass": true,
+      "unit": "m",
+      "value": 4.978214
+    },
+    {
+      "limit": 3.0,
+      "name": "cabin_pad_max_slope",
+      "op": "<=",
+      "pass": true,
+      "unit": "deg",
+      "value": 0.0
+    },
+    {
+      "limit": 8.0,
+      "name": "clearing_max_slope",
+      "op": "<=",
+      "pass": true,
+      "unit": "deg",
+      "value": 7.542901
+    },
+    {
+      "limit": 10.0,
+      "name": "trail_tread_max_slope",
+      "op": "<=",
+      "pass": true,
+      "unit": "deg",
+      "value": 9.341827
+    },
+    {
+      "limit": 10.0,
+      "name": "trail_grade_max",
+      "op": "<=",
+      "pass": true,
+      "unit": "deg",
+      "value": 7.763281
+    },
+    {
+      "limit": 5.0,
+      "name": "trail_cross_slope_max",
+      "op": "<=",
+      "pass": true,
+      "unit": "deg",
+      "value": 2.130049
+    },
+    {
+      "limit": 15.0,
+      "name": "general_terrain_max_slope",
+      "op": "<=",
+      "pass": true,
+      "unit": "deg",
+      "value": 14.878602
+    },
+    {
+      "limit": 15.0,
+      "name": "max_slope_outside_challenge_zones",
+      "op": "<=",
+      "pass": true,
+      "unit": "deg",
+      "value": 14.878602
+    },
+    {
+      "limit": 20.0,
+      "name": "challenge_zone_max_slope",
+      "op": "<=",
+      "pass": true,
+      "unit": "deg",
+      "value": 18.585944
+    },
+    {
+      "limit": 20.0,
+      "name": "global_max_slope",
+      "op": "<=",
+      "pass": true,
+      "unit": "deg",
+      "value": 18.585944
+    },
+    {
+      "limit": 0.98,
+      "name": "traversable_fraction_le_general",
+      "op": ">=",
+      "pass": true,
+      "unit": "fraction",
+      "value": 0.982744
+    },
+    {
+      "limit": 20.0,
+      "name": "robot_footprint_max_slope",
+      "op": "<=",
+      "pass": true,
+      "unit": "deg",
+      "value": 18.403835
+    },
+    {
+      "limit": 1.0,
+      "name": "trail_graph_connected",
+      "op": ">=",
+      "pass": true,
+      "unit": "bool",
+      "value": 1.0
+    },
+    {
+      "limit": 1.0,
+      "name": "robot_routes_and_cabin_loop",
+      "op": ">=",
+      "pass": true,
+      "unit": "bool",
+      "value": 1.0
+    }
+  ],
+  "elevation": {
+    "max_m": 4.978214,
+    "min_m": 0.0,
+    "range_m": 4.978214
+  },
+  "footprint_slope": {
+    "baseline_m": 1.0,
+    "max_deg": 18.403835,
+    "p99_deg": 16.215583
+  },
+  "histogram_all": [
+    119856,
+    60924,
+    64906,
+    4314,
+    0,
+    0
+  ],
+  "histogram_bins_deg": [
+    0,
+    5,
+    10,
+    15,
+    20,
+    25,
+    90
+  ],
+  "surface": "numpy_heightfield",
+  "terrain_solver": [
+    {
+      "challenge_target_deg": 18.8,
+      "prescale": 1.0,
+      "range_m": 4.978214,
+      "relax_iterations": 250,
+      "relax_residual_m": 0.037303,
+      "repair_rounds": 7,
+      "repair_unresolved_cells": 0,
+      "round": 1,
+      "traversable_fraction": 0.982744
+    }
+  ],
+  "trails": {
+    "A_east": {
+      "cross_max_deg": 2.130049,
+      "cross_mean_deg": 0.164385,
+      "cross_p99_deg": 2.034126,
+      "grade_max_deg": 3.16144,
+      "grade_mean_deg": 0.952706,
+      "grade_p99_deg": 3.115614,
+      "worst_cross_at": [
+        29.117957,
+        15.353679
+      ],
+      "worst_grade_at": [
+        27.376013,
+        14.371547
+      ]
+    },
+    "A_west": {
+      "cross_max_deg": 0.521796,
+      "cross_mean_deg": 0.036986,
+      "cross_p99_deg": 0.453891,
+      "grade_max_deg": 2.071194,
+      "grade_mean_deg": 0.708233,
+      "grade_p99_deg": 1.953963,
+      "worst_cross_at": [
+        -49.999,
+        -1.029884
+      ],
+      "worst_grade_at": [
+        -33.519223,
+        9.222816
+      ]
+    },
+    "B_north": {
+      "cross_max_deg": 0.322702,
+      "cross_mean_deg": 0.009885,
+      "cross_p99_deg": 0.169888,
+      "grade_max_deg": 1.234642,
+      "grade_mean_deg": 0.52659,
+      "grade_p99_deg": 0.922506,
+      "worst_cross_at": [
+        2.341527,
+        10.909268
+      ],
+      "worst_grade_at": [
+        2.055753,
+        11.869821
+      ]
+    },
+    "B_south": {
+      "cross_max_deg": 0.674628,
+      "cross_mean_deg": 0.046748,
+      "cross_p99_deg": 0.631886,
+      "grade_max_deg": 2.952502,
+      "grade_mean_deg": 1.012613,
+      "grade_p99_deg": 2.53979,
+      "worst_cross_at": [
+        -10.226687,
+        -49.999
+      ],
+      "worst_grade_at": [
+        6.771065,
+        -27.600339
+      ]
+    },
+    "C": {
+      "cross_max_deg": 0.996494,
+      "cross_mean_deg": 0.056583,
+      "cross_p99_deg": 0.911687,
+      "grade_max_deg": 7.763281,
+      "grade_mean_deg": 2.089067,
+      "grade_p99_deg": 7.714604,
+      "worst_cross_at": [
+        29.493236,
+        14.977796
+      ],
+      "worst_grade_at": [
+        -32.43503,
+        -16.678773
+      ]
+    },
+    "Y_A_east": {
+      "cross_max_deg": 0.099649,
+      "cross_mean_deg": 0.027809,
+      "cross_p99_deg": 0.099331,
+      "grade_max_deg": 1.222379,
+      "grade_mean_deg": 0.410154,
+      "grade_p99_deg": 1.188989,
+      "worst_cross_at": [
+        11.502775,
+        0.664145
+      ],
+      "worst_grade_at": [
+        14.153515,
+        3.701586
+      ]
+    },
+    "Y_A_west": {
+      "cross_max_deg": 0.317827,
+      "cross_mean_deg": 0.078147,
+      "cross_p99_deg": 0.288326,
+      "grade_max_deg": 1.593573,
+      "grade_mean_deg": 0.189106,
+      "grade_p99_deg": 1.528461,
+      "worst_cross_at": [
+        -1.388609,
+        -7.507211
+      ],
+      "worst_grade_at": [
+        -11.282893,
+        2.306826
+      ]
+    },
+    "Y_B_north": {
+      "cross_max_deg": 1.613016,
+      "cross_mean_deg": 0.222562,
+      "cross_p99_deg": 1.557601,
+      "grade_max_deg": 4.091624,
+      "grade_mean_deg": 0.784684,
+      "grade_p99_deg": 3.950048,
+      "worst_cross_at": [
+        6.544949,
+        5.481309
+      ],
+      "worst_grade_at": [
+        3.021527,
+        9.595232
+      ]
+    },
+    "Y_B_south": {
+      "cross_max_deg": 0.27608,
+      "cross_mean_deg": 0.059326,
+      "cross_p99_deg": 0.256127,
+      "grade_max_deg": 2.25976,
+      "grade_mean_deg": 0.335861,
+      "grade_p99_deg": 2.01104,
+      "worst_cross_at": [
+        -1.177233,
+        -12.819432
+      ],
+      "worst_grade_at": [
+        -0.731914,
+        -14.757631
+      ]
+    },
+    "Y_link": {
+      "cross_max_deg": 0.287002,
+      "cross_mean_deg": 0.033007,
+      "cross_p99_deg": 0.269135,
+      "grade_max_deg": 0.0,
+      "grade_mean_deg": 0.0,
+      "grade_p99_deg": 0.0,
+      "worst_cross_at": [
+        10.748744,
+        -0.246125
+      ],
+      "worst_grade_at": [
+        0.0,
+        -6.45
+      ]
+    }
+  },
+  "zones": {
+    "cabin_pad": {
+      "area_m2": 199.88,
+      "cells": 4997,
+      "histogram": [
+        4997,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "max_deg": 0.0,
+      "mean_deg": 0.0,
+      "p99_deg": 0.0
+    },
+    "challenge": {
+      "area_m2": 376.8,
+      "cells": 9420,
+      "histogram": [
+        157,
+        996,
+        3953,
+        4314,
+        0,
+        0
+      ],
+      "max_deg": 18.585944,
+      "mean_deg": 14.064524,
+      "p99_deg": 18.32002
+    },
+    "clearing": {
+      "area_m2": 303.88,
+      "cells": 7597,
+      "histogram": [
+        7549,
+        48,
+        0,
+        0,
+        0,
+        0
+      ],
+      "max_deg": 7.542901,
+      "mean_deg": 1.342875,
+      "p99_deg": 4.645947
+    },
+    "general": {
+      "area_m2": 8397.2,
+      "cells": 209930,
+      "histogram": [
+        90275,
+        58702,
+        60953,
+        0,
+        0,
+        0
+      ],
+      "max_deg": 14.878602,
+      "mean_deg": 6.517798,
+      "p99_deg": 13.482514
+    },
+    "trail": {
+      "area_m2": 722.24,
+      "cells": 18056,
+      "histogram": [
+        16878,
+        1178,
+        0,
+        0,
+        0,
+        0
+      ],
+      "max_deg": 9.341827,
+      "mean_deg": 2.344038,
+      "p99_deg": 8.022342
+    }
+  }
+}

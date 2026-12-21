@@ -1,0 +1,13 @@
+{
+ "about": "The eight places where litter lies. centre in metres from the middle of the cabin, x to the east and y to the north.",
+ "zones": [
+  {"name": "litter_zone_01", "centre": [-23.342, 4.734], "radius_m": 6.0},
+  {"name": "litter_zone_02", "centre": [21.724, 7.74], "radius_m": 6.0},
+  {"name": "litter_zone_03", "centre": [2.126, -18.417], "radius_m": 6.0},
+  {"name": "litter_zone_04", "centre": [-38.99, 1.571], "radius_m": 6.0},
+  {"name": "litter_zone_05", "centre": [-1.78, 26.151], "radius_m": 6.0},
+  {"name": "litter_zone_06", "centre": [-17.963, -23.935], "radius_m": 6.0},
+  {"name": "litter_zone_07", "centre": [32.201, -8.354], "radius_m": 6.0},
+  {"name": "litter_zone_08", "centre": [16.86, 22.026], "radius_m": 6.0}
+ ]
+}

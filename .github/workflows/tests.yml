@@ -1,0 +1,27 @@
+name: tests
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    env:
+      MUJOCO_GL: egl # the depth cameras are rendered without a screen
+    steps:
+      - uses: actions/checkout@v7
+      - name: Software OpenGL
+        run: sudo apt-get update && sudo apt-get install -y --no-install-recommends libegl1 libgl1 libgles2 libglx-mesa0 libegl-mesa0
+      - uses: astral-sh/setup-uv@v10
+      - run: uv sync --locked
+      - run: uv run ruff check
+      - name: Build the forest
+        run: uv run python scripts/build_physics.py
+      - name: Tests
+        run: uv run pytest -v --durations=10

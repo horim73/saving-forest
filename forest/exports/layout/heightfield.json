@@ -1,0 +1,27 @@
+{
+  "array_layout": "H[i, j]: row i = south->north (y = -half + i*dx), column j = west->east (x = -half + j*dx)",
+  "cabin_pad_height_m": 1.134608,
+  "config_hash": "ef5dad116a9f0ebf",
+  "dtype": "float32",
+  "elevation_range_m": 4.978214,
+  "frame": {
+    "east": "+X",
+    "north": "+Y",
+    "origin": "cabin center (XY); z=0 lowest terrain point",
+    "up": "+Z"
+  },
+  "generator_version": "0.1.0",
+  "grid_spacing_m": 0.2,
+  "half_extent_m": 50.0,
+  "heightfield_sha16": "503da326883e920b",
+  "ncol": 501,
+  "nrow": 501,
+  "prescale": 1.0,
+  "rounds": 1,
+  "seed": 20261121,
+  "size_m": 100.0,
+  "triangulation": "each cell split along SW->NE diagonal (MuJoCo hfield convention)",
+  "units": "meters",
+  "z_max_m": 4.978214,
+  "z_min_m": 0.0
+}

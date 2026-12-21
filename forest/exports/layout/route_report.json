@@ -1,0 +1,187 @@
+{
+  "all_pass": true,
+  "blocked_nodes": 1629,
+  "dock": [
+    9.790379,
+    0.0
+  ],
+  "dock_node_free": true,
+  "envelope": {
+    "clearance_margin_m": 0.15,
+    "footprint_m": 1.0,
+    "height_m": 0.7,
+    "length_m": 1.1,
+    "max_slope_deg": 20.0,
+    "step_height_m": 0.15,
+    "width_m": 0.5
+  },
+  "free_fraction": 0.991908,
+  "loop_around_cabin": {
+    "east": true,
+    "west": true
+  },
+  "reachable_fraction_of_free": 1.0,
+  "sources": [
+    {
+      "approx_path_m": 59.4,
+      "grid_steps": 297,
+      "point": [
+        -49.4,
+        -1.029884
+      ],
+      "reachable": true,
+      "source": "exit:A_west"
+    },
+    {
+      "approx_path_m": 39.6,
+      "grid_steps": 198,
+      "point": [
+        49.4,
+        3.143047
+      ],
+      "reachable": true,
+      "source": "exit:A_east"
+    },
+    {
+      "approx_path_m": 49.4,
+      "grid_steps": 247,
+      "point": [
+        1.458856,
+        49.4
+      ],
+      "reachable": true,
+      "source": "exit:B_north"
+    },
+    {
+      "approx_path_m": 49.4,
+      "grid_steps": 247,
+      "point": [
+        -10.226687,
+        -49.4
+      ],
+      "reachable": true,
+      "source": "exit:B_south"
+    },
+    {
+      "approx_path_m": 35.2,
+      "grid_steps": 176,
+      "point": [
+        -25.172414,
+        4.482759
+      ],
+      "reachable": true,
+      "source": "litter:litter_zone_01"
+    },
+    {
+      "approx_path_m": 11.6,
+      "grid_steps": 58,
+      "point": [
+        21.37931,
+        8.62069
+      ],
+      "reachable": true,
+      "source": "litter:litter_zone_02"
+    },
+    {
+      "approx_path_m": 18.2,
+      "grid_steps": 91,
+      "point": [
+        3.103448,
+        -18.275862
+      ],
+      "reachable": true,
+      "source": "litter:litter_zone_03"
+    },
+    {
+      "approx_path_m": 49.0,
+      "grid_steps": 245,
+      "point": [
+        -38.965517,
+        0.0
+      ],
+      "reachable": true,
+      "source": "litter:litter_zone_04"
+    },
+    {
+      "approx_path_m": 26.6,
+      "grid_steps": 133,
+      "point": [
+        -1.37931,
+        26.551724
+      ],
+      "reachable": true,
+      "source": "litter:litter_zone_05"
+    },
+    {
+      "approx_path_m": 27.6,
+      "grid_steps": 138,
+      "point": [
+        -17.586207,
+        -23.793103
+      ],
+      "reachable": true,
+      "source": "litter:litter_zone_06"
+    },
+    {
+      "approx_path_m": 23.0,
+      "grid_steps": 115,
+      "point": [
+        32.758621,
+        -7.586207
+      ],
+      "reachable": true,
+      "source": "litter:litter_zone_07"
+    },
+    {
+      "approx_path_m": 22.8,
+      "grid_steps": 114,
+      "point": [
+        17.241379,
+        22.758621
+      ],
+      "reachable": true,
+      "source": "litter:litter_zone_08"
+    },
+    {
+      "approx_path_m": 38.0,
+      "grid_steps": 190,
+      "point": [
+        -28.0,
+        5.0
+      ],
+      "reachable": true,
+      "source": "glade:west_glade"
+    },
+    {
+      "approx_path_m": 28.4,
+      "grid_steps": 142,
+      "point": [
+        2.5,
+        -28.5
+      ],
+      "reachable": true,
+      "source": "glade:south_glade"
+    },
+    {
+      "approx_path_m": 21.2,
+      "grid_steps": 106,
+      "point": [
+        31.0,
+        1.0
+      ],
+      "reachable": true,
+      "source": "glade:east_glade"
+    },
+    {
+      "approx_path_m": 10.0,
+      "grid_steps": 50,
+      "point": [
+        0.0,
+        -6.45
+      ],
+      "reachable": true,
+      "source": "porch_front"
+    }
+  ],
+  "too_steep_nodes": 0
+}

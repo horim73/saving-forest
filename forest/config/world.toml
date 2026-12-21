@@ -1,0 +1,555 @@
+# Saving Forest — world configuration (single source of truth for Milestone 1).
+#
+# Units: meters / degrees. Coordinates: right-handed, Z up, +X east, +Y north.
+# Origin: center of the main cabin footprint; z = 0 is the lowest terrain point.
+# "Normalized" coordinates are multiples of the world half-size (so they scale with size_m).
+# Items copied from the layout map reference keep their SVG pixel coordinates ("svg_px").
+
+[world]
+name = "saving_forest"
+seed = 20261121
+size_m = 100.0           # square side length (configurable)
+grid_spacing_m = 0.2     # heightfield spacing -> (size/spacing + 1)^2 vertices
+
+[layout.svg]
+# environment/references/1.1 Forest Overview.svg: a 290 px square = the world (100 m in the reference).
+source = "environment/references/1.1 Forest Overview.svg"
+center_px = [170.0, 167.0]
+half_extent_px = 145.0
+
+# --------------------------------------------------------------------------- terrain
+[terrain]
+target_range_m = 5.0          # total elevation variation after rescaling (pre-slope-limit)
+range_min_m = 4.0             # hard validation band for the FINAL terrain
+range_max_m = 6.0
+fbm_amplitude_m = 1.1
+fbm_wavelength_m = 46.0
+fbm_octaves = 3
+fbm_gain = 0.45
+micro_amplitude_m = 0.06
+micro_wavelength_m = 4.5
+hill_radius_scale = 1.65      # hill footprint radius = SVG outer contour radius x this
+crease_smoothing_m = 0.4      # final gaussian smoothing of non-fixed cells
+max_rescale_rounds = 4        # outer loop that re-hits the target range after slope limiting
+
+[terrain.slope_limits_deg]    # validated on the final numpy, Blender and MuJoCo surfaces
+trail_total = 10.0            # slope magnitude anywhere on a trail tread
+trail_grade = 10.0            # along-trail grade (1 m baseline)
+trail_cross = 5.0             # across-trail slope (tread edge to edge)
+cabin_pad = 3.0
+clearing = 8.0
+general = 15.0
+challenge = 20.0
+global = 20.0
+traversable_fraction_min = 0.98   # share of terrain at <= general limit
+
+[terrain.solver_targets_deg]  # what the solver aims for (kept below the limits)
+trail_grade = 8.0
+clearing = 7.0
+general = 13.8
+challenge = 18.8
+
+[[terrain.hills]]
+name = "NW"
+svg_center_px = [74.0, 78.0]
+svg_radius_px = [47.0, 38.0]
+height_m = 3.6
+rotation_deg = 20.0
+
+[[terrain.hills]]
+name = "NE"
+svg_center_px = [262.0, 75.0]
+svg_radius_px = [43.0, 36.0]
+height_m = 3.0
+rotation_deg = -35.0
+
+[[terrain.hills]]
+name = "SE"                    # tallest hill: used as the orientation marker in terrain
+svg_center_px = [267.0, 261.0]
+svg_radius_px = [42.0, 37.0]
+height_m = 4.6
+rotation_deg = 10.0
+
+[[terrain.hills]]
+name = "SW"
+svg_center_px = [79.0, 262.0]
+svg_radius_px = [42.0, 36.0]
+height_m = 2.8
+rotation_deg = 55.0
+
+[terrain.swale]               # one gentle drainage line (moisture for ferns/moss later)
+points = [[-1.05, -0.22], [-0.62, -0.16], [-0.34, -0.30], [-0.18, -0.62], [-0.16, -1.05]]
+depth_m = 0.6
+half_width_m = 6.5
+
+# --------------------------------------------------------------------------- trails
+[trails]
+sample_spacing_m = 0.5
+wobble_amplitude_m = 0.7
+wobble_wavelength_m = 14.0
+junction_snap_m = 12.0        # loose trail ends within this distance get a connector to the nearest trail
+exit_extend_m = 6.0           # trail ends this close to the boundary are extended out of the world
+shoulder_min_m = 2.0
+shoulder_max_m = 9.0
+tread_depression_m = 0.03
+profile_smoothing_m = 5.0
+yard_width_m = 2.0
+
+[[trails.paths]]
+name = "A"
+label = "West-East trail"
+class = "main"
+width_m = 2.4
+svg_d = "M34 163 Q78 125 109 146 T170 169 T240 133 T307 155"
+
+[[trails.paths]]
+name = "B"
+label = "North-South trail"
+class = "main"
+width_m = 2.4
+svg_d = "M170 30 Q138 76 164 111 T170 169 T180 230 T153 305"
+
+[[trails.paths]]
+name = "C"
+label = "Southern loop"
+class = "loop"
+width_m = 1.8
+svg_d = "M82 146 Q50 195 95 236 T180 249 T258 206 T265 145"
+
+# --------------------------------------------------------------------------- zones
+[zones.home_clearing]
+center = [0.04, -0.03]        # normalized
+radius_m = [14.5, 12.5]
+rotation_deg = 8.0
+edge_noise = 0.12             # relative radius wobble (organic edge)
+blend_m = 8.0                 # pad -> natural terrain transition inside the clearing
+
+[[zones.glades]]              # small clearings (tree-free later)
+name = "west_glade"
+center = [-0.56, 0.10]
+radius_m = 6.0
+
+[[zones.glades]]
+name = "south_glade"
+center = [0.05, -0.57]
+radius_m = 6.5
+
+[[zones.glades]]
+name = "east_glade"
+center = [0.62, 0.02]
+radius_m = 5.5
+
+[[zones.challenge]]           # the only places allowed above the general limit (<= 20 deg)
+name = "NW_hill_north_flank"
+center = [-0.62, 0.86]
+radius_m = [7.0, 4.5]
+rotation_deg = 15.0
+knoll_m = 1.0                # local rocky spur inside the zone so it really reaches 15-20 deg
+
+[[zones.challenge]]
+name = "SE_hill_west_flank"
+center = [0.44, -0.62]
+radius_m = [6.0, 9.5]
+rotation_deg = 0.0
+knoll_m = 0.0                 # already steep (tallest hill)
+
+[[zones.challenge]]
+name = "NE_hill_east_flank"
+center = [0.86, 0.52]
+radius_m = [4.5, 7.0]
+rotation_deg = -20.0
+knoll_m = 1.05
+
+[zones.litter]
+radius_m = 4.0
+# the 8 litter markers from the layout map (SVG px)
+svg_px = [[97, 154], [232, 142], [179, 220], [57, 167], [166, 90], [119, 236], [265, 189], [220, 101]]
+
+# --------------------------------------------------------------------------- cabin (home base)
+[cabin]
+main_size_m = [7.0, 5.5]      # x (E-W) by y (N-S), centered on the origin, front faces south
+porch_depth_m = 2.0
+steps_depth_m = 0.9
+annex_size_m = [3.0, 2.5]     # utility annex / robot home port on the east wall
+floor_height_m = 0.35         # floor above the flattened pad
+ramp_max_deg = 8.0
+ramp_width_m = 1.4
+door_clear_width_m = 1.2
+pad_margin_m = 2.0            # flat pad extends this far beyond footprint + ramp
+pad_corner_radius_m = 2.5
+dock_offset_m = 0.8           # robot dock target this far beyond the ramp foot
+
+# --------------------------------------------------------------------------- robot (assumed until the real model lands)
+[robot_envelope]
+length_m = 1.1
+width_m = 0.5
+height_m = 0.7
+max_slope_deg = 20.0
+step_height_m = 0.15
+clearance_margin_m = 0.15
+footprint_m = 1.0             # baseline used for "robot-scale" slope measurement
+
+# --------------------------------------------------------------------------- placement (placement)
+# Physical objects placed in Python (forest/worldgen/placement.py) and written to
+# forest/exports/layout/placements.json (`uv run python scripts/generate_placements.py`).
+# This section is NOT part of the layout config hash (worldgen.config.NON_LAYOUT_SECTIONS): the terrain and
+# layout outputs stay byte-identical; placements.json records its own placement_config_hash.
+# Tree assets come from forest/assets/asset_catalog.json (tree library); colliders scale with the instance.
+[placement]
+version = "c3b-1"
+seed_stream = 3000             # RNG streams = SeedSequence([world.seed, seed_stream, stream id])
+boundary_margin_m = 1.2        # trunk centres stay this far inside the square (colliders inside the hfield)
+trunk_spacing_m = 2.2          # hard-core trunk spacing, centre to centre (Bridson Poisson-disk radius)
+footprint_band_m = 1.5         # collider footprint radius = max horizontal extent of colliders below this height
+
+[placement.clearances]         # from the trunk collider footprint (scaled, tilted) to the feature edge
+trail_edge_m = 1.2
+clearing_edge_m = 0.6          # organic home-clearing edge (zones.home_clearing)
+glade_edge_m = 0.6
+pad_edge_m = 2.0               # cabin pad (inside the clearing; kept as an explicit guard)
+litter_zone_edge_m = 0.5
+soft_foliage_trail_m = 0.3     # ground-reaching young-spruce foliage stays this far off trail edges
+
+[placement.variation]          # instance jitter
+scale = [0.85, 1.15]           # uniform; colliders scale with it
+tilt_max_deg = 3.0
+edge_lean_m = 7.0              # trees this close to a trail / clearing edge lean toward the opening (phototropism)
+
+[placement.zoning]             # species suitability: conifers on the hills, birch on edges, beech in the lowland
+conifer_hill_norm = [0.85, 0.42]   # hill footprint norm (1 = footprint edge) where conifer weight goes 0 -> 1
+conifer_noise = 0.22               # fBm perturbation of the hill norm (soft, irregular stand boundaries)
+conifer_noise_wavelength_m = 16.0
+conifer_opening_m = [3.0, 9.0]     # conifer weight is suppressed near trail / clearing edges (deciduous rims)
+conifer_opening_floor = 0.35
+birch_edge_m = [3.0, 12.0]         # birch share falls from edge (<= 3 m) to interior (>= 12 m)
+birch_share = [0.78, 0.22]         # [at edges, interior] among deciduous trees
+birch_moist_bonus = 0.15           # swale (wet lowland) favours birch
+birch_noise = 0.18
+birch_noise_wavelength_m = 13.0
+
+[placement.canopy]
+target_per_ha = 450                # mean over the forested area
+stand_density_per_ha = { birch = 520, beech = 330, spruce = 640 }  # relative stand densities by species
+min_spacing_m = { birch = 2.2, beech = 3.4, spruce = 2.2 }         # pair spacing = max of the two values
+clump_wavelength_m = 24.0          # fBm density pattern (tutorial's Musgrave clumping)
+clump_contrast = 0.85              # density *= exp(contrast * fbm), renormalised to mean 1
+calibration_rounds = 6
+[placement.canopy.variants]        # relative variant weights per species (mature)
+birch = { birch_v01 = 1.0, birch_v02 = 1.0, birch_v03 = 0.55, birch_v04 = 0.9 }
+beech = { beech_v01 = 1.0, beech_v02 = 0.6, beech_v03 = 1.0 }
+spruce = { spruce_v01 = 1.0, spruce_v02 = 1.0, spruce_v03 = 0.55 }
+[placement.canopy.suppressed]      # suppressed form preferred in dense clumps
+variant = "spruce_v03"
+dense_boost = 1.6
+repeat_radius_m = 7.0              # a variant already used within this radius is down-weighted
+repeat_penalty = 0.35
+
+[placement.young]
+target_per_ha = 250
+variants = { birch = "birch_v11", beech = "beech_v11", spruce = "spruce_v11" }
+gap_radius_m = 4.5                 # canopy gaps (no canopy trunk within this radius) attract regeneration
+gap_boost = 2.2
+edge_m = [1.5, 8.0]                # edge band (from trail / clearing / glade edges) favoured by young trees
+edge_boost = 1.6
+pioneer_birch = 0.35               # in gaps and on edges this share regenerates as birch (light-demanding)
+clump_contrast = 0.6
+calibration_rounds = 6
+
+[placement.routes]                 # route re-check with trunks (robot_envelope inflates obstacles)
+obstacle_band_m = [0.0, 0.85]      # colliders intersecting this height band above local ground block the robot
+
+# --------------------------------------------------------------------------- obstacles (obstacle)
+# Rocks, fallen logs and stumps (pinned Poly Haven models -> forest/assets/library/obstacles.blend and
+# forest/assets/obstacle_catalog.json). Placed after the frozen trees by forest/worldgen/obstacles.py
+# and written to placements.json["obstacles"]. Not part of the layout hash nor of the tree placement hash
+# (placement_config_hash covers [world] + [placement] only); placements.json records obstacle_config_hash.
+[obstacles]
+version = "c3b2-1"
+seed_stream = 4000
+boundary_margin_m = 1.0            # every footprint vertex this far inside the square
+attempts = 60                      # candidate tries per object
+
+[obstacles.clearances]             # from the obstacle footprint polygon (scaled, posed) to the feature
+trail_edge_m = 1.2
+clearing_edge_m = 0.6
+glade_edge_m = 0.6
+pad_edge_m = 2.0
+litter_zone_edge_m = 0.5
+tree_gap_m = 0.4                   # footprint to tree collider footprint
+tree_gap_associated_m = 0.25       # a log lying next to its associated tree
+obstacle_gap_m = 0.9               # between unrelated obstacles (>= robot width + 2 x clearance margin)
+cluster_gap_m = 0.03               # between rocks of the same cluster (touching, never intersecting)
+
+[obstacles.rocks]
+clusters = 10
+cluster_spacing_m = 13.0
+satellites = [2, 5]                # per cluster
+satellite_ring_m = [0.2, 2.2]      # gap from the anchor footprint
+singles = 12
+anchor_boulder_share = 0.35
+anchor_r_m = [0.65, 1.2]           # target footprint radius (scale = target / variant footprint radius)
+satellite_r_m = [0.22, 0.6]
+single_r_m = [0.2, 0.55]
+scale_limits = [0.2, 1.2]
+embed_frac = [0.05, 0.22]          # extra burial below the lowest contact point, x scaled height
+min_exposure_m = 0.12              # visible top above the local ground (no buried pebbles)
+min_exposure_frac = 0.45           # ... and at least this share of the scan's authored exposure (z_max x scale)
+normal_align = [0.5, 1.0]          # share of the terrain normal the rock follows
+jitter_tilt_deg = 8.0
+site_weights = { slope = 1.0, hill = 0.8, challenge = 1.4, swale = 0.5, noise = 0.35 }
+slope_ramp_deg = [3.0, 14.0]
+
+[obstacles.logs]
+count = 14
+associated_share = 0.4             # logs lying beside a standing tree (fallen neighbour / windthrow)
+associated_gap_m = [0.3, 1.4]
+scale = { log_deadtrunk_v01 = [0.9, 1.25], log_deadtrunk_v02 = [0.9, 1.1] }
+variant_weights = { log_deadtrunk_v01 = 1.0, log_deadtrunk_v02 = 0.7 }
+max_axis_slope_deg = 12.0
+max_cross_slope_deg = 15.0
+contour_bias_deg = 25.0            # on slopes > 3 deg logs lie within this angle of the contour
+embed_m = [0.01, 0.04]
+spacing_m = 7.0
+
+[obstacles.stumps]
+count = 9
+spacing_m = 7.0
+scale = [0.85, 1.15]
+max_slope_deg = 10.0
+interior_edge_m = 3.0              # away from trail / clearing rims
+conifer_weight = 1.5               # stumps of earlier thinning: more in the spruce stands
+embed_m = [0.02, 0.05]
+
+[obstacles.visibility_refinement]  # relocate a few EXISTING objects into the review views
+enabled = true                     # moves single rocks / free logs only (clusters and tree-associated logs stay intact);
+seed_stream = 4100                 # names, ids, variants and scales are kept; every [obstacles] rule still applies
+edge_band_m = [1.5, 4.0]           # footprint-to-trail-edge band for moved objects (hard minimum stays clearances.trail_edge_m)
+distance_m = [6.0, 26.0]           # from the review camera eye
+fov_margin = 0.8                   # share of the half field of view used (keeps objects off the frame edges)
+min_visible = 0.6                  # share of the object's sample points with a clear line of sight from the eye
+min_spacing_m = 4.0                # between relocated objects
+candidates = 600                   # candidate positions tried per object
+rock_min_height_m = 0.3            # only rocks with at least this exposure height (z_max x scale) are moved
+log_yaw_jitter_deg = 20.0          # moved logs lie roughly parallel to the nearest trail (pushed aside)
+sensor_mm = 36.0                   # Blender default sensor width (horizontal fit at 16:9)
+aspect = 1.7777778
+
+[[obstacles.visibility_refinement.views]]   # = forest/blender/render_forest.py "trail_a" (base scene trail-A pose)
+name = "trail_a"
+eye = [44.0658, 9.1787, 2.6849]
+target = [30.2049, 15.8262, 6.382]
+lens_mm = 22.0
+rocks = 2
+logs = 2
+
+[[obstacles.visibility_refinement.views]]   # = render_forest.py "trail_b_nw"
+name = "trail_b_nw"
+eye = [-5.7048, 32.4536, 2.9494]
+target = [-30.0, 37.0, 8.6559]
+lens_mm = 22.0
+rocks = 1                          # only 3 single rocks are >= 0.3 m (rock_min_height_m): 2 go to trail A, 1 here
+logs = 2
+# This camera stands on trail B but looks WNW, off the trail, tilted up: ground objects enter the frame only
+# beyond ~12 m, where no trail edge lies inside the view, so the 1.5-4 m band is empty here. Woodland positions
+# up to 12 m from the trail edge are allowed for this view; the hard clearances are unchanged.
+edge_band_m = [1.5, 12.0]
+
+# --------------------------------------------------------------------------- vegetation (vegetation-placement .. shrub)
+# Visual-only understory (forest/worldgen/vegetation.py -> forest/exports/vegetation/). Excluded from
+# the layout, tree and obstacle hashes (worldgen.config.NON_LAYOUT_SECTIONS); the vegetation manifest records its own
+# vegetation_config_hash. No MuJoCo geometry is produced; tall plants are recorded as soft obstacles.
+[vegetation]
+version = "1.0"                  # herbaceous soft threshold 0.45 m
+seed_stream = 5000
+field_res_m = 0.5
+boundary_margin_m = 0.2
+species_opacity = { birch = 0.55, beech = 0.88, spruce = 0.82 }   # crown light interception (estimated)
+young_opacity_factor = 0.7
+penumbra_sigma_m = 1.2
+species_sigma_m = 3.0
+soft_height_m = 0.3                # woody / dense plants taller than this are soft obstacles (conservative route mode)
+soft_layers = ["L2_debris", "L5_fern", "L6_shrub", "L7_sapling", "L4_grass", "L4_forb"]
+# Grass / forbs (L4) taller than this are soft obstacles too; lower herbaceous cover is
+# treated as visually pliable for vegetation navigation PLANNING only (not a certification that the robot can walk through it).
+# Woody / dense layers keep soft_height_m above.
+herbaceous_soft_height_m = 0.45
+herbaceous_layers = ["L4_grass", "L4_forb"]
+
+[vegetation.tiers]                 # nested subsets by a hash of each point's stable id (u < threshold)
+preview = { L1_litter = 0.5, L2_debris = 1.0, L3_moss = 0.7, L4_grass = 0.6, L4_forb = 1.0, L5_fern = 1.0, L6_shrub = 1.0, L7_sapling = 1.0 }
+interactive = { L1_litter = 0.1, L2_debris = 0.6, L3_moss = 0.3, L4_grass = 0.3, L4_forb = 0.6, L5_fern = 0.8, L6_shrub = 1.0, L7_sapling = 1.0 }
+
+[vegetation.zones]                 # exclusion logic; heights are plant heights (m)
+tread_core_margin_m = 0.3          # outer tread band (from the edge inward) where short grass may creep in
+tread_litter_keep = [0.05, 0.3]    # litter keep share in the tread core / outer tread band
+shoulder_m = 1.2                   # = the placement hard trail clearance: only plants <= shoulder_max_h_m
+shoulder_max_h_m = 0.3
+no_shrub_m = 2.5                   # no shrubs / saplings within this distance of a trail edge
+litter_zone_margin_m = 0.5
+litter_zone_max_h_m = 0.15
+litter_zone_litter_keep = 0.3
+pad_margin_m = 2.0
+dock_clear_m = 3.0                 # around the dock target and the ramp foot
+clearing_max_h_m = 0.25
+glade_core_frac = 0.6              # no shrubs / saplings inside this share of a glade radius
+tree_gap_m = 0.05                  # from the trunk collider footprint (all layers); shrubs / saplings use tall_tree_gap_m
+tall_tree_gap_m = 0.6
+obstacle_gap_m = 0.03              # from obstacle footprints (plants never inside a rock / log / stump)
+max_slope_tall_deg = 18.0
+
+[vegetation.litter]                # L1: 3D leaf / needle clusters (procedural cards from the CC0 leaf atlases)
+cell_m = 0.16
+density_per_m2 = { birch = 26.0, beech = 40.0, spruce = 16.0, open = 6.0 }
+clump_wavelength_m = 3.0
+clump_contrast = 0.6
+scale = [0.8, 1.25]
+
+[vegetation.debris]                # L2: dry branches (fern-free woody debris) and surface roots at trunk bases
+branch_cell_m = 2.0
+branch_density_per_m2 = 0.05
+branch_near_deadwood_boost = 3.0
+roots_per_mature_tree = [0, 3]
+root_gap_m = [0.0, 0.35]
+scale = [0.8, 1.2]
+
+[vegetation.moss]                  # L3: moss patches (assembled from the plant-library moss strands)
+cell_m = 0.8
+density_per_m2 = 0.35
+spruce_weight = 1.0
+moisture_weight = 0.8
+deadwood_boost = 3.0
+deadwood_band_m = 1.2
+skirt_spacing_m = 0.55             # moss / litter skirts along obstacle contact lines
+scale = [0.7, 1.3]
+
+[vegetation.grass]                 # L4 grass: procedural clumps (lawn / woodland / dry tussock)
+cell_m = 0.35
+density_per_m2 = 4.0
+light_exponent = 1.6
+beech_suppression = 0.75
+edge_boost = 1.8
+edge_band_m = [0.0, 6.0]
+lawn_density_per_m2 = 6.0
+clump_wavelength_m = 3.5           # ground-cover v2: patchy grass (patches and gaps) instead of an even sprinkle
+clump_contrast = 1.6
+scale = [0.7, 1.3]
+
+[vegetation.forb]                  # L4 forbs: nettle, dandelion, weeds, shrub_03, shrub_04 (plant library)
+cell_m = 0.6
+density_per_m2 = 0.9
+scale = [0.85, 1.2]
+
+[vegetation.fern]                  # L5: fern_02 parts
+cell_m = 0.8
+density_per_m2 = 1.1
+clump_wavelength_m = 9.0
+clump_contrast = 1.1
+beech_suppression = 0.6
+deadwood_boost = 2.0
+scale = [0.85, 1.35]
+
+[vegetation.shrub]                 # L6: procedural hazel / bramble (shrub) + sparse shrub_02 (plant-library)
+cell_m = 2.6
+hazel_density_per_m2 = 0.045
+bramble_density_per_m2 = 0.05
+shrub02_density_per_m2 = 0.004
+edge_band_m = [2.5, 12.0]
+scale = [0.8, 1.2]
+
+[vegetation.sapling]               # L7: fir / pine saplings (plant library)
+cell_m = 2.0
+density_per_m2 = 0.07
+light_band = [0.15, 0.85]
+scale = [0.8, 1.25]
+
+[vegetation.procedural]            # shrub / ground-cover procedural assets (dimensions the placement relies on; verified at build)
+hazel_height_m = [1.8, 3.2]
+hazel_radius_m = [1.0, 1.7]
+bramble_height_m = [0.45, 0.9]
+bramble_radius_m = [0.6, 1.1]
+grass_height_m = { lawn = 0.14, woodland = 0.38, tussock = 0.3 }
+litter_cluster_m = 0.22
+moss_patch_radius_m = [0.18, 0.3, 0.45]
+
+# ------------------------------------------------------------------------------------------------------------------
+# backdrop: visual-only forest edge and distant background beyond the 100 m world square.
+# Not part of any frozen hash (config.NON_LAYOUT_SECTIONS); no physics, no collision, not in placements.json.
+[backdrop]
+version = "1.0"                  # [backdrop.shell] front_recess_m + floor_* only (L8 / L8u unchanged)
+seed_stream = 6000
+surface = "forest/exports/backdrop/backdrop_ring_mesh.npz"   # exported base scene Backdrop_Ring (unchanged)
+
+[backdrop.trees]                   # L8: real tree instances (existing 13 variants, LOD <= 2) on the backdrop ring
+band_m = [0.8, 38.0]               # Chebyshev distance beyond the world edge
+canopy_per_ha = 420                # world edge strips measure 440-590 trees / ha (canopy + young)
+young_per_ha = 110
+max_trees = 1500                   # hard budget
+trail_clearance_m = 1.5            # trunk to trail-continuation edge (base scene continuation formula)
+world_tree_reach_m = 6.0           # world trees within this distance of the edge join the spacing test (fixed)
+stand_wavelength_m = 34.0          # stand-density variation: no uniform wall
+stand_contrast = 1.1
+stand_floor = 0.35                 # sparse stands keep at least this share of the density
+conifer_patch_wavelength_m = 60.0  # outer spruce stands (continue the hill zoning beyond the edge)
+conifer_patch = [0.15, 0.55]       # fBm range mapped to conifer weight 0 -> conifer_patch_max
+conifer_patch_max = 0.75
+conifer_patch_ramp_m = [4.0, 16.0] # outer patches fade in beyond the edge (the edge itself follows the world zoning)
+edge_strip_m = 10.0                # world strip whose spruce share continues beyond the edge (hill stands do not stop
+edge_smooth_m = 10.0               #   at the edge): along-edge smoothing,
+edge_continuation_m = [4.0, 16.0]  #   full continuation to 4 m beyond the edge, none after 16 m
+render_cull_m = 150.0              # render-only: backdrop trees farther than this from the camera are hidden
+
+[backdrop.understory]              # edge understory continuation (same variants as the world strip next to it)
+layers = ["L4_grass", "L4_forb", "L5_fern", "L6_shrub", "L7_sapling"]
+strip_m = 6.0                      # world strip whose density and variant mix are continued
+fade_m = [3.0, 14.0]               # full density to 3 m beyond the edge, zero at 14 m
+smooth_m = 6.0                     # along-edge smoothing of the strip density
+trunk_gap_m = 0.35
+trail_clear_m = { L4_grass = 0.0, L4_forb = 0.3, L5_fern = 0.6, L6_shrub = 2.5, L7_sapling = 2.5 }
+
+[backdrop.shell]                   # L9: opaque low-poly canopy shell (no alpha -> no transparent bounces)
+inner_m = 33.0                     # front edge beyond the world edge (inside the L8 band: L8 crowns overlap it)
+outer_m = 220.0                    # = the backdrop ring extent
+segments = 400                     # vertices per ring around the square
+near_step_m = 1.6                  # radial spacing near the front edge (~ the tangential spacing there)
+growth = 1.02                      # radial spacing growth per ring (= 1 + 8 / segments: square cells)
+front_m = 0.8                      # front edge: ground -> 85 % canopy over this distance (dark interior wall)
+front_recess_m = 12.0              # finishing: the front's ground line sits this far behind inner_m: a sloping canopy underside
+                                   #   (faces down-inward, so it stays in shade) with the 33-38 m L8 trunks in front of it,
+                                   #   instead of a vertical sunlit wall at 33 m (it looked like a flat front). 0 = backdrop
+floor_fade_m = 3.0                 # finishing shade floor (camera-only) under the recessed canopy: fades in over this distance
+floor_step_m = 2.0                 #   before the canopy front; radial ring spacing (follows the backdrop surface)
+floor_lift_m = 0.08                #   height above the backdrop surface
+crown_cell_m = 4.0                 # jittered crown grid
+crown_floor_m = 12.0               # closed-canopy height in crown gaps (dark)
+relief_per_radius = [0.9, 0.8, 2.0] # exposed crown relief / crown radius: birch, beech (domes), spruce (cones)
+height_wavelength_m = 70.0         # stand-height variation (rolling canopy, no flat plateau)
+height_variation = 0.08
+spruce_weight = 4.5                # spacing rules favour spruce in L8 (2.2 m vs 3.4 m beech): the shell matches the
+                                   #   realised L8 species mix (about 50 % spruce from 20 m out) instead of the raw probabilities
+height_scale = 0.9                 # mean shell crown top = 0.9 x the mature-variant height (L8 crowns break the line)
+max_tris = 50000
+
+[backdrop.haze]                    # restrained render-time override of SF_Atmosphere (base scene presets unchanged)
+sunny = { fog_density = 0.0017, fog_color = [0.76, 0.85, 1.0] }
+
+# ------------------------------------------------------------------------------------------------------------------
+# litter: litter zones + items. Physical objects placed in Python (forest/worldgen/litter.py) and
+# written to forest/exports/litter/litter_manifest.json (an independently versioned derivative: placements.json,
+# the layout and every frozen hash are unchanged; config.NON_LAYOUT_SECTIONS). 
+[litter]
+version = "1.0"
+seed_stream = 7000
+items_total = 40                   # plan default ("about 40 initial items")
+zone_edge_m = 0.4                  # items stay this far inside the 4 m zone radius
+min_spacing_m = 0.35               # centre-to-centre
+type_mix = { bottle = 0.5, can = 0.5 }
+bottle_variants = { clear = 0.45, green = 0.3, blue = 0.25 }
+can_colorways = { red = 0.4, blue = 0.35, green = 0.25 }
+can_states = { intact = 0.5, dented = 0.3, crushed = 0.2 }
+can_upright_share = 0.25           # share of intact / dented cans standing upright (0.115 m < step height)
+zone_weight_jitter = 0.35          # per-zone density varies +-35 % (counts sum to items_total)
+# dimensions and physics (free-joint cylinders, bottle ~15 g, can ~13 g)
+bottle = { radius_m = 0.033, height_m = 0.21, mass_kg = 0.015 }
+can = { radius_m = 0.033, height_m = 0.115, mass_kg = 0.013 }
+can_crushed = { radius_m = 0.038, height_m = 0.035, mass_kg = 0.013 }
+friction_proposal = [0.6, 0.005, 0.0001]   # MuJoCo (slide, spin, roll)

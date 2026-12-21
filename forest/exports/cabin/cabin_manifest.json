@@ -1,0 +1,9075 @@
+{
+ "all_checks_pass": true,
+ "cabin_config_hash": "52462a0b0b277cf8",
+ "colliders": [
+  {
+   "center": [
+    0.0,
+    -2.32,
+    1.28461
+   ],
+   "kind": "box",
+   "name": "COL_CABIN_footing_S_01",
+   "pitch_deg": 0.0,
+   "size": [
+    6.4,
+    0.32,
+    0.4
+   ],
+   "source": "CABIN_footing_S_01",
+   "yaw_deg": 0.0
+  },
+  {
+   "center": [
+    0.0,
+    2.32,
+    1.28461
+   ],
+   "kind": "box",
+   "name": "COL_CABIN_footing_N_01",
+   "pitch_deg": 0.0,
+   "size": [
+    6.4,
+    0.32,
+    0.4
+   ],
+   "source": "CABIN_footing_N_01",
+   "yaw_deg": 0.0
+  },
+  {
+   "center": [
+    -3.07,
+    0.0,
+    1.28461
+   ],
+   "kind": "box",
+   "name": "COL_CABIN_footing_W_01",
+   "pitch_deg": 0.0,
+   "size": [
+    0.32,
+    4.64,
+    0.4
+   ],
+   "source": "CABIN_footing_W_01",
+   "yaw_deg": 0.0
+  },
+  {
+   "center": [
+    3.07,
+    0.0,
+    1.28461
+   ],
+   "kind": "box",
+   "name": "COL_CABIN_footing_E_01",
+   "pitch_deg": 0.0,
+   "size": [
+    0.32,
+    4.64,
+    0.4
+   ],
+   "source": "CABIN_footing_E_01",
+   "yaw_deg": 0.0
+  },
+  {
+   "center": [
+    0.0,
+    0.0,
+    1.42461
+   ],
+   "kind": "box",
+   "name": "COL_CABIN_floor_main_01",
+   "pitch_deg": 0.0,
+   "size": [
+    5.88,
+    4.38,
+    0.12
+   ],
+   "source": "CABIN_floor_main_01",
+   "yaw_deg": 0.0
+  },
+  {
+   "center": [
+    -1.865,
+    -2.32,
+    2.71461
+   ],
+   "kind": "box",
+   "name": "COL_CABIN_wallcol_S_01",
+   "pitch_deg": 0.0,
+   "size": [
+    2.67,
+    0.26,
+    2.46
+   ],
+   "source": "CABIN_wallcol_S_01",
+   "yaw_deg": 0.0
+  },
+  {
+   "center": [
+    1.865,
+    -2.32,
+    2.71461
+   ],
+   "kind": "box",
+   "name": "COL_CABIN_wallcol_S_02",
+   "pitch_deg": 0.0,
+   "size": [
+    2.67,
+    0.26,
+    2.46
+   ],
+   "source": "CABIN_wallcol_S_02",
+   "yaw_deg": 0.0
+  },
+  {
+   "center": [
+    0.0,
+    2.32,
+    2.71461
+   ],
+   "kind": "box",
+   "name": "COL_CABIN_wallcol_N_01",
+   "pitch_deg": 0.0,
+   "size": [
+    6.4,
+    0.26,
+    2.46
+   ],
+   "source": "CABIN_wallcol_N_01",
+   "yaw_deg": 0.0
+  },
+  {
+   "center": [
+    -3.07,
+    0.0,
+    2.71461
+   ],
+   "kind": "box",
+   "name": "COL_CABIN_wallcol_W_01",
+   "pitch_deg": 0.0,
+   "size": [
+    0.26,
+    4.9,
+    2.46
+   ],
+   "source": "CABIN_wallcol_W_01",
+   "yaw_deg": 0.0
+  },
+  {
+   "center": [
+    3.07,
+    -1.215,
+    2.71461
+   ],
+   "kind": "box",
+   "name": "COL_CABIN_wallcol_E_01",
+   "pitch_deg": 0.0,
+   "size": [
+    0.26,
+    2.47,
+    2.46
+   ],
+   "source": "CABIN_wallcol_E_01",
+   "yaw_deg": 0.0
+  },
+  {
+   "center": [
+    3.07,
+    1.765,
+    2.71461
+   ],
+   "kind": "box",
+   "name": "COL_CABIN_wallcol_E_02",
+   "pitch_deg": 0.0,
+   "size": [
+    0.26,
+    1.37,
+    2.46
+   ],
+   "source": "CABIN_wallcol_E_02",
+   "yaw_deg": 0.0
+  },
+  {
+   "approx": "slab bounds",
+   "center": [
+    0.0,
+    1.475,
+    4.62636
+   ],
+   "kind": "box",
+   "name": "COL_CABIN_roof_N_01",
+   "pitch_deg": 0.0,
+   "size": [
+    7.4,
+    2.95,
+    2.50479
+   ],
+   "source": "CABIN_roof_N_01",
+   "yaw_deg": 0.0
+  },
+  {
+   "approx": "slab bounds",
+   "center": [
+    0.0,
+    -1.475,
+    4.62636
+   ],
+   "kind": "box",
+   "name": "COL_CABIN_roof_S_01",
+   "pitch_deg": 0.0,
+   "size": [
+    7.4,
+    2.95,
+    2.50479
+   ],
+   "source": "CABIN_roof_S_01",
+   "yaw_deg": 0.0
+  },
+  {
+   "center": [
+    -2.58,
+    0.0,
+    2.23461
+   ],
+   "kind": "box",
+   "name": "COL_CABIN_fireplace_col_01",
+   "pitch_deg": 0.0,
+   "size": [
+    0.72,
+    1.7,
+    1.5
+   ],
+   "source": "CABIN_fireplace_col_01",
+   "yaw_deg": 0.0
+  },
+  {
+   "center": [
+    -1.99,
+    0.0,
+    1.53461
+   ],
+   "kind": "box",
+   "name": "COL_CABIN_hearth_01",
+   "pitch_deg": 0.0,
+   "size": [
+    0.5,
+    1.9,
+    0.1
+   ],
+   "source": "CABIN_hearth_01",
+   "yaw_deg": 0.0
+  },
+  {
+   "center": [
+    -2.64,
+    0.0,
+    4.87168
+   ],
+   "kind": "box",
+   "name": "COL_CABIN_chimney_01",
+   "pitch_deg": 0.0,
+   "size": [
+    0.6,
+    0.8,
+    3.77415
+   ],
+   "source": "CABIN_chimney_01",
+   "yaw_deg": 0.0
+  },
+  {
+   "center": [
+    0.0,
+    -2.32,
+    2.08461
+   ],
+   "kind": "box",
+   "name": "COL_CABIN_front_door_leaf_01",
+   "pitch_deg": 0.0,
+   "size": [
+    0.9,
+    0.06,
+    1.2
+   ],
+   "source": "CABIN_front_door_leaf_01",
+   "yaw_deg": 0.0
+  },
+  {
+   "center": [
+    0.0,
+    -3.6,
+    1.43461
+   ],
+   "kind": "box",
+   "name": "COL_CABIN_porch_deck_01",
+   "pitch_deg": 0.0,
+   "size": [
+    7.0,
+    2.3,
+    0.1
+   ],
+   "source": "CABIN_porch_deck_01",
+   "yaw_deg": 0.0
+  },
+  {
+   "center": [
+    0.0,
+    -3.6,
+    1.25961
+   ],
+   "kind": "box",
+   "name": "COL_CABIN_porch_skirt_01",
+   "pitch_deg": 0.0,
+   "size": [
+    6.9,
+    2.2,
+    0.25
+   ],
+   "source": "CABIN_porch_skirt_01",
+   "yaw_deg": 0.0
+  },
+  {
+   "center": [
+    -3.38,
+    -4.63,
+    2.60961
+   ],
+   "kind": "box",
+   "name": "COL_CABIN_porch_post_01",
+   "pitch_deg": 0.0,
+   "size": [
+    0.16,
+    0.16,
+    2.25
+   ],
+   "source": "CABIN_porch_post_01",
+   "yaw_deg": 0.0
+  },
+  {
+   "center": [
+    -1.08,
+    -4.63,
+    2.60961
+   ],
+   "kind": "box",
+   "name": "COL_CABIN_porch_post_02",
+   "pitch_deg": 0.0,
+   "size": [
+    0.16,
+    0.16,
+    2.25
+   ],
+   "source": "CABIN_porch_post_02",
+   "yaw_deg": 0.0
+  },
+  {
+   "center": [
+    1.08,
+    -4.63,
+    2.60961
+   ],
+   "kind": "box",
+   "name": "COL_CABIN_porch_post_03",
+   "pitch_deg": 0.0,
+   "size": [
+    0.16,
+    0.16,
+    2.25
+   ],
+   "source": "CABIN_porch_post_03",
+   "yaw_deg": 0.0
+  },
+  {
+   "center": [
+    3.38,
+    -4.63,
+    2.60961
+   ],
+   "kind": "box",
+   "name": "COL_CABIN_porch_post_04",
+   "pitch_deg": 0.0,
+   "size": [
+    0.16,
+    0.16,
+    2.25
+   ],
+   "source": "CABIN_porch_post_04",
+   "yaw_deg": 0.0
+  },
+  {
+   "center": [
+    -2.23,
+    -4.63,
+    2.40461
+   ],
+   "kind": "box",
+   "name": "COL_CABIN_porch_rail_01",
+   "pitch_deg": 0.0,
+   "size": [
+    2.3,
+    0.06,
+    0.07
+   ],
+   "source": "CABIN_porch_rail_01",
+   "yaw_deg": 0.0
+  },
+  {
+   "center": [
+    -2.23,
+    -4.63,
+    1.60461
+   ],
+   "kind": "box",
+   "name": "COL_CABIN_porch_rail_02",
+   "pitch_deg": 0.0,
+   "size": [
+    2.3,
+    0.06,
+    0.06
+   ],
+   "source": "CABIN_porch_rail_02",
+   "yaw_deg": 0.0
+  },
+  {
+   "center": [
+    -3.23625,
+    -4.63,
+    2.00461
+   ],
+   "kind": "box",
+   "name": "COL_CABIN_porch_baluster_01",
+   "pitch_deg": 0.0,
+   "size": [
+    0.035,
+    0.035,
+    0.76
+   ],
+   "source": "CABIN_porch_baluster_01",
+   "yaw_deg": 0.0
+  },
+  {
+   "center": [
+    -3.0925,
+    -4.63,
+    2.00461
+   ],
+   "kind": "box",
+   "name": "COL_CABIN_porch_baluster_02",
+   "pitch_deg": 0.0,
+   "size": [
+    0.035,
+    0.035,
+    0.76
+   ],
+   "source": "CABIN_porch_baluster_02",
+   "yaw_deg": 0.0
+  },
+  {
+   "center": [
+    -2.94875,
+    -4.63,
+    2.00461
+   ],
+   "kind": "box",
+   "name": "COL_CABIN_porch_baluster_03",
+   "pitch_deg": 0.0,
+   "size": [
+    0.035,
+    0.035,
+    0.76
+   ],
+   "source": "CABIN_porch_baluster_03",
+   "yaw_deg": 0.0
+  },
+  {
+   "center": [
+    -2.805,
+    -4.63,
+    2.00461
+   ],
+   "kind": "box",
+   "name": "COL_CABIN_porch_baluster_04",
+   "pitch_deg": 0.0,
+   "size": [
+    0.035,
+    0.035,
+    0.76
+   ],
+   "source": "CABIN_porch_baluster_04",
+   "yaw_deg": 0.0
+  },
+  {
+   "center": [
+    -2.66125,
+    -4.63,
+    2.00461
+   ],
+   "kind": "box",
+   "name": "COL_CABIN_porch_baluster_05",
+   "pitch_deg": 0.0,
+   "size": [
+    0.035,
+    0.035,
+    0.76
+   ],
+   "source": "CABIN_porch_baluster_05",
+   "yaw_deg": 0.0
+  },
+  {
+   "center": [
+    -2.5175,
+    -4.63,
+    2.00461
+   ],
+   "kind": "box",
+   "name": "COL_CABIN_porch_baluster_06",
+   "pitch_deg": 0.0,
+   "size": [
+    0.035,
+    0.035,
+    0.76
+   ],
+   "source": "CABIN_porch_baluster_06",
+   "yaw_deg": 0.0
+  },
+  {
+   "center": [
+    -2.37375,
+    -4.63,
+    2.00461
+   ],
+   "kind": "box",
+   "name": "COL_CABIN_porch_baluster_07",
+   "pitch_deg": 0.0,
+   "size": [
+    0.035,
+    0.035,
+    0.76
+   ],
+   "source": "CABIN_porch_baluster_07",
+   "yaw_deg": 0.0
+  },
+  {
+   "center": [
+    -2.23,
+    -4.63,
+    2.00461
+   ],
+   "kind": "box",
+   "name": "COL_CABIN_porch_baluster_08",
+   "pitch_deg": 0.0,
+   "size": [
+    0.035,
+    0.035,
+    0.76
+   ],
+   "source": "CABIN_porch_baluster_08",
+   "yaw_deg": 0.0
+  },
+  {
+   "center": [
+    -2.08625,
+    -4.63,
+    2.00461
+   ],
+   "kind": "box",
+   "name": "COL_CABIN_porch_baluster_09",
+   "pitch_deg": 0.0,
+   "size": [
+    0.035,
+    0.035,
+    0.76
+   ],
+   "source": "CABIN_porch_baluster_09",
+   "yaw_deg": 0.0
+  },
+  {
+   "center": [
+    -1.9425,
+    -4.63,
+    2.00461
+   ],
+   "kind": "box",
+   "name": "COL_CABIN_porch_baluster_10",
+   "pitch_deg": 0.0,
+   "size": [
+    0.035,
+    0.035,
+    0.76
+   ],
+   "source": "CABIN_porch_baluster_10",
+   "yaw_deg": 0.0
+  },
+  {
+   "center": [
+    -1.79875,
+    -4.63,
+    2.00461
+   ],
+   "kind": "box",
+   "name": "COL_CABIN_porch_baluster_11",
+   "pitch_deg": 0.0,
+   "size": [
+    0.035,
+    0.035,
+    0.76
+   ],
+   "source": "CABIN_porch_baluster_11",
+   "yaw_deg": 0.0
+  },
+  {
+   "center": [
+    -1.655,
+    -4.63,
+    2.00461
+   ],
+   "kind": "box",
+   "name": "COL_CABIN_porch_baluster_12",
+   "pitch_deg": 0.0,
+   "size": [
+    0.035,
+    0.035,
+    0.76
+   ],
+   "source": "CABIN_porch_baluster_12",
+   "yaw_deg": 0.0
+  },
+  {
+   "center": [
+    -1.51125,
+    -4.63,
+    2.00461
+   ],
+   "kind": "box",
+   "name": "COL_CABIN_porch_baluster_13",
+   "pitch_deg": 0.0,
+   "size": [
+    0.035,
+    0.035,
+    0.76
+   ],
+   "source": "CABIN_porch_baluster_13",
+   "yaw_deg": 0.0
+  },
+  {
+   "center": [
+    -1.3675,
+    -4.63,
+    2.00461
+   ],
+   "kind": "box",
+   "name": "COL_CABIN_porch_baluster_14",
+   "pitch_deg": 0.0,
+   "size": [
+    0.035,
+    0.035,
+    0.76
+   ],
+   "source": "CABIN_porch_baluster_14",
+   "yaw_deg": 0.0
+  },
+  {
+   "center": [
+    -1.22375,
+    -4.63,
+    2.00461
+   ],
+   "kind": "box",
+   "name": "COL_CABIN_porch_baluster_15",
+   "pitch_deg": 0.0,
+   "size": [
+    0.035,
+    0.035,
+    0.76
+   ],
+   "source": "CABIN_porch_baluster_15",
+   "yaw_deg": 0.0
+  },
+  {
+   "center": [
+    2.23,
+    -4.63,
+    2.40461
+   ],
+   "kind": "box",
+   "name": "COL_CABIN_porch_rail_03",
+   "pitch_deg": 0.0,
+   "size": [
+    2.3,
+    0.06,
+    0.07
+   ],
+   "source": "CABIN_porch_rail_03",
+   "yaw_deg": 0.0
+  },
+  {
+   "center": [
+    2.23,
+    -4.63,
+    1.60461
+   ],
+   "kind": "box",
+   "name": "COL_CABIN_porch_rail_04",
+   "pitch_deg": 0.0,
+   "size": [
+    2.3,
+    0.06,
+    0.06
+   ],
+   "source": "CABIN_porch_rail_04",
+   "yaw_deg": 0.0
+  },
+  {
+   "center": [
+    1.22375,
+    -4.63,
+    2.00461
+   ],
+   "kind": "box",
+   "name": "COL_CABIN_porch_baluster_16",
+   "pitch_deg": 0.0,
+   "size": [
+    0.035,
+    0.035,
+    0.76
+   ],
+   "source": "CABIN_porch_baluster_16",
+   "yaw_deg": 0.0
+  },
+  {
+   "center": [
+    1.3675,
+    -4.63,
+    2.00461
+   ],
+   "kind": "box",
+   "name": "COL_CABIN_porch_baluster_17",
+   "pitch_deg": 0.0,
+   "size": [
+    0.035,
+    0.035,
+    0.76
+   ],
+   "source": "CABIN_porch_baluster_17",
+   "yaw_deg": 0.0
+  },
+  {
+   "center": [
+    1.51125,
+    -4.63,
+    2.00461
+   ],
+   "kind": "box",
+   "name": "COL_CABIN_porch_baluster_18",
+   "pitch_deg": 0.0,
+   "size": [
+    0.035,
+    0.035,
+    0.76
+   ],
+   "source": "CABIN_porch_baluster_18",
+   "yaw_deg": 0.0
+  },
+  {
+   "center": [
+    1.655,
+    -4.63,
+    2.00461
+   ],
+   "kind": "box",
+   "name": "COL_CABIN_porch_baluster_19",
+   "pitch_deg": 0.0,
+   "size": [
+    0.035,
+    0.035,
+    0.76
+   ],
+   "source": "CABIN_porch_baluster_19",
+   "yaw_deg": 0.0
+  },
+  {
+   "center": [
+    1.79875,
+    -4.63,
+    2.00461
+   ],
+   "kind": "box",
+   "name": "COL_CABIN_porch_baluster_20",
+   "pitch_deg": 0.0,
+   "size": [
+    0.035,
+    0.035,
+    0.76
+   ],
+   "source": "CABIN_porch_baluster_20",
+   "yaw_deg": 0.0
+  },
+  {
+   "center": [
+    1.9425,
+    -4.63,
+    2.00461
+   ],
+   "kind": "box",
+   "name": "COL_CABIN_porch_baluster_21",
+   "pitch_deg": 0.0,
+   "size": [
+    0.035,
+    0.035,
+    0.76
+   ],
+   "source": "CABIN_porch_baluster_21",
+   "yaw_deg": 0.0
+  },
+  {
+   "center": [
+    2.08625,
+    -4.63,
+    2.00461
+   ],
+   "kind": "box",
+   "name": "COL_CABIN_porch_baluster_22",
+   "pitch_deg": 0.0,
+   "size": [
+    0.035,
+    0.035,
+    0.76
+   ],
+   "source": "CABIN_porch_baluster_22",
+   "yaw_deg": 0.0
+  },
+  {
+   "center": [
+    2.23,
+    -4.63,
+    2.00461
+   ],
+   "kind": "box",
+   "name": "COL_CABIN_porch_baluster_23",
+   "pitch_deg": 0.0,
+   "size": [
+    0.035,
+    0.035,
+    0.76
+   ],
+   "source": "CABIN_porch_baluster_23",
+   "yaw_deg": 0.0
+  },
+  {
+   "center": [
+    2.37375,
+    -4.63,
+    2.00461
+   ],
+   "kind": "box",
+   "name": "COL_CABIN_porch_baluster_24",
+   "pitch_deg": 0.0,
+   "size": [
+    0.035,
+    0.035,
+    0.76
+   ],
+   "source": "CABIN_porch_baluster_24",
+   "yaw_deg": 0.0
+  },
+  {
+   "center": [
+    2.5175,
+    -4.63,
+    2.00461
+   ],
+   "kind": "box",
+   "name": "COL_CABIN_porch_baluster_25",
+   "pitch_deg": 0.0,
+   "size": [
+    0.035,
+    0.035,
+    0.76
+   ],
+   "source": "CABIN_porch_baluster_25",
+   "yaw_deg": 0.0
+  },
+  {
+   "center": [
+    2.66125,
+    -4.63,
+    2.00461
+   ],
+   "kind": "box",
+   "name": "COL_CABIN_porch_baluster_26",
+   "pitch_deg": 0.0,
+   "size": [
+    0.035,
+    0.035,
+    0.76
+   ],
+   "source": "CABIN_porch_baluster_26",
+   "yaw_deg": 0.0
+  },
+  {
+   "center": [
+    2.805,
+    -4.63,
+    2.00461
+   ],
+   "kind": "box",
+   "name": "COL_CABIN_porch_baluster_27",
+   "pitch_deg": 0.0,
+   "size": [
+    0.035,
+    0.035,
+    0.76
+   ],
+   "source": "CABIN_porch_baluster_27",
+   "yaw_deg": 0.0
+  },
+  {
+   "center": [
+    2.94875,
+    -4.63,
+    2.00461
+   ],
+   "kind": "box",
+   "name": "COL_CABIN_porch_baluster_28",
+   "pitch_deg": 0.0,
+   "size": [
+    0.035,
+    0.035,
+    0.76
+   ],
+   "source": "CABIN_porch_baluster_28",
+   "yaw_deg": 0.0
+  },
+  {
+   "center": [
+    3.0925,
+    -4.63,
+    2.00461
+   ],
+   "kind": "box",
+   "name": "COL_CABIN_porch_baluster_29",
+   "pitch_deg": 0.0,
+   "size": [
+    0.035,
+    0.035,
+    0.76
+   ],
+   "source": "CABIN_porch_baluster_29",
+   "yaw_deg": 0.0
+  },
+  {
+   "center": [
+    3.23625,
+    -4.63,
+    2.00461
+   ],
+   "kind": "box",
+   "name": "COL_CABIN_porch_baluster_30",
+   "pitch_deg": 0.0,
+   "size": [
+    0.035,
+    0.035,
+    0.76
+   ],
+   "source": "CABIN_porch_baluster_30",
+   "yaw_deg": 0.0
+  },
+  {
+   "center": [
+    -3.38,
+    -3.54,
+    2.40461
+   ],
+   "kind": "box",
+   "name": "COL_CABIN_porch_rail_05",
+   "pitch_deg": 0.0,
+   "size": [
+    0.06,
+    2.18,
+    0.07
+   ],
+   "source": "CABIN_porch_rail_05",
+   "yaw_deg": 0.0
+  },
+  {
+   "center": [
+    -3.38,
+    -4.48467,
+    2.00461
+   ],
+   "kind": "box",
+   "name": "COL_CABIN_porch_baluster_31",
+   "pitch_deg": 0.0,
+   "size": [
+    0.035,
+    0.035,
+    0.76
+   ],
+   "source": "CABIN_porch_baluster_31",
+   "yaw_deg": 0.0
+  },
+  {
+   "center": [
+    -3.38,
+    -4.33933,
+    2.00461
+   ],
+   "kind": "box",
+   "name": "COL_CABIN_porch_baluster_32",
+   "pitch_deg": 0.0,
+   "size": [
+    0.035,
+    0.035,
+    0.76
+   ],
+   "source": "CABIN_porch_baluster_32",
+   "yaw_deg": 0.0
+  },
+  {
+   "center": [
+    -3.38,
+    -4.194,
+    2.00461
+   ],
+   "kind": "box",
+   "name": "COL_CABIN_porch_baluster_33",
+   "pitch_deg": 0.0,
+   "size": [
+    0.035,
+    0.035,
+    0.76
+   ],
+   "source": "CABIN_porch_baluster_33",
+   "yaw_deg": 0.0
+  },
+  {
+   "center": [
+    -3.38,
+    -4.04867,
+    2.00461
+   ],
+   "kind": "box",
+   "name": "COL_CABIN_porch_baluster_34",
+   "pitch_deg": 0.0,
+   "size": [
+    0.035,
+    0.035,
+    0.76
+   ],
+   "source": "CABIN_porch_baluster_34",
+   "yaw_deg": 0.0
+  },
+  {
+   "center": [
+    -3.38,
+    -3.90333,
+    2.00461
+   ],
+   "kind": "box",
+   "name": "COL_CABIN_porch_baluster_35",
+   "pitch_deg": 0.0,
+   "size": [
+    0.035,
+    0.035,
+    0.76
+   ],
+   "source": "CABIN_porch_baluster_35",
+   "yaw_deg": 0.0
+  },
+  {
+   "center": [
+    -3.38,
+    -3.758,
+    2.00461
+   ],
+   "kind": "box",
+   "name": "COL_CABIN_porch_baluster_36",
+   "pitch_deg": 0.0,
+   "size": [
+    0.035,
+    0.035,
+    0.76
+   ],
+   "source": "CABIN_porch_baluster_36",
+   "yaw_deg": 0.0
+  },
+  {
+   "center": [
+    -3.38,
+    -3.61267,
+    2.00461
+   ],
+   "kind": "box",
+   "name": "COL_CABIN_porch_baluster_37",
+   "pitch_deg": 0.0,
+   "size": [
+    0.035,
+    0.035,
+    0.76
+   ],
+   "source": "CABIN_porch_baluster_37",
+   "yaw_deg": 0.0
+  },
+  {
+   "center": [
+    -3.38,
+    -3.46733,
+    2.00461
+   ],
+   "kind": "box",
+   "name": "COL_CABIN_porch_baluster_38",
+   "pitch_deg": 0.0,
+   "size": [
+    0.035,
+    0.035,
+    0.76
+   ],
+   "source": "CABIN_porch_baluster_38",
+   "yaw_deg": 0.0
+  },
+  {
+   "center": [
+    -3.38,
+    -3.322,
+    2.00461
+   ],
+   "kind": "box",
+   "name": "COL_CABIN_porch_baluster_39",
+   "pitch_deg": 0.0,
+   "size": [
+    0.035,
+    0.035,
+    0.76
+   ],
+   "source": "CABIN_porch_baluster_39",
+   "yaw_deg": 0.0
+  },
+  {
+   "center": [
+    -3.38,
+    -3.17667,
+    2.00461
+   ],
+   "kind": "box",
+   "name": "COL_CABIN_porch_baluster_40",
+   "pitch_deg": 0.0,
+   "size": [
+    0.035,
+    0.035,
+    0.76
+   ],
+   "source": "CABIN_porch_baluster_40",
+   "yaw_deg": 0.0
+  },
+  {
+   "center": [
+    -3.38,
+    -3.03133,
+    2.00461
+   ],
+   "kind": "box",
+   "name": "COL_CABIN_porch_baluster_41",
+   "pitch_deg": 0.0,
+   "size": [
+    0.035,
+    0.035,
+    0.76
+   ],
+   "source": "CABIN_porch_baluster_41",
+   "yaw_deg": 0.0
+  },
+  {
+   "center": [
+    -3.38,
+    -2.886,
+    2.00461
+   ],
+   "kind": "box",
+   "name": "COL_CABIN_porch_baluster_42",
+   "pitch_deg": 0.0,
+   "size": [
+    0.035,
+    0.035,
+    0.76
+   ],
+   "source": "CABIN_porch_baluster_42",
+   "yaw_deg": 0.0
+  },
+  {
+   "center": [
+    -3.38,
+    -2.74067,
+    2.00461
+   ],
+   "kind": "box",
+   "name": "COL_CABIN_porch_baluster_43",
+   "pitch_deg": 0.0,
+   "size": [
+    0.035,
+    0.035,
+    0.76
+   ],
+   "source": "CABIN_porch_baluster_43",
+   "yaw_deg": 0.0
+  },
+  {
+   "center": [
+    -3.38,
+    -2.59533,
+    2.00461
+   ],
+   "kind": "box",
+   "name": "COL_CABIN_porch_baluster_44",
+   "pitch_deg": 0.0,
+   "size": [
+    0.035,
+    0.035,
+    0.76
+   ],
+   "source": "CABIN_porch_baluster_44",
+   "yaw_deg": 0.0
+  },
+  {
+   "center": [
+    3.38,
+    -3.54,
+    2.40461
+   ],
+   "kind": "box",
+   "name": "COL_CABIN_porch_rail_06",
+   "pitch_deg": 0.0,
+   "size": [
+    0.06,
+    2.18,
+    0.07
+   ],
+   "source": "CABIN_porch_rail_06",
+   "yaw_deg": 0.0
+  },
+  {
+   "center": [
+    3.38,
+    -4.48467,
+    2.00461
+   ],
+   "kind": "box",
+   "name": "COL_CABIN_porch_baluster_45",
+   "pitch_deg": 0.0,
+   "size": [
+    0.035,
+    0.035,
+    0.76
+   ],
+   "source": "CABIN_porch_baluster_45",
+   "yaw_deg": 0.0
+  },
+  {
+   "center": [
+    3.38,
+    -4.33933,
+    2.00461
+   ],
+   "kind": "box",
+   "name": "COL_CABIN_porch_baluster_46",
+   "pitch_deg": 0.0,
+   "size": [
+    0.035,
+    0.035,
+    0.76
+   ],
+   "source": "CABIN_porch_baluster_46",
+   "yaw_deg": 0.0
+  },
+  {
+   "center": [
+    3.38,
+    -4.194,
+    2.00461
+   ],
+   "kind": "box",
+   "name": "COL_CABIN_porch_baluster_47",
+   "pitch_deg": 0.0,
+   "size": [
+    0.035,
+    0.035,
+    0.76
+   ],
+   "source": "CABIN_porch_baluster_47",
+   "yaw_deg": 0.0
+  },
+  {
+   "center": [
+    3.38,
+    -4.04867,
+    2.00461
+   ],
+   "kind": "box",
+   "name": "COL_CABIN_porch_baluster_48",
+   "pitch_deg": 0.0,
+   "size": [
+    0.035,
+    0.035,
+    0.76
+   ],
+   "source": "CABIN_porch_baluster_48",
+   "yaw_deg": 0.0
+  },
+  {
+   "center": [
+    3.38,
+    -3.90333,
+    2.00461
+   ],
+   "kind": "box",
+   "name": "COL_CABIN_porch_baluster_49",
+   "pitch_deg": 0.0,
+   "size": [
+    0.035,
+    0.035,
+    0.76
+   ],
+   "source": "CABIN_porch_baluster_49",
+   "yaw_deg": 0.0
+  },
+  {
+   "center": [
+    3.38,
+    -3.758,
+    2.00461
+   ],
+   "kind": "box",
+   "name": "COL_CABIN_porch_baluster_50",
+   "pitch_deg": 0.0,
+   "size": [
+    0.035,
+    0.035,
+    0.76
+   ],
+   "source": "CABIN_porch_baluster_50",
+   "yaw_deg": 0.0
+  },
+  {
+   "center": [
+    3.38,
+    -3.61267,
+    2.00461
+   ],
+   "kind": "box",
+   "name": "COL_CABIN_porch_baluster_51",
+   "pitch_deg": 0.0,
+   "size": [
+    0.035,
+    0.035,
+    0.76
+   ],
+   "source": "CABIN_porch_baluster_51",
+   "yaw_deg": 0.0
+  },
+  {
+   "center": [
+    3.38,
+    -3.46733,
+    2.00461
+   ],
+   "kind": "box",
+   "name": "COL_CABIN_porch_baluster_52",
+   "pitch_deg": 0.0,
+   "size": [
+    0.035,
+    0.035,
+    0.76
+   ],
+   "source": "CABIN_porch_baluster_52",
+   "yaw_deg": 0.0
+  },
+  {
+   "center": [
+    3.38,
+    -3.322,
+    2.00461
+   ],
+   "kind": "box",
+   "name": "COL_CABIN_porch_baluster_53",
+   "pitch_deg": 0.0,
+   "size": [
+    0.035,
+    0.035,
+    0.76
+   ],
+   "source": "CABIN_porch_baluster_53",
+   "yaw_deg": 0.0
+  },
+  {
+   "center": [
+    3.38,
+    -3.17667,
+    2.00461
+   ],
+   "kind": "box",
+   "name": "COL_CABIN_porch_baluster_54",
+   "pitch_deg": 0.0,
+   "size": [
+    0.035,
+    0.035,
+    0.76
+   ],
+   "source": "CABIN_porch_baluster_54",
+   "yaw_deg": 0.0
+  },
+  {
+   "center": [
+    3.38,
+    -3.03133,
+    2.00461
+   ],
+   "kind": "box",
+   "name": "COL_CABIN_porch_baluster_55",
+   "pitch_deg": 0.0,
+   "size": [
+    0.035,
+    0.035,
+    0.76
+   ],
+   "source": "CABIN_porch_baluster_55",
+   "yaw_deg": 0.0
+  },
+  {
+   "center": [
+    3.38,
+    -2.886,
+    2.00461
+   ],
+   "kind": "box",
+   "name": "COL_CABIN_porch_baluster_56",
+   "pitch_deg": 0.0,
+   "size": [
+    0.035,
+    0.035,
+    0.76
+   ],
+   "source": "CABIN_porch_baluster_56",
+   "yaw_deg": 0.0
+  },
+  {
+   "center": [
+    3.38,
+    -2.74067,
+    2.00461
+   ],
+   "kind": "box",
+   "name": "COL_CABIN_porch_baluster_57",
+   "pitch_deg": 0.0,
+   "size": [
+    0.035,
+    0.035,
+    0.76
+   ],
+   "source": "CABIN_porch_baluster_57",
+   "yaw_deg": 0.0
+  },
+  {
+   "center": [
+    3.38,
+    -2.59533,
+    2.00461
+   ],
+   "kind": "box",
+   "name": "COL_CABIN_porch_baluster_58",
+   "pitch_deg": 0.0,
+   "size": [
+    0.035,
+    0.035,
+    0.76
+   ],
+   "source": "CABIN_porch_baluster_58",
+   "yaw_deg": 0.0
+  },
+  {
+   "approx": "slab bounds",
+   "center": [
+    0.0,
+    -3.775,
+    3.80461
+   ],
+   "kind": "box",
+   "name": "COL_CABIN_porch_roof_01",
+   "pitch_deg": 0.0,
+   "size": [
+    7.5,
+    2.65,
+    0.18
+   ],
+   "source": "CABIN_porch_roof_01",
+   "yaw_deg": 0.0
+  },
+  {
+   "center": [
+    0.0,
+    -5.2,
+    1.25127
+   ],
+   "kind": "box",
+   "name": "COL_CABIN_step_01",
+   "pitch_deg": 0.0,
+   "size": [
+    2.0,
+    0.9,
+    0.23333
+   ],
+   "source": "CABIN_step_01",
+   "yaw_deg": 0.0
+  },
+  {
+   "center": [
+    0.0,
+    -5.35,
+    1.19294
+   ],
+   "kind": "box",
+   "name": "COL_CABIN_step_02",
+   "pitch_deg": 0.0,
+   "size": [
+    2.0,
+    0.6,
+    0.11667
+   ],
+   "source": "CABIN_step_02",
+   "yaw_deg": 0.0
+  },
+  {
+   "center": [
+    0.0,
+    -5.5,
+    1.13461
+   ],
+   "kind": "box",
+   "name": "COL_CABIN_step_03",
+   "pitch_deg": 0.0,
+   "size": [
+    2.0,
+    0.3,
+    0.0
+   ],
+   "source": "CABIN_step_03",
+   "yaw_deg": 0.0
+  },
+  {
+   "approx": "axis-aligned bounds",
+   "center": [
+    -3.05,
+    -4.15,
+    1.53961
+   ],
+   "kind": "box",
+   "name": "COL_CABIN_firewood_01",
+   "pitch_deg": 0.0,
+   "size": [
+    0.11,
+    0.4,
+    0.11
+   ],
+   "source": "CABIN_firewood_01",
+   "yaw_deg": 0.0
+  },
+  {
+   "approx": "axis-aligned bounds",
+   "center": [
+    -2.935,
+    -4.15,
+    1.53961
+   ],
+   "kind": "box",
+   "name": "COL_CABIN_firewood_02",
+   "pitch_deg": 0.0,
+   "size": [
+    0.11,
+    0.4,
+    0.11
+   ],
+   "source": "CABIN_firewood_02",
+   "yaw_deg": 0.0
+  },
+  {
+   "approx": "axis-aligned bounds",
+   "center": [
+    -2.82,
+    -4.15,
+    1.53961
+   ],
+   "kind": "box",
+   "name": "COL_CABIN_firewood_03",
+   "pitch_deg": 0.0,
+   "size": [
+    0.11,
+    0.4,
+    0.11
+   ],
+   "source": "CABIN_firewood_03",
+   "yaw_deg": 0.0
+  },
+  {
+   "approx": "axis-aligned bounds",
+   "center": [
+    -2.705,
+    -4.15,
+    1.53961
+   ],
+   "kind": "box",
+   "name": "COL_CABIN_firewood_04",
+   "pitch_deg": 0.0,
+   "size": [
+    0.11,
+    0.4,
+    0.11
+   ],
+   "source": "CABIN_firewood_04",
+   "yaw_deg": 0.0
+  },
+  {
+   "approx": "axis-aligned bounds",
+   "center": [
+    -2.59,
+    -4.15,
+    1.53961
+   ],
+   "kind": "box",
+   "name": "COL_CABIN_firewood_05",
+   "pitch_deg": 0.0,
+   "size": [
+    0.11,
+    0.4,
+    0.11
+   ],
+   "source": "CABIN_firewood_05",
+   "yaw_deg": 0.0
+  },
+  {
+   "approx": "axis-aligned bounds",
+   "center": [
+    -2.992,
+    -4.15,
+    1.63961
+   ],
+   "kind": "box",
+   "name": "COL_CABIN_firewood_06",
+   "pitch_deg": 0.0,
+   "size": [
+    0.11,
+    0.4,
+    0.11
+   ],
+   "source": "CABIN_firewood_06",
+   "yaw_deg": 0.0
+  },
+  {
+   "approx": "axis-aligned bounds",
+   "center": [
+    -2.877,
+    -4.15,
+    1.63961
+   ],
+   "kind": "box",
+   "name": "COL_CABIN_firewood_07",
+   "pitch_deg": 0.0,
+   "size": [
+    0.11,
+    0.4,
+    0.11
+   ],
+   "source": "CABIN_firewood_07",
+   "yaw_deg": 0.0
+  },
+  {
+   "approx": "axis-aligned bounds",
+   "center": [
+    -2.762,
+    -4.15,
+    1.63961
+   ],
+   "kind": "box",
+   "name": "COL_CABIN_firewood_08",
+   "pitch_deg": 0.0,
+   "size": [
+    0.11,
+    0.4,
+    0.11
+   ],
+   "source": "CABIN_firewood_08",
+   "yaw_deg": 0.0
+  },
+  {
+   "approx": "axis-aligned bounds",
+   "center": [
+    -2.647,
+    -4.15,
+    1.63961
+   ],
+   "kind": "box",
+   "name": "COL_CABIN_firewood_09",
+   "pitch_deg": 0.0,
+   "size": [
+    0.11,
+    0.4,
+    0.11
+   ],
+   "source": "CABIN_firewood_09",
+   "yaw_deg": 0.0
+  },
+  {
+   "approx": "axis-aligned bounds",
+   "center": [
+    -3.05,
+    -4.15,
+    1.73961
+   ],
+   "kind": "box",
+   "name": "COL_CABIN_firewood_10",
+   "pitch_deg": 0.0,
+   "size": [
+    0.11,
+    0.4,
+    0.11
+   ],
+   "source": "CABIN_firewood_10",
+   "yaw_deg": 0.0
+  },
+  {
+   "approx": "axis-aligned bounds",
+   "center": [
+    -2.935,
+    -4.15,
+    1.73961
+   ],
+   "kind": "box",
+   "name": "COL_CABIN_firewood_11",
+   "pitch_deg": 0.0,
+   "size": [
+    0.11,
+    0.4,
+    0.11
+   ],
+   "source": "CABIN_firewood_11",
+   "yaw_deg": 0.0
+  },
+  {
+   "approx": "axis-aligned bounds",
+   "center": [
+    -2.82,
+    -4.15,
+    1.73961
+   ],
+   "kind": "box",
+   "name": "COL_CABIN_firewood_12",
+   "pitch_deg": 0.0,
+   "size": [
+    0.11,
+    0.4,
+    0.11
+   ],
+   "source": "CABIN_firewood_12",
+   "yaw_deg": 0.0
+  },
+  {
+   "approx": "axis-aligned bounds",
+   "center": [
+    -2.705,
+    -4.15,
+    1.73961
+   ],
+   "kind": "box",
+   "name": "COL_CABIN_firewood_13",
+   "pitch_deg": 0.0,
+   "size": [
+    0.11,
+    0.4,
+    0.11
+   ],
+   "source": "CABIN_firewood_13",
+   "yaw_deg": 0.0
+  },
+  {
+   "approx": "axis-aligned bounds",
+   "center": [
+    -2.59,
+    -4.15,
+    1.73961
+   ],
+   "kind": "box",
+   "name": "COL_CABIN_firewood_14",
+   "pitch_deg": 0.0,
+   "size": [
+    0.11,
+    0.4,
+    0.11
+   ],
+   "source": "CABIN_firewood_14",
+   "yaw_deg": 0.0
+  },
+  {
+   "approx": "axis-aligned bounds",
+   "center": [
+    -2.992,
+    -4.15,
+    1.83961
+   ],
+   "kind": "box",
+   "name": "COL_CABIN_firewood_15",
+   "pitch_deg": 0.0,
+   "size": [
+    0.11,
+    0.4,
+    0.11
+   ],
+   "source": "CABIN_firewood_15",
+   "yaw_deg": 0.0
+  },
+  {
+   "approx": "axis-aligned bounds",
+   "center": [
+    -2.877,
+    -4.15,
+    1.83961
+   ],
+   "kind": "box",
+   "name": "COL_CABIN_firewood_16",
+   "pitch_deg": 0.0,
+   "size": [
+    0.11,
+    0.4,
+    0.11
+   ],
+   "source": "CABIN_firewood_16",
+   "yaw_deg": 0.0
+  },
+  {
+   "approx": "axis-aligned bounds",
+   "center": [
+    -2.762,
+    -4.15,
+    1.83961
+   ],
+   "kind": "box",
+   "name": "COL_CABIN_firewood_17",
+   "pitch_deg": 0.0,
+   "size": [
+    0.11,
+    0.4,
+    0.11
+   ],
+   "source": "CABIN_firewood_17",
+   "yaw_deg": 0.0
+  },
+  {
+   "approx": "axis-aligned bounds",
+   "center": [
+    -2.647,
+    -4.15,
+    1.83961
+   ],
+   "kind": "box",
+   "name": "COL_CABIN_firewood_18",
+   "pitch_deg": 0.0,
+   "size": [
+    0.11,
+    0.4,
+    0.11
+   ],
+   "source": "CABIN_firewood_18",
+   "yaw_deg": 0.0
+  },
+  {
+   "approx": "axis-aligned bounds",
+   "center": [
+    -2.35,
+    -4.25,
+    1.69461
+   ],
+   "kind": "box",
+   "name": "COL_CABIN_chopping_block_01",
+   "pitch_deg": 0.0,
+   "size": [
+    0.44,
+    0.44,
+    0.42
+   ],
+   "source": "CABIN_chopping_block_01",
+   "yaw_deg": 0.0
+  },
+  {
+   "center": [
+    1.9,
+    -2.75,
+    1.92461
+   ],
+   "kind": "box",
+   "name": "COL_CABIN_bench_seat_01",
+   "pitch_deg": 0.0,
+   "size": [
+    1.5,
+    0.38,
+    0.06
+   ],
+   "source": "CABIN_bench_seat_01",
+   "yaw_deg": 0.0
+  },
+  {
+   "center": [
+    1.25,
+    -2.75,
+    1.69461
+   ],
+   "kind": "box",
+   "name": "COL_CABIN_bench_leg_01",
+   "pitch_deg": 0.0,
+   "size": [
+    0.08,
+    0.34,
+    0.42
+   ],
+   "source": "CABIN_bench_leg_01",
+   "yaw_deg": 0.0
+  },
+  {
+   "center": [
+    2.55,
+    -2.75,
+    1.69461
+   ],
+   "kind": "box",
+   "name": "COL_CABIN_bench_leg_02",
+   "pitch_deg": 0.0,
+   "size": [
+    0.08,
+    0.34,
+    0.42
+   ],
+   "source": "CABIN_bench_leg_02",
+   "yaw_deg": 0.0
+  },
+  {
+   "center": [
+    4.85,
+    0.0,
+    1.30961
+   ],
+   "kind": "box",
+   "name": "COL_CABIN_annex_floor_01",
+   "pitch_deg": 0.0,
+   "size": [
+    3.3,
+    2.5,
+    0.35
+   ],
+   "source": "CABIN_annex_floor_01",
+   "yaw_deg": 0.0
+  },
+  {
+   "center": [
+    4.85,
+    1.2,
+    2.60961
+   ],
+   "kind": "box",
+   "name": "COL_CABIN_annex_wall_N_01",
+   "pitch_deg": 0.0,
+   "size": [
+    3.3,
+    0.1,
+    2.4
+   ],
+   "source": "CABIN_annex_wall_N_01",
+   "yaw_deg": 0.0
+  },
+  {
+   "center": [
+    4.85,
+    -1.2,
+    2.60961
+   ],
+   "kind": "box",
+   "name": "COL_CABIN_annex_wall_S_01",
+   "pitch_deg": 0.0,
+   "size": [
+    3.3,
+    0.1,
+    2.4
+   ],
+   "source": "CABIN_annex_wall_S_01",
+   "yaw_deg": 0.0
+  },
+  {
+   "center": [
+    6.45,
+    -0.965,
+    2.60961
+   ],
+   "kind": "box",
+   "name": "COL_CABIN_annex_wall_E_01",
+   "pitch_deg": 0.0,
+   "size": [
+    0.1,
+    0.57,
+    2.25
+   ],
+   "source": "CABIN_annex_wall_E_01",
+   "yaw_deg": 0.0
+  },
+  {
+   "center": [
+    6.45,
+    0.965,
+    2.60961
+   ],
+   "kind": "box",
+   "name": "COL_CABIN_annex_wall_E_02",
+   "pitch_deg": 0.0,
+   "size": [
+    0.1,
+    0.57,
+    2.25
+   ],
+   "source": "CABIN_annex_wall_E_02",
+   "yaw_deg": 0.0
+  },
+  {
+   "center": [
+    6.45,
+    -0.64,
+    2.54461
+   ],
+   "kind": "box",
+   "name": "COL_CABIN_annex_door_frame_01",
+   "pitch_deg": 0.0,
+   "size": [
+    0.14,
+    0.08,
+    2.12
+   ],
+   "source": "CABIN_annex_door_frame_01",
+   "yaw_deg": 0.0
+  },
+  {
+   "center": [
+    6.45,
+    0.64,
+    2.54461
+   ],
+   "kind": "box",
+   "name": "COL_CABIN_annex_door_frame_02",
+   "pitch_deg": 0.0,
+   "size": [
+    0.14,
+    0.08,
+    2.12
+   ],
+   "source": "CABIN_annex_door_frame_02",
+   "yaw_deg": 0.0
+  },
+  {
+   "center": [
+    6.1,
+    0.63,
+    2.48461
+   ],
+   "kind": "box",
+   "name": "COL_CABIN_annex_door_leaf_01",
+   "pitch_deg": 0.0,
+   "size": [
+    0.6,
+    0.05,
+    2.0
+   ],
+   "source": "CABIN_annex_door_leaf_01",
+   "yaw_deg": 0.0
+  },
+  {
+   "center": [
+    6.1,
+    -0.63,
+    2.48461
+   ],
+   "kind": "box",
+   "name": "COL_CABIN_annex_door_leaf_02",
+   "pitch_deg": 0.0,
+   "size": [
+    0.6,
+    0.05,
+    2.0
+   ],
+   "source": "CABIN_annex_door_leaf_02",
+   "yaw_deg": 0.0
+  },
+  {
+   "approx": "slab bounds",
+   "center": [
+    5.0,
+    0.0,
+    3.82461
+   ],
+   "kind": "box",
+   "name": "COL_CABIN_annex_roof_01",
+   "pitch_deg": 0.0,
+   "size": [
+    3.7,
+    3.1,
+    0.42
+   ],
+   "source": "CABIN_annex_roof_01",
+   "yaw_deg": 0.0
+  },
+  {
+   "kind": "wedge",
+   "name": "COL_CABIN_ramp_01",
+   "slope_deg": 8.0,
+   "source": "CABIN_ramp_01",
+   "x0": 6.5,
+   "x1": 8.99038,
+   "y0": -0.7,
+   "y1": 0.7,
+   "z_base": 1.11461,
+   "z_hi": 1.48461,
+   "z_lo": 1.13461
+  },
+  {
+   "center": [
+    7.74519,
+    0.675,
+    1.33961
+   ],
+   "kind": "box",
+   "name": "COL_CABIN_ramp_kerb_01",
+   "pitch_deg": 8.0,
+   "size": [
+    2.50242,
+    0.05,
+    0.06
+   ],
+   "source": "CABIN_ramp_kerb_01",
+   "yaw_deg": 0.0
+  },
+  {
+   "center": [
+    7.74519,
+    -0.675,
+    1.33961
+   ],
+   "kind": "box",
+   "name": "COL_CABIN_ramp_kerb_02",
+   "pitch_deg": 8.0,
+   "size": [
+    2.50242,
+    0.05,
+    0.06
+   ],
+   "source": "CABIN_ramp_kerb_02",
+   "yaw_deg": 0.0
+  },
+  {
+   "center": [
+    3.28,
+    -0.45,
+    1.93461
+   ],
+   "kind": "box",
+   "name": "COL_CABIN_charger_01",
+   "pitch_deg": 0.0,
+   "size": [
+    0.16,
+    0.36,
+    0.5
+   ],
+   "source": "CABIN_charger_01",
+   "yaw_deg": 0.0
+  },
+  {
+   "center": [
+    4.82,
+    0.85,
+    1.90461
+   ],
+   "kind": "box",
+   "name": "COL_CABIN_bin_recycling_01",
+   "pitch_deg": 0.0,
+   "size": [
+    0.52,
+    0.56,
+    0.84
+   ],
+   "source": "CABIN_bin_recycling_01",
+   "yaw_deg": 0.0
+  },
+  {
+   "center": [
+    5.42,
+    0.85,
+    1.90461
+   ],
+   "kind": "box",
+   "name": "COL_CABIN_bin_landfill_01",
+   "pitch_deg": 0.0,
+   "size": [
+    0.52,
+    0.56,
+    0.84
+   ],
+   "source": "CABIN_bin_landfill_01",
+   "yaw_deg": 0.0
+  },
+  {
+   "center": [
+    6.02,
+    0.85,
+    1.90461
+   ],
+   "kind": "box",
+   "name": "COL_CABIN_bin_compost_01",
+   "pitch_deg": 0.0,
+   "size": [
+    0.52,
+    0.56,
+    0.84
+   ],
+   "source": "CABIN_bin_compost_01",
+   "yaw_deg": 0.0
+  },
+  {
+   "center": [
+    5.2,
+    -1.12,
+    2.78461
+   ],
+   "kind": "box",
+   "name": "COL_CABIN_tool_rack_01",
+   "pitch_deg": 0.0,
+   "size": [
+    1.4,
+    0.06,
+    0.9
+   ],
+   "source": "CABIN_tool_rack_01",
+   "yaw_deg": 0.0
+  }
+ ],
+ "counts": {
+  "by_group": {
+   "Exterior": 286,
+   "Interior": 69,
+   "Utility": 39
+  },
+  "colliders": 131,
+  "lights": 10,
+  "parts": 394,
+  "physical": 150,
+  "props": 14
+ },
+ "dock_pad": {
+  "center": [
+   4.1,
+   -0.45
+  ],
+  "size": [
+   1.4,
+   0.8
+  ]
+ },
+ "envelope_checks": {
+  "annex_door_clear_height": {
+   "limit": 0.85,
+   "pass": true,
+   "value": 2.0
+  },
+  "annex_door_clear_width": {
+   "limit": 0.8,
+   "pass": true,
+   "value": 1.2
+  },
+  "annex_landing_depth": {
+   "limit": 1.4000000000000001,
+   "pass": true,
+   "value": 3.2
+  },
+  "annex_threshold_rise": {
+   "limit": 0.15,
+   "pass": true,
+   "value": 0.0
+  },
+  "annex_turning_disc_radius": {
+   "at": [
+    4.08,
+    -0.17
+   ],
+   "limit": 0.7542,
+   "pass": true,
+   "value": 0.88
+  },
+  "dock_pad_clear_of_bins": {
+   "pass": true,
+   "value": true
+  },
+  "dock_pad_size": {
+   "limit": [
+    1.1,
+    0.8
+   ],
+   "pass": true,
+   "value": [
+    1.4,
+    0.8
+   ]
+  },
+  "inner_door_clear_width": {
+   "limit": 0.8,
+   "note": "informational: main room <-> annex",
+   "pass": true,
+   "value": 0.9
+  },
+  "physical_parts_inside_route_footprints": {
+   "band_top_m": 0.85,
+   "outside": [],
+   "pass": true,
+   "value": 0
+  },
+  "porch_step_riser": {
+   "limit": null,
+   "note": "human steps (3 risers); the robot uses the annex ramp",
+   "pass": true,
+   "value": 0.1167
+  },
+  "ramp_angle_deg": {
+   "limit": 8.0,
+   "pass": true,
+   "value": 8.0
+  },
+  "ramp_clear_width": {
+   "limit": 0.8,
+   "pass": true,
+   "value": 1.3
+  },
+  "ramp_foot_lip": {
+   "limit": 0.15,
+   "note": "ramp foot at pad height (pad flat to 1e-6 m)",
+   "pass": true,
+   "value": 0.0
+  }
+ },
+ "geometry": {
+  "annex_roof_z": [
+   4.034608,
+   3.734608
+  ],
+  "annex_x": [
+   3.2,
+   6.5
+  ],
+  "annex_y": [
+   -1.25,
+   1.25
+  ],
+  "course_m": 0.22,
+  "eave_z": 3.944608,
+  "floor_z": 1.4846080000000001,
+  "inner_face": [
+   2.9400000000000004,
+   2.1900000000000004
+  ],
+  "log_radius_m": 0.13,
+  "notch_m": 0.3,
+  "overhang_m": 0.5,
+  "pad_z": 1.134608,
+  "ridge_z": 5.858757784941458,
+  "roof_pitch_deg": 38.0,
+  "wall_centre": [
+   3.0700000000000003,
+   2.3200000000000003
+  ]
+ },
+ "openings": [
+  {
+   "c": 0.0,
+   "clear_h": 2.0,
+   "clear_w": 0.9,
+   "name": "front_door",
+   "w": 0.9,
+   "wall": "S",
+   "z0": 1.4846080000000001,
+   "z1": 3.534608
+  },
+  {
+   "c": 0.55,
+   "clear_h": 1.95,
+   "clear_w": 0.9,
+   "name": "annex_inner_door",
+   "w": 0.9,
+   "wall": "E",
+   "z0": 1.4846080000000001,
+   "z1": 3.484608
+  },
+  {
+   "c": -2.0,
+   "name": "window_SW",
+   "w": 1.0,
+   "wall": "S",
+   "z0": 2.384608,
+   "z1": 3.484608
+  },
+  {
+   "c": 2.0,
+   "name": "window_SE",
+   "w": 1.0,
+   "wall": "S",
+   "z0": 2.384608,
+   "z1": 3.484608
+  },
+  {
+   "c": -1.6,
+   "name": "window_NW",
+   "w": 0.9,
+   "wall": "N",
+   "z0": 2.484608,
+   "z1": 3.384608
+  },
+  {
+   "c": 1.7,
+   "name": "window_NE",
+   "w": 0.9,
+   "wall": "N",
+   "z0": 2.634608,
+   "z1": 3.384608
+  },
+  {
+   "c": -1.75,
+   "name": "window_E",
+   "w": 0.7,
+   "wall": "E",
+   "z0": 2.484608,
+   "z1": 3.384608
+  },
+  {
+   "c": 1.55,
+   "name": "window_W_N",
+   "w": 0.6,
+   "wall": "W",
+   "z0": 2.484608,
+   "z1": 3.2846080000000004
+  },
+  {
+   "c": -1.55,
+   "name": "window_W_S",
+   "w": 0.6,
+   "wall": "W",
+   "z0": 2.484608,
+   "z1": 3.2846080000000004
+  },
+  {
+   "c": 0.0,
+   "clear_h": 2.0,
+   "clear_w": 1.2,
+   "name": "annex_double_door",
+   "threshold_rise_m": 0.0,
+   "w": 1.2,
+   "wall": "AE",
+   "z0": 1.4846080000000001,
+   "z1": 3.534608
+  }
+ ],
+ "parts": [
+  {
+   "center": [
+    0.0,
+    -2.32,
+    1.28461
+   ],
+   "collider": true,
+   "group": "Exterior",
+   "kind": "box",
+   "material": "stone",
+   "name": "CABIN_footing_S_01",
+   "physical": true,
+   "size": [
+    6.4,
+    0.32,
+    0.4
+   ]
+  },
+  {
+   "center": [
+    0.0,
+    2.32,
+    1.28461
+   ],
+   "collider": true,
+   "group": "Exterior",
+   "kind": "box",
+   "material": "stone",
+   "name": "CABIN_footing_N_01",
+   "physical": true,
+   "size": [
+    6.4,
+    0.32,
+    0.4
+   ]
+  },
+  {
+   "center": [
+    -3.07,
+    0.0,
+    1.28461
+   ],
+   "collider": true,
+   "group": "Exterior",
+   "kind": "box",
+   "material": "stone",
+   "name": "CABIN_footing_W_01",
+   "physical": true,
+   "size": [
+    0.32,
+    4.64,
+    0.4
+   ]
+  },
+  {
+   "center": [
+    3.07,
+    0.0,
+    1.28461
+   ],
+   "collider": true,
+   "group": "Exterior",
+   "kind": "box",
+   "material": "stone",
+   "name": "CABIN_footing_E_01",
+   "physical": true,
+   "size": [
+    0.32,
+    4.64,
+    0.4
+   ]
+  },
+  {
+   "center": [
+    0.0,
+    0.0,
+    1.42461
+   ],
+   "collider": true,
+   "group": "Interior",
+   "kind": "box",
+   "material": "floor_planks",
+   "name": "CABIN_floor_main_01",
+   "physical": true,
+   "size": [
+    5.88,
+    4.38,
+    0.12
+   ]
+  },
+  {
+   "a0": -3.5,
+   "a1": -0.53,
+   "axis": "x",
+   "c": -2.32,
+   "collider": false,
+   "group": "Exterior",
+   "kind": "log",
+   "material": "log",
+   "name": "CABIN_log_S_01",
+   "physical": true,
+   "r": 0.13,
+   "z": 1.61461
+  },
+  {
+   "a0": 0.53,
+   "a1": 3.5,
+   "axis": "x",
+   "c": -2.32,
+   "collider": false,
+   "group": "Exterior",
+   "kind": "log",
+   "material": "log",
+   "name": "CABIN_log_S_02",
+   "physical": true,
+   "r": 0.13,
+   "z": 1.61461
+  },
+  {
+   "a0": -3.5,
+   "a1": -0.53,
+   "axis": "x",
+   "c": -2.32,
+   "collider": false,
+   "group": "Exterior",
+   "kind": "log",
+   "material": "log",
+   "name": "CABIN_log_S_03",
+   "physical": true,
+   "r": 0.13,
+   "z": 1.83461
+  },
+  {
+   "a0": 0.53,
+   "a1": 3.5,
+   "axis": "x",
+   "c": -2.32,
+   "collider": false,
+   "group": "Exterior",
+   "kind": "log",
+   "material": "log",
+   "name": "CABIN_log_S_04",
+   "physical": true,
+   "r": 0.13,
+   "z": 1.83461
+  },
+  {
+   "a0": -3.5,
+   "a1": -0.53,
+   "axis": "x",
+   "c": -2.32,
+   "collider": false,
+   "group": "Exterior",
+   "kind": "log",
+   "material": "log",
+   "name": "CABIN_log_S_05",
+   "physical": true,
+   "r": 0.13,
+   "z": 2.05461
+  },
+  {
+   "a0": 0.53,
+   "a1": 3.5,
+   "axis": "x",
+   "c": -2.32,
+   "collider": false,
+   "group": "Exterior",
+   "kind": "log",
+   "material": "log",
+   "name": "CABIN_log_S_06",
+   "physical": true,
+   "r": 0.13,
+   "z": 2.05461
+  },
+  {
+   "a0": -3.5,
+   "a1": -0.53,
+   "axis": "x",
+   "c": -2.32,
+   "collider": false,
+   "group": "Exterior",
+   "kind": "log",
+   "material": "log",
+   "name": "CABIN_log_S_07",
+   "physical": true,
+   "r": 0.13,
+   "z": 2.27461
+  },
+  {
+   "a0": 0.53,
+   "a1": 3.5,
+   "axis": "x",
+   "c": -2.32,
+   "collider": false,
+   "group": "Exterior",
+   "kind": "log",
+   "material": "log",
+   "name": "CABIN_log_S_08",
+   "physical": true,
+   "r": 0.13,
+   "z": 2.27461
+  },
+  {
+   "a0": -3.5,
+   "a1": -2.58,
+   "axis": "x",
+   "c": -2.32,
+   "collider": false,
+   "group": "Exterior",
+   "kind": "log",
+   "material": "log",
+   "name": "CABIN_log_S_09",
+   "physical": false,
+   "r": 0.13,
+   "z": 2.49461
+  },
+  {
+   "a0": -1.42,
+   "a1": -0.53,
+   "axis": "x",
+   "c": -2.32,
+   "collider": false,
+   "group": "Exterior",
+   "kind": "log",
+   "material": "log",
+   "name": "CABIN_log_S_10",
+   "physical": false,
+   "r": 0.13,
+   "z": 2.49461
+  },
+  {
+   "a0": 0.53,
+   "a1": 1.42,
+   "axis": "x",
+   "c": -2.32,
+   "collider": false,
+   "group": "Exterior",
+   "kind": "log",
+   "material": "log",
+   "name": "CABIN_log_S_11",
+   "physical": false,
+   "r": 0.13,
+   "z": 2.49461
+  },
+  {
+   "a0": 2.58,
+   "a1": 3.5,
+   "axis": "x",
+   "c": -2.32,
+   "collider": false,
+   "group": "Exterior",
+   "kind": "log",
+   "material": "log",
+   "name": "CABIN_log_S_12",
+   "physical": false,
+   "r": 0.13,
+   "z": 2.49461
+  },
+  {
+   "a0": -3.5,
+   "a1": -2.58,
+   "axis": "x",
+   "c": -2.32,
+   "collider": false,
+   "group": "Exterior",
+   "kind": "log",
+   "material": "log",
+   "name": "CABIN_log_S_13",
+   "physical": false,
+   "r": 0.13,
+   "z": 2.71461
+  },
+  {
+   "a0": -1.42,
+   "a1": -0.53,
+   "axis": "x",
+   "c": -2.32,
+   "collider": false,
+   "group": "Exterior",
+   "kind": "log",
+   "material": "log",
+   "name": "CABIN_log_S_14",
+   "physical": false,
+   "r": 0.13,
+   "z": 2.71461
+  },
+  {
+   "a0": 0.53,
+   "a1": 1.42,
+   "axis": "x",
+   "c": -2.32,
+   "collider": false,
+   "group": "Exterior",
+   "kind": "log",
+   "material": "log",
+   "name": "CABIN_log_S_15",
+   "physical": false,
+   "r": 0.13,
+   "z": 2.71461
+  },
+  {
+   "a0": 2.58,
+   "a1": 3.5,
+   "axis": "x",
+   "c": -2.32,
+   "collider": false,
+   "group": "Exterior",
+   "kind": "log",
+   "material": "log",
+   "name": "CABIN_log_S_16",
+   "physical": false,
+   "r": 0.13,
+   "z": 2.71461
+  },
+  {
+   "a0": -3.5,
+   "a1": -2.58,
+   "axis": "x",
+   "c": -2.32,
+   "collider": false,
+   "group": "Exterior",
+   "kind": "log",
+   "material": "log",
+   "name": "CABIN_log_S_17",
+   "physical": false,
+   "r": 0.13,
+   "z": 2.93461
+  },
+  {
+   "a0": -1.42,
+   "a1": -0.53,
+   "axis": "x",
+   "c": -2.32,
+   "collider": false,
+   "group": "Exterior",
+   "kind": "log",
+   "material": "log",
+   "name": "CABIN_log_S_18",
+   "physical": false,
+   "r": 0.13,
+   "z": 2.93461
+  },
+  {
+   "a0": 0.53,
+   "a1": 1.42,
+   "axis": "x",
+   "c": -2.32,
+   "collider": false,
+   "group": "Exterior",
+   "kind": "log",
+   "material": "log",
+   "name": "CABIN_log_S_19",
+   "physical": false,
+   "r": 0.13,
+   "z": 2.93461
+  },
+  {
+   "a0": 2.58,
+   "a1": 3.5,
+   "axis": "x",
+   "c": -2.32,
+   "collider": false,
+   "group": "Exterior",
+   "kind": "log",
+   "material": "log",
+   "name": "CABIN_log_S_20",
+   "physical": false,
+   "r": 0.13,
+   "z": 2.93461
+  },
+  {
+   "a0": -3.5,
+   "a1": -2.58,
+   "axis": "x",
+   "c": -2.32,
+   "collider": false,
+   "group": "Exterior",
+   "kind": "log",
+   "material": "log",
+   "name": "CABIN_log_S_21",
+   "physical": false,
+   "r": 0.13,
+   "z": 3.15461
+  },
+  {
+   "a0": -1.42,
+   "a1": -0.53,
+   "axis": "x",
+   "c": -2.32,
+   "collider": false,
+   "group": "Exterior",
+   "kind": "log",
+   "material": "log",
+   "name": "CABIN_log_S_22",
+   "physical": false,
+   "r": 0.13,
+   "z": 3.15461
+  },
+  {
+   "a0": 0.53,
+   "a1": 1.42,
+   "axis": "x",
+   "c": -2.32,
+   "collider": false,
+   "group": "Exterior",
+   "kind": "log",
+   "material": "log",
+   "name": "CABIN_log_S_23",
+   "physical": false,
+   "r": 0.13,
+   "z": 3.15461
+  },
+  {
+   "a0": 2.58,
+   "a1": 3.5,
+   "axis": "x",
+   "c": -2.32,
+   "collider": false,
+   "group": "Exterior",
+   "kind": "log",
+   "material": "log",
+   "name": "CABIN_log_S_24",
+   "physical": false,
+   "r": 0.13,
+   "z": 3.15461
+  },
+  {
+   "a0": -3.5,
+   "a1": -2.58,
+   "axis": "x",
+   "c": -2.32,
+   "collider": false,
+   "group": "Exterior",
+   "kind": "log",
+   "material": "log",
+   "name": "CABIN_log_S_25",
+   "physical": false,
+   "r": 0.13,
+   "z": 3.37461
+  },
+  {
+   "a0": -1.42,
+   "a1": -0.53,
+   "axis": "x",
+   "c": -2.32,
+   "collider": false,
+   "group": "Exterior",
+   "kind": "log",
+   "material": "log",
+   "name": "CABIN_log_S_26",
+   "physical": false,
+   "r": 0.13,
+   "z": 3.37461
+  },
+  {
+   "a0": 0.53,
+   "a1": 1.42,
+   "axis": "x",
+   "c": -2.32,
+   "collider": false,
+   "group": "Exterior",
+   "kind": "log",
+   "material": "log",
+   "name": "CABIN_log_S_27",
+   "physical": false,
+   "r": 0.13,
+   "z": 3.37461
+  },
+  {
+   "a0": 2.58,
+   "a1": 3.5,
+   "axis": "x",
+   "c": -2.32,
+   "collider": false,
+   "group": "Exterior",
+   "kind": "log",
+   "material": "log",
+   "name": "CABIN_log_S_28",
+   "physical": false,
+   "r": 0.13,
+   "z": 3.37461
+  },
+  {
+   "a0": -3.5,
+   "a1": -0.53,
+   "axis": "x",
+   "c": -2.32,
+   "collider": false,
+   "group": "Exterior",
+   "kind": "log",
+   "material": "log",
+   "name": "CABIN_log_S_29",
+   "physical": false,
+   "r": 0.13,
+   "z": 3.59461
+  },
+  {
+   "a0": 0.53,
+   "a1": 3.5,
+   "axis": "x",
+   "c": -2.32,
+   "collider": false,
+   "group": "Exterior",
+   "kind": "log",
+   "material": "log",
+   "name": "CABIN_log_S_30",
+   "physical": false,
+   "r": 0.13,
+   "z": 3.59461
+  },
+  {
+   "a0": -3.5,
+   "a1": 3.5,
+   "axis": "x",
+   "c": -2.32,
+   "collider": false,
+   "group": "Exterior",
+   "kind": "log",
+   "material": "log",
+   "name": "CABIN_log_S_31",
+   "physical": false,
+   "r": 0.13,
+   "z": 3.81461
+  },
+  {
+   "a0": -3.5,
+   "a1": 3.5,
+   "axis": "x",
+   "c": 2.32,
+   "collider": false,
+   "group": "Exterior",
+   "kind": "log",
+   "material": "log",
+   "name": "CABIN_log_N_01",
+   "physical": true,
+   "r": 0.13,
+   "z": 1.61461
+  },
+  {
+   "a0": -3.5,
+   "a1": 3.5,
+   "axis": "x",
+   "c": 2.32,
+   "collider": false,
+   "group": "Exterior",
+   "kind": "log",
+   "material": "log",
+   "name": "CABIN_log_N_02",
+   "physical": true,
+   "r": 0.13,
+   "z": 1.83461
+  },
+  {
+   "a0": -3.5,
+   "a1": 3.5,
+   "axis": "x",
+   "c": 2.32,
+   "collider": false,
+   "group": "Exterior",
+   "kind": "log",
+   "material": "log",
+   "name": "CABIN_log_N_03",
+   "physical": true,
+   "r": 0.13,
+   "z": 2.05461
+  },
+  {
+   "a0": -3.5,
+   "a1": 3.5,
+   "axis": "x",
+   "c": 2.32,
+   "collider": false,
+   "group": "Exterior",
+   "kind": "log",
+   "material": "log",
+   "name": "CABIN_log_N_04",
+   "physical": true,
+   "r": 0.13,
+   "z": 2.27461
+  },
+  {
+   "a0": -3.5,
+   "a1": -2.13,
+   "axis": "x",
+   "c": 2.32,
+   "collider": false,
+   "group": "Exterior",
+   "kind": "log",
+   "material": "log",
+   "name": "CABIN_log_N_05",
+   "physical": false,
+   "r": 0.13,
+   "z": 2.49461
+  },
+  {
+   "a0": -1.07,
+   "a1": 3.5,
+   "axis": "x",
+   "c": 2.32,
+   "collider": false,
+   "group": "Exterior",
+   "kind": "log",
+   "material": "log",
+   "name": "CABIN_log_N_06",
+   "physical": false,
+   "r": 0.13,
+   "z": 2.49461
+  },
+  {
+   "a0": -3.5,
+   "a1": -2.13,
+   "axis": "x",
+   "c": 2.32,
+   "collider": false,
+   "group": "Exterior",
+   "kind": "log",
+   "material": "log",
+   "name": "CABIN_log_N_07",
+   "physical": false,
+   "r": 0.13,
+   "z": 2.71461
+  },
+  {
+   "a0": -1.07,
+   "a1": 1.17,
+   "axis": "x",
+   "c": 2.32,
+   "collider": false,
+   "group": "Exterior",
+   "kind": "log",
+   "material": "log",
+   "name": "CABIN_log_N_08",
+   "physical": false,
+   "r": 0.13,
+   "z": 2.71461
+  },
+  {
+   "a0": 2.23,
+   "a1": 3.5,
+   "axis": "x",
+   "c": 2.32,
+   "collider": false,
+   "group": "Exterior",
+   "kind": "log",
+   "material": "log",
+   "name": "CABIN_log_N_09",
+   "physical": false,
+   "r": 0.13,
+   "z": 2.71461
+  },
+  {
+   "a0": -3.5,
+   "a1": -2.13,
+   "axis": "x",
+   "c": 2.32,
+   "collider": false,
+   "group": "Exterior",
+   "kind": "log",
+   "material": "log",
+   "name": "CABIN_log_N_10",
+   "physical": false,
+   "r": 0.13,
+   "z": 2.93461
+  },
+  {
+   "a0": -1.07,
+   "a1": 1.17,
+   "axis": "x",
+   "c": 2.32,
+   "collider": false,
+   "group": "Exterior",
+   "kind": "log",
+   "material": "log",
+   "name": "CABIN_log_N_11",
+   "physical": false,
+   "r": 0.13,
+   "z": 2.93461
+  },
+  {
+   "a0": 2.23,
+   "a1": 3.5,
+   "axis": "x",
+   "c": 2.32,
+   "collider": false,
+   "group": "Exterior",
+   "kind": "log",
+   "material": "log",
+   "name": "CABIN_log_N_12",
+   "physical": false,
+   "r": 0.13,
+   "z": 2.93461
+  },
+  {
+   "a0": -3.5,
+   "a1": -2.13,
+   "axis": "x",
+   "c": 2.32,
+   "collider": false,
+   "group": "Exterior",
+   "kind": "log",
+   "material": "log",
+   "name": "CABIN_log_N_13",
+   "physical": false,
+   "r": 0.13,
+   "z": 3.15461
+  },
+  {
+   "a0": -1.07,
+   "a1": 1.17,
+   "axis": "x",
+   "c": 2.32,
+   "collider": false,
+   "group": "Exterior",
+   "kind": "log",
+   "material": "log",
+   "name": "CABIN_log_N_14",
+   "physical": false,
+   "r": 0.13,
+   "z": 3.15461
+  },
+  {
+   "a0": 2.23,
+   "a1": 3.5,
+   "axis": "x",
+   "c": 2.32,
+   "collider": false,
+   "group": "Exterior",
+   "kind": "log",
+   "material": "log",
+   "name": "CABIN_log_N_15",
+   "physical": false,
+   "r": 0.13,
+   "z": 3.15461
+  },
+  {
+   "a0": -3.5,
+   "a1": -2.13,
+   "axis": "x",
+   "c": 2.32,
+   "collider": false,
+   "group": "Exterior",
+   "kind": "log",
+   "material": "log",
+   "name": "CABIN_log_N_16",
+   "physical": false,
+   "r": 0.13,
+   "z": 3.37461
+  },
+  {
+   "a0": -1.07,
+   "a1": 1.17,
+   "axis": "x",
+   "c": 2.32,
+   "collider": false,
+   "group": "Exterior",
+   "kind": "log",
+   "material": "log",
+   "name": "CABIN_log_N_17",
+   "physical": false,
+   "r": 0.13,
+   "z": 3.37461
+  },
+  {
+   "a0": 2.23,
+   "a1": 3.5,
+   "axis": "x",
+   "c": 2.32,
+   "collider": false,
+   "group": "Exterior",
+   "kind": "log",
+   "material": "log",
+   "name": "CABIN_log_N_18",
+   "physical": false,
+   "r": 0.13,
+   "z": 3.37461
+  },
+  {
+   "a0": -3.5,
+   "a1": 3.5,
+   "axis": "x",
+   "c": 2.32,
+   "collider": false,
+   "group": "Exterior",
+   "kind": "log",
+   "material": "log",
+   "name": "CABIN_log_N_19",
+   "physical": false,
+   "r": 0.13,
+   "z": 3.59461
+  },
+  {
+   "a0": -3.5,
+   "a1": 3.5,
+   "axis": "x",
+   "c": 2.32,
+   "collider": false,
+   "group": "Exterior",
+   "kind": "log",
+   "material": "log",
+   "name": "CABIN_log_N_20",
+   "physical": false,
+   "r": 0.13,
+   "z": 3.81461
+  },
+  {
+   "a0": -2.75,
+   "a1": 2.75,
+   "axis": "y",
+   "c": -3.07,
+   "collider": false,
+   "group": "Exterior",
+   "kind": "log",
+   "material": "log",
+   "name": "CABIN_log_W_01",
+   "physical": true,
+   "r": 0.13,
+   "z": 1.72461
+  },
+  {
+   "a0": -2.75,
+   "a1": 2.75,
+   "axis": "y",
+   "c": -3.07,
+   "collider": false,
+   "group": "Exterior",
+   "kind": "log",
+   "material": "log",
+   "name": "CABIN_log_W_02",
+   "physical": true,
+   "r": 0.13,
+   "z": 1.94461
+  },
+  {
+   "a0": -2.75,
+   "a1": 2.75,
+   "axis": "y",
+   "c": -3.07,
+   "collider": false,
+   "group": "Exterior",
+   "kind": "log",
+   "material": "log",
+   "name": "CABIN_log_W_03",
+   "physical": true,
+   "r": 0.13,
+   "z": 2.16461
+  },
+  {
+   "a0": -2.75,
+   "a1": 2.75,
+   "axis": "y",
+   "c": -3.07,
+   "collider": false,
+   "group": "Exterior",
+   "kind": "log",
+   "material": "log",
+   "name": "CABIN_log_W_04",
+   "physical": true,
+   "r": 0.13,
+   "z": 2.38461
+  },
+  {
+   "a0": -2.75,
+   "a1": -1.93,
+   "axis": "y",
+   "c": -3.07,
+   "collider": false,
+   "group": "Exterior",
+   "kind": "log",
+   "material": "log",
+   "name": "CABIN_log_W_05",
+   "physical": false,
+   "r": 0.13,
+   "z": 2.60461
+  },
+  {
+   "a0": -1.17,
+   "a1": 1.17,
+   "axis": "y",
+   "c": -3.07,
+   "collider": false,
+   "group": "Exterior",
+   "kind": "log",
+   "material": "log",
+   "name": "CABIN_log_W_06",
+   "physical": false,
+   "r": 0.13,
+   "z": 2.60461
+  },
+  {
+   "a0": 1.93,
+   "a1": 2.75,
+   "axis": "y",
+   "c": -3.07,
+   "collider": false,
+   "group": "Exterior",
+   "kind": "log",
+   "material": "log",
+   "name": "CABIN_log_W_07",
+   "physical": false,
+   "r": 0.13,
+   "z": 2.60461
+  },
+  {
+   "a0": -2.75,
+   "a1": -1.93,
+   "axis": "y",
+   "c": -3.07,
+   "collider": false,
+   "group": "Exterior",
+   "kind": "log",
+   "material": "log",
+   "name": "CABIN_log_W_08",
+   "physical": false,
+   "r": 0.13,
+   "z": 2.82461
+  },
+  {
+   "a0": -1.17,
+   "a1": 1.17,
+   "axis": "y",
+   "c": -3.07,
+   "collider": false,
+   "group": "Exterior",
+   "kind": "log",
+   "material": "log",
+   "name": "CABIN_log_W_09",
+   "physical": false,
+   "r": 0.13,
+   "z": 2.82461
+  },
+  {
+   "a0": 1.93,
+   "a1": 2.75,
+   "axis": "y",
+   "c": -3.07,
+   "collider": false,
+   "group": "Exterior",
+   "kind": "log",
+   "material": "log",
+   "name": "CABIN_log_W_10",
+   "physical": false,
+   "r": 0.13,
+   "z": 2.82461
+  },
+  {
+   "a0": -2.75,
+   "a1": -1.93,
+   "axis": "y",
+   "c": -3.07,
+   "collider": false,
+   "group": "Exterior",
+   "kind": "log",
+   "material": "log",
+   "name": "CABIN_log_W_11",
+   "physical": false,
+   "r": 0.13,
+   "z": 3.04461
+  },
+  {
+   "a0": -1.17,
+   "a1": 1.17,
+   "axis": "y",
+   "c": -3.07,
+   "collider": false,
+   "group": "Exterior",
+   "kind": "log",
+   "material": "log",
+   "name": "CABIN_log_W_12",
+   "physical": false,
+   "r": 0.13,
+   "z": 3.04461
+  },
+  {
+   "a0": 1.93,
+   "a1": 2.75,
+   "axis": "y",
+   "c": -3.07,
+   "collider": false,
+   "group": "Exterior",
+   "kind": "log",
+   "material": "log",
+   "name": "CABIN_log_W_13",
+   "physical": false,
+   "r": 0.13,
+   "z": 3.04461
+  },
+  {
+   "a0": -2.75,
+   "a1": -1.93,
+   "axis": "y",
+   "c": -3.07,
+   "collider": false,
+   "group": "Exterior",
+   "kind": "log",
+   "material": "log",
+   "name": "CABIN_log_W_14",
+   "physical": false,
+   "r": 0.13,
+   "z": 3.26461
+  },
+  {
+   "a0": -1.17,
+   "a1": 1.17,
+   "axis": "y",
+   "c": -3.07,
+   "collider": false,
+   "group": "Exterior",
+   "kind": "log",
+   "material": "log",
+   "name": "CABIN_log_W_15",
+   "physical": false,
+   "r": 0.13,
+   "z": 3.26461
+  },
+  {
+   "a0": 1.93,
+   "a1": 2.75,
+   "axis": "y",
+   "c": -3.07,
+   "collider": false,
+   "group": "Exterior",
+   "kind": "log",
+   "material": "log",
+   "name": "CABIN_log_W_16",
+   "physical": false,
+   "r": 0.13,
+   "z": 3.26461
+  },
+  {
+   "a0": -2.75,
+   "a1": 2.75,
+   "axis": "y",
+   "c": -3.07,
+   "collider": false,
+   "group": "Exterior",
+   "kind": "log",
+   "material": "log",
+   "name": "CABIN_log_W_17",
+   "physical": false,
+   "r": 0.13,
+   "z": 3.48461
+  },
+  {
+   "a0": -2.75,
+   "a1": 2.75,
+   "axis": "y",
+   "c": -3.07,
+   "collider": false,
+   "group": "Exterior",
+   "kind": "log",
+   "material": "log",
+   "name": "CABIN_log_W_18",
+   "physical": false,
+   "r": 0.13,
+   "z": 3.70461
+  },
+  {
+   "a0": -2.75,
+   "a1": 0.02,
+   "axis": "y",
+   "c": 3.07,
+   "collider": false,
+   "group": "Exterior",
+   "kind": "log",
+   "material": "log",
+   "name": "CABIN_log_E_01",
+   "physical": true,
+   "r": 0.13,
+   "z": 1.72461
+  },
+  {
+   "a0": 1.08,
+   "a1": 2.75,
+   "axis": "y",
+   "c": 3.07,
+   "collider": false,
+   "group": "Exterior",
+   "kind": "log",
+   "material": "log",
+   "name": "CABIN_log_E_02",
+   "physical": true,
+   "r": 0.13,
+   "z": 1.72461
+  },
+  {
+   "a0": -2.75,
+   "a1": 0.02,
+   "axis": "y",
+   "c": 3.07,
+   "collider": false,
+   "group": "Exterior",
+   "kind": "log",
+   "material": "log",
+   "name": "CABIN_log_E_03",
+   "physical": true,
+   "r": 0.13,
+   "z": 1.94461
+  },
+  {
+   "a0": 1.08,
+   "a1": 2.75,
+   "axis": "y",
+   "c": 3.07,
+   "collider": false,
+   "group": "Exterior",
+   "kind": "log",
+   "material": "log",
+   "name": "CABIN_log_E_04",
+   "physical": true,
+   "r": 0.13,
+   "z": 1.94461
+  },
+  {
+   "a0": -2.75,
+   "a1": 0.02,
+   "axis": "y",
+   "c": 3.07,
+   "collider": false,
+   "group": "Exterior",
+   "kind": "log",
+   "material": "log",
+   "name": "CABIN_log_E_05",
+   "physical": true,
+   "r": 0.13,
+   "z": 2.16461
+  },
+  {
+   "a0": 1.08,
+   "a1": 2.75,
+   "axis": "y",
+   "c": 3.07,
+   "collider": false,
+   "group": "Exterior",
+   "kind": "log",
+   "material": "log",
+   "name": "CABIN_log_E_06",
+   "physical": true,
+   "r": 0.13,
+   "z": 2.16461
+  },
+  {
+   "a0": -2.75,
+   "a1": 0.02,
+   "axis": "y",
+   "c": 3.07,
+   "collider": false,
+   "group": "Exterior",
+   "kind": "log",
+   "material": "log",
+   "name": "CABIN_log_E_07",
+   "physical": true,
+   "r": 0.13,
+   "z": 2.38461
+  },
+  {
+   "a0": 1.08,
+   "a1": 2.75,
+   "axis": "y",
+   "c": 3.07,
+   "collider": false,
+   "group": "Exterior",
+   "kind": "log",
+   "material": "log",
+   "name": "CABIN_log_E_08",
+   "physical": true,
+   "r": 0.13,
+   "z": 2.38461
+  },
+  {
+   "a0": -2.75,
+   "a1": -2.18,
+   "axis": "y",
+   "c": 3.07,
+   "collider": false,
+   "group": "Exterior",
+   "kind": "log",
+   "material": "log",
+   "name": "CABIN_log_E_09",
+   "physical": false,
+   "r": 0.13,
+   "z": 2.60461
+  },
+  {
+   "a0": -1.32,
+   "a1": 0.02,
+   "axis": "y",
+   "c": 3.07,
+   "collider": false,
+   "group": "Exterior",
+   "kind": "log",
+   "material": "log",
+   "name": "CABIN_log_E_10",
+   "physical": false,
+   "r": 0.13,
+   "z": 2.60461
+  },
+  {
+   "a0": 1.08,
+   "a1": 2.75,
+   "axis": "y",
+   "c": 3.07,
+   "collider": false,
+   "group": "Exterior",
+   "kind": "log",
+   "material": "log",
+   "name": "CABIN_log_E_11",
+   "physical": false,
+   "r": 0.13,
+   "z": 2.60461
+  },
+  {
+   "a0": -2.75,
+   "a1": -2.18,
+   "axis": "y",
+   "c": 3.07,
+   "collider": false,
+   "group": "Exterior",
+   "kind": "log",
+   "material": "log",
+   "name": "CABIN_log_E_12",
+   "physical": false,
+   "r": 0.13,
+   "z": 2.82461
+  },
+  {
+   "a0": -1.32,
+   "a1": 0.02,
+   "axis": "y",
+   "c": 3.07,
+   "collider": false,
+   "group": "Exterior",
+   "kind": "log",
+   "material": "log",
+   "name": "CABIN_log_E_13",
+   "physical": false,
+   "r": 0.13,
+   "z": 2.82461
+  },
+  {
+   "a0": 1.08,
+   "a1": 2.75,
+   "axis": "y",
+   "c": 3.07,
+   "collider": false,
+   "group": "Exterior",
+   "kind": "log",
+   "material": "log",
+   "name": "CABIN_log_E_14",
+   "physical": false,
+   "r": 0.13,
+   "z": 2.82461
+  },
+  {
+   "a0": -2.75,
+   "a1": -2.18,
+   "axis": "y",
+   "c": 3.07,
+   "collider": false,
+   "group": "Exterior",
+   "kind": "log",
+   "material": "log",
+   "name": "CABIN_log_E_15",
+   "physical": false,
+   "r": 0.13,
+   "z": 3.04461
+  },
+  {
+   "a0": -1.32,
+   "a1": 0.02,
+   "axis": "y",
+   "c": 3.07,
+   "collider": false,
+   "group": "Exterior",
+   "kind": "log",
+   "material": "log",
+   "name": "CABIN_log_E_16",
+   "physical": false,
+   "r": 0.13,
+   "z": 3.04461
+  },
+  {
+   "a0": 1.08,
+   "a1": 2.75,
+   "axis": "y",
+   "c": 3.07,
+   "collider": false,
+   "group": "Exterior",
+   "kind": "log",
+   "material": "log",
+   "name": "CABIN_log_E_17",
+   "physical": false,
+   "r": 0.13,
+   "z": 3.04461
+  },
+  {
+   "a0": -2.75,
+   "a1": -2.18,
+   "axis": "y",
+   "c": 3.07,
+   "collider": false,
+   "group": "Exterior",
+   "kind": "log",
+   "material": "log",
+   "name": "CABIN_log_E_18",
+   "physical": false,
+   "r": 0.13,
+   "z": 3.26461
+  },
+  {
+   "a0": -1.32,
+   "a1": 0.02,
+   "axis": "y",
+   "c": 3.07,
+   "collider": false,
+   "group": "Exterior",
+   "kind": "log",
+   "material": "log",
+   "name": "CABIN_log_E_19",
+   "physical": false,
+   "r": 0.13,
+   "z": 3.26461
+  },
+  {
+   "a0": 1.08,
+   "a1": 2.75,
+   "axis": "y",
+   "c": 3.07,
+   "collider": false,
+   "group": "Exterior",
+   "kind": "log",
+   "material": "log",
+   "name": "CABIN_log_E_20",
+   "physical": false,
+   "r": 0.13,
+   "z": 3.26461
+  },
+  {
+   "a0": -2.75,
+   "a1": 0.02,
+   "axis": "y",
+   "c": 3.07,
+   "collider": false,
+   "group": "Exterior",
+   "kind": "log",
+   "material": "log",
+   "name": "CABIN_log_E_21",
+   "physical": false,
+   "r": 0.13,
+   "z": 3.48461
+  },
+  {
+   "a0": 1.08,
+   "a1": 2.75,
+   "axis": "y",
+   "c": 3.07,
+   "collider": false,
+   "group": "Exterior",
+   "kind": "log",
+   "material": "log",
+   "name": "CABIN_log_E_22",
+   "physical": false,
+   "r": 0.13,
+   "z": 3.48461
+  },
+  {
+   "a0": -2.75,
+   "a1": 2.75,
+   "axis": "y",
+   "c": 3.07,
+   "collider": false,
+   "group": "Exterior",
+   "kind": "log",
+   "material": "log",
+   "name": "CABIN_log_E_23",
+   "physical": false,
+   "r": 0.13,
+   "z": 3.70461
+  },
+  {
+   "center": [
+    -1.865,
+    -2.32,
+    2.71461
+   ],
+   "collider": true,
+   "collider_only": true,
+   "group": "Exterior",
+   "kind": "box",
+   "material": "none",
+   "name": "CABIN_wallcol_S_01",
+   "physical": true,
+   "size": [
+    2.67,
+    0.26,
+    2.46
+   ]
+  },
+  {
+   "center": [
+    1.865,
+    -2.32,
+    2.71461
+   ],
+   "collider": true,
+   "collider_only": true,
+   "group": "Exterior",
+   "kind": "box",
+   "material": "none",
+   "name": "CABIN_wallcol_S_02",
+   "physical": true,
+   "size": [
+    2.67,
+    0.26,
+    2.46
+   ]
+  },
+  {
+   "center": [
+    0.0,
+    2.32,
+    2.71461
+   ],
+   "collider": true,
+   "collider_only": true,
+   "group": "Exterior",
+   "kind": "box",
+   "material": "none",
+   "name": "CABIN_wallcol_N_01",
+   "physical": true,
+   "size": [
+    6.4,
+    0.26,
+    2.46
+   ]
+  },
+  {
+   "center": [
+    -3.07,
+    0.0,
+    2.71461
+   ],
+   "collider": true,
+   "collider_only": true,
+   "group": "Exterior",
+   "kind": "box",
+   "material": "none",
+   "name": "CABIN_wallcol_W_01",
+   "physical": true,
+   "size": [
+    0.26,
+    4.9,
+    2.46
+   ]
+  },
+  {
+   "center": [
+    3.07,
+    -1.215,
+    2.71461
+   ],
+   "collider": true,
+   "collider_only": true,
+   "group": "Exterior",
+   "kind": "box",
+   "material": "none",
+   "name": "CABIN_wallcol_E_01",
+   "physical": true,
+   "size": [
+    0.26,
+    2.47,
+    2.46
+   ]
+  },
+  {
+   "center": [
+    3.07,
+    1.765,
+    2.71461
+   ],
+   "collider": true,
+   "collider_only": true,
+   "group": "Exterior",
+   "kind": "box",
+   "material": "none",
+   "name": "CABIN_wallcol_E_02",
+   "physical": true,
+   "size": [
+    0.26,
+    1.37,
+    2.46
+   ]
+  },
+  {
+   "a0": -2.28361,
+   "a1": 2.28361,
+   "axis": "y",
+   "c": -3.07,
+   "collider": false,
+   "group": "Exterior",
+   "kind": "log",
+   "material": "log",
+   "name": "CABIN_gable_log_01",
+   "physical": false,
+   "r": 0.13,
+   "z": 4.07461
+  },
+  {
+   "a0": -2.28361,
+   "a1": 2.28361,
+   "axis": "y",
+   "c": 3.07,
+   "collider": false,
+   "group": "Exterior",
+   "kind": "log",
+   "material": "log",
+   "name": "CABIN_gable_log_02",
+   "physical": false,
+   "r": 0.13,
+   "z": 4.07461
+  },
+  {
+   "a0": -2.00202,
+   "a1": 2.00202,
+   "axis": "y",
+   "c": -3.07,
+   "collider": false,
+   "group": "Exterior",
+   "kind": "log",
+   "material": "log",
+   "name": "CABIN_gable_log_03",
+   "physical": false,
+   "r": 0.13,
+   "z": 4.29461
+  },
+  {
+   "a0": -2.00202,
+   "a1": 2.00202,
+   "axis": "y",
+   "c": 3.07,
+   "collider": false,
+   "group": "Exterior",
+   "kind": "log",
+   "material": "log",
+   "name": "CABIN_gable_log_04",
+   "physical": false,
+   "r": 0.13,
+   "z": 4.29461
+  },
+  {
+   "a0": -1.72043,
+   "a1": 1.72043,
+   "axis": "y",
+   "c": -3.07,
+   "collider": false,
+   "group": "Exterior",
+   "kind": "log",
+   "material": "log",
+   "name": "CABIN_gable_log_05",
+   "physical": false,
+   "r": 0.13,
+   "z": 4.51461
+  },
+  {
+   "a0": -1.72043,
+   "a1": 1.72043,
+   "axis": "y",
+   "c": 3.07,
+   "collider": false,
+   "group": "Exterior",
+   "kind": "log",
+   "material": "log",
+   "name": "CABIN_gable_log_06",
+   "physical": false,
+   "r": 0.13,
+   "z": 4.51461
+  },
+  {
+   "a0": -1.43885,
+   "a1": 1.43885,
+   "axis": "y",
+   "c": -3.07,
+   "collider": false,
+   "group": "Exterior",
+   "kind": "log",
+   "material": "log",
+   "name": "CABIN_gable_log_07",
+   "physical": false,
+   "r": 0.13,
+   "z": 4.73461
+  },
+  {
+   "a0": -1.43885,
+   "a1": 1.43885,
+   "axis": "y",
+   "c": 3.07,
+   "collider": false,
+   "group": "Exterior",
+   "kind": "log",
+   "material": "log",
+   "name": "CABIN_gable_log_08",
+   "physical": false,
+   "r": 0.13,
+   "z": 4.73461
+  },
+  {
+   "a0": -1.15726,
+   "a1": 1.15726,
+   "axis": "y",
+   "c": -3.07,
+   "collider": false,
+   "group": "Exterior",
+   "kind": "log",
+   "material": "log",
+   "name": "CABIN_gable_log_09",
+   "physical": false,
+   "r": 0.13,
+   "z": 4.95461
+  },
+  {
+   "a0": -1.15726,
+   "a1": 1.15726,
+   "axis": "y",
+   "c": 3.07,
+   "collider": false,
+   "group": "Exterior",
+   "kind": "log",
+   "material": "log",
+   "name": "CABIN_gable_log_10",
+   "physical": false,
+   "r": 0.13,
+   "z": 4.95461
+  },
+  {
+   "a0": -0.87567,
+   "a1": 0.87567,
+   "axis": "y",
+   "c": -3.07,
+   "collider": false,
+   "group": "Exterior",
+   "kind": "log",
+   "material": "log",
+   "name": "CABIN_gable_log_11",
+   "physical": false,
+   "r": 0.13,
+   "z": 5.17461
+  },
+  {
+   "a0": -0.87567,
+   "a1": 0.87567,
+   "axis": "y",
+   "c": 3.07,
+   "collider": false,
+   "group": "Exterior",
+   "kind": "log",
+   "material": "log",
+   "name": "CABIN_gable_log_12",
+   "physical": false,
+   "r": 0.13,
+   "z": 5.17461
+  },
+  {
+   "a0": -0.59408,
+   "a1": 0.59408,
+   "axis": "y",
+   "c": -3.07,
+   "collider": false,
+   "group": "Exterior",
+   "kind": "log",
+   "material": "log",
+   "name": "CABIN_gable_log_13",
+   "physical": false,
+   "r": 0.13,
+   "z": 5.39461
+  },
+  {
+   "a0": -0.59408,
+   "a1": 0.59408,
+   "axis": "y",
+   "c": 3.07,
+   "collider": false,
+   "group": "Exterior",
+   "kind": "log",
+   "material": "log",
+   "name": "CABIN_gable_log_14",
+   "physical": false,
+   "r": 0.13,
+   "z": 5.39461
+  },
+  {
+   "a0": -0.3125,
+   "a1": 0.3125,
+   "axis": "y",
+   "c": -3.07,
+   "collider": false,
+   "group": "Exterior",
+   "kind": "log",
+   "material": "log",
+   "name": "CABIN_gable_log_15",
+   "physical": false,
+   "r": 0.13,
+   "z": 5.61461
+  },
+  {
+   "a0": -0.3125,
+   "a1": 0.3125,
+   "axis": "y",
+   "c": 3.07,
+   "collider": false,
+   "group": "Exterior",
+   "kind": "log",
+   "material": "log",
+   "name": "CABIN_gable_log_16",
+   "physical": false,
+   "r": 0.13,
+   "z": 5.61461
+  },
+  {
+   "a0": -3.57,
+   "a1": 3.57,
+   "axis": "x",
+   "c": 0.0,
+   "collider": false,
+   "group": "Exterior",
+   "kind": "log",
+   "material": "log",
+   "name": "CABIN_purlin_01",
+   "physical": false,
+   "r": 0.12,
+   "z": 5.68876
+  },
+  {
+   "a0": -3.57,
+   "a1": 3.57,
+   "axis": "x",
+   "c": 1.16,
+   "collider": false,
+   "group": "Exterior",
+   "kind": "log",
+   "material": "log",
+   "name": "CABIN_purlin_02",
+   "physical": false,
+   "r": 0.12,
+   "z": 4.78247
+  },
+  {
+   "a0": -3.57,
+   "a1": 3.57,
+   "axis": "x",
+   "c": -1.16,
+   "collider": false,
+   "group": "Exterior",
+   "kind": "log",
+   "material": "log",
+   "name": "CABIN_purlin_03",
+   "physical": false,
+   "r": 0.12,
+   "z": 4.78247
+  },
+  {
+   "collider": true,
+   "corners": [
+    [
+     -3.7,
+     0.0,
+     5.87876
+    ],
+    [
+     3.7,
+     0.0,
+     5.87876
+    ],
+    [
+     3.7,
+     2.95,
+     3.55397
+    ],
+    [
+     -3.7,
+     2.95,
+     3.55397
+    ]
+   ],
+   "group": "Exterior",
+   "kind": "slab",
+   "material": "slate",
+   "name": "CABIN_roof_N_01",
+   "physical": false,
+   "thickness": 0.18
+  },
+  {
+   "center": [
+    0.0,
+    2.97,
+    3.47397
+   ],
+   "collider": false,
+   "group": "Exterior",
+   "kind": "box",
+   "material": "planks",
+   "name": "CABIN_fascia_N_01",
+   "physical": false,
+   "size": [
+    7.4,
+    0.04,
+    0.22
+   ]
+  },
+  {
+   "collider": true,
+   "corners": [
+    [
+     -3.7,
+     -2.95,
+     3.55397
+    ],
+    [
+     3.7,
+     -2.95,
+     3.55397
+    ],
+    [
+     3.7,
+     0.0,
+     5.87876
+    ],
+    [
+     -3.7,
+     0.0,
+     5.87876
+    ]
+   ],
+   "group": "Exterior",
+   "kind": "slab",
+   "material": "slate",
+   "name": "CABIN_roof_S_01",
+   "physical": false,
+   "thickness": 0.18
+  },
+  {
+   "center": [
+    0.0,
+    -2.97,
+    3.47397
+   ],
+   "collider": false,
+   "group": "Exterior",
+   "kind": "box",
+   "material": "planks",
+   "name": "CABIN_fascia_S_01",
+   "physical": false,
+   "size": [
+    7.4,
+    0.04,
+    0.22
+   ]
+  },
+  {
+   "center": [
+    0.0,
+    0.0,
+    5.97876
+   ],
+   "collider": false,
+   "group": "Exterior",
+   "kind": "box",
+   "material": "slate",
+   "name": "CABIN_ridge_cap_01",
+   "physical": false,
+   "size": [
+    7.4,
+    0.22,
+    0.06
+   ]
+  },
+  {
+   "center": [
+    -2.58,
+    0.0,
+    2.23461
+   ],
+   "collider": true,
+   "collider_only": true,
+   "group": "Interior",
+   "kind": "box",
+   "material": "none",
+   "name": "CABIN_fireplace_col_01",
+   "physical": true,
+   "size": [
+    0.72,
+    1.7,
+    1.5
+   ]
+  },
+  {
+   "center": [
+    -2.79,
+    0.0,
+    2.23461
+   ],
+   "collider": false,
+   "group": "Interior",
+   "kind": "box",
+   "material": "stone",
+   "name": "CABIN_fireplace_back_01",
+   "physical": false,
+   "size": [
+    0.3,
+    1.7,
+    1.5
+   ]
+  },
+  {
+   "center": [
+    -2.43,
+    0.625,
+    2.23461
+   ],
+   "collider": false,
+   "group": "Interior",
+   "kind": "box",
+   "material": "stone",
+   "name": "CABIN_fireplace_jamb_01",
+   "physical": false,
+   "size": [
+    0.42,
+    0.45,
+    1.5
+   ]
+  },
+  {
+   "center": [
+    -2.43,
+    -0.625,
+    2.23461
+   ],
+   "collider": false,
+   "group": "Interior",
+   "kind": "box",
+   "material": "stone",
+   "name": "CABIN_fireplace_jamb_02",
+   "physical": false,
+   "size": [
+    0.42,
+    0.45,
+    1.5
+   ]
+  },
+  {
+   "center": [
+    -2.43,
+    0.0,
+    2.60961
+   ],
+   "collider": false,
+   "group": "Interior",
+   "kind": "box",
+   "material": "stone",
+   "name": "CABIN_fireplace_lintel_01",
+   "physical": false,
+   "size": [
+    0.42,
+    0.8,
+    0.75
+   ]
+  },
+  {
+   "center": [
+    -2.43,
+    0.0,
+    1.53461
+   ],
+   "collider": false,
+   "group": "Interior",
+   "kind": "box",
+   "material": "stone",
+   "name": "CABIN_fireplace_base_01",
+   "physical": false,
+   "size": [
+    0.42,
+    0.8,
+    0.1
+   ]
+  },
+  {
+   "center": [
+    -2.625,
+    0.0,
+    1.90461
+   ],
+   "collider": false,
+   "group": "Interior",
+   "kind": "box",
+   "material": "soot",
+   "name": "CABIN_firebox_01",
+   "physical": false,
+   "size": [
+    0.03,
+    0.8,
+    0.65
+   ]
+  },
+  {
+   "a0": -0.32,
+   "a1": 0.08,
+   "axis": "y",
+   "c": -2.49,
+   "collider": false,
+   "group": "Interior",
+   "kind": "log",
+   "material": "firewood",
+   "name": "CABIN_fire_log_01",
+   "physical": false,
+   "r": 0.05,
+   "z": 1.63461
+  },
+  {
+   "a0": -0.1,
+   "a1": 0.3,
+   "axis": "y",
+   "c": -2.41,
+   "collider": false,
+   "group": "Interior",
+   "kind": "log",
+   "material": "firewood",
+   "name": "CABIN_fire_log_02",
+   "physical": false,
+   "r": 0.045,
+   "z": 1.64961
+  },
+  {
+   "center": [
+    -2.16,
+    0.0,
+    2.98461
+   ],
+   "collider": false,
+   "group": "Interior",
+   "kind": "box",
+   "material": "planks",
+   "name": "CABIN_mantel_01",
+   "physical": false,
+   "size": [
+    0.22,
+    1.9,
+    0.12
+   ]
+  },
+  {
+   "center": [
+    -1.99,
+    0.0,
+    1.53461
+   ],
+   "collider": true,
+   "group": "Interior",
+   "kind": "box",
+   "material": "stone",
+   "name": "CABIN_hearth_01",
+   "physical": true,
+   "size": [
+    0.5,
+    1.9,
+    0.1
+   ]
+  },
+  {
+   "center": [
+    -2.64,
+    0.0,
+    4.87168
+   ],
+   "collider": true,
+   "group": "Exterior",
+   "kind": "box",
+   "material": "stone",
+   "name": "CABIN_chimney_01",
+   "physical": false,
+   "size": [
+    0.6,
+    0.8,
+    3.77415
+   ]
+  },
+  {
+   "center": [
+    -2.64,
+    0.0,
+    6.80876
+   ],
+   "collider": false,
+   "group": "Exterior",
+   "kind": "box",
+   "material": "stone",
+   "name": "CABIN_chimney_cap_01",
+   "physical": false,
+   "size": [
+    0.75,
+    0.95,
+    0.1
+   ]
+  },
+  {
+   "a0": -2.32,
+   "a1": 2.32,
+   "axis": "y",
+   "c": -2.0,
+   "collider": false,
+   "group": "Interior",
+   "kind": "log",
+   "material": "log",
+   "name": "CABIN_tie_beam_01",
+   "physical": false,
+   "r": 0.1,
+   "z": 3.84461
+  },
+  {
+   "a0": -2.32,
+   "a1": 2.32,
+   "axis": "y",
+   "c": -0.6,
+   "collider": false,
+   "group": "Interior",
+   "kind": "log",
+   "material": "log",
+   "name": "CABIN_tie_beam_02",
+   "physical": false,
+   "r": 0.1,
+   "z": 3.84461
+  },
+  {
+   "a0": -2.32,
+   "a1": 2.32,
+   "axis": "y",
+   "c": 0.8,
+   "collider": false,
+   "group": "Interior",
+   "kind": "log",
+   "material": "log",
+   "name": "CABIN_tie_beam_03",
+   "physical": false,
+   "r": 0.1,
+   "z": 3.84461
+  },
+  {
+   "a0": -2.32,
+   "a1": 2.32,
+   "axis": "y",
+   "c": 2.2,
+   "collider": false,
+   "group": "Interior",
+   "kind": "log",
+   "material": "log",
+   "name": "CABIN_tie_beam_04",
+   "physical": false,
+   "r": 0.1,
+   "z": 3.84461
+  },
+  {
+   "center": [
+    -2.0,
+    -2.32,
+    2.93461
+   ],
+   "collider": false,
+   "group": "Exterior",
+   "kind": "box",
+   "material": "glass",
+   "name": "CABIN_window_glass_01",
+   "physical": false,
+   "size": [
+    1.0,
+    0.02,
+    1.1
+   ]
+  },
+  {
+   "center": [
+    -2.54,
+    -2.32,
+    2.93461
+   ],
+   "collider": false,
+   "group": "Exterior",
+   "kind": "box",
+   "material": "trim",
+   "name": "CABIN_window_frame_01",
+   "physical": false,
+   "size": [
+    0.08,
+    0.3,
+    1.26
+   ]
+  },
+  {
+   "center": [
+    -1.46,
+    -2.32,
+    2.93461
+   ],
+   "collider": false,
+   "group": "Exterior",
+   "kind": "box",
+   "material": "trim",
+   "name": "CABIN_window_frame_02",
+   "physical": false,
+   "size": [
+    0.08,
+    0.3,
+    1.26
+   ]
+  },
+  {
+   "center": [
+    -2.0,
+    -2.32,
+    2.34461
+   ],
+   "collider": false,
+   "group": "Exterior",
+   "kind": "box",
+   "material": "trim",
+   "name": "CABIN_window_frame_03",
+   "physical": false,
+   "size": [
+    1.16,
+    0.32,
+    0.08
+   ]
+  },
+  {
+   "center": [
+    -2.0,
+    -2.32,
+    3.52461
+   ],
+   "collider": false,
+   "group": "Exterior",
+   "kind": "box",
+   "material": "trim",
+   "name": "CABIN_window_frame_04",
+   "physical": false,
+   "size": [
+    1.16,
+    0.32,
+    0.08
+   ]
+  },
+  {
+   "center": [
+    -2.0,
+    -2.32,
+    2.93461
+   ],
+   "collider": false,
+   "group": "Exterior",
+   "kind": "box",
+   "material": "trim",
+   "name": "CABIN_window_mullion_01",
+   "physical": false,
+   "size": [
+    0.04,
+    0.05,
+    1.1
+   ]
+  },
+  {
+   "center": [
+    -2.0,
+    -2.32,
+    2.93461
+   ],
+   "collider": false,
+   "group": "Exterior",
+   "kind": "box",
+   "material": "trim",
+   "name": "CABIN_window_mullion_02",
+   "physical": false,
+   "size": [
+    1.0,
+    0.05,
+    0.04
+   ]
+  },
+  {
+   "center": [
+    2.0,
+    -2.32,
+    2.93461
+   ],
+   "collider": false,
+   "group": "Exterior",
+   "kind": "box",
+   "material": "glass",
+   "name": "CABIN_window_glass_02",
+   "physical": false,
+   "size": [
+    1.0,
+    0.02,
+    1.1
+   ]
+  },
+  {
+   "center": [
+    1.46,
+    -2.32,
+    2.93461
+   ],
+   "collider": false,
+   "group": "Exterior",
+   "kind": "box",
+   "material": "trim",
+   "name": "CABIN_window_frame_05",
+   "physical": false,
+   "size": [
+    0.08,
+    0.3,
+    1.26
+   ]
+  },
+  {
+   "center": [
+    2.54,
+    -2.32,
+    2.93461
+   ],
+   "collider": false,
+   "group": "Exterior",
+   "kind": "box",
+   "material": "trim",
+   "name": "CABIN_window_frame_06",
+   "physical": false,
+   "size": [
+    0.08,
+    0.3,
+    1.26
+   ]
+  },
+  {
+   "center": [
+    2.0,
+    -2.32,
+    2.34461
+   ],
+   "collider": false,
+   "group": "Exterior",
+   "kind": "box",
+   "material": "trim",
+   "name": "CABIN_window_frame_07",
+   "physical": false,
+   "size": [
+    1.16,
+    0.32,
+    0.08
+   ]
+  },
+  {
+   "center": [
+    2.0,
+    -2.32,
+    3.52461
+   ],
+   "collider": false,
+   "group": "Exterior",
+   "kind": "box",
+   "material": "trim",
+   "name": "CABIN_window_frame_08",
+   "physical": false,
+   "size": [
+    1.16,
+    0.32,
+    0.08
+   ]
+  },
+  {
+   "center": [
+    2.0,
+    -2.32,
+    2.93461
+   ],
+   "collider": false,
+   "group": "Exterior",
+   "kind": "box",
+   "material": "trim",
+   "name": "CABIN_window_mullion_03",
+   "physical": false,
+   "size": [
+    0.04,
+    0.05,
+    1.1
+   ]
+  },
+  {
+   "center": [
+    2.0,
+    -2.32,
+    2.93461
+   ],
+   "collider": false,
+   "group": "Exterior",
+   "kind": "box",
+   "material": "trim",
+   "name": "CABIN_window_mullion_04",
+   "physical": false,
+   "size": [
+    1.0,
+    0.05,
+    0.04
+   ]
+  },
+  {
+   "center": [
+    -1.6,
+    2.32,
+    2.93461
+   ],
+   "collider": false,
+   "group": "Exterior",
+   "kind": "box",
+   "material": "glass",
+   "name": "CABIN_window_glass_03",
+   "physical": false,
+   "size": [
+    0.9,
+    0.02,
+    0.9
+   ]
+  },
+  {
+   "center": [
+    -2.09,
+    2.32,
+    2.93461
+   ],
+   "collider": false,
+   "group": "Exterior",
+   "kind": "box",
+   "material": "trim",
+   "name": "CABIN_window_frame_09",
+   "physical": false,
+   "size": [
+    0.08,
+    0.3,
+    1.06
+   ]
+  },
+  {
+   "center": [
+    -1.11,
+    2.32,
+    2.93461
+   ],
+   "collider": false,
+   "group": "Exterior",
+   "kind": "box",
+   "material": "trim",
+   "name": "CABIN_window_frame_10",
+   "physical": false,
+   "size": [
+    0.08,
+    0.3,
+    1.06
+   ]
+  },
+  {
+   "center": [
+    -1.6,
+    2.32,
+    2.44461
+   ],
+   "collider": false,
+   "group": "Exterior",
+   "kind": "box",
+   "material": "trim",
+   "name": "CABIN_window_frame_11",
+   "physical": false,
+   "size": [
+    1.06,
+    0.32,
+    0.08
+   ]
+  },
+  {
+   "center": [
+    -1.6,
+    2.32,
+    3.42461
+   ],
+   "collider": false,
+   "group": "Exterior",
+   "kind": "box",
+   "material": "trim",
+   "name": "CABIN_window_frame_12",
+   "physical": false,
+   "size": [
+    1.06,
+    0.32,
+    0.08
+   ]
+  },
+  {
+   "center": [
+    -1.6,
+    2.32,
+    2.93461
+   ],
+   "collider": false,
+   "group": "Exterior",
+   "kind": "box",
+   "material": "trim",
+   "name": "CABIN_window_mullion_05",
+   "physical": false,
+   "size": [
+    0.04,
+    0.05,
+    0.9
+   ]
+  },
+  {
+   "center": [
+    -1.6,
+    2.32,
+    2.93461
+   ],
+   "collider": false,
+   "group": "Exterior",
+   "kind": "box",
+   "material": "trim",
+   "name": "CABIN_window_mullion_06",
+   "physical": false,
+   "size": [
+    0.9,
+    0.05,
+    0.04
+   ]
+  },
+  {
+   "center": [
+    1.7,
+    2.32,
+    3.00961
+   ],
+   "collider": false,
+   "group": "Exterior",
+   "kind": "box",
+   "material": "glass",
+   "name": "CABIN_window_glass_04",
+   "physical": false,
+   "size": [
+    0.9,
+    0.02,
+    0.75
+   ]
+  },
+  {
+   "center": [
+    1.21,
+    2.32,
+    3.00961
+   ],
+   "collider": false,
+   "group": "Exterior",
+   "kind": "box",
+   "material": "trim",
+   "name": "CABIN_window_frame_13",
+   "physical": false,
+   "size": [
+    0.08,
+    0.3,
+    0.91
+   ]
+  },
+  {
+   "center": [
+    2.19,
+    2.32,
+    3.00961
+   ],
+   "collider": false,
+   "group": "Exterior",
+   "kind": "box",
+   "material": "trim",
+   "name": "CABIN_window_frame_14",
+   "physical": false,
+   "size": [
+    0.08,
+    0.3,
+    0.91
+   ]
+  },
+  {
+   "center": [
+    1.7,
+    2.32,
+    2.59461
+   ],
+   "collider": false,
+   "group": "Exterior",
+   "kind": "box",
+   "material": "trim",
+   "name": "CABIN_window_frame_15",
+   "physical": false,
+   "size": [
+    1.06,
+    0.32,
+    0.08
+   ]
+  },
+  {
+   "center": [
+    1.7,
+    2.32,
+    3.42461
+   ],
+   "collider": false,
+   "group": "Exterior",
+   "kind": "box",
+   "material": "trim",
+   "name": "CABIN_window_frame_16",
+   "physical": false,
+   "size": [
+    1.06,
+    0.32,
+    0.08
+   ]
+  },
+  {
+   "center": [
+    1.7,
+    2.32,
+    3.00961
+   ],
+   "collider": false,
+   "group": "Exterior",
+   "kind": "box",
+   "material": "trim",
+   "name": "CABIN_window_mullion_07",
+   "physical": false,
+   "size": [
+    0.04,
+    0.05,
+    0.75
+   ]
+  },
+  {
+   "center": [
+    1.7,
+    2.32,
+    3.00961
+   ],
+   "collider": false,
+   "group": "Exterior",
+   "kind": "box",
+   "material": "trim",
+   "name": "CABIN_window_mullion_08",
+   "physical": false,
+   "size": [
+    0.9,
+    0.05,
+    0.04
+   ]
+  },
+  {
+   "center": [
+    3.07,
+    -1.75,
+    2.93461
+   ],
+   "collider": false,
+   "group": "Exterior",
+   "kind": "box",
+   "material": "glass",
+   "name": "CABIN_window_glass_05",
+   "physical": false,
+   "size": [
+    0.02,
+    0.7,
+    0.9
+   ]
+  },
+  {
+   "center": [
+    3.07,
+    -2.14,
+    2.93461
+   ],
+   "collider": false,
+   "group": "Exterior",
+   "kind": "box",
+   "material": "trim",
+   "name": "CABIN_window_frame_17",
+   "physical": false,
+   "size": [
+    0.3,
+    0.08,
+    1.06
+   ]
+  },
+  {
+   "center": [
+    3.07,
+    -1.36,
+    2.93461
+   ],
+   "collider": false,
+   "group": "Exterior",
+   "kind": "box",
+   "material": "trim",
+   "name": "CABIN_window_frame_18",
+   "physical": false,
+   "size": [
+    0.3,
+    0.08,
+    1.06
+   ]
+  },
+  {
+   "center": [
+    3.07,
+    -1.75,
+    2.44461
+   ],
+   "collider": false,
+   "group": "Exterior",
+   "kind": "box",
+   "material": "trim",
+   "name": "CABIN_window_frame_19",
+   "physical": false,
+   "size": [
+    0.32,
+    0.86,
+    0.08
+   ]
+  },
+  {
+   "center": [
+    3.07,
+    -1.75,
+    3.42461
+   ],
+   "collider": false,
+   "group": "Exterior",
+   "kind": "box",
+   "material": "trim",
+   "name": "CABIN_window_frame_20",
+   "physical": false,
+   "size": [
+    0.32,
+    0.86,
+    0.08
+   ]
+  },
+  {
+   "center": [
+    3.07,
+    -1.75,
+    2.93461
+   ],
+   "collider": false,
+   "group": "Exterior",
+   "kind": "box",
+   "material": "trim",
+   "name": "CABIN_window_mullion_09",
+   "physical": false,
+   "size": [
+    0.05,
+    0.04,
+    0.9
+   ]
+  },
+  {
+   "center": [
+    3.07,
+    -1.75,
+    2.93461
+   ],
+   "collider": false,
+   "group": "Exterior",
+   "kind": "box",
+   "material": "trim",
+   "name": "CABIN_window_mullion_10",
+   "physical": false,
+   "size": [
+    0.05,
+    0.7,
+    0.04
+   ]
+  },
+  {
+   "center": [
+    -3.07,
+    1.55,
+    2.88461
+   ],
+   "collider": false,
+   "group": "Exterior",
+   "kind": "box",
+   "material": "glass",
+   "name": "CABIN_window_glass_06",
+   "physical": false,
+   "size": [
+    0.02,
+    0.6,
+    0.8
+   ]
+  },
+  {
+   "center": [
+    -3.07,
+    1.21,
+    2.88461
+   ],
+   "collider": false,
+   "group": "Exterior",
+   "kind": "box",
+   "material": "trim",
+   "name": "CABIN_window_frame_21",
+   "physical": false,
+   "size": [
+    0.3,
+    0.08,
+    0.96
+   ]
+  },
+  {
+   "center": [
+    -3.07,
+    1.89,
+    2.88461
+   ],
+   "collider": false,
+   "group": "Exterior",
+   "kind": "box",
+   "material": "trim",
+   "name": "CABIN_window_frame_22",
+   "physical": false,
+   "size": [
+    0.3,
+    0.08,
+    0.96
+   ]
+  },
+  {
+   "center": [
+    -3.07,
+    1.55,
+    2.44461
+   ],
+   "collider": false,
+   "group": "Exterior",
+   "kind": "box",
+   "material": "trim",
+   "name": "CABIN_window_frame_23",
+   "physical": false,
+   "size": [
+    0.32,
+    0.76,
+    0.08
+   ]
+  },
+  {
+   "center": [
+    -3.07,
+    1.55,
+    3.32461
+   ],
+   "collider": false,
+   "group": "Exterior",
+   "kind": "box",
+   "material": "trim",
+   "name": "CABIN_window_frame_24",
+   "physical": false,
+   "size": [
+    0.32,
+    0.76,
+    0.08
+   ]
+  },
+  {
+   "center": [
+    -3.07,
+    1.55,
+    2.88461
+   ],
+   "collider": false,
+   "group": "Exterior",
+   "kind": "box",
+   "material": "trim",
+   "name": "CABIN_window_mullion_11",
+   "physical": false,
+   "size": [
+    0.05,
+    0.04,
+    0.8
+   ]
+  },
+  {
+   "center": [
+    -3.07,
+    1.55,
+    2.88461
+   ],
+   "collider": false,
+   "group": "Exterior",
+   "kind": "box",
+   "material": "trim",
+   "name": "CABIN_window_mullion_12",
+   "physical": false,
+   "size": [
+    0.05,
+    0.6,
+    0.04
+   ]
+  },
+  {
+   "center": [
+    -3.07,
+    -1.55,
+    2.88461
+   ],
+   "collider": false,
+   "group": "Exterior",
+   "kind": "box",
+   "material": "glass",
+   "name": "CABIN_window_glass_07",
+   "physical": false,
+   "size": [
+    0.02,
+    0.6,
+    0.8
+   ]
+  },
+  {
+   "center": [
+    -3.07,
+    -1.89,
+    2.88461
+   ],
+   "collider": false,
+   "group": "Exterior",
+   "kind": "box",
+   "material": "trim",
+   "name": "CABIN_window_frame_25",
+   "physical": false,
+   "size": [
+    0.3,
+    0.08,
+    0.96
+   ]
+  },
+  {
+   "center": [
+    -3.07,
+    -1.21,
+    2.88461
+   ],
+   "collider": false,
+   "group": "Exterior",
+   "kind": "box",
+   "material": "trim",
+   "name": "CABIN_window_frame_26",
+   "physical": false,
+   "size": [
+    0.3,
+    0.08,
+    0.96
+   ]
+  },
+  {
+   "center": [
+    -3.07,
+    -1.55,
+    2.44461
+   ],
+   "collider": false,
+   "group": "Exterior",
+   "kind": "box",
+   "material": "trim",
+   "name": "CABIN_window_frame_27",
+   "physical": false,
+   "size": [
+    0.32,
+    0.76,
+    0.08
+   ]
+  },
+  {
+   "center": [
+    -3.07,
+    -1.55,
+    3.32461
+   ],
+   "collider": false,
+   "group": "Exterior",
+   "kind": "box",
+   "material": "trim",
+   "name": "CABIN_window_frame_28",
+   "physical": false,
+   "size": [
+    0.32,
+    0.76,
+    0.08
+   ]
+  },
+  {
+   "center": [
+    -3.07,
+    -1.55,
+    2.88461
+   ],
+   "collider": false,
+   "group": "Exterior",
+   "kind": "box",
+   "material": "trim",
+   "name": "CABIN_window_mullion_13",
+   "physical": false,
+   "size": [
+    0.05,
+    0.04,
+    0.8
+   ]
+  },
+  {
+   "center": [
+    -3.07,
+    -1.55,
+    2.88461
+   ],
+   "collider": false,
+   "group": "Exterior",
+   "kind": "box",
+   "material": "trim",
+   "name": "CABIN_window_mullion_14",
+   "physical": false,
+   "size": [
+    0.05,
+    0.6,
+    0.04
+   ]
+  },
+  {
+   "center": [
+    0.0,
+    -2.32,
+    2.08461
+   ],
+   "collider": true,
+   "group": "Exterior",
+   "kind": "box",
+   "material": "door",
+   "name": "CABIN_front_door_leaf_01",
+   "physical": true,
+   "size": [
+    0.9,
+    0.06,
+    1.2
+   ]
+  },
+  {
+   "center": [
+    0.0,
+    -2.32,
+    3.08461
+   ],
+   "collider": false,
+   "group": "Exterior",
+   "kind": "box",
+   "material": "glass",
+   "name": "CABIN_front_door_glass_01",
+   "physical": false,
+   "size": [
+    0.74,
+    0.03,
+    0.7
+   ]
+  },
+  {
+   "center": [
+    0.0,
+    -2.32,
+    3.46461
+   ],
+   "collider": false,
+   "group": "Exterior",
+   "kind": "box",
+   "material": "door",
+   "name": "CABIN_front_door_rail_01",
+   "physical": false,
+   "size": [
+    0.9,
+    0.06,
+    0.1
+   ]
+  },
+  {
+   "center": [
+    -0.4,
+    -2.32,
+    3.08461
+   ],
+   "collider": false,
+   "group": "Exterior",
+   "kind": "box",
+   "material": "door",
+   "name": "CABIN_front_door_stile_01",
+   "physical": false,
+   "size": [
+    0.1,
+    0.06,
+    0.7
+   ]
+  },
+  {
+   "center": [
+    0.4,
+    -2.32,
+    3.08461
+   ],
+   "collider": false,
+   "group": "Exterior",
+   "kind": "box",
+   "material": "door",
+   "name": "CABIN_front_door_stile_02",
+   "physical": false,
+   "size": [
+    0.1,
+    0.06,
+    0.7
+   ]
+  },
+  {
+   "center": [
+    -0.49,
+    -2.32,
+    2.52461
+   ],
+   "collider": false,
+   "group": "Exterior",
+   "kind": "box",
+   "material": "trim",
+   "name": "CABIN_door_frame_01",
+   "physical": false,
+   "size": [
+    0.08,
+    0.3,
+    2.08
+   ]
+  },
+  {
+   "center": [
+    0.49,
+    -2.32,
+    2.52461
+   ],
+   "collider": false,
+   "group": "Exterior",
+   "kind": "box",
+   "material": "trim",
+   "name": "CABIN_door_frame_02",
+   "physical": false,
+   "size": [
+    0.08,
+    0.3,
+    2.08
+   ]
+  },
+  {
+   "center": [
+    0.0,
+    -2.32,
+    3.57461
+   ],
+   "collider": false,
+   "group": "Exterior",
+   "kind": "box",
+   "material": "trim",
+   "name": "CABIN_door_frame_03",
+   "physical": false,
+   "size": [
+    1.06,
+    0.32,
+    0.08
+   ]
+  },
+  {
+   "center": [
+    2.49,
+    1.03,
+    2.47461
+   ],
+   "collider": false,
+   "group": "Interior",
+   "kind": "box",
+   "material": "door",
+   "name": "CABIN_inner_door_leaf_01",
+   "physical": false,
+   "size": [
+    0.88,
+    0.05,
+    1.96
+   ]
+  },
+  {
+   "center": [
+    0.0,
+    -3.6,
+    1.43461
+   ],
+   "collider": true,
+   "group": "Exterior",
+   "kind": "box",
+   "material": "deck",
+   "name": "CABIN_porch_deck_01",
+   "physical": true,
+   "size": [
+    7.0,
+    2.3,
+    0.1
+   ]
+  },
+  {
+   "center": [
+    0.0,
+    -3.6,
+    1.25961
+   ],
+   "collider": true,
+   "group": "Exterior",
+   "kind": "box",
+   "material": "planks",
+   "name": "CABIN_porch_skirt_01",
+   "physical": true,
+   "size": [
+    6.9,
+    2.2,
+    0.25
+   ]
+  },
+  {
+   "center": [
+    -3.38,
+    -4.63,
+    2.60961
+   ],
+   "collider": true,
+   "group": "Exterior",
+   "kind": "box",
+   "material": "log_post",
+   "name": "CABIN_porch_post_01",
+   "physical": true,
+   "size": [
+    0.16,
+    0.16,
+    2.25
+   ]
+  },
+  {
+   "center": [
+    -1.08,
+    -4.63,
+    2.60961
+   ],
+   "collider": true,
+   "group": "Exterior",
+   "kind": "box",
+   "material": "log_post",
+   "name": "CABIN_porch_post_02",
+   "physical": true,
+   "size": [
+    0.16,
+    0.16,
+    2.25
+   ]
+  },
+  {
+   "center": [
+    1.08,
+    -4.63,
+    2.60961
+   ],
+   "collider": true,
+   "group": "Exterior",
+   "kind": "box",
+   "material": "log_post",
+   "name": "CABIN_porch_post_03",
+   "physical": true,
+   "size": [
+    0.16,
+    0.16,
+    2.25
+   ]
+  },
+  {
+   "center": [
+    3.38,
+    -4.63,
+    2.60961
+   ],
+   "collider": true,
+   "group": "Exterior",
+   "kind": "box",
+   "material": "log_post",
+   "name": "CABIN_porch_post_04",
+   "physical": true,
+   "size": [
+    0.16,
+    0.16,
+    2.25
+   ]
+  },
+  {
+   "center": [
+    -2.23,
+    -4.63,
+    2.40461
+   ],
+   "collider": true,
+   "group": "Exterior",
+   "kind": "box",
+   "material": "trim",
+   "name": "CABIN_porch_rail_01",
+   "physical": true,
+   "size": [
+    2.3,
+    0.06,
+    0.07
+   ]
+  },
+  {
+   "center": [
+    -2.23,
+    -4.63,
+    1.60461
+   ],
+   "collider": true,
+   "group": "Exterior",
+   "kind": "box",
+   "material": "trim",
+   "name": "CABIN_porch_rail_02",
+   "physical": true,
+   "size": [
+    2.3,
+    0.06,
+    0.06
+   ]
+  },
+  {
+   "center": [
+    -3.23625,
+    -4.63,
+    2.00461
+   ],
+   "collider": true,
+   "group": "Exterior",
+   "kind": "box",
+   "material": "trim",
+   "name": "CABIN_porch_baluster_01",
+   "physical": true,
+   "size": [
+    0.035,
+    0.035,
+    0.76
+   ]
+  },
+  {
+   "center": [
+    -3.0925,
+    -4.63,
+    2.00461
+   ],
+   "collider": true,
+   "group": "Exterior",
+   "kind": "box",
+   "material": "trim",
+   "name": "CABIN_porch_baluster_02",
+   "physical": true,
+   "size": [
+    0.035,
+    0.035,
+    0.76
+   ]
+  },
+  {
+   "center": [
+    -2.94875,
+    -4.63,
+    2.00461
+   ],
+   "collider": true,
+   "group": "Exterior",
+   "kind": "box",
+   "material": "trim",
+   "name": "CABIN_porch_baluster_03",
+   "physical": true,
+   "size": [
+    0.035,
+    0.035,
+    0.76
+   ]
+  },
+  {
+   "center": [
+    -2.805,
+    -4.63,
+    2.00461
+   ],
+   "collider": true,
+   "group": "Exterior",
+   "kind": "box",
+   "material": "trim",
+   "name": "CABIN_porch_baluster_04",
+   "physical": true,
+   "size": [
+    0.035,
+    0.035,
+    0.76
+   ]
+  },
+  {
+   "center": [
+    -2.66125,
+    -4.63,
+    2.00461
+   ],
+   "collider": true,
+   "group": "Exterior",
+   "kind": "box",
+   "material": "trim",
+   "name": "CABIN_porch_baluster_05",
+   "physical": true,
+   "size": [
+    0.035,
+    0.035,
+    0.76
+   ]
+  },
+  {
+   "center": [
+    -2.5175,
+    -4.63,
+    2.00461
+   ],
+   "collider": true,
+   "group": "Exterior",
+   "kind": "box",
+   "material": "trim",
+   "name": "CABIN_porch_baluster_06",
+   "physical": true,
+   "size": [
+    0.035,
+    0.035,
+    0.76
+   ]
+  },
+  {
+   "center": [
+    -2.37375,
+    -4.63,
+    2.00461
+   ],
+   "collider": true,
+   "group": "Exterior",
+   "kind": "box",
+   "material": "trim",
+   "name": "CABIN_porch_baluster_07",
+   "physical": true,
+   "size": [
+    0.035,
+    0.035,
+    0.76
+   ]
+  },
+  {
+   "center": [
+    -2.23,
+    -4.63,
+    2.00461
+   ],
+   "collider": true,
+   "group": "Exterior",
+   "kind": "box",
+   "material": "trim",
+   "name": "CABIN_porch_baluster_08",
+   "physical": true,
+   "size": [
+    0.035,
+    0.035,
+    0.76
+   ]
+  },
+  {
+   "center": [
+    -2.08625,
+    -4.63,
+    2.00461
+   ],
+   "collider": true,
+   "group": "Exterior",
+   "kind": "box",
+   "material": "trim",
+   "name": "CABIN_porch_baluster_09",
+   "physical": true,
+   "size": [
+    0.035,
+    0.035,
+    0.76
+   ]
+  },
+  {
+   "center": [
+    -1.9425,
+    -4.63,
+    2.00461
+   ],
+   "collider": true,
+   "group": "Exterior",
+   "kind": "box",
+   "material": "trim",
+   "name": "CABIN_porch_baluster_10",
+   "physical": true,
+   "size": [
+    0.035,
+    0.035,
+    0.76
+   ]
+  },
+  {
+   "center": [
+    -1.79875,
+    -4.63,
+    2.00461
+   ],
+   "collider": true,
+   "group": "Exterior",
+   "kind": "box",
+   "material": "trim",
+   "name": "CABIN_porch_baluster_11",
+   "physical": true,
+   "size": [
+    0.035,
+    0.035,
+    0.76
+   ]
+  },
+  {
+   "center": [
+    -1.655,
+    -4.63,
+    2.00461
+   ],
+   "collider": true,
+   "group": "Exterior",
+   "kind": "box",
+   "material": "trim",
+   "name": "CABIN_porch_baluster_12",
+   "physical": true,
+   "size": [
+    0.035,
+    0.035,
+    0.76
+   ]
+  },
+  {
+   "center": [
+    -1.51125,
+    -4.63,
+    2.00461
+   ],
+   "collider": true,
+   "group": "Exterior",
+   "kind": "box",
+   "material": "trim",
+   "name": "CABIN_porch_baluster_13",
+   "physical": true,
+   "size": [
+    0.035,
+    0.035,
+    0.76
+   ]
+  },
+  {
+   "center": [
+    -1.3675,
+    -4.63,
+    2.00461
+   ],
+   "collider": true,
+   "group": "Exterior",
+   "kind": "box",
+   "material": "trim",
+   "name": "CABIN_porch_baluster_14",
+   "physical": true,
+   "size": [
+    0.035,
+    0.035,
+    0.76
+   ]
+  },
+  {
+   "center": [
+    -1.22375,
+    -4.63,
+    2.00461
+   ],
+   "collider": true,
+   "group": "Exterior",
+   "kind": "box",
+   "material": "trim",
+   "name": "CABIN_porch_baluster_15",
+   "physical": true,
+   "size": [
+    0.035,
+    0.035,
+    0.76
+   ]
+  },
+  {
+   "center": [
+    2.23,
+    -4.63,
+    2.40461
+   ],
+   "collider": true,
+   "group": "Exterior",
+   "kind": "box",
+   "material": "trim",
+   "name": "CABIN_porch_rail_03",
+   "physical": true,
+   "size": [
+    2.3,
+    0.06,
+    0.07
+   ]
+  },
+  {
+   "center": [
+    2.23,
+    -4.63,
+    1.60461
+   ],
+   "collider": true,
+   "group": "Exterior",
+   "kind": "box",
+   "material": "trim",
+   "name": "CABIN_porch_rail_04",
+   "physical": true,
+   "size": [
+    2.3,
+    0.06,
+    0.06
+   ]
+  },
+  {
+   "center": [
+    1.22375,
+    -4.63,
+    2.00461
+   ],
+   "collider": true,
+   "group": "Exterior",
+   "kind": "box",
+   "material": "trim",
+   "name": "CABIN_porch_baluster_16",
+   "physical": true,
+   "size": [
+    0.035,
+    0.035,
+    0.76
+   ]
+  },
+  {
+   "center": [
+    1.3675,
+    -4.63,
+    2.00461
+   ],
+   "collider": true,
+   "group": "Exterior",
+   "kind": "box",
+   "material": "trim",
+   "name": "CABIN_porch_baluster_17",
+   "physical": true,
+   "size": [
+    0.035,
+    0.035,
+    0.76
+   ]
+  },
+  {
+   "center": [
+    1.51125,
+    -4.63,
+    2.00461
+   ],
+   "collider": true,
+   "group": "Exterior",
+   "kind": "box",
+   "material": "trim",
+   "name": "CABIN_porch_baluster_18",
+   "physical": true,
+   "size": [
+    0.035,
+    0.035,
+    0.76
+   ]
+  },
+  {
+   "center": [
+    1.655,
+    -4.63,
+    2.00461
+   ],
+   "collider": true,
+   "group": "Exterior",
+   "kind": "box",
+   "material": "trim",
+   "name": "CABIN_porch_baluster_19",
+   "physical": true,
+   "size": [
+    0.035,
+    0.035,
+    0.76
+   ]
+  },
+  {
+   "center": [
+    1.79875,
+    -4.63,
+    2.00461
+   ],
+   "collider": true,
+   "group": "Exterior",
+   "kind": "box",
+   "material": "trim",
+   "name": "CABIN_porch_baluster_20",
+   "physical": true,
+   "size": [
+    0.035,
+    0.035,
+    0.76
+   ]
+  },
+  {
+   "center": [
+    1.9425,
+    -4.63,
+    2.00461
+   ],
+   "collider": true,
+   "group": "Exterior",
+   "kind": "box",
+   "material": "trim",
+   "name": "CABIN_porch_baluster_21",
+   "physical": true,
+   "size": [
+    0.035,
+    0.035,
+    0.76
+   ]
+  },
+  {
+   "center": [
+    2.08625,
+    -4.63,
+    2.00461
+   ],
+   "collider": true,
+   "group": "Exterior",
+   "kind": "box",
+   "material": "trim",
+   "name": "CABIN_porch_baluster_22",
+   "physical": true,
+   "size": [
+    0.035,
+    0.035,
+    0.76
+   ]
+  },
+  {
+   "center": [
+    2.23,
+    -4.63,
+    2.00461
+   ],
+   "collider": true,
+   "group": "Exterior",
+   "kind": "box",
+   "material": "trim",
+   "name": "CABIN_porch_baluster_23",
+   "physical": true,
+   "size": [
+    0.035,
+    0.035,
+    0.76
+   ]
+  },
+  {
+   "center": [
+    2.37375,
+    -4.63,
+    2.00461
+   ],
+   "collider": true,
+   "group": "Exterior",
+   "kind": "box",
+   "material": "trim",
+   "name": "CABIN_porch_baluster_24",
+   "physical": true,
+   "size": [
+    0.035,
+    0.035,
+    0.76
+   ]
+  },
+  {
+   "center": [
+    2.5175,
+    -4.63,
+    2.00461
+   ],
+   "collider": true,
+   "group": "Exterior",
+   "kind": "box",
+   "material": "trim",
+   "name": "CABIN_porch_baluster_25",
+   "physical": true,
+   "size": [
+    0.035,
+    0.035,
+    0.76
+   ]
+  },
+  {
+   "center": [
+    2.66125,
+    -4.63,
+    2.00461
+   ],
+   "collider": true,
+   "group": "Exterior",
+   "kind": "box",
+   "material": "trim",
+   "name": "CABIN_porch_baluster_26",
+   "physical": true,
+   "size": [
+    0.035,
+    0.035,
+    0.76
+   ]
+  },
+  {
+   "center": [
+    2.805,
+    -4.63,
+    2.00461
+   ],
+   "collider": true,
+   "group": "Exterior",
+   "kind": "box",
+   "material": "trim",
+   "name": "CABIN_porch_baluster_27",
+   "physical": true,
+   "size": [
+    0.035,
+    0.035,
+    0.76
+   ]
+  },
+  {
+   "center": [
+    2.94875,
+    -4.63,
+    2.00461
+   ],
+   "collider": true,
+   "group": "Exterior",
+   "kind": "box",
+   "material": "trim",
+   "name": "CABIN_porch_baluster_28",
+   "physical": true,
+   "size": [
+    0.035,
+    0.035,
+    0.76
+   ]
+  },
+  {
+   "center": [
+    3.0925,
+    -4.63,
+    2.00461
+   ],
+   "collider": true,
+   "group": "Exterior",
+   "kind": "box",
+   "material": "trim",
+   "name": "CABIN_porch_baluster_29",
+   "physical": true,
+   "size": [
+    0.035,
+    0.035,
+    0.76
+   ]
+  },
+  {
+   "center": [
+    3.23625,
+    -4.63,
+    2.00461
+   ],
+   "collider": true,
+   "group": "Exterior",
+   "kind": "box",
+   "material": "trim",
+   "name": "CABIN_porch_baluster_30",
+   "physical": true,
+   "size": [
+    0.035,
+    0.035,
+    0.76
+   ]
+  },
+  {
+   "center": [
+    -3.38,
+    -3.54,
+    2.40461
+   ],
+   "collider": true,
+   "group": "Exterior",
+   "kind": "box",
+   "material": "trim",
+   "name": "CABIN_porch_rail_05",
+   "physical": true,
+   "size": [
+    0.06,
+    2.18,
+    0.07
+   ]
+  },
+  {
+   "center": [
+    -3.38,
+    -4.48467,
+    2.00461
+   ],
+   "collider": true,
+   "group": "Exterior",
+   "kind": "box",
+   "material": "trim",
+   "name": "CABIN_porch_baluster_31",
+   "physical": true,
+   "size": [
+    0.035,
+    0.035,
+    0.76
+   ]
+  },
+  {
+   "center": [
+    -3.38,
+    -4.33933,
+    2.00461
+   ],
+   "collider": true,
+   "group": "Exterior",
+   "kind": "box",
+   "material": "trim",
+   "name": "CABIN_porch_baluster_32",
+   "physical": true,
+   "size": [
+    0.035,
+    0.035,
+    0.76
+   ]
+  },
+  {
+   "center": [
+    -3.38,
+    -4.194,
+    2.00461
+   ],
+   "collider": true,
+   "group": "Exterior",
+   "kind": "box",
+   "material": "trim",
+   "name": "CABIN_porch_baluster_33",
+   "physical": true,
+   "size": [
+    0.035,
+    0.035,
+    0.76
+   ]
+  },
+  {
+   "center": [
+    -3.38,
+    -4.04867,
+    2.00461
+   ],
+   "collider": true,
+   "group": "Exterior",
+   "kind": "box",
+   "material": "trim",
+   "name": "CABIN_porch_baluster_34",
+   "physical": true,
+   "size": [
+    0.035,
+    0.035,
+    0.76
+   ]
+  },
+  {
+   "center": [
+    -3.38,
+    -3.90333,
+    2.00461
+   ],
+   "collider": true,
+   "group": "Exterior",
+   "kind": "box",
+   "material": "trim",
+   "name": "CABIN_porch_baluster_35",
+   "physical": true,
+   "size": [
+    0.035,
+    0.035,
+    0.76
+   ]
+  },
+  {
+   "center": [
+    -3.38,
+    -3.758,
+    2.00461
+   ],
+   "collider": true,
+   "group": "Exterior",
+   "kind": "box",
+   "material": "trim",
+   "name": "CABIN_porch_baluster_36",
+   "physical": true,
+   "size": [
+    0.035,
+    0.035,
+    0.76
+   ]
+  },
+  {
+   "center": [
+    -3.38,
+    -3.61267,
+    2.00461
+   ],
+   "collider": true,
+   "group": "Exterior",
+   "kind": "box",
+   "material": "trim",
+   "name": "CABIN_porch_baluster_37",
+   "physical": true,
+   "size": [
+    0.035,
+    0.035,
+    0.76
+   ]
+  },
+  {
+   "center": [
+    -3.38,
+    -3.46733,
+    2.00461
+   ],
+   "collider": true,
+   "group": "Exterior",
+   "kind": "box",
+   "material": "trim",
+   "name": "CABIN_porch_baluster_38",
+   "physical": true,
+   "size": [
+    0.035,
+    0.035,
+    0.76
+   ]
+  },
+  {
+   "center": [
+    -3.38,
+    -3.322,
+    2.00461
+   ],
+   "collider": true,
+   "group": "Exterior",
+   "kind": "box",
+   "material": "trim",
+   "name": "CABIN_porch_baluster_39",
+   "physical": true,
+   "size": [
+    0.035,
+    0.035,
+    0.76
+   ]
+  },
+  {
+   "center": [
+    -3.38,
+    -3.17667,
+    2.00461
+   ],
+   "collider": true,
+   "group": "Exterior",
+   "kind": "box",
+   "material": "trim",
+   "name": "CABIN_porch_baluster_40",
+   "physical": true,
+   "size": [
+    0.035,
+    0.035,
+    0.76
+   ]
+  },
+  {
+   "center": [
+    -3.38,
+    -3.03133,
+    2.00461
+   ],
+   "collider": true,
+   "group": "Exterior",
+   "kind": "box",
+   "material": "trim",
+   "name": "CABIN_porch_baluster_41",
+   "physical": true,
+   "size": [
+    0.035,
+    0.035,
+    0.76
+   ]
+  },
+  {
+   "center": [
+    -3.38,
+    -2.886,
+    2.00461
+   ],
+   "collider": true,
+   "group": "Exterior",
+   "kind": "box",
+   "material": "trim",
+   "name": "CABIN_porch_baluster_42",
+   "physical": true,
+   "size": [
+    0.035,
+    0.035,
+    0.76
+   ]
+  },
+  {
+   "center": [
+    -3.38,
+    -2.74067,
+    2.00461
+   ],
+   "collider": true,
+   "group": "Exterior",
+   "kind": "box",
+   "material": "trim",
+   "name": "CABIN_porch_baluster_43",
+   "physical": true,
+   "size": [
+    0.035,
+    0.035,
+    0.76
+   ]
+  },
+  {
+   "center": [
+    -3.38,
+    -2.59533,
+    2.00461
+   ],
+   "collider": true,
+   "group": "Exterior",
+   "kind": "box",
+   "material": "trim",
+   "name": "CABIN_porch_baluster_44",
+   "physical": true,
+   "size": [
+    0.035,
+    0.035,
+    0.76
+   ]
+  },
+  {
+   "center": [
+    3.38,
+    -3.54,
+    2.40461
+   ],
+   "collider": true,
+   "group": "Exterior",
+   "kind": "box",
+   "material": "trim",
+   "name": "CABIN_porch_rail_06",
+   "physical": true,
+   "size": [
+    0.06,
+    2.18,
+    0.07
+   ]
+  },
+  {
+   "center": [
+    3.38,
+    -4.48467,
+    2.00461
+   ],
+   "collider": true,
+   "group": "Exterior",
+   "kind": "box",
+   "material": "trim",
+   "name": "CABIN_porch_baluster_45",
+   "physical": true,
+   "size": [
+    0.035,
+    0.035,
+    0.76
+   ]
+  },
+  {
+   "center": [
+    3.38,
+    -4.33933,
+    2.00461
+   ],
+   "collider": true,
+   "group": "Exterior",
+   "kind": "box",
+   "material": "trim",
+   "name": "CABIN_porch_baluster_46",
+   "physical": true,
+   "size": [
+    0.035,
+    0.035,
+    0.76
+   ]
+  },
+  {
+   "center": [
+    3.38,
+    -4.194,
+    2.00461
+   ],
+   "collider": true,
+   "group": "Exterior",
+   "kind": "box",
+   "material": "trim",
+   "name": "CABIN_porch_baluster_47",
+   "physical": true,
+   "size": [
+    0.035,
+    0.035,
+    0.76
+   ]
+  },
+  {
+   "center": [
+    3.38,
+    -4.04867,
+    2.00461
+   ],
+   "collider": true,
+   "group": "Exterior",
+   "kind": "box",
+   "material": "trim",
+   "name": "CABIN_porch_baluster_48",
+   "physical": true,
+   "size": [
+    0.035,
+    0.035,
+    0.76
+   ]
+  },
+  {
+   "center": [
+    3.38,
+    -3.90333,
+    2.00461
+   ],
+   "collider": true,
+   "group": "Exterior",
+   "kind": "box",
+   "material": "trim",
+   "name": "CABIN_porch_baluster_49",
+   "physical": true,
+   "size": [
+    0.035,
+    0.035,
+    0.76
+   ]
+  },
+  {
+   "center": [
+    3.38,
+    -3.758,
+    2.00461
+   ],
+   "collider": true,
+   "group": "Exterior",
+   "kind": "box",
+   "material": "trim",
+   "name": "CABIN_porch_baluster_50",
+   "physical": true,
+   "size": [
+    0.035,
+    0.035,
+    0.76
+   ]
+  },
+  {
+   "center": [
+    3.38,
+    -3.61267,
+    2.00461
+   ],
+   "collider": true,
+   "group": "Exterior",
+   "kind": "box",
+   "material": "trim",
+   "name": "CABIN_porch_baluster_51",
+   "physical": true,
+   "size": [
+    0.035,
+    0.035,
+    0.76
+   ]
+  },
+  {
+   "center": [
+    3.38,
+    -3.46733,
+    2.00461
+   ],
+   "collider": true,
+   "group": "Exterior",
+   "kind": "box",
+   "material": "trim",
+   "name": "CABIN_porch_baluster_52",
+   "physical": true,
+   "size": [
+    0.035,
+    0.035,
+    0.76
+   ]
+  },
+  {
+   "center": [
+    3.38,
+    -3.322,
+    2.00461
+   ],
+   "collider": true,
+   "group": "Exterior",
+   "kind": "box",
+   "material": "trim",
+   "name": "CABIN_porch_baluster_53",
+   "physical": true,
+   "size": [
+    0.035,
+    0.035,
+    0.76
+   ]
+  },
+  {
+   "center": [
+    3.38,
+    -3.17667,
+    2.00461
+   ],
+   "collider": true,
+   "group": "Exterior",
+   "kind": "box",
+   "material": "trim",
+   "name": "CABIN_porch_baluster_54",
+   "physical": true,
+   "size": [
+    0.035,
+    0.035,
+    0.76
+   ]
+  },
+  {
+   "center": [
+    3.38,
+    -3.03133,
+    2.00461
+   ],
+   "collider": true,
+   "group": "Exterior",
+   "kind": "box",
+   "material": "trim",
+   "name": "CABIN_porch_baluster_55",
+   "physical": true,
+   "size": [
+    0.035,
+    0.035,
+    0.76
+   ]
+  },
+  {
+   "center": [
+    3.38,
+    -2.886,
+    2.00461
+   ],
+   "collider": true,
+   "group": "Exterior",
+   "kind": "box",
+   "material": "trim",
+   "name": "CABIN_porch_baluster_56",
+   "physical": true,
+   "size": [
+    0.035,
+    0.035,
+    0.76
+   ]
+  },
+  {
+   "center": [
+    3.38,
+    -2.74067,
+    2.00461
+   ],
+   "collider": true,
+   "group": "Exterior",
+   "kind": "box",
+   "material": "trim",
+   "name": "CABIN_porch_baluster_57",
+   "physical": true,
+   "size": [
+    0.035,
+    0.035,
+    0.76
+   ]
+  },
+  {
+   "center": [
+    3.38,
+    -2.59533,
+    2.00461
+   ],
+   "collider": true,
+   "group": "Exterior",
+   "kind": "box",
+   "material": "trim",
+   "name": "CABIN_porch_baluster_58",
+   "physical": true,
+   "size": [
+    0.035,
+    0.035,
+    0.76
+   ]
+  },
+  {
+   "collider": true,
+   "corners": [
+    [
+     -3.75,
+     -2.45,
+     3.89461
+    ],
+    [
+     -3.75,
+     -5.1,
+     3.83461
+    ],
+    [
+     3.75,
+     -5.1,
+     3.83461
+    ],
+    [
+     3.75,
+     -2.45,
+     3.89461
+    ]
+   ],
+   "group": "Exterior",
+   "kind": "slab",
+   "material": "slate",
+   "name": "CABIN_porch_roof_01",
+   "physical": false,
+   "thickness": 0.12
+  },
+  {
+   "a0": -3.6,
+   "a1": 3.6,
+   "axis": "x",
+   "c": -4.63,
+   "collider": false,
+   "group": "Exterior",
+   "kind": "log",
+   "material": "log",
+   "name": "CABIN_porch_beam_01",
+   "physical": false,
+   "r": 0.1,
+   "z": 3.77461
+  },
+  {
+   "center": [
+    0.0,
+    -5.2,
+    1.25127
+   ],
+   "collider": true,
+   "group": "Exterior",
+   "kind": "box",
+   "material": "deck",
+   "name": "CABIN_step_01",
+   "physical": true,
+   "riser_m": 0.11667,
+   "size": [
+    2.0,
+    0.9,
+    0.23333
+   ]
+  },
+  {
+   "center": [
+    0.0,
+    -5.35,
+    1.19294
+   ],
+   "collider": true,
+   "group": "Exterior",
+   "kind": "box",
+   "material": "deck",
+   "name": "CABIN_step_02",
+   "physical": true,
+   "riser_m": 0.11667,
+   "size": [
+    2.0,
+    0.6,
+    0.11667
+   ]
+  },
+  {
+   "center": [
+    0.0,
+    -5.5,
+    1.13461
+   ],
+   "collider": true,
+   "group": "Exterior",
+   "kind": "box",
+   "material": "deck",
+   "name": "CABIN_step_03",
+   "physical": true,
+   "riser_m": 0.11667,
+   "size": [
+    2.0,
+    0.3,
+    0.0
+   ]
+  },
+  {
+   "a0": -4.35,
+   "a1": -3.95,
+   "axis": "y",
+   "c": -3.05,
+   "collider": true,
+   "group": "Exterior",
+   "kind": "log",
+   "material": "firewood",
+   "name": "CABIN_firewood_01",
+   "physical": true,
+   "r": 0.055,
+   "z": 1.53961
+  },
+  {
+   "a0": -4.35,
+   "a1": -3.95,
+   "axis": "y",
+   "c": -2.935,
+   "collider": true,
+   "group": "Exterior",
+   "kind": "log",
+   "material": "firewood",
+   "name": "CABIN_firewood_02",
+   "physical": true,
+   "r": 0.055,
+   "z": 1.53961
+  },
+  {
+   "a0": -4.35,
+   "a1": -3.95,
+   "axis": "y",
+   "c": -2.82,
+   "collider": true,
+   "group": "Exterior",
+   "kind": "log",
+   "material": "firewood",
+   "name": "CABIN_firewood_03",
+   "physical": true,
+   "r": 0.055,
+   "z": 1.53961
+  },
+  {
+   "a0": -4.35,
+   "a1": -3.95,
+   "axis": "y",
+   "c": -2.705,
+   "collider": true,
+   "group": "Exterior",
+   "kind": "log",
+   "material": "firewood",
+   "name": "CABIN_firewood_04",
+   "physical": true,
+   "r": 0.055,
+   "z": 1.53961
+  },
+  {
+   "a0": -4.35,
+   "a1": -3.95,
+   "axis": "y",
+   "c": -2.59,
+   "collider": true,
+   "group": "Exterior",
+   "kind": "log",
+   "material": "firewood",
+   "name": "CABIN_firewood_05",
+   "physical": true,
+   "r": 0.055,
+   "z": 1.53961
+  },
+  {
+   "a0": -4.35,
+   "a1": -3.95,
+   "axis": "y",
+   "c": -2.992,
+   "collider": true,
+   "group": "Exterior",
+   "kind": "log",
+   "material": "firewood",
+   "name": "CABIN_firewood_06",
+   "physical": true,
+   "r": 0.055,
+   "z": 1.63961
+  },
+  {
+   "a0": -4.35,
+   "a1": -3.95,
+   "axis": "y",
+   "c": -2.877,
+   "collider": true,
+   "group": "Exterior",
+   "kind": "log",
+   "material": "firewood",
+   "name": "CABIN_firewood_07",
+   "physical": true,
+   "r": 0.055,
+   "z": 1.63961
+  },
+  {
+   "a0": -4.35,
+   "a1": -3.95,
+   "axis": "y",
+   "c": -2.762,
+   "collider": true,
+   "group": "Exterior",
+   "kind": "log",
+   "material": "firewood",
+   "name": "CABIN_firewood_08",
+   "physical": true,
+   "r": 0.055,
+   "z": 1.63961
+  },
+  {
+   "a0": -4.35,
+   "a1": -3.95,
+   "axis": "y",
+   "c": -2.647,
+   "collider": true,
+   "group": "Exterior",
+   "kind": "log",
+   "material": "firewood",
+   "name": "CABIN_firewood_09",
+   "physical": true,
+   "r": 0.055,
+   "z": 1.63961
+  },
+  {
+   "a0": -4.35,
+   "a1": -3.95,
+   "axis": "y",
+   "c": -3.05,
+   "collider": true,
+   "group": "Exterior",
+   "kind": "log",
+   "material": "firewood",
+   "name": "CABIN_firewood_10",
+   "physical": true,
+   "r": 0.055,
+   "z": 1.73961
+  },
+  {
+   "a0": -4.35,
+   "a1": -3.95,
+   "axis": "y",
+   "c": -2.935,
+   "collider": true,
+   "group": "Exterior",
+   "kind": "log",
+   "material": "firewood",
+   "name": "CABIN_firewood_11",
+   "physical": true,
+   "r": 0.055,
+   "z": 1.73961
+  },
+  {
+   "a0": -4.35,
+   "a1": -3.95,
+   "axis": "y",
+   "c": -2.82,
+   "collider": true,
+   "group": "Exterior",
+   "kind": "log",
+   "material": "firewood",
+   "name": "CABIN_firewood_12",
+   "physical": true,
+   "r": 0.055,
+   "z": 1.73961
+  },
+  {
+   "a0": -4.35,
+   "a1": -3.95,
+   "axis": "y",
+   "c": -2.705,
+   "collider": true,
+   "group": "Exterior",
+   "kind": "log",
+   "material": "firewood",
+   "name": "CABIN_firewood_13",
+   "physical": true,
+   "r": 0.055,
+   "z": 1.73961
+  },
+  {
+   "a0": -4.35,
+   "a1": -3.95,
+   "axis": "y",
+   "c": -2.59,
+   "collider": true,
+   "group": "Exterior",
+   "kind": "log",
+   "material": "firewood",
+   "name": "CABIN_firewood_14",
+   "physical": true,
+   "r": 0.055,
+   "z": 1.73961
+  },
+  {
+   "a0": -4.35,
+   "a1": -3.95,
+   "axis": "y",
+   "c": -2.992,
+   "collider": true,
+   "group": "Exterior",
+   "kind": "log",
+   "material": "firewood",
+   "name": "CABIN_firewood_15",
+   "physical": true,
+   "r": 0.055,
+   "z": 1.83961
+  },
+  {
+   "a0": -4.35,
+   "a1": -3.95,
+   "axis": "y",
+   "c": -2.877,
+   "collider": true,
+   "group": "Exterior",
+   "kind": "log",
+   "material": "firewood",
+   "name": "CABIN_firewood_16",
+   "physical": true,
+   "r": 0.055,
+   "z": 1.83961
+  },
+  {
+   "a0": -4.35,
+   "a1": -3.95,
+   "axis": "y",
+   "c": -2.762,
+   "collider": true,
+   "group": "Exterior",
+   "kind": "log",
+   "material": "firewood",
+   "name": "CABIN_firewood_17",
+   "physical": true,
+   "r": 0.055,
+   "z": 1.83961
+  },
+  {
+   "a0": -4.35,
+   "a1": -3.95,
+   "axis": "y",
+   "c": -2.647,
+   "collider": true,
+   "group": "Exterior",
+   "kind": "log",
+   "material": "firewood",
+   "name": "CABIN_firewood_18",
+   "physical": true,
+   "r": 0.055,
+   "z": 1.83961
+  },
+  {
+   "center": [
+    -2.35,
+    -4.25,
+    1.48461
+   ],
+   "collider": true,
+   "group": "Exterior",
+   "h": 0.42,
+   "kind": "cyl",
+   "material": "endgrain",
+   "name": "CABIN_chopping_block_01",
+   "physical": true,
+   "r": 0.22
+  },
+  {
+   "collider": false,
+   "group": "Exterior",
+   "kind": "prop",
+   "location": [
+    -2.35,
+    -4.25,
+    1.90461
+   ],
+   "material": "prop",
+   "name": "CABIN_hatchet_01",
+   "physical": false,
+   "slug": "hatchet",
+   "target": 0.29,
+   "tilt": -25.0,
+   "yaw": 20.0
+  },
+  {
+   "center": [
+    1.9,
+    -2.75,
+    1.92461
+   ],
+   "collider": true,
+   "group": "Exterior",
+   "kind": "box",
+   "material": "planks",
+   "name": "CABIN_bench_seat_01",
+   "physical": true,
+   "size": [
+    1.5,
+    0.38,
+    0.06
+   ]
+  },
+  {
+   "center": [
+    1.25,
+    -2.75,
+    1.69461
+   ],
+   "collider": true,
+   "group": "Exterior",
+   "kind": "box",
+   "material": "planks",
+   "name": "CABIN_bench_leg_01",
+   "physical": true,
+   "size": [
+    0.08,
+    0.34,
+    0.42
+   ]
+  },
+  {
+   "center": [
+    2.55,
+    -2.75,
+    1.69461
+   ],
+   "collider": true,
+   "group": "Exterior",
+   "kind": "box",
+   "material": "planks",
+   "name": "CABIN_bench_leg_02",
+   "physical": true,
+   "size": [
+    0.08,
+    0.34,
+    0.42
+   ]
+  },
+  {
+   "collider": false,
+   "group": "Exterior",
+   "kind": "prop",
+   "location": [
+    0.75,
+    -2.57,
+    3.33461
+   ],
+   "material": "prop",
+   "name": "CABIN_porch_lantern_01",
+   "physical": false,
+   "slug": "Lantern_01",
+   "target": 0.29,
+   "yaw": 180.0
+  },
+  {
+   "center": [
+    4.85,
+    0.0,
+    1.30961
+   ],
+   "collider": true,
+   "group": "Utility",
+   "kind": "box",
+   "material": "concrete",
+   "name": "CABIN_annex_floor_01",
+   "physical": true,
+   "size": [
+    3.3,
+    2.5,
+    0.35
+   ]
+  },
+  {
+   "center": [
+    4.85,
+    1.2,
+    2.60961
+   ],
+   "collider": true,
+   "group": "Utility",
+   "kind": "box",
+   "material": "planks",
+   "name": "CABIN_annex_wall_N_01",
+   "physical": true,
+   "size": [
+    3.3,
+    0.1,
+    2.4
+   ]
+  },
+  {
+   "center": [
+    4.85,
+    -1.2,
+    2.60961
+   ],
+   "collider": true,
+   "group": "Utility",
+   "kind": "box",
+   "material": "planks",
+   "name": "CABIN_annex_wall_S_01",
+   "physical": true,
+   "size": [
+    3.3,
+    0.1,
+    2.4
+   ]
+  },
+  {
+   "center": [
+    6.45,
+    -0.965,
+    2.60961
+   ],
+   "collider": true,
+   "group": "Utility",
+   "kind": "box",
+   "material": "planks",
+   "name": "CABIN_annex_wall_E_01",
+   "physical": true,
+   "size": [
+    0.1,
+    0.57,
+    2.25
+   ]
+  },
+  {
+   "center": [
+    6.45,
+    0.965,
+    2.60961
+   ],
+   "collider": true,
+   "group": "Utility",
+   "kind": "box",
+   "material": "planks",
+   "name": "CABIN_annex_wall_E_02",
+   "physical": true,
+   "size": [
+    0.1,
+    0.57,
+    2.25
+   ]
+  },
+  {
+   "center": [
+    6.45,
+    0.0,
+    3.67461
+   ],
+   "collider": false,
+   "group": "Utility",
+   "kind": "box",
+   "material": "planks",
+   "name": "CABIN_annex_wall_E_head_01",
+   "physical": false,
+   "size": [
+    0.1,
+    1.36,
+    0.12
+   ]
+  },
+  {
+   "center": [
+    6.45,
+    -0.64,
+    2.54461
+   ],
+   "collider": true,
+   "group": "Utility",
+   "kind": "box",
+   "material": "trim",
+   "name": "CABIN_annex_door_frame_01",
+   "physical": true,
+   "size": [
+    0.14,
+    0.08,
+    2.12
+   ]
+  },
+  {
+   "center": [
+    6.45,
+    0.64,
+    2.54461
+   ],
+   "collider": true,
+   "group": "Utility",
+   "kind": "box",
+   "material": "trim",
+   "name": "CABIN_annex_door_frame_02",
+   "physical": true,
+   "size": [
+    0.14,
+    0.08,
+    2.12
+   ]
+  },
+  {
+   "center": [
+    6.45,
+    0.0,
+    3.57461
+   ],
+   "collider": false,
+   "group": "Utility",
+   "kind": "box",
+   "material": "trim",
+   "name": "CABIN_annex_door_frame_03",
+   "physical": false,
+   "size": [
+    0.14,
+    1.36,
+    0.08
+   ]
+  },
+  {
+   "center": [
+    6.45,
+    0.0,
+    1.48061
+   ],
+   "collider": false,
+   "group": "Utility",
+   "kind": "box",
+   "material": "steel",
+   "name": "CABIN_annex_threshold_01",
+   "physical": false,
+   "size": [
+    0.14,
+    1.2,
+    0.008
+   ]
+  },
+  {
+   "center": [
+    6.1,
+    0.63,
+    2.48461
+   ],
+   "collider": true,
+   "group": "Utility",
+   "kind": "box",
+   "material": "door",
+   "name": "CABIN_annex_door_leaf_01",
+   "physical": true,
+   "size": [
+    0.6,
+    0.05,
+    2.0
+   ]
+  },
+  {
+   "center": [
+    6.1,
+    -0.63,
+    2.48461
+   ],
+   "collider": true,
+   "group": "Utility",
+   "kind": "box",
+   "material": "door",
+   "name": "CABIN_annex_door_leaf_02",
+   "physical": true,
+   "size": [
+    0.6,
+    0.05,
+    2.0
+   ]
+  },
+  {
+   "collider": true,
+   "corners": [
+    [
+     3.15,
+     1.55,
+     4.03461
+    ],
+    [
+     6.85,
+     1.55,
+     3.73461
+    ],
+    [
+     6.85,
+     -1.55,
+     3.73461
+    ],
+    [
+     3.15,
+     -1.55,
+     4.03461
+    ]
+   ],
+   "group": "Utility",
+   "kind": "slab",
+   "material": "slate",
+   "name": "CABIN_annex_roof_01",
+   "physical": false,
+   "thickness": 0.12
+  },
+  {
+   "collider": true,
+   "group": "Utility",
+   "kind": "wedge",
+   "material": "deck",
+   "name": "CABIN_ramp_01",
+   "physical": true,
+   "x0": 6.5,
+   "x1": 8.99038,
+   "y0": -0.7,
+   "y1": 0.7,
+   "z_base": 1.11461,
+   "z_hi": 1.48461,
+   "z_lo": 1.13461
+  },
+  {
+   "center": [
+    7.74519,
+    0.675,
+    1.33961
+   ],
+   "collider": true,
+   "group": "Utility",
+   "kerb_m": 0.05,
+   "kind": "box",
+   "material": "trim",
+   "name": "CABIN_ramp_kerb_01",
+   "physical": true,
+   "pitch": 8.0,
+   "size": [
+    2.50242,
+    0.05,
+    0.06
+   ]
+  },
+  {
+   "center": [
+    7.74519,
+    -0.675,
+    1.33961
+   ],
+   "collider": true,
+   "group": "Utility",
+   "kerb_m": 0.05,
+   "kind": "box",
+   "material": "trim",
+   "name": "CABIN_ramp_kerb_02",
+   "physical": true,
+   "pitch": 8.0,
+   "size": [
+    2.50242,
+    0.05,
+    0.06
+   ]
+  },
+  {
+   "center": [
+    4.1,
+    -0.45,
+    1.49061
+   ],
+   "collider": false,
+   "group": "Utility",
+   "kind": "box",
+   "material": "rubber_mat",
+   "name": "CABIN_dock_pad_01",
+   "physical": false,
+   "size": [
+    1.4,
+    0.8,
+    0.012
+   ]
+  },
+  {
+   "center": [
+    4.1,
+    -0.45,
+    1.48861
+   ],
+   "collider": false,
+   "group": "Utility",
+   "kind": "box",
+   "material": "safety_yellow",
+   "name": "CABIN_dock_pad_border_01",
+   "physical": false,
+   "size": [
+    1.5,
+    0.9,
+    0.008
+   ]
+  },
+  {
+   "center": [
+    3.28,
+    -0.45,
+    1.93461
+   ],
+   "collider": true,
+   "group": "Utility",
+   "kind": "box",
+   "material": "charger",
+   "name": "CABIN_charger_01",
+   "physical": true,
+   "size": [
+    0.16,
+    0.36,
+    0.5
+   ]
+  },
+  {
+   "center": [
+    3.365,
+    -0.45,
+    1.78461
+   ],
+   "collider": false,
+   "group": "Utility",
+   "kind": "box",
+   "material": "charger_light",
+   "name": "CABIN_charger_contact_01",
+   "physical": false,
+   "size": [
+    0.01,
+    0.2,
+    0.04
+   ]
+  },
+  {
+   "center": [
+    4.82,
+    0.85,
+    1.90461
+   ],
+   "collider": true,
+   "group": "Utility",
+   "kind": "box",
+   "material": "bin_blue",
+   "name": "CABIN_bin_recycling_01",
+   "physical": true,
+   "size": [
+    0.52,
+    0.56,
+    0.84
+   ]
+  },
+  {
+   "center": [
+    4.82,
+    0.85,
+    2.34461
+   ],
+   "collider": false,
+   "group": "Utility",
+   "kind": "box",
+   "material": "bin_blue",
+   "name": "CABIN_bin_lid_recycling_01",
+   "physical": false,
+   "size": [
+    0.55,
+    0.59,
+    0.04
+   ]
+  },
+  {
+   "collider": false,
+   "group": "Utility",
+   "kind": "label",
+   "location": [
+    4.82,
+    0.565,
+    2.10461
+   ],
+   "material": "label",
+   "name": "CABIN_bin_label_recycling_01",
+   "physical": false,
+   "size": 0.075,
+   "text": "RECYCLING",
+   "yaw": 0.0
+  },
+  {
+   "center": [
+    5.42,
+    0.85,
+    1.90461
+   ],
+   "collider": true,
+   "group": "Utility",
+   "kind": "box",
+   "material": "bin_grey",
+   "name": "CABIN_bin_landfill_01",
+   "physical": true,
+   "size": [
+    0.52,
+    0.56,
+    0.84
+   ]
+  },
+  {
+   "center": [
+    5.42,
+    0.85,
+    2.34461
+   ],
+   "collider": false,
+   "group": "Utility",
+   "kind": "box",
+   "material": "bin_grey",
+   "name": "CABIN_bin_lid_landfill_01",
+   "physical": false,
+   "size": [
+    0.55,
+    0.59,
+    0.04
+   ]
+  },
+  {
+   "collider": false,
+   "group": "Utility",
+   "kind": "label",
+   "location": [
+    5.42,
+    0.565,
+    2.10461
+   ],
+   "material": "label",
+   "name": "CABIN_bin_label_landfill_01",
+   "physical": false,
+   "size": 0.075,
+   "text": "LANDFILL",
+   "yaw": 0.0
+  },
+  {
+   "center": [
+    6.02,
+    0.85,
+    1.90461
+   ],
+   "collider": true,
+   "group": "Utility",
+   "kind": "box",
+   "material": "bin_green",
+   "name": "CABIN_bin_compost_01",
+   "physical": true,
+   "size": [
+    0.52,
+    0.56,
+    0.84
+   ]
+  },
+  {
+   "center": [
+    6.02,
+    0.85,
+    2.34461
+   ],
+   "collider": false,
+   "group": "Utility",
+   "kind": "box",
+   "material": "bin_green",
+   "name": "CABIN_bin_lid_compost_01",
+   "physical": false,
+   "size": [
+    0.55,
+    0.59,
+    0.04
+   ]
+  },
+  {
+   "collider": false,
+   "group": "Utility",
+   "kind": "label",
+   "location": [
+    6.02,
+    0.565,
+    2.10461
+   ],
+   "material": "label",
+   "name": "CABIN_bin_label_compost_01",
+   "physical": false,
+   "size": 0.075,
+   "text": "COMPOST",
+   "yaw": 0.0
+  },
+  {
+   "center": [
+    5.42,
+    0.97,
+    2.78461
+   ],
+   "collider": false,
+   "group": "Utility",
+   "kind": "box",
+   "material": "steel",
+   "name": "CABIN_chute_01",
+   "physical": false,
+   "pitch": -12.0,
+   "size": [
+    1.5,
+    0.36,
+    0.05
+   ]
+  },
+  {
+   "center": [
+    5.42,
+    0.9,
+    3.03461
+   ],
+   "collider": false,
+   "group": "Utility",
+   "kind": "box",
+   "material": "steel",
+   "name": "CABIN_chute_hopper_01",
+   "physical": false,
+   "size": [
+    1.5,
+    0.5,
+    0.35
+   ]
+  },
+  {
+   "center": [
+    5.2,
+    -1.12,
+    2.78461
+   ],
+   "collider": true,
+   "group": "Utility",
+   "kind": "box",
+   "material": "planks",
+   "name": "CABIN_tool_rack_01",
+   "physical": true,
+   "size": [
+    1.4,
+    0.06,
+    0.9
+   ]
+  },
+  {
+   "center": [
+    4.65,
+    -1.06,
+    2.58461
+   ],
+   "collider": false,
+   "group": "Utility",
+   "kind": "box",
+   "material": "endgrain",
+   "name": "CABIN_tool_handle_01",
+   "physical": false,
+   "size": [
+    0.035,
+    0.035,
+    1.0
+   ]
+  },
+  {
+   "center": [
+    4.92,
+    -1.06,
+    2.58461
+   ],
+   "collider": false,
+   "group": "Utility",
+   "kind": "box",
+   "material": "endgrain",
+   "name": "CABIN_tool_handle_02",
+   "physical": false,
+   "size": [
+    0.035,
+    0.035,
+    1.0
+   ]
+  },
+  {
+   "center": [
+    5.19,
+    -1.06,
+    2.58461
+   ],
+   "collider": false,
+   "group": "Utility",
+   "kind": "box",
+   "material": "endgrain",
+   "name": "CABIN_tool_handle_03",
+   "physical": false,
+   "size": [
+    0.035,
+    0.035,
+    1.0
+   ]
+  },
+  {
+   "center": [
+    5.46,
+    -1.06,
+    2.58461
+   ],
+   "collider": false,
+   "group": "Utility",
+   "kind": "box",
+   "material": "endgrain",
+   "name": "CABIN_tool_handle_04",
+   "physical": false,
+   "size": [
+    0.035,
+    0.035,
+    1.0
+   ]
+  },
+  {
+   "center": [
+    5.73,
+    -1.06,
+    2.58461
+   ],
+   "collider": false,
+   "group": "Utility",
+   "kind": "box",
+   "material": "endgrain",
+   "name": "CABIN_tool_handle_05",
+   "physical": false,
+   "size": [
+    0.035,
+    0.035,
+    1.0
+   ]
+  },
+  {
+   "collider": false,
+   "group": "Utility",
+   "kind": "prop",
+   "location": [
+    6.75,
+    0.95,
+    3.48461
+   ],
+   "material": "prop",
+   "name": "CABIN_annex_lantern_01",
+   "physical": false,
+   "slug": "Lantern_01",
+   "target": 0.29,
+   "yaw": 90.0
+  },
+  {
+   "collider": false,
+   "group": "Utility",
+   "kelvin": 4000.0,
+   "kind": "light",
+   "location": [
+    4.85,
+    0.0,
+    3.58461
+   ],
+   "material": "none",
+   "name": "CABIN_annex_light_01",
+   "physical": false,
+   "size": 1.0,
+   "type": "AREA",
+   "watts": 120.0
+  },
+  {
+   "center": [
+    -0.75,
+    0.0,
+    1.49061
+   ],
+   "collider": false,
+   "group": "Interior",
+   "kind": "box",
+   "material": "rug",
+   "name": "CABIN_rug_01",
+   "physical": false,
+   "size": [
+    2.4,
+    1.7,
+    0.012
+   ]
+  },
+  {
+   "collider": false,
+   "group": "Interior",
+   "kind": "prop",
+   "location": [
+    0.45,
+    0.0,
+    1.48461
+   ],
+   "material": "prop",
+   "name": "CABIN_sofa_01",
+   "physical": false,
+   "slug": "Sofa_01",
+   "target": 1.57,
+   "yaw": -90.0
+  },
+  {
+   "collider": false,
+   "group": "Interior",
+   "kind": "prop",
+   "location": [
+    -1.0,
+    1.35,
+    1.48461
+   ],
+   "material": "prop",
+   "name": "CABIN_armchair_01",
+   "physical": false,
+   "slug": "ArmChair_01",
+   "target": 0.85,
+   "yaw": -30.0
+  },
+  {
+   "collider": false,
+   "group": "Interior",
+   "kind": "prop",
+   "location": [
+    -1.0,
+    -1.35,
+    1.48461
+   ],
+   "material": "prop",
+   "name": "CABIN_armchair_02",
+   "physical": false,
+   "slug": "ArmChair_01",
+   "target": 0.85,
+   "yaw": 210.0
+  },
+  {
+   "collider": false,
+   "group": "Interior",
+   "kind": "prop",
+   "location": [
+    -1.95,
+    -1.55,
+    1.48461
+   ],
+   "material": "prop",
+   "name": "CABIN_rocking_chair_01",
+   "physical": false,
+   "slug": "Rockingchair_01",
+   "target": 0.83,
+   "yaw": 217.0
+  },
+  {
+   "center": [
+    -0.75,
+    0.0,
+    1.90461
+   ],
+   "collider": false,
+   "group": "Interior",
+   "kind": "box",
+   "material": "planks",
+   "name": "CABIN_coffee_table_01",
+   "physical": false,
+   "size": [
+    1.0,
+    0.6,
+    0.06
+   ]
+  },
+  {
+   "center": [
+    -1.18,
+    -0.24,
+    1.68461
+   ],
+   "collider": false,
+   "group": "Interior",
+   "kind": "box",
+   "material": "planks",
+   "name": "CABIN_coffee_table_leg_01",
+   "physical": false,
+   "size": [
+    0.06,
+    0.06,
+    0.4
+   ]
+  },
+  {
+   "center": [
+    -1.18,
+    0.24,
+    1.68461
+   ],
+   "collider": false,
+   "group": "Interior",
+   "kind": "box",
+   "material": "planks",
+   "name": "CABIN_coffee_table_leg_02",
+   "physical": false,
+   "size": [
+    0.06,
+    0.06,
+    0.4
+   ]
+  },
+  {
+   "center": [
+    -0.32,
+    -0.24,
+    1.68461
+   ],
+   "collider": false,
+   "group": "Interior",
+   "kind": "box",
+   "material": "planks",
+   "name": "CABIN_coffee_table_leg_03",
+   "physical": false,
+   "size": [
+    0.06,
+    0.06,
+    0.4
+   ]
+  },
+  {
+   "center": [
+    -0.32,
+    0.24,
+    1.68461
+   ],
+   "collider": false,
+   "group": "Interior",
+   "kind": "box",
+   "material": "planks",
+   "name": "CABIN_coffee_table_leg_04",
+   "physical": false,
+   "size": [
+    0.06,
+    0.06,
+    0.4
+   ]
+  },
+  {
+   "center": [
+    1.85,
+    0.7,
+    2.23461
+   ],
+   "collider": false,
+   "group": "Interior",
+   "kind": "box",
+   "material": "planks",
+   "name": "CABIN_dining_top_01",
+   "physical": false,
+   "size": [
+    1.4,
+    0.8,
+    0.05
+   ]
+  },
+  {
+   "center": [
+    1.25,
+    0.7,
+    1.84461
+   ],
+   "collider": false,
+   "group": "Interior",
+   "kind": "box",
+   "material": "planks",
+   "name": "CABIN_dining_trestle_01",
+   "physical": false,
+   "size": [
+    0.08,
+    0.6,
+    0.72
+   ]
+  },
+  {
+   "center": [
+    2.45,
+    0.7,
+    1.84461
+   ],
+   "collider": false,
+   "group": "Interior",
+   "kind": "box",
+   "material": "planks",
+   "name": "CABIN_dining_trestle_02",
+   "physical": false,
+   "size": [
+    0.08,
+    0.6,
+    0.72
+   ]
+  },
+  {
+   "center": [
+    1.85,
+    0.12,
+    1.92461
+   ],
+   "collider": false,
+   "group": "Interior",
+   "kind": "box",
+   "material": "planks",
+   "name": "CABIN_dining_bench_01",
+   "physical": false,
+   "size": [
+    1.3,
+    0.3,
+    0.05
+   ]
+  },
+  {
+   "center": [
+    1.32,
+    0.12,
+    1.69461
+   ],
+   "collider": false,
+   "group": "Interior",
+   "kind": "box",
+   "material": "planks",
+   "name": "CABIN_dining_bench_leg_01",
+   "physical": false,
+   "size": [
+    0.06,
+    0.26,
+    0.42
+   ]
+  },
+  {
+   "center": [
+    2.38,
+    0.12,
+    1.69461
+   ],
+   "collider": false,
+   "group": "Interior",
+   "kind": "box",
+   "material": "planks",
+   "name": "CABIN_dining_bench_leg_02",
+   "physical": false,
+   "size": [
+    0.06,
+    0.26,
+    0.42
+   ]
+  },
+  {
+   "center": [
+    1.85,
+    1.28,
+    1.92461
+   ],
+   "collider": false,
+   "group": "Interior",
+   "kind": "box",
+   "material": "planks",
+   "name": "CABIN_dining_bench_02",
+   "physical": false,
+   "size": [
+    1.3,
+    0.3,
+    0.05
+   ]
+  },
+  {
+   "center": [
+    1.32,
+    1.28,
+    1.69461
+   ],
+   "collider": false,
+   "group": "Interior",
+   "kind": "box",
+   "material": "planks",
+   "name": "CABIN_dining_bench_leg_03",
+   "physical": false,
+   "size": [
+    0.06,
+    0.26,
+    0.42
+   ]
+  },
+  {
+   "center": [
+    2.38,
+    1.28,
+    1.69461
+   ],
+   "collider": false,
+   "group": "Interior",
+   "kind": "box",
+   "material": "planks",
+   "name": "CABIN_dining_bench_leg_04",
+   "physical": false,
+   "size": [
+    0.06,
+    0.26,
+    0.42
+   ]
+  },
+  {
+   "collider": false,
+   "group": "Interior",
+   "kind": "prop",
+   "location": [
+    -1.99,
+    -0.72,
+    1.58461
+   ],
+   "material": "prop",
+   "name": "CABIN_oil_lamp_01",
+   "physical": false,
+   "slug": "vintage_oil_lamp",
+   "target": 0.8,
+   "yaw": 0.0
+  },
+  {
+   "collider": false,
+   "group": "Exterior",
+   "kind": "prop",
+   "location": [
+    1.9,
+    -3.75,
+    1.48461
+   ],
+   "material": "prop",
+   "name": "CABIN_porch_table_01",
+   "physical": false,
+   "slug": "WoodenTable_01",
+   "target": 1.8,
+   "yaw": 0.0
+  },
+  {
+   "center": [
+    1.75,
+    1.89,
+    1.93461
+   ],
+   "collider": false,
+   "group": "Interior",
+   "kind": "box",
+   "material": "planks",
+   "name": "CABIN_kitchen_counter_01",
+   "physical": false,
+   "size": [
+    2.2,
+    0.6,
+    0.9
+   ]
+  },
+  {
+   "center": [
+    1.75,
+    1.89,
+    2.40461
+   ],
+   "collider": false,
+   "group": "Interior",
+   "kind": "box",
+   "material": "stone",
+   "name": "CABIN_kitchen_top_01",
+   "physical": false,
+   "size": [
+    2.26,
+    0.64,
+    0.05
+   ]
+  },
+  {
+   "center": [
+    1.75,
+    2.07,
+    3.23461
+   ],
+   "collider": false,
+   "group": "Interior",
+   "kind": "box",
+   "material": "planks",
+   "name": "CABIN_kitchen_shelf_01",
+   "physical": false,
+   "size": [
+    2.0,
+    0.24,
+    0.04
+   ]
+  },
+  {
+   "collider": false,
+   "group": "Interior",
+   "kind": "prop",
+   "location": [
+    -0.55,
+    2.05,
+    1.48461
+   ],
+   "material": "prop",
+   "name": "CABIN_bookshelf_01",
+   "physical": false,
+   "slug": "Shelf_01",
+   "target": 2.08,
+   "yaw": 0.0
+  },
+  {
+   "collider": false,
+   "group": "Interior",
+   "kind": "prop",
+   "location": [
+    -0.55,
+    2.03,
+    1.90461
+   ],
+   "material": "prop",
+   "name": "CABIN_books_01",
+   "physical": false,
+   "slug": "book_encyclopedia_set_01",
+   "target": 0.55,
+   "yaw": 0.0
+  },
+  {
+   "collider": false,
+   "group": "Interior",
+   "kind": "prop",
+   "location": [
+    -0.55,
+    2.03,
+    2.43461
+   ],
+   "material": "prop",
+   "name": "CABIN_books_02",
+   "physical": false,
+   "slug": "book_encyclopedia_set_01",
+   "target": 0.55,
+   "yaw": 0.0
+  },
+  {
+   "collider": false,
+   "group": "Interior",
+   "kind": "prop",
+   "location": [
+    -0.55,
+    2.03,
+    2.95461
+   ],
+   "material": "prop",
+   "name": "CABIN_books_03",
+   "physical": false,
+   "slug": "book_encyclopedia_set_01",
+   "target": 0.55,
+   "yaw": 0.0
+  },
+  {
+   "center": [
+    2.0,
+    -1.64,
+    1.70461
+   ],
+   "collider": false,
+   "group": "Interior",
+   "kind": "box",
+   "material": "planks",
+   "name": "CABIN_bed_frame_01",
+   "physical": false,
+   "size": [
+    1.95,
+    1.0,
+    0.44
+   ]
+  },
+  {
+   "center": [
+    2.0,
+    -1.64,
+    1.98461
+   ],
+   "collider": false,
+   "group": "Interior",
+   "kind": "box",
+   "material": "blanket",
+   "name": "CABIN_bed_mattress_01",
+   "physical": false,
+   "size": [
+    1.9,
+    0.95,
+    0.16
+   ]
+  },
+  {
+   "center": [
+    2.78,
+    -1.64,
+    2.10461
+   ],
+   "collider": false,
+   "group": "Interior",
+   "kind": "box",
+   "material": "linen",
+   "name": "CABIN_bed_pillow_01",
+   "physical": false,
+   "size": [
+    0.3,
+    0.6,
+    0.12
+   ]
+  },
+  {
+   "R": 0.24,
+   "center": [
+    -1.49,
+    1.1,
+    1.55461
+   ],
+   "collider": false,
+   "group": "Interior",
+   "kind": "torus",
+   "material": "cat_bed",
+   "name": "CABIN_cat_bed_01",
+   "physical": false,
+   "r": 0.07
+  },
+  {
+   "center": [
+    -1.49,
+    1.1,
+    1.49461
+   ],
+   "collider": false,
+   "group": "Interior",
+   "h": 0.05,
+   "kind": "cyl",
+   "material": "linen",
+   "name": "CABIN_cat_bed_cushion_01",
+   "physical": false,
+   "r": 0.22
+  },
+  {
+   "center": [
+    -2.55,
+    1.75,
+    1.50961
+   ],
+   "collider": false,
+   "group": "Interior",
+   "kind": "box",
+   "material": "rug",
+   "name": "CABIN_scratch_post_base_01",
+   "physical": false,
+   "size": [
+    0.45,
+    0.45,
+    0.05
+   ]
+  },
+  {
+   "center": [
+    -2.55,
+    1.75,
+    1.53461
+   ],
+   "collider": false,
+   "group": "Interior",
+   "h": 0.85,
+   "kind": "cyl",
+   "material": "sisal",
+   "name": "CABIN_scratch_post_01",
+   "physical": false,
+   "r": 0.06
+  },
+  {
+   "center": [
+    -2.55,
+    1.75,
+    2.40461
+   ],
+   "collider": false,
+   "group": "Interior",
+   "kind": "box",
+   "material": "rug",
+   "name": "CABIN_scratch_post_top_01",
+   "physical": false,
+   "size": [
+    0.38,
+    0.38,
+    0.04
+   ]
+  },
+  {
+   "collider": false,
+   "group": "Interior",
+   "kind": "prop",
+   "location": [
+    -2.55,
+    -1.85,
+    1.48461
+   ],
+   "material": "prop",
+   "name": "CABIN_plant_01",
+   "physical": false,
+   "slug": "potted_plant_01",
+   "target": 1.0,
+   "yaw": 30.0
+  },
+  {
+   "R": 0.45,
+   "center": [
+    -0.75,
+    0.0,
+    3.59461
+   ],
+   "collider": false,
+   "group": "Interior",
+   "kind": "torus",
+   "material": "iron",
+   "name": "CABIN_chandelier_ring_01",
+   "physical": false,
+   "r": 0.02
+  },
+  {
+   "center": [
+    -0.3,
+    0.0,
+    3.64461
+   ],
+   "collider": false,
+   "group": "Interior",
+   "h": 0.08,
+   "kind": "cyl",
+   "material": "candle",
+   "name": "CABIN_candle_01",
+   "physical": false,
+   "r": 0.015
+  },
+  {
+   "collider": false,
+   "group": "Interior",
+   "kelvin": 2700.0,
+   "kind": "light",
+   "location": [
+    -0.3,
+    0.0,
+    3.74461
+   ],
+   "material": "none",
+   "name": "CABIN_chandelier_light_01",
+   "physical": false,
+   "radius": 0.02,
+   "type": "POINT",
+   "watts": 18.0
+  },
+  {
+   "center": [
+    -0.525,
+    0.38971,
+    3.64461
+   ],
+   "collider": false,
+   "group": "Interior",
+   "h": 0.08,
+   "kind": "cyl",
+   "material": "candle",
+   "name": "CABIN_candle_02",
+   "physical": false,
+   "r": 0.015
+  },
+  {
+   "collider": false,
+   "group": "Interior",
+   "kelvin": 2700.0,
+   "kind": "light",
+   "location": [
+    -0.525,
+    0.38971,
+    3.74461
+   ],
+   "material": "none",
+   "name": "CABIN_chandelier_light_02",
+   "physical": false,
+   "radius": 0.02,
+   "type": "POINT",
+   "watts": 18.0
+  },
+  {
+   "center": [
+    -0.975,
+    0.38971,
+    3.64461
+   ],
+   "collider": false,
+   "group": "Interior",
+   "h": 0.08,
+   "kind": "cyl",
+   "material": "candle",
+   "name": "CABIN_candle_03",
+   "physical": false,
+   "r": 0.015
+  },
+  {
+   "collider": false,
+   "group": "Interior",
+   "kelvin": 2700.0,
+   "kind": "light",
+   "location": [
+    -0.975,
+    0.38971,
+    3.74461
+   ],
+   "material": "none",
+   "name": "CABIN_chandelier_light_03",
+   "physical": false,
+   "radius": 0.02,
+   "type": "POINT",
+   "watts": 18.0
+  },
+  {
+   "center": [
+    -1.2,
+    0.0,
+    3.64461
+   ],
+   "collider": false,
+   "group": "Interior",
+   "h": 0.08,
+   "kind": "cyl",
+   "material": "candle",
+   "name": "CABIN_candle_04",
+   "physical": false,
+   "r": 0.015
+  },
+  {
+   "collider": false,
+   "group": "Interior",
+   "kelvin": 2700.0,
+   "kind": "light",
+   "location": [
+    -1.2,
+    0.0,
+    3.74461
+   ],
+   "material": "none",
+   "name": "CABIN_chandelier_light_04",
+   "physical": false,
+   "radius": 0.02,
+   "type": "POINT",
+   "watts": 18.0
+  },
+  {
+   "center": [
+    -0.975,
+    -0.38971,
+    3.64461
+   ],
+   "collider": false,
+   "group": "Interior",
+   "h": 0.08,
+   "kind": "cyl",
+   "material": "candle",
+   "name": "CABIN_candle_05",
+   "physical": false,
+   "r": 0.015
+  },
+  {
+   "collider": false,
+   "group": "Interior",
+   "kelvin": 2700.0,
+   "kind": "light",
+   "location": [
+    -0.975,
+    -0.38971,
+    3.74461
+   ],
+   "material": "none",
+   "name": "CABIN_chandelier_light_05",
+   "physical": false,
+   "radius": 0.02,
+   "type": "POINT",
+   "watts": 18.0
+  },
+  {
+   "center": [
+    -0.525,
+    -0.38971,
+    3.64461
+   ],
+   "collider": false,
+   "group": "Interior",
+   "h": 0.08,
+   "kind": "cyl",
+   "material": "candle",
+   "name": "CABIN_candle_06",
+   "physical": false,
+   "r": 0.015
+  },
+  {
+   "collider": false,
+   "group": "Interior",
+   "kelvin": 2700.0,
+   "kind": "light",
+   "location": [
+    -0.525,
+    -0.38971,
+    3.74461
+   ],
+   "material": "none",
+   "name": "CABIN_chandelier_light_06",
+   "physical": false,
+   "radius": 0.02,
+   "type": "POINT",
+   "watts": 18.0
+  },
+  {
+   "collider": false,
+   "group": "Interior",
+   "kelvin": 1900.0,
+   "kind": "light",
+   "location": [
+    -2.44,
+    0.0,
+    1.78461
+   ],
+   "material": "none",
+   "name": "CABIN_fire_light_01",
+   "physical": false,
+   "radius": 0.12,
+   "type": "POINT",
+   "watts": 120.0
+  },
+  {
+   "center": [
+    -2.47,
+    0.0,
+    1.59461
+   ],
+   "collider": false,
+   "group": "Interior",
+   "kind": "box",
+   "material": "embers",
+   "name": "CABIN_fire_embers_01",
+   "physical": false,
+   "size": [
+    0.3,
+    0.6,
+    0.02
+   ]
+  },
+  {
+   "collider": false,
+   "group": "Interior",
+   "kelvin": 2700.0,
+   "kind": "light",
+   "location": [
+    -1.99,
+    -0.72,
+    2.10461
+   ],
+   "material": "none",
+   "name": "CABIN_lamp_light_01",
+   "physical": false,
+   "radius": 0.03,
+   "type": "POINT",
+   "watts": 20.0
+  },
+  {
+   "collider": false,
+   "group": "Exterior",
+   "kelvin": 2700.0,
+   "kind": "light",
+   "location": [
+    0.75,
+    -2.57,
+    3.20461
+   ],
+   "material": "none",
+   "name": "CABIN_porch_light_01",
+   "physical": false,
+   "radius": 0.03,
+   "type": "POINT",
+   "watts": 15.0
+  }
+ ],
+ "physics": "solid parts are exported by physics/world_model.py",
+ "schema": "saving_forest.cabin/1",
+ "spec": {
+  "annex": {
+   "name": "annex",
+   "xmax": 6.5,
+   "xmin": 3.5,
+   "ymax": 1.25,
+   "ymin": -1.25
+  },
+  "dock": [
+   9.790379402834475,
+   0.0
+  ],
+  "door_clear_width_m": 1.2,
+  "floor_height_m": 0.35,
+  "main": {
+   "name": "main",
+   "xmax": 3.5,
+   "xmin": -3.5,
+   "ymax": 2.75,
+   "ymin": -2.75
+  },
+  "pad": {
+   "name": "pad",
+   "xmax": 10.990379402834474,
+   "xmin": -5.5,
+   "ymax": 4.75,
+   "ymin": -7.65
+  },
+  "pad_corner_radius_m": 2.5,
+  "porch": {
+   "name": "porch",
+   "xmax": 3.5,
+   "xmin": -3.5,
+   "ymax": -2.75,
+   "ymin": -4.75
+  },
+  "porch_front": [
+   0.0,
+   -6.45
+  ],
+  "ramp": {
+   "name": "ramp",
+   "xmax": 8.990379402834474,
+   "xmin": 6.5,
+   "ymax": 0.7,
+   "ymin": -0.7
+  },
+  "ramp_angle_deg": 7.999999999999998,
+  "ramp_front": [
+   9.790379402834475,
+   0.0
+  ],
+  "steps": {
+   "name": "steps",
+   "xmax": 1.0,
+   "xmin": -1.0,
+   "ymax": -4.75,
+   "ymin": -5.65
+  }
+ },
+ "version": "1.0"
+}

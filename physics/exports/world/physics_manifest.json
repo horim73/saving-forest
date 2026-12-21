@@ -1,0 +1,5508 @@
+{
+ "boundary": {
+  "bottom_z_m": -1.0,
+  "inner_faces_m": 50.0,
+  "top_z_m": 7.978214
+ },
+ "cabin_colliders": [
+  {
+   "group": "Exterior",
+   "material": "cabin_stone",
+   "name": "COL_CABIN_footing_S_01",
+   "pos": [
+    0.0,
+    -2.32,
+    1.28461
+   ],
+   "quat": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "size": [
+    3.2,
+    0.16,
+    0.2
+   ],
+   "source": "CABIN_footing_S_01",
+   "type": "box"
+  },
+  {
+   "group": "Exterior",
+   "material": "cabin_stone",
+   "name": "COL_CABIN_footing_N_01",
+   "pos": [
+    0.0,
+    2.32,
+    1.28461
+   ],
+   "quat": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "size": [
+    3.2,
+    0.16,
+    0.2
+   ],
+   "source": "CABIN_footing_N_01",
+   "type": "box"
+  },
+  {
+   "group": "Exterior",
+   "material": "cabin_stone",
+   "name": "COL_CABIN_footing_W_01",
+   "pos": [
+    -3.07,
+    0.0,
+    1.28461
+   ],
+   "quat": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "size": [
+    0.16,
+    2.32,
+    0.2
+   ],
+   "source": "CABIN_footing_W_01",
+   "type": "box"
+  },
+  {
+   "group": "Exterior",
+   "material": "cabin_stone",
+   "name": "COL_CABIN_footing_E_01",
+   "pos": [
+    3.07,
+    0.0,
+    1.28461
+   ],
+   "quat": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "size": [
+    0.16,
+    2.32,
+    0.2
+   ],
+   "source": "CABIN_footing_E_01",
+   "type": "box"
+  },
+  {
+   "group": "Interior",
+   "material": "cabin_wood",
+   "name": "COL_CABIN_floor_main_01",
+   "pos": [
+    0.0,
+    0.0,
+    1.42461
+   ],
+   "quat": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "size": [
+    2.94,
+    2.19,
+    0.06
+   ],
+   "source": "CABIN_floor_main_01",
+   "type": "box"
+  },
+  {
+   "change": "extended over the saddle-notch log ends",
+   "group": "Exterior",
+   "material": "cabin_wood",
+   "name": "COL_CABIN_wallcol_S_01",
+   "pos": [
+    -2.015,
+    -2.32,
+    2.71461
+   ],
+   "quat": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "size": [
+    1.4849999999999999,
+    0.13,
+    1.23
+   ],
+   "source": "CABIN_wallcol_S_01",
+   "type": "box"
+  },
+  {
+   "change": "extended over the saddle-notch log ends",
+   "group": "Exterior",
+   "material": "cabin_wood",
+   "name": "COL_CABIN_wallcol_S_02",
+   "pos": [
+    2.015,
+    -2.32,
+    2.71461
+   ],
+   "quat": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "size": [
+    1.4849999999999999,
+    0.13,
+    1.23
+   ],
+   "source": "CABIN_wallcol_S_02",
+   "type": "box"
+  },
+  {
+   "change": "extended over the saddle-notch log ends",
+   "group": "Exterior",
+   "material": "cabin_wood",
+   "name": "COL_CABIN_wallcol_N_01",
+   "pos": [
+    0.0,
+    2.32,
+    2.71461
+   ],
+   "quat": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "size": [
+    3.5,
+    0.13,
+    1.23
+   ],
+   "source": "CABIN_wallcol_N_01",
+   "type": "box"
+  },
+  {
+   "change": "extended over the saddle-notch log ends",
+   "group": "Exterior",
+   "material": "cabin_wood",
+   "name": "COL_CABIN_wallcol_W_01",
+   "pos": [
+    -3.07,
+    0.0,
+    2.71461
+   ],
+   "quat": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "size": [
+    0.13,
+    2.75,
+    1.23
+   ],
+   "source": "CABIN_wallcol_W_01",
+   "type": "box"
+  },
+  {
+   "change": "extended over the saddle-notch log ends",
+   "group": "Exterior",
+   "material": "cabin_wood",
+   "name": "COL_CABIN_wallcol_E_01",
+   "pos": [
+    3.07,
+    -1.365,
+    2.71461
+   ],
+   "quat": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "size": [
+    0.13,
+    1.385,
+    1.23
+   ],
+   "source": "CABIN_wallcol_E_01",
+   "type": "box"
+  },
+  {
+   "change": "extended over the saddle-notch log ends",
+   "group": "Exterior",
+   "material": "cabin_wood",
+   "name": "COL_CABIN_wallcol_E_02",
+   "pos": [
+    3.07,
+    1.915,
+    2.71461
+   ],
+   "quat": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "size": [
+    0.13,
+    0.8350000000000001,
+    1.23
+   ],
+   "source": "CABIN_wallcol_E_02",
+   "type": "box"
+  },
+  {
+   "group": "Exterior",
+   "material": "cabin_stone",
+   "name": "COL_CABIN_roof_N_01",
+   "pos": [
+    0.0,
+    1.4192934043479546,
+    4.645677128332651
+   ],
+   "quat": [
+    0.9448335293330432,
+    -0.3275509148942578,
+    -0.0,
+    0.0
+   ],
+   "size": [
+    3.7,
+    1.8779742106922022,
+    0.09
+   ],
+   "source": "CABIN_roof_N_01",
+   "type": "box"
+  },
+  {
+   "group": "Exterior",
+   "material": "cabin_stone",
+   "name": "COL_CABIN_roof_S_01",
+   "pos": [
+    0.0,
+    -1.4192934043479546,
+    4.645677128332651
+   ],
+   "quat": [
+    0.9448335293330432,
+    0.3275509148942578,
+    0.0,
+    0.0
+   ],
+   "size": [
+    3.7,
+    1.8779742106922022,
+    0.09
+   ],
+   "source": "CABIN_roof_S_01",
+   "type": "box"
+  },
+  {
+   "group": "Interior",
+   "material": "cabin_stone",
+   "name": "COL_CABIN_fireplace_col_01",
+   "pos": [
+    -2.58,
+    0.0,
+    2.23461
+   ],
+   "quat": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "size": [
+    0.36,
+    0.85,
+    0.75
+   ],
+   "source": "CABIN_fireplace_col_01",
+   "type": "box"
+  },
+  {
+   "group": "Interior",
+   "material": "cabin_stone",
+   "name": "COL_CABIN_hearth_01",
+   "pos": [
+    -1.99,
+    0.0,
+    1.53461
+   ],
+   "quat": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "size": [
+    0.25,
+    0.95,
+    0.05
+   ],
+   "source": "CABIN_hearth_01",
+   "type": "box"
+  },
+  {
+   "group": "Exterior",
+   "material": "cabin_stone",
+   "name": "COL_CABIN_chimney_01",
+   "pos": [
+    -2.64,
+    0.0,
+    4.87168
+   ],
+   "quat": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "size": [
+    0.3,
+    0.4,
+    1.887075
+   ],
+   "source": "CABIN_chimney_01",
+   "type": "box"
+  },
+  {
+   "group": "Exterior",
+   "material": "cabin_wood",
+   "name": "COL_CABIN_front_door_leaf_01",
+   "pos": [
+    0.0,
+    -2.32,
+    2.08461
+   ],
+   "quat": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "size": [
+    0.45,
+    0.03,
+    0.6
+   ],
+   "source": "CABIN_front_door_leaf_01",
+   "type": "box"
+  },
+  {
+   "group": "Exterior",
+   "material": "cabin_deck",
+   "name": "COL_CABIN_porch_deck_01",
+   "pos": [
+    0.0,
+    -3.6,
+    1.43461
+   ],
+   "quat": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "size": [
+    3.5,
+    1.15,
+    0.05
+   ],
+   "source": "CABIN_porch_deck_01",
+   "type": "box"
+  },
+  {
+   "group": "Exterior",
+   "material": "cabin_wood",
+   "name": "COL_CABIN_porch_skirt_01",
+   "pos": [
+    0.0,
+    -3.6,
+    1.25961
+   ],
+   "quat": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "size": [
+    3.45,
+    1.1,
+    0.125
+   ],
+   "source": "CABIN_porch_skirt_01",
+   "type": "box"
+  },
+  {
+   "group": "Exterior",
+   "material": "cabin_wood",
+   "name": "COL_CABIN_porch_post_01",
+   "pos": [
+    -3.38,
+    -4.63,
+    2.60961
+   ],
+   "quat": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "size": [
+    0.08,
+    0.08,
+    1.125
+   ],
+   "source": "CABIN_porch_post_01",
+   "type": "box"
+  },
+  {
+   "group": "Exterior",
+   "material": "cabin_wood",
+   "name": "COL_CABIN_porch_post_02",
+   "pos": [
+    -1.08,
+    -4.63,
+    2.60961
+   ],
+   "quat": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "size": [
+    0.08,
+    0.08,
+    1.125
+   ],
+   "source": "CABIN_porch_post_02",
+   "type": "box"
+  },
+  {
+   "group": "Exterior",
+   "material": "cabin_wood",
+   "name": "COL_CABIN_porch_post_03",
+   "pos": [
+    1.08,
+    -4.63,
+    2.60961
+   ],
+   "quat": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "size": [
+    0.08,
+    0.08,
+    1.125
+   ],
+   "source": "CABIN_porch_post_03",
+   "type": "box"
+  },
+  {
+   "group": "Exterior",
+   "material": "cabin_wood",
+   "name": "COL_CABIN_porch_post_04",
+   "pos": [
+    3.38,
+    -4.63,
+    2.60961
+   ],
+   "quat": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "size": [
+    0.08,
+    0.08,
+    1.125
+   ],
+   "source": "CABIN_porch_post_04",
+   "type": "box"
+  },
+  {
+   "group": "Exterior",
+   "material": "cabin_wood",
+   "name": "COL_CABIN_porch_rail_01",
+   "pos": [
+    -2.23,
+    -4.63,
+    2.40461
+   ],
+   "quat": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "size": [
+    1.15,
+    0.03,
+    0.035
+   ],
+   "source": "CABIN_porch_rail_01",
+   "type": "box"
+  },
+  {
+   "group": "Exterior",
+   "material": "cabin_wood",
+   "name": "COL_CABIN_porch_rail_02",
+   "pos": [
+    -2.23,
+    -4.63,
+    1.60461
+   ],
+   "quat": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "size": [
+    1.15,
+    0.03,
+    0.03
+   ],
+   "source": "CABIN_porch_rail_02",
+   "type": "box"
+  },
+  {
+   "group": "Exterior",
+   "material": "cabin_wood",
+   "name": "COL_CABIN_porch_baluster_01",
+   "pos": [
+    -3.23625,
+    -4.63,
+    2.00461
+   ],
+   "quat": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "size": [
+    0.0175,
+    0.0175,
+    0.38
+   ],
+   "source": "CABIN_porch_baluster_01",
+   "type": "box"
+  },
+  {
+   "group": "Exterior",
+   "material": "cabin_wood",
+   "name": "COL_CABIN_porch_baluster_02",
+   "pos": [
+    -3.0925,
+    -4.63,
+    2.00461
+   ],
+   "quat": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "size": [
+    0.0175,
+    0.0175,
+    0.38
+   ],
+   "source": "CABIN_porch_baluster_02",
+   "type": "box"
+  },
+  {
+   "group": "Exterior",
+   "material": "cabin_wood",
+   "name": "COL_CABIN_porch_baluster_03",
+   "pos": [
+    -2.94875,
+    -4.63,
+    2.00461
+   ],
+   "quat": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "size": [
+    0.0175,
+    0.0175,
+    0.38
+   ],
+   "source": "CABIN_porch_baluster_03",
+   "type": "box"
+  },
+  {
+   "group": "Exterior",
+   "material": "cabin_wood",
+   "name": "COL_CABIN_porch_baluster_04",
+   "pos": [
+    -2.805,
+    -4.63,
+    2.00461
+   ],
+   "quat": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "size": [
+    0.0175,
+    0.0175,
+    0.38
+   ],
+   "source": "CABIN_porch_baluster_04",
+   "type": "box"
+  },
+  {
+   "group": "Exterior",
+   "material": "cabin_wood",
+   "name": "COL_CABIN_porch_baluster_05",
+   "pos": [
+    -2.66125,
+    -4.63,
+    2.00461
+   ],
+   "quat": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "size": [
+    0.0175,
+    0.0175,
+    0.38
+   ],
+   "source": "CABIN_porch_baluster_05",
+   "type": "box"
+  },
+  {
+   "group": "Exterior",
+   "material": "cabin_wood",
+   "name": "COL_CABIN_porch_baluster_06",
+   "pos": [
+    -2.5175,
+    -4.63,
+    2.00461
+   ],
+   "quat": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "size": [
+    0.0175,
+    0.0175,
+    0.38
+   ],
+   "source": "CABIN_porch_baluster_06",
+   "type": "box"
+  },
+  {
+   "group": "Exterior",
+   "material": "cabin_wood",
+   "name": "COL_CABIN_porch_baluster_07",
+   "pos": [
+    -2.37375,
+    -4.63,
+    2.00461
+   ],
+   "quat": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "size": [
+    0.0175,
+    0.0175,
+    0.38
+   ],
+   "source": "CABIN_porch_baluster_07",
+   "type": "box"
+  },
+  {
+   "group": "Exterior",
+   "material": "cabin_wood",
+   "name": "COL_CABIN_porch_baluster_08",
+   "pos": [
+    -2.23,
+    -4.63,
+    2.00461
+   ],
+   "quat": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "size": [
+    0.0175,
+    0.0175,
+    0.38
+   ],
+   "source": "CABIN_porch_baluster_08",
+   "type": "box"
+  },
+  {
+   "group": "Exterior",
+   "material": "cabin_wood",
+   "name": "COL_CABIN_porch_baluster_09",
+   "pos": [
+    -2.08625,
+    -4.63,
+    2.00461
+   ],
+   "quat": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "size": [
+    0.0175,
+    0.0175,
+    0.38
+   ],
+   "source": "CABIN_porch_baluster_09",
+   "type": "box"
+  },
+  {
+   "group": "Exterior",
+   "material": "cabin_wood",
+   "name": "COL_CABIN_porch_baluster_10",
+   "pos": [
+    -1.9425,
+    -4.63,
+    2.00461
+   ],
+   "quat": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "size": [
+    0.0175,
+    0.0175,
+    0.38
+   ],
+   "source": "CABIN_porch_baluster_10",
+   "type": "box"
+  },
+  {
+   "group": "Exterior",
+   "material": "cabin_wood",
+   "name": "COL_CABIN_porch_baluster_11",
+   "pos": [
+    -1.79875,
+    -4.63,
+    2.00461
+   ],
+   "quat": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "size": [
+    0.0175,
+    0.0175,
+    0.38
+   ],
+   "source": "CABIN_porch_baluster_11",
+   "type": "box"
+  },
+  {
+   "group": "Exterior",
+   "material": "cabin_wood",
+   "name": "COL_CABIN_porch_baluster_12",
+   "pos": [
+    -1.655,
+    -4.63,
+    2.00461
+   ],
+   "quat": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "size": [
+    0.0175,
+    0.0175,
+    0.38
+   ],
+   "source": "CABIN_porch_baluster_12",
+   "type": "box"
+  },
+  {
+   "group": "Exterior",
+   "material": "cabin_wood",
+   "name": "COL_CABIN_porch_baluster_13",
+   "pos": [
+    -1.51125,
+    -4.63,
+    2.00461
+   ],
+   "quat": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "size": [
+    0.0175,
+    0.0175,
+    0.38
+   ],
+   "source": "CABIN_porch_baluster_13",
+   "type": "box"
+  },
+  {
+   "group": "Exterior",
+   "material": "cabin_wood",
+   "name": "COL_CABIN_porch_baluster_14",
+   "pos": [
+    -1.3675,
+    -4.63,
+    2.00461
+   ],
+   "quat": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "size": [
+    0.0175,
+    0.0175,
+    0.38
+   ],
+   "source": "CABIN_porch_baluster_14",
+   "type": "box"
+  },
+  {
+   "group": "Exterior",
+   "material": "cabin_wood",
+   "name": "COL_CABIN_porch_baluster_15",
+   "pos": [
+    -1.22375,
+    -4.63,
+    2.00461
+   ],
+   "quat": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "size": [
+    0.0175,
+    0.0175,
+    0.38
+   ],
+   "source": "CABIN_porch_baluster_15",
+   "type": "box"
+  },
+  {
+   "group": "Exterior",
+   "material": "cabin_wood",
+   "name": "COL_CABIN_porch_rail_03",
+   "pos": [
+    2.23,
+    -4.63,
+    2.40461
+   ],
+   "quat": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "size": [
+    1.15,
+    0.03,
+    0.035
+   ],
+   "source": "CABIN_porch_rail_03",
+   "type": "box"
+  },
+  {
+   "group": "Exterior",
+   "material": "cabin_wood",
+   "name": "COL_CABIN_porch_rail_04",
+   "pos": [
+    2.23,
+    -4.63,
+    1.60461
+   ],
+   "quat": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "size": [
+    1.15,
+    0.03,
+    0.03
+   ],
+   "source": "CABIN_porch_rail_04",
+   "type": "box"
+  },
+  {
+   "group": "Exterior",
+   "material": "cabin_wood",
+   "name": "COL_CABIN_porch_baluster_16",
+   "pos": [
+    1.22375,
+    -4.63,
+    2.00461
+   ],
+   "quat": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "size": [
+    0.0175,
+    0.0175,
+    0.38
+   ],
+   "source": "CABIN_porch_baluster_16",
+   "type": "box"
+  },
+  {
+   "group": "Exterior",
+   "material": "cabin_wood",
+   "name": "COL_CABIN_porch_baluster_17",
+   "pos": [
+    1.3675,
+    -4.63,
+    2.00461
+   ],
+   "quat": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "size": [
+    0.0175,
+    0.0175,
+    0.38
+   ],
+   "source": "CABIN_porch_baluster_17",
+   "type": "box"
+  },
+  {
+   "group": "Exterior",
+   "material": "cabin_wood",
+   "name": "COL_CABIN_porch_baluster_18",
+   "pos": [
+    1.51125,
+    -4.63,
+    2.00461
+   ],
+   "quat": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "size": [
+    0.0175,
+    0.0175,
+    0.38
+   ],
+   "source": "CABIN_porch_baluster_18",
+   "type": "box"
+  },
+  {
+   "group": "Exterior",
+   "material": "cabin_wood",
+   "name": "COL_CABIN_porch_baluster_19",
+   "pos": [
+    1.655,
+    -4.63,
+    2.00461
+   ],
+   "quat": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "size": [
+    0.0175,
+    0.0175,
+    0.38
+   ],
+   "source": "CABIN_porch_baluster_19",
+   "type": "box"
+  },
+  {
+   "group": "Exterior",
+   "material": "cabin_wood",
+   "name": "COL_CABIN_porch_baluster_20",
+   "pos": [
+    1.79875,
+    -4.63,
+    2.00461
+   ],
+   "quat": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "size": [
+    0.0175,
+    0.0175,
+    0.38
+   ],
+   "source": "CABIN_porch_baluster_20",
+   "type": "box"
+  },
+  {
+   "group": "Exterior",
+   "material": "cabin_wood",
+   "name": "COL_CABIN_porch_baluster_21",
+   "pos": [
+    1.9425,
+    -4.63,
+    2.00461
+   ],
+   "quat": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "size": [
+    0.0175,
+    0.0175,
+    0.38
+   ],
+   "source": "CABIN_porch_baluster_21",
+   "type": "box"
+  },
+  {
+   "group": "Exterior",
+   "material": "cabin_wood",
+   "name": "COL_CABIN_porch_baluster_22",
+   "pos": [
+    2.08625,
+    -4.63,
+    2.00461
+   ],
+   "quat": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "size": [
+    0.0175,
+    0.0175,
+    0.38
+   ],
+   "source": "CABIN_porch_baluster_22",
+   "type": "box"
+  },
+  {
+   "group": "Exterior",
+   "material": "cabin_wood",
+   "name": "COL_CABIN_porch_baluster_23",
+   "pos": [
+    2.23,
+    -4.63,
+    2.00461
+   ],
+   "quat": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "size": [
+    0.0175,
+    0.0175,
+    0.38
+   ],
+   "source": "CABIN_porch_baluster_23",
+   "type": "box"
+  },
+  {
+   "group": "Exterior",
+   "material": "cabin_wood",
+   "name": "COL_CABIN_porch_baluster_24",
+   "pos": [
+    2.37375,
+    -4.63,
+    2.00461
+   ],
+   "quat": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "size": [
+    0.0175,
+    0.0175,
+    0.38
+   ],
+   "source": "CABIN_porch_baluster_24",
+   "type": "box"
+  },
+  {
+   "group": "Exterior",
+   "material": "cabin_wood",
+   "name": "COL_CABIN_porch_baluster_25",
+   "pos": [
+    2.5175,
+    -4.63,
+    2.00461
+   ],
+   "quat": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "size": [
+    0.0175,
+    0.0175,
+    0.38
+   ],
+   "source": "CABIN_porch_baluster_25",
+   "type": "box"
+  },
+  {
+   "group": "Exterior",
+   "material": "cabin_wood",
+   "name": "COL_CABIN_porch_baluster_26",
+   "pos": [
+    2.66125,
+    -4.63,
+    2.00461
+   ],
+   "quat": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "size": [
+    0.0175,
+    0.0175,
+    0.38
+   ],
+   "source": "CABIN_porch_baluster_26",
+   "type": "box"
+  },
+  {
+   "group": "Exterior",
+   "material": "cabin_wood",
+   "name": "COL_CABIN_porch_baluster_27",
+   "pos": [
+    2.805,
+    -4.63,
+    2.00461
+   ],
+   "quat": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "size": [
+    0.0175,
+    0.0175,
+    0.38
+   ],
+   "source": "CABIN_porch_baluster_27",
+   "type": "box"
+  },
+  {
+   "group": "Exterior",
+   "material": "cabin_wood",
+   "name": "COL_CABIN_porch_baluster_28",
+   "pos": [
+    2.94875,
+    -4.63,
+    2.00461
+   ],
+   "quat": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "size": [
+    0.0175,
+    0.0175,
+    0.38
+   ],
+   "source": "CABIN_porch_baluster_28",
+   "type": "box"
+  },
+  {
+   "group": "Exterior",
+   "material": "cabin_wood",
+   "name": "COL_CABIN_porch_baluster_29",
+   "pos": [
+    3.0925,
+    -4.63,
+    2.00461
+   ],
+   "quat": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "size": [
+    0.0175,
+    0.0175,
+    0.38
+   ],
+   "source": "CABIN_porch_baluster_29",
+   "type": "box"
+  },
+  {
+   "group": "Exterior",
+   "material": "cabin_wood",
+   "name": "COL_CABIN_porch_baluster_30",
+   "pos": [
+    3.23625,
+    -4.63,
+    2.00461
+   ],
+   "quat": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "size": [
+    0.0175,
+    0.0175,
+    0.38
+   ],
+   "source": "CABIN_porch_baluster_30",
+   "type": "box"
+  },
+  {
+   "group": "Exterior",
+   "material": "cabin_wood",
+   "name": "COL_CABIN_porch_rail_05",
+   "pos": [
+    -3.38,
+    -3.54,
+    2.40461
+   ],
+   "quat": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "size": [
+    0.03,
+    1.09,
+    0.035
+   ],
+   "source": "CABIN_porch_rail_05",
+   "type": "box"
+  },
+  {
+   "group": "Exterior",
+   "material": "cabin_wood",
+   "name": "COL_CABIN_porch_baluster_31",
+   "pos": [
+    -3.38,
+    -4.48467,
+    2.00461
+   ],
+   "quat": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "size": [
+    0.0175,
+    0.0175,
+    0.38
+   ],
+   "source": "CABIN_porch_baluster_31",
+   "type": "box"
+  },
+  {
+   "group": "Exterior",
+   "material": "cabin_wood",
+   "name": "COL_CABIN_porch_baluster_32",
+   "pos": [
+    -3.38,
+    -4.33933,
+    2.00461
+   ],
+   "quat": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "size": [
+    0.0175,
+    0.0175,
+    0.38
+   ],
+   "source": "CABIN_porch_baluster_32",
+   "type": "box"
+  },
+  {
+   "group": "Exterior",
+   "material": "cabin_wood",
+   "name": "COL_CABIN_porch_baluster_33",
+   "pos": [
+    -3.38,
+    -4.194,
+    2.00461
+   ],
+   "quat": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "size": [
+    0.0175,
+    0.0175,
+    0.38
+   ],
+   "source": "CABIN_porch_baluster_33",
+   "type": "box"
+  },
+  {
+   "group": "Exterior",
+   "material": "cabin_wood",
+   "name": "COL_CABIN_porch_baluster_34",
+   "pos": [
+    -3.38,
+    -4.04867,
+    2.00461
+   ],
+   "quat": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "size": [
+    0.0175,
+    0.0175,
+    0.38
+   ],
+   "source": "CABIN_porch_baluster_34",
+   "type": "box"
+  },
+  {
+   "group": "Exterior",
+   "material": "cabin_wood",
+   "name": "COL_CABIN_porch_baluster_35",
+   "pos": [
+    -3.38,
+    -3.90333,
+    2.00461
+   ],
+   "quat": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "size": [
+    0.0175,
+    0.0175,
+    0.38
+   ],
+   "source": "CABIN_porch_baluster_35",
+   "type": "box"
+  },
+  {
+   "group": "Exterior",
+   "material": "cabin_wood",
+   "name": "COL_CABIN_porch_baluster_36",
+   "pos": [
+    -3.38,
+    -3.758,
+    2.00461
+   ],
+   "quat": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "size": [
+    0.0175,
+    0.0175,
+    0.38
+   ],
+   "source": "CABIN_porch_baluster_36",
+   "type": "box"
+  },
+  {
+   "group": "Exterior",
+   "material": "cabin_wood",
+   "name": "COL_CABIN_porch_baluster_37",
+   "pos": [
+    -3.38,
+    -3.61267,
+    2.00461
+   ],
+   "quat": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "size": [
+    0.0175,
+    0.0175,
+    0.38
+   ],
+   "source": "CABIN_porch_baluster_37",
+   "type": "box"
+  },
+  {
+   "group": "Exterior",
+   "material": "cabin_wood",
+   "name": "COL_CABIN_porch_baluster_38",
+   "pos": [
+    -3.38,
+    -3.46733,
+    2.00461
+   ],
+   "quat": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "size": [
+    0.0175,
+    0.0175,
+    0.38
+   ],
+   "source": "CABIN_porch_baluster_38",
+   "type": "box"
+  },
+  {
+   "group": "Exterior",
+   "material": "cabin_wood",
+   "name": "COL_CABIN_porch_baluster_39",
+   "pos": [
+    -3.38,
+    -3.322,
+    2.00461
+   ],
+   "quat": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "size": [
+    0.0175,
+    0.0175,
+    0.38
+   ],
+   "source": "CABIN_porch_baluster_39",
+   "type": "box"
+  },
+  {
+   "group": "Exterior",
+   "material": "cabin_wood",
+   "name": "COL_CABIN_porch_baluster_40",
+   "pos": [
+    -3.38,
+    -3.17667,
+    2.00461
+   ],
+   "quat": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "size": [
+    0.0175,
+    0.0175,
+    0.38
+   ],
+   "source": "CABIN_porch_baluster_40",
+   "type": "box"
+  },
+  {
+   "group": "Exterior",
+   "material": "cabin_wood",
+   "name": "COL_CABIN_porch_baluster_41",
+   "pos": [
+    -3.38,
+    -3.03133,
+    2.00461
+   ],
+   "quat": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "size": [
+    0.0175,
+    0.0175,
+    0.38
+   ],
+   "source": "CABIN_porch_baluster_41",
+   "type": "box"
+  },
+  {
+   "group": "Exterior",
+   "material": "cabin_wood",
+   "name": "COL_CABIN_porch_baluster_42",
+   "pos": [
+    -3.38,
+    -2.886,
+    2.00461
+   ],
+   "quat": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "size": [
+    0.0175,
+    0.0175,
+    0.38
+   ],
+   "source": "CABIN_porch_baluster_42",
+   "type": "box"
+  },
+  {
+   "group": "Exterior",
+   "material": "cabin_wood",
+   "name": "COL_CABIN_porch_baluster_43",
+   "pos": [
+    -3.38,
+    -2.74067,
+    2.00461
+   ],
+   "quat": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "size": [
+    0.0175,
+    0.0175,
+    0.38
+   ],
+   "source": "CABIN_porch_baluster_43",
+   "type": "box"
+  },
+  {
+   "group": "Exterior",
+   "material": "cabin_wood",
+   "name": "COL_CABIN_porch_baluster_44",
+   "pos": [
+    -3.38,
+    -2.59533,
+    2.00461
+   ],
+   "quat": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "size": [
+    0.0175,
+    0.0175,
+    0.38
+   ],
+   "source": "CABIN_porch_baluster_44",
+   "type": "box"
+  },
+  {
+   "group": "Exterior",
+   "material": "cabin_wood",
+   "name": "COL_CABIN_porch_rail_06",
+   "pos": [
+    3.38,
+    -3.54,
+    2.40461
+   ],
+   "quat": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "size": [
+    0.03,
+    1.09,
+    0.035
+   ],
+   "source": "CABIN_porch_rail_06",
+   "type": "box"
+  },
+  {
+   "group": "Exterior",
+   "material": "cabin_wood",
+   "name": "COL_CABIN_porch_baluster_45",
+   "pos": [
+    3.38,
+    -4.48467,
+    2.00461
+   ],
+   "quat": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "size": [
+    0.0175,
+    0.0175,
+    0.38
+   ],
+   "source": "CABIN_porch_baluster_45",
+   "type": "box"
+  },
+  {
+   "group": "Exterior",
+   "material": "cabin_wood",
+   "name": "COL_CABIN_porch_baluster_46",
+   "pos": [
+    3.38,
+    -4.33933,
+    2.00461
+   ],
+   "quat": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "size": [
+    0.0175,
+    0.0175,
+    0.38
+   ],
+   "source": "CABIN_porch_baluster_46",
+   "type": "box"
+  },
+  {
+   "group": "Exterior",
+   "material": "cabin_wood",
+   "name": "COL_CABIN_porch_baluster_47",
+   "pos": [
+    3.38,
+    -4.194,
+    2.00461
+   ],
+   "quat": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "size": [
+    0.0175,
+    0.0175,
+    0.38
+   ],
+   "source": "CABIN_porch_baluster_47",
+   "type": "box"
+  },
+  {
+   "group": "Exterior",
+   "material": "cabin_wood",
+   "name": "COL_CABIN_porch_baluster_48",
+   "pos": [
+    3.38,
+    -4.04867,
+    2.00461
+   ],
+   "quat": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "size": [
+    0.0175,
+    0.0175,
+    0.38
+   ],
+   "source": "CABIN_porch_baluster_48",
+   "type": "box"
+  },
+  {
+   "group": "Exterior",
+   "material": "cabin_wood",
+   "name": "COL_CABIN_porch_baluster_49",
+   "pos": [
+    3.38,
+    -3.90333,
+    2.00461
+   ],
+   "quat": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "size": [
+    0.0175,
+    0.0175,
+    0.38
+   ],
+   "source": "CABIN_porch_baluster_49",
+   "type": "box"
+  },
+  {
+   "group": "Exterior",
+   "material": "cabin_wood",
+   "name": "COL_CABIN_porch_baluster_50",
+   "pos": [
+    3.38,
+    -3.758,
+    2.00461
+   ],
+   "quat": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "size": [
+    0.0175,
+    0.0175,
+    0.38
+   ],
+   "source": "CABIN_porch_baluster_50",
+   "type": "box"
+  },
+  {
+   "group": "Exterior",
+   "material": "cabin_wood",
+   "name": "COL_CABIN_porch_baluster_51",
+   "pos": [
+    3.38,
+    -3.61267,
+    2.00461
+   ],
+   "quat": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "size": [
+    0.0175,
+    0.0175,
+    0.38
+   ],
+   "source": "CABIN_porch_baluster_51",
+   "type": "box"
+  },
+  {
+   "group": "Exterior",
+   "material": "cabin_wood",
+   "name": "COL_CABIN_porch_baluster_52",
+   "pos": [
+    3.38,
+    -3.46733,
+    2.00461
+   ],
+   "quat": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "size": [
+    0.0175,
+    0.0175,
+    0.38
+   ],
+   "source": "CABIN_porch_baluster_52",
+   "type": "box"
+  },
+  {
+   "group": "Exterior",
+   "material": "cabin_wood",
+   "name": "COL_CABIN_porch_baluster_53",
+   "pos": [
+    3.38,
+    -3.322,
+    2.00461
+   ],
+   "quat": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "size": [
+    0.0175,
+    0.0175,
+    0.38
+   ],
+   "source": "CABIN_porch_baluster_53",
+   "type": "box"
+  },
+  {
+   "group": "Exterior",
+   "material": "cabin_wood",
+   "name": "COL_CABIN_porch_baluster_54",
+   "pos": [
+    3.38,
+    -3.17667,
+    2.00461
+   ],
+   "quat": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "size": [
+    0.0175,
+    0.0175,
+    0.38
+   ],
+   "source": "CABIN_porch_baluster_54",
+   "type": "box"
+  },
+  {
+   "group": "Exterior",
+   "material": "cabin_wood",
+   "name": "COL_CABIN_porch_baluster_55",
+   "pos": [
+    3.38,
+    -3.03133,
+    2.00461
+   ],
+   "quat": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "size": [
+    0.0175,
+    0.0175,
+    0.38
+   ],
+   "source": "CABIN_porch_baluster_55",
+   "type": "box"
+  },
+  {
+   "group": "Exterior",
+   "material": "cabin_wood",
+   "name": "COL_CABIN_porch_baluster_56",
+   "pos": [
+    3.38,
+    -2.886,
+    2.00461
+   ],
+   "quat": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "size": [
+    0.0175,
+    0.0175,
+    0.38
+   ],
+   "source": "CABIN_porch_baluster_56",
+   "type": "box"
+  },
+  {
+   "group": "Exterior",
+   "material": "cabin_wood",
+   "name": "COL_CABIN_porch_baluster_57",
+   "pos": [
+    3.38,
+    -2.74067,
+    2.00461
+   ],
+   "quat": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "size": [
+    0.0175,
+    0.0175,
+    0.38
+   ],
+   "source": "CABIN_porch_baluster_57",
+   "type": "box"
+  },
+  {
+   "group": "Exterior",
+   "material": "cabin_wood",
+   "name": "COL_CABIN_porch_baluster_58",
+   "pos": [
+    3.38,
+    -2.59533,
+    2.00461
+   ],
+   "quat": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "size": [
+    0.0175,
+    0.0175,
+    0.38
+   ],
+   "source": "CABIN_porch_baluster_58",
+   "type": "box"
+  },
+  {
+   "group": "Exterior",
+   "material": "cabin_stone",
+   "name": "COL_CABIN_porch_roof_01",
+   "pos": [
+    0.0,
+    -3.77364185750705,
+    3.8046253732280606
+   ],
+   "quat": [
+    0.7070614859282607,
+    0.008003444066151123,
+    0.008003444066151125,
+    -0.7070614859282608
+   ],
+   "size": [
+    1.3253395791267983,
+    3.75,
+    0.06
+   ],
+   "source": "CABIN_porch_roof_01",
+   "type": "box"
+  },
+  {
+   "group": "Exterior",
+   "material": "cabin_deck",
+   "name": "COL_CABIN_step_01",
+   "pos": [
+    0.0,
+    -5.2,
+    1.25127
+   ],
+   "quat": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "size": [
+    1.0,
+    0.45,
+    0.116665
+   ],
+   "source": "CABIN_step_01",
+   "type": "box"
+  },
+  {
+   "group": "Exterior",
+   "material": "cabin_deck",
+   "name": "COL_CABIN_step_02",
+   "pos": [
+    0.0,
+    -5.35,
+    1.19294
+   ],
+   "quat": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "size": [
+    1.0,
+    0.3,
+    0.058335
+   ],
+   "source": "CABIN_step_02",
+   "type": "box"
+  },
+  {
+   "name": "COL_CABIN_step_03",
+   "note": "zero-extent cabin part (3rd porch tread at pad level); skipped, reported",
+   "size": [
+    2.0,
+    0.3,
+    0.0
+   ],
+   "source": "CABIN_step_03",
+   "type": "degenerate"
+  },
+  {
+   "fromto": [
+    -3.05,
+    -4.35,
+    1.53961,
+    -3.05,
+    -3.95,
+    1.53961
+   ],
+   "group": "Exterior",
+   "material": "cabin_wood",
+   "name": "COL_CABIN_firewood_01",
+   "size": [
+    0.055
+   ],
+   "source": "CABIN_firewood_01",
+   "type": "cylinder"
+  },
+  {
+   "fromto": [
+    -2.935,
+    -4.35,
+    1.53961,
+    -2.935,
+    -3.95,
+    1.53961
+   ],
+   "group": "Exterior",
+   "material": "cabin_wood",
+   "name": "COL_CABIN_firewood_02",
+   "size": [
+    0.055
+   ],
+   "source": "CABIN_firewood_02",
+   "type": "cylinder"
+  },
+  {
+   "fromto": [
+    -2.82,
+    -4.35,
+    1.53961,
+    -2.82,
+    -3.95,
+    1.53961
+   ],
+   "group": "Exterior",
+   "material": "cabin_wood",
+   "name": "COL_CABIN_firewood_03",
+   "size": [
+    0.055
+   ],
+   "source": "CABIN_firewood_03",
+   "type": "cylinder"
+  },
+  {
+   "fromto": [
+    -2.705,
+    -4.35,
+    1.53961,
+    -2.705,
+    -3.95,
+    1.53961
+   ],
+   "group": "Exterior",
+   "material": "cabin_wood",
+   "name": "COL_CABIN_firewood_04",
+   "size": [
+    0.055
+   ],
+   "source": "CABIN_firewood_04",
+   "type": "cylinder"
+  },
+  {
+   "fromto": [
+    -2.59,
+    -4.35,
+    1.53961,
+    -2.59,
+    -3.95,
+    1.53961
+   ],
+   "group": "Exterior",
+   "material": "cabin_wood",
+   "name": "COL_CABIN_firewood_05",
+   "size": [
+    0.055
+   ],
+   "source": "CABIN_firewood_05",
+   "type": "cylinder"
+  },
+  {
+   "fromto": [
+    -2.992,
+    -4.35,
+    1.63961,
+    -2.992,
+    -3.95,
+    1.63961
+   ],
+   "group": "Exterior",
+   "material": "cabin_wood",
+   "name": "COL_CABIN_firewood_06",
+   "size": [
+    0.055
+   ],
+   "source": "CABIN_firewood_06",
+   "type": "cylinder"
+  },
+  {
+   "fromto": [
+    -2.877,
+    -4.35,
+    1.63961,
+    -2.877,
+    -3.95,
+    1.63961
+   ],
+   "group": "Exterior",
+   "material": "cabin_wood",
+   "name": "COL_CABIN_firewood_07",
+   "size": [
+    0.055
+   ],
+   "source": "CABIN_firewood_07",
+   "type": "cylinder"
+  },
+  {
+   "fromto": [
+    -2.762,
+    -4.35,
+    1.63961,
+    -2.762,
+    -3.95,
+    1.63961
+   ],
+   "group": "Exterior",
+   "material": "cabin_wood",
+   "name": "COL_CABIN_firewood_08",
+   "size": [
+    0.055
+   ],
+   "source": "CABIN_firewood_08",
+   "type": "cylinder"
+  },
+  {
+   "fromto": [
+    -2.647,
+    -4.35,
+    1.63961,
+    -2.647,
+    -3.95,
+    1.63961
+   ],
+   "group": "Exterior",
+   "material": "cabin_wood",
+   "name": "COL_CABIN_firewood_09",
+   "size": [
+    0.055
+   ],
+   "source": "CABIN_firewood_09",
+   "type": "cylinder"
+  },
+  {
+   "fromto": [
+    -3.05,
+    -4.35,
+    1.73961,
+    -3.05,
+    -3.95,
+    1.73961
+   ],
+   "group": "Exterior",
+   "material": "cabin_wood",
+   "name": "COL_CABIN_firewood_10",
+   "size": [
+    0.055
+   ],
+   "source": "CABIN_firewood_10",
+   "type": "cylinder"
+  },
+  {
+   "fromto": [
+    -2.935,
+    -4.35,
+    1.73961,
+    -2.935,
+    -3.95,
+    1.73961
+   ],
+   "group": "Exterior",
+   "material": "cabin_wood",
+   "name": "COL_CABIN_firewood_11",
+   "size": [
+    0.055
+   ],
+   "source": "CABIN_firewood_11",
+   "type": "cylinder"
+  },
+  {
+   "fromto": [
+    -2.82,
+    -4.35,
+    1.73961,
+    -2.82,
+    -3.95,
+    1.73961
+   ],
+   "group": "Exterior",
+   "material": "cabin_wood",
+   "name": "COL_CABIN_firewood_12",
+   "size": [
+    0.055
+   ],
+   "source": "CABIN_firewood_12",
+   "type": "cylinder"
+  },
+  {
+   "fromto": [
+    -2.705,
+    -4.35,
+    1.73961,
+    -2.705,
+    -3.95,
+    1.73961
+   ],
+   "group": "Exterior",
+   "material": "cabin_wood",
+   "name": "COL_CABIN_firewood_13",
+   "size": [
+    0.055
+   ],
+   "source": "CABIN_firewood_13",
+   "type": "cylinder"
+  },
+  {
+   "fromto": [
+    -2.59,
+    -4.35,
+    1.73961,
+    -2.59,
+    -3.95,
+    1.73961
+   ],
+   "group": "Exterior",
+   "material": "cabin_wood",
+   "name": "COL_CABIN_firewood_14",
+   "size": [
+    0.055
+   ],
+   "source": "CABIN_firewood_14",
+   "type": "cylinder"
+  },
+  {
+   "fromto": [
+    -2.992,
+    -4.35,
+    1.83961,
+    -2.992,
+    -3.95,
+    1.83961
+   ],
+   "group": "Exterior",
+   "material": "cabin_wood",
+   "name": "COL_CABIN_firewood_15",
+   "size": [
+    0.055
+   ],
+   "source": "CABIN_firewood_15",
+   "type": "cylinder"
+  },
+  {
+   "fromto": [
+    -2.877,
+    -4.35,
+    1.83961,
+    -2.877,
+    -3.95,
+    1.83961
+   ],
+   "group": "Exterior",
+   "material": "cabin_wood",
+   "name": "COL_CABIN_firewood_16",
+   "size": [
+    0.055
+   ],
+   "source": "CABIN_firewood_16",
+   "type": "cylinder"
+  },
+  {
+   "fromto": [
+    -2.762,
+    -4.35,
+    1.83961,
+    -2.762,
+    -3.95,
+    1.83961
+   ],
+   "group": "Exterior",
+   "material": "cabin_wood",
+   "name": "COL_CABIN_firewood_17",
+   "size": [
+    0.055
+   ],
+   "source": "CABIN_firewood_17",
+   "type": "cylinder"
+  },
+  {
+   "fromto": [
+    -2.647,
+    -4.35,
+    1.83961,
+    -2.647,
+    -3.95,
+    1.83961
+   ],
+   "group": "Exterior",
+   "material": "cabin_wood",
+   "name": "COL_CABIN_firewood_18",
+   "size": [
+    0.055
+   ],
+   "source": "CABIN_firewood_18",
+   "type": "cylinder"
+  },
+  {
+   "fromto": [
+    -2.35,
+    -4.25,
+    1.48461,
+    -2.35,
+    -4.25,
+    1.90461
+   ],
+   "group": "Exterior",
+   "material": "cabin_wood",
+   "name": "COL_CABIN_chopping_block_01",
+   "size": [
+    0.22
+   ],
+   "source": "CABIN_chopping_block_01",
+   "type": "cylinder"
+  },
+  {
+   "group": "Exterior",
+   "material": "cabin_wood",
+   "name": "COL_CABIN_bench_seat_01",
+   "pos": [
+    1.9,
+    -2.75,
+    1.92461
+   ],
+   "quat": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "size": [
+    0.75,
+    0.19,
+    0.03
+   ],
+   "source": "CABIN_bench_seat_01",
+   "type": "box"
+  },
+  {
+   "group": "Exterior",
+   "material": "cabin_wood",
+   "name": "COL_CABIN_bench_leg_01",
+   "pos": [
+    1.25,
+    -2.75,
+    1.69461
+   ],
+   "quat": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "size": [
+    0.04,
+    0.17,
+    0.21
+   ],
+   "source": "CABIN_bench_leg_01",
+   "type": "box"
+  },
+  {
+   "group": "Exterior",
+   "material": "cabin_wood",
+   "name": "COL_CABIN_bench_leg_02",
+   "pos": [
+    2.55,
+    -2.75,
+    1.69461
+   ],
+   "quat": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "size": [
+    0.04,
+    0.17,
+    0.21
+   ],
+   "source": "CABIN_bench_leg_02",
+   "type": "box"
+  },
+  {
+   "group": "Utility",
+   "material": "cabin_concrete",
+   "name": "COL_CABIN_annex_floor_01",
+   "pos": [
+    4.85,
+    0.0,
+    1.30961
+   ],
+   "quat": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "size": [
+    1.65,
+    1.25,
+    0.175
+   ],
+   "source": "CABIN_annex_floor_01",
+   "type": "box"
+  },
+  {
+   "group": "Utility",
+   "material": "cabin_wood",
+   "name": "COL_CABIN_annex_wall_N_01",
+   "pos": [
+    4.85,
+    1.2,
+    2.60961
+   ],
+   "quat": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "size": [
+    1.65,
+    0.05,
+    1.2
+   ],
+   "source": "CABIN_annex_wall_N_01",
+   "type": "box"
+  },
+  {
+   "group": "Utility",
+   "material": "cabin_wood",
+   "name": "COL_CABIN_annex_wall_S_01",
+   "pos": [
+    4.85,
+    -1.2,
+    2.60961
+   ],
+   "quat": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "size": [
+    1.65,
+    0.05,
+    1.2
+   ],
+   "source": "CABIN_annex_wall_S_01",
+   "type": "box"
+  },
+  {
+   "group": "Utility",
+   "material": "cabin_wood",
+   "name": "COL_CABIN_annex_wall_E_01",
+   "pos": [
+    6.45,
+    -0.965,
+    2.60961
+   ],
+   "quat": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "size": [
+    0.05,
+    0.285,
+    1.125
+   ],
+   "source": "CABIN_annex_wall_E_01",
+   "type": "box"
+  },
+  {
+   "group": "Utility",
+   "material": "cabin_wood",
+   "name": "COL_CABIN_annex_wall_E_02",
+   "pos": [
+    6.45,
+    0.965,
+    2.60961
+   ],
+   "quat": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "size": [
+    0.05,
+    0.285,
+    1.125
+   ],
+   "source": "CABIN_annex_wall_E_02",
+   "type": "box"
+  },
+  {
+   "group": "Utility",
+   "material": "cabin_wood",
+   "name": "COL_CABIN_annex_door_frame_01",
+   "pos": [
+    6.45,
+    -0.64,
+    2.54461
+   ],
+   "quat": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "size": [
+    0.07,
+    0.04,
+    1.06
+   ],
+   "source": "CABIN_annex_door_frame_01",
+   "type": "box"
+  },
+  {
+   "group": "Utility",
+   "material": "cabin_wood",
+   "name": "COL_CABIN_annex_door_frame_02",
+   "pos": [
+    6.45,
+    0.64,
+    2.54461
+   ],
+   "quat": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "size": [
+    0.07,
+    0.04,
+    1.06
+   ],
+   "source": "CABIN_annex_door_frame_02",
+   "type": "box"
+  },
+  {
+   "group": "Utility",
+   "material": "cabin_wood",
+   "name": "COL_CABIN_annex_door_leaf_01",
+   "pos": [
+    6.1,
+    0.63,
+    2.48461
+   ],
+   "quat": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "size": [
+    0.3,
+    0.025,
+    1.0
+   ],
+   "source": "CABIN_annex_door_leaf_01",
+   "type": "box"
+  },
+  {
+   "group": "Utility",
+   "material": "cabin_wood",
+   "name": "COL_CABIN_annex_door_leaf_02",
+   "pos": [
+    6.1,
+    -0.63,
+    2.48461
+   ],
+   "quat": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "size": [
+    0.3,
+    0.025,
+    1.0
+   ],
+   "source": "CABIN_annex_door_leaf_02",
+   "type": "box"
+  },
+  {
+   "group": "Utility",
+   "material": "cabin_stone",
+   "name": "COL_CABIN_annex_roof_01",
+   "pos": [
+    4.995151047874037,
+    0.0,
+    3.82480625711312
+   ],
+   "quat": [
+    0.9991819274072855,
+    -0.0,
+    0.04044101807153317,
+    0.0
+   ],
+   "size": [
+    1.8560711193270585,
+    1.55,
+    0.06
+   ],
+   "source": "CABIN_annex_roof_01",
+   "type": "box"
+  },
+  {
+   "group": "Utility",
+   "material": "cabin_deck",
+   "name": "COL_CABIN_ramp_01",
+   "slope_deg": 7.999998106523923,
+   "source": "CABIN_ramp_01",
+   "type": "mesh"
+  },
+  {
+   "group": "Utility",
+   "material": "cabin_wood",
+   "name": "COL_CABIN_ramp_kerb_01",
+   "pos": [
+    7.74519,
+    0.675,
+    1.33961
+   ],
+   "quat": [
+    0.9975640502598242,
+    0.0,
+    0.0697564737441253,
+    0.0
+   ],
+   "size": [
+    1.25121,
+    0.025,
+    0.03
+   ],
+   "source": "CABIN_ramp_kerb_01",
+   "type": "box"
+  },
+  {
+   "group": "Utility",
+   "material": "cabin_wood",
+   "name": "COL_CABIN_ramp_kerb_02",
+   "pos": [
+    7.74519,
+    -0.675,
+    1.33961
+   ],
+   "quat": [
+    0.9975640502598242,
+    0.0,
+    0.0697564737441253,
+    0.0
+   ],
+   "size": [
+    1.25121,
+    0.025,
+    0.03
+   ],
+   "source": "CABIN_ramp_kerb_02",
+   "type": "box"
+  },
+  {
+   "group": "Utility",
+   "material": "cabin_steel",
+   "name": "COL_CABIN_charger_01",
+   "pos": [
+    3.28,
+    -0.45,
+    1.93461
+   ],
+   "quat": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "size": [
+    0.08,
+    0.18,
+    0.25
+   ],
+   "source": "CABIN_charger_01",
+   "type": "box"
+  },
+  {
+   "group": "Utility",
+   "material": "cabin_plastic",
+   "name": "COL_CABIN_bin_recycling_01",
+   "pos": [
+    4.82,
+    0.85,
+    1.90461
+   ],
+   "quat": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "size": [
+    0.26,
+    0.28,
+    0.42
+   ],
+   "source": "CABIN_bin_recycling_01",
+   "type": "box"
+  },
+  {
+   "group": "Utility",
+   "material": "cabin_plastic",
+   "name": "COL_CABIN_bin_landfill_01",
+   "pos": [
+    5.42,
+    0.85,
+    1.90461
+   ],
+   "quat": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "size": [
+    0.26,
+    0.28,
+    0.42
+   ],
+   "source": "CABIN_bin_landfill_01",
+   "type": "box"
+  },
+  {
+   "group": "Utility",
+   "material": "cabin_plastic",
+   "name": "COL_CABIN_bin_compost_01",
+   "pos": [
+    6.02,
+    0.85,
+    1.90461
+   ],
+   "quat": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "size": [
+    0.26,
+    0.28,
+    0.42
+   ],
+   "source": "CABIN_bin_compost_01",
+   "type": "box"
+  },
+  {
+   "group": "Utility",
+   "material": "cabin_wood",
+   "name": "COL_CABIN_tool_rack_01",
+   "pos": [
+    5.2,
+    -1.12,
+    2.78461
+   ],
+   "quat": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "size": [
+    0.7,
+    0.03,
+    0.45
+   ],
+   "source": "CABIN_tool_rack_01",
+   "type": "box"
+  }
+ ],
+ "counts": {
+  "boundary_walls": 4,
+  "cabin_degenerate_skipped": 1,
+  "cabin_geoms": 130,
+  "cabin_records": 131,
+  "litter_bodies": 40,
+  "obstacle_geoms": 113,
+  "obstacles": 83,
+  "tree_geoms": 2721,
+  "trees": 482
+ },
+ "frame": "Z up, +X east, +Y north, metres; identical to Blender and the numpy layout",
+ "hfield_copy_identical": true,
+ "inputs": {
+  "cabin_manifest": "c44fcb592c90bc6708e5f6a37ba1520221a18f1f95792d07a8bd77f90816e807",
+  "heightfield_bin": "d7db39e065861be5b5d386302c0de463ad9f97d54c33d398850142e9e834ca10",
+  "heightfield_json": "0d00f3bfe5143607560a173bd8eee264c016bb15ff38470fff8b08fe61189682",
+  "litter_manifest": "40ac698deb0e5318785beb7b9005b2e618274329272e5d006b42bccddf4afa2b",
+  "placements": "057a4e543d2918460fbaada38aeac5c9091b930e36da39c59b3d0091f320bdb7"
+ },
+ "litter": {
+  "bodies": 40,
+  "geoms": 144,
+  "per_item": [
+   {
+    "com": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "geoms": [
+     {
+      "pos": [
+       0,
+       0,
+       -0.102
+      ],
+      "size": [
+       0.0285,
+       0.003
+      ],
+      "type": "cylinder"
+     },
+     {
+      "pos": [
+       0,
+       0,
+       -0.027
+      ],
+      "size": [
+       0.033,
+       0.072
+      ],
+      "type": "cylinder"
+     },
+     {
+      "pos": [
+       0,
+       0,
+       0.0535
+      ],
+      "size": [
+       0.0305,
+       0.0085
+      ],
+      "type": "cylinder"
+     },
+     {
+      "pos": [
+       0,
+       0,
+       0.068
+      ],
+      "size": [
+       0.025,
+       0.006
+      ],
+      "type": "cylinder"
+     },
+     {
+      "pos": [
+       0,
+       0,
+       0.0895
+      ],
+      "size": [
+       0.015,
+       0.0155
+      ],
+      "type": "cylinder"
+     }
+    ],
+    "inertia": [
+     7.77101e-05,
+     7.77101e-05,
+     1.52258e-05
+    ],
+    "mass": 0.015,
+    "name": "LITTER_bottle_0001",
+    "state": "intact",
+    "type": "bottle"
+   },
+   {
+    "com": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "geoms": [
+     {
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "size": [
+       0.033,
+       0.0575
+      ],
+      "type": "cylinder"
+     }
+    ],
+    "inertia": [
+     2.70055e-05,
+     2.70055e-05,
+     1.25787e-05
+    ],
+    "mass": 0.013,
+    "name": "LITTER_can_0002",
+    "state": "intact",
+    "type": "can"
+   },
+   {
+    "com": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "geoms": [
+     {
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "size": [
+       0.0355,
+       0.0175
+      ],
+      "type": "cylinder"
+     }
+    ],
+    "inertia": [
+     8.7928e-06,
+     8.7928e-06,
+     1.22584e-05
+    ],
+    "mass": 0.013,
+    "name": "LITTER_can_0003",
+    "state": "crushed",
+    "type": "can"
+   },
+   {
+    "com": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "geoms": [
+     {
+      "pos": [
+       0,
+       0,
+       -0.102
+      ],
+      "size": [
+       0.0285,
+       0.003
+      ],
+      "type": "cylinder"
+     },
+     {
+      "pos": [
+       0,
+       0,
+       -0.027
+      ],
+      "size": [
+       0.033,
+       0.072
+      ],
+      "type": "cylinder"
+     },
+     {
+      "pos": [
+       0,
+       0,
+       0.0535
+      ],
+      "size": [
+       0.0305,
+       0.0085
+      ],
+      "type": "cylinder"
+     },
+     {
+      "pos": [
+       0,
+       0,
+       0.068
+      ],
+      "size": [
+       0.025,
+       0.006
+      ],
+      "type": "cylinder"
+     },
+     {
+      "pos": [
+       0,
+       0,
+       0.0895
+      ],
+      "size": [
+       0.015,
+       0.0155
+      ],
+      "type": "cylinder"
+     }
+    ],
+    "inertia": [
+     7.77101e-05,
+     7.77101e-05,
+     1.52258e-05
+    ],
+    "mass": 0.015,
+    "name": "LITTER_bottle_0004",
+    "state": "intact",
+    "type": "bottle"
+   },
+   {
+    "com": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "geoms": [
+     {
+      "pos": [
+       0,
+       0,
+       -0.102
+      ],
+      "size": [
+       0.0285,
+       0.003
+      ],
+      "type": "cylinder"
+     },
+     {
+      "pos": [
+       0,
+       0,
+       -0.027
+      ],
+      "size": [
+       0.033,
+       0.072
+      ],
+      "type": "cylinder"
+     },
+     {
+      "pos": [
+       0,
+       0,
+       0.0535
+      ],
+      "size": [
+       0.0305,
+       0.0085
+      ],
+      "type": "cylinder"
+     },
+     {
+      "pos": [
+       0,
+       0,
+       0.068
+      ],
+      "size": [
+       0.025,
+       0.006
+      ],
+      "type": "cylinder"
+     },
+     {
+      "pos": [
+       0,
+       0,
+       0.0895
+      ],
+      "size": [
+       0.015,
+       0.0155
+      ],
+      "type": "cylinder"
+     }
+    ],
+    "inertia": [
+     7.77101e-05,
+     7.77101e-05,
+     1.52258e-05
+    ],
+    "mass": 0.015,
+    "name": "LITTER_bottle_0005",
+    "state": "intact",
+    "type": "bottle"
+   },
+   {
+    "com": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "geoms": [
+     {
+      "pos": [
+       0,
+       0,
+       -0.102
+      ],
+      "size": [
+       0.0285,
+       0.003
+      ],
+      "type": "cylinder"
+     },
+     {
+      "pos": [
+       0,
+       0,
+       -0.027
+      ],
+      "size": [
+       0.033,
+       0.072
+      ],
+      "type": "cylinder"
+     },
+     {
+      "pos": [
+       0,
+       0,
+       0.0535
+      ],
+      "size": [
+       0.0305,
+       0.0085
+      ],
+      "type": "cylinder"
+     },
+     {
+      "pos": [
+       0,
+       0,
+       0.068
+      ],
+      "size": [
+       0.025,
+       0.006
+      ],
+      "type": "cylinder"
+     },
+     {
+      "pos": [
+       0,
+       0,
+       0.0895
+      ],
+      "size": [
+       0.015,
+       0.0155
+      ],
+      "type": "cylinder"
+     }
+    ],
+    "inertia": [
+     7.77101e-05,
+     7.77101e-05,
+     1.52258e-05
+    ],
+    "mass": 0.015,
+    "name": "LITTER_bottle_0006",
+    "state": "intact",
+    "type": "bottle"
+   },
+   {
+    "com": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "geoms": [
+     {
+      "pos": [
+       0,
+       0,
+       -0.102
+      ],
+      "size": [
+       0.0285,
+       0.003
+      ],
+      "type": "cylinder"
+     },
+     {
+      "pos": [
+       0,
+       0,
+       -0.027
+      ],
+      "size": [
+       0.033,
+       0.072
+      ],
+      "type": "cylinder"
+     },
+     {
+      "pos": [
+       0,
+       0,
+       0.0535
+      ],
+      "size": [
+       0.0305,
+       0.0085
+      ],
+      "type": "cylinder"
+     },
+     {
+      "pos": [
+       0,
+       0,
+       0.068
+      ],
+      "size": [
+       0.025,
+       0.006
+      ],
+      "type": "cylinder"
+     },
+     {
+      "pos": [
+       0,
+       0,
+       0.0895
+      ],
+      "size": [
+       0.015,
+       0.0155
+      ],
+      "type": "cylinder"
+     }
+    ],
+    "inertia": [
+     7.77101e-05,
+     7.77101e-05,
+     1.52258e-05
+    ],
+    "mass": 0.015,
+    "name": "LITTER_bottle_0007",
+    "state": "intact",
+    "type": "bottle"
+   },
+   {
+    "com": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "geoms": [
+     {
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "size": [
+       0.0355,
+       0.0175
+      ],
+      "type": "cylinder"
+     }
+    ],
+    "inertia": [
+     8.7928e-06,
+     8.7928e-06,
+     1.22584e-05
+    ],
+    "mass": 0.013,
+    "name": "LITTER_can_0008",
+    "state": "crushed",
+    "type": "can"
+   },
+   {
+    "com": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "geoms": [
+     {
+      "pos": [
+       0,
+       0,
+       -0.102
+      ],
+      "size": [
+       0.0285,
+       0.003
+      ],
+      "type": "cylinder"
+     },
+     {
+      "pos": [
+       0,
+       0,
+       -0.027
+      ],
+      "size": [
+       0.033,
+       0.072
+      ],
+      "type": "cylinder"
+     },
+     {
+      "pos": [
+       0,
+       0,
+       0.0535
+      ],
+      "size": [
+       0.0305,
+       0.0085
+      ],
+      "type": "cylinder"
+     },
+     {
+      "pos": [
+       0,
+       0,
+       0.068
+      ],
+      "size": [
+       0.025,
+       0.006
+      ],
+      "type": "cylinder"
+     },
+     {
+      "pos": [
+       0,
+       0,
+       0.0895
+      ],
+      "size": [
+       0.015,
+       0.0155
+      ],
+      "type": "cylinder"
+     }
+    ],
+    "inertia": [
+     7.77101e-05,
+     7.77101e-05,
+     1.52258e-05
+    ],
+    "mass": 0.015,
+    "name": "LITTER_bottle_0009",
+    "state": "intact",
+    "type": "bottle"
+   },
+   {
+    "com": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "geoms": [
+     {
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "size": [
+       0.033,
+       0.0575
+      ],
+      "type": "cylinder"
+     }
+    ],
+    "inertia": [
+     2.70055e-05,
+     2.70055e-05,
+     1.25787e-05
+    ],
+    "mass": 0.013,
+    "name": "LITTER_can_0010",
+    "state": "dented",
+    "type": "can"
+   },
+   {
+    "com": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "geoms": [
+     {
+      "pos": [
+       0,
+       0,
+       -0.102
+      ],
+      "size": [
+       0.0285,
+       0.003
+      ],
+      "type": "cylinder"
+     },
+     {
+      "pos": [
+       0,
+       0,
+       -0.027
+      ],
+      "size": [
+       0.033,
+       0.072
+      ],
+      "type": "cylinder"
+     },
+     {
+      "pos": [
+       0,
+       0,
+       0.0535
+      ],
+      "size": [
+       0.0305,
+       0.0085
+      ],
+      "type": "cylinder"
+     },
+     {
+      "pos": [
+       0,
+       0,
+       0.068
+      ],
+      "size": [
+       0.025,
+       0.006
+      ],
+      "type": "cylinder"
+     },
+     {
+      "pos": [
+       0,
+       0,
+       0.0895
+      ],
+      "size": [
+       0.015,
+       0.0155
+      ],
+      "type": "cylinder"
+     }
+    ],
+    "inertia": [
+     7.77101e-05,
+     7.77101e-05,
+     1.52258e-05
+    ],
+    "mass": 0.015,
+    "name": "LITTER_bottle_0011",
+    "state": "intact",
+    "type": "bottle"
+   },
+   {
+    "com": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "geoms": [
+     {
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "size": [
+       0.033,
+       0.0575
+      ],
+      "type": "cylinder"
+     }
+    ],
+    "inertia": [
+     2.70055e-05,
+     2.70055e-05,
+     1.25787e-05
+    ],
+    "mass": 0.013,
+    "name": "LITTER_can_0012",
+    "state": "intact",
+    "type": "can"
+   },
+   {
+    "com": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "geoms": [
+     {
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "size": [
+       0.0355,
+       0.0175
+      ],
+      "type": "cylinder"
+     }
+    ],
+    "inertia": [
+     8.7928e-06,
+     8.7928e-06,
+     1.22584e-05
+    ],
+    "mass": 0.013,
+    "name": "LITTER_can_0013",
+    "state": "crushed",
+    "type": "can"
+   },
+   {
+    "com": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "geoms": [
+     {
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "size": [
+       0.033,
+       0.0575
+      ],
+      "type": "cylinder"
+     }
+    ],
+    "inertia": [
+     2.70055e-05,
+     2.70055e-05,
+     1.25787e-05
+    ],
+    "mass": 0.013,
+    "name": "LITTER_can_0014",
+    "state": "dented",
+    "type": "can"
+   },
+   {
+    "com": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "geoms": [
+     {
+      "pos": [
+       0,
+       0,
+       -0.102
+      ],
+      "size": [
+       0.0285,
+       0.003
+      ],
+      "type": "cylinder"
+     },
+     {
+      "pos": [
+       0,
+       0,
+       -0.027
+      ],
+      "size": [
+       0.033,
+       0.072
+      ],
+      "type": "cylinder"
+     },
+     {
+      "pos": [
+       0,
+       0,
+       0.0535
+      ],
+      "size": [
+       0.0305,
+       0.0085
+      ],
+      "type": "cylinder"
+     },
+     {
+      "pos": [
+       0,
+       0,
+       0.068
+      ],
+      "size": [
+       0.025,
+       0.006
+      ],
+      "type": "cylinder"
+     },
+     {
+      "pos": [
+       0,
+       0,
+       0.0895
+      ],
+      "size": [
+       0.015,
+       0.0155
+      ],
+      "type": "cylinder"
+     }
+    ],
+    "inertia": [
+     7.77101e-05,
+     7.77101e-05,
+     1.52258e-05
+    ],
+    "mass": 0.015,
+    "name": "LITTER_bottle_0015",
+    "state": "intact",
+    "type": "bottle"
+   },
+   {
+    "com": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "geoms": [
+     {
+      "pos": [
+       0,
+       0,
+       -0.102
+      ],
+      "size": [
+       0.0285,
+       0.003
+      ],
+      "type": "cylinder"
+     },
+     {
+      "pos": [
+       0,
+       0,
+       -0.027
+      ],
+      "size": [
+       0.033,
+       0.072
+      ],
+      "type": "cylinder"
+     },
+     {
+      "pos": [
+       0,
+       0,
+       0.0535
+      ],
+      "size": [
+       0.0305,
+       0.0085
+      ],
+      "type": "cylinder"
+     },
+     {
+      "pos": [
+       0,
+       0,
+       0.068
+      ],
+      "size": [
+       0.025,
+       0.006
+      ],
+      "type": "cylinder"
+     },
+     {
+      "pos": [
+       0,
+       0,
+       0.0895
+      ],
+      "size": [
+       0.015,
+       0.0155
+      ],
+      "type": "cylinder"
+     }
+    ],
+    "inertia": [
+     7.77101e-05,
+     7.77101e-05,
+     1.52258e-05
+    ],
+    "mass": 0.015,
+    "name": "LITTER_bottle_0016",
+    "state": "intact",
+    "type": "bottle"
+   },
+   {
+    "com": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "geoms": [
+     {
+      "pos": [
+       0,
+       0,
+       -0.102
+      ],
+      "size": [
+       0.0285,
+       0.003
+      ],
+      "type": "cylinder"
+     },
+     {
+      "pos": [
+       0,
+       0,
+       -0.027
+      ],
+      "size": [
+       0.033,
+       0.072
+      ],
+      "type": "cylinder"
+     },
+     {
+      "pos": [
+       0,
+       0,
+       0.0535
+      ],
+      "size": [
+       0.0305,
+       0.0085
+      ],
+      "type": "cylinder"
+     },
+     {
+      "pos": [
+       0,
+       0,
+       0.068
+      ],
+      "size": [
+       0.025,
+       0.006
+      ],
+      "type": "cylinder"
+     },
+     {
+      "pos": [
+       0,
+       0,
+       0.0895
+      ],
+      "size": [
+       0.015,
+       0.0155
+      ],
+      "type": "cylinder"
+     }
+    ],
+    "inertia": [
+     7.77101e-05,
+     7.77101e-05,
+     1.52258e-05
+    ],
+    "mass": 0.015,
+    "name": "LITTER_bottle_0017",
+    "state": "intact",
+    "type": "bottle"
+   },
+   {
+    "com": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "geoms": [
+     {
+      "pos": [
+       0,
+       0,
+       -0.102
+      ],
+      "size": [
+       0.0285,
+       0.003
+      ],
+      "type": "cylinder"
+     },
+     {
+      "pos": [
+       0,
+       0,
+       -0.027
+      ],
+      "size": [
+       0.033,
+       0.072
+      ],
+      "type": "cylinder"
+     },
+     {
+      "pos": [
+       0,
+       0,
+       0.0535
+      ],
+      "size": [
+       0.0305,
+       0.0085
+      ],
+      "type": "cylinder"
+     },
+     {
+      "pos": [
+       0,
+       0,
+       0.068
+      ],
+      "size": [
+       0.025,
+       0.006
+      ],
+      "type": "cylinder"
+     },
+     {
+      "pos": [
+       0,
+       0,
+       0.0895
+      ],
+      "size": [
+       0.015,
+       0.0155
+      ],
+      "type": "cylinder"
+     }
+    ],
+    "inertia": [
+     7.77101e-05,
+     7.77101e-05,
+     1.52258e-05
+    ],
+    "mass": 0.015,
+    "name": "LITTER_bottle_0018",
+    "state": "intact",
+    "type": "bottle"
+   },
+   {
+    "com": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "geoms": [
+     {
+      "pos": [
+       0,
+       0,
+       -0.102
+      ],
+      "size": [
+       0.0285,
+       0.003
+      ],
+      "type": "cylinder"
+     },
+     {
+      "pos": [
+       0,
+       0,
+       -0.027
+      ],
+      "size": [
+       0.033,
+       0.072
+      ],
+      "type": "cylinder"
+     },
+     {
+      "pos": [
+       0,
+       0,
+       0.0535
+      ],
+      "size": [
+       0.0305,
+       0.0085
+      ],
+      "type": "cylinder"
+     },
+     {
+      "pos": [
+       0,
+       0,
+       0.068
+      ],
+      "size": [
+       0.025,
+       0.006
+      ],
+      "type": "cylinder"
+     },
+     {
+      "pos": [
+       0,
+       0,
+       0.0895
+      ],
+      "size": [
+       0.015,
+       0.0155
+      ],
+      "type": "cylinder"
+     }
+    ],
+    "inertia": [
+     7.77101e-05,
+     7.77101e-05,
+     1.52258e-05
+    ],
+    "mass": 0.015,
+    "name": "LITTER_bottle_0019",
+    "state": "intact",
+    "type": "bottle"
+   },
+   {
+    "com": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "geoms": [
+     {
+      "pos": [
+       0,
+       0,
+       -0.102
+      ],
+      "size": [
+       0.0285,
+       0.003
+      ],
+      "type": "cylinder"
+     },
+     {
+      "pos": [
+       0,
+       0,
+       -0.027
+      ],
+      "size": [
+       0.033,
+       0.072
+      ],
+      "type": "cylinder"
+     },
+     {
+      "pos": [
+       0,
+       0,
+       0.0535
+      ],
+      "size": [
+       0.0305,
+       0.0085
+      ],
+      "type": "cylinder"
+     },
+     {
+      "pos": [
+       0,
+       0,
+       0.068
+      ],
+      "size": [
+       0.025,
+       0.006
+      ],
+      "type": "cylinder"
+     },
+     {
+      "pos": [
+       0,
+       0,
+       0.0895
+      ],
+      "size": [
+       0.015,
+       0.0155
+      ],
+      "type": "cylinder"
+     }
+    ],
+    "inertia": [
+     7.77101e-05,
+     7.77101e-05,
+     1.52258e-05
+    ],
+    "mass": 0.015,
+    "name": "LITTER_bottle_0020",
+    "state": "intact",
+    "type": "bottle"
+   },
+   {
+    "com": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "geoms": [
+     {
+      "pos": [
+       0,
+       0,
+       -0.102
+      ],
+      "size": [
+       0.0285,
+       0.003
+      ],
+      "type": "cylinder"
+     },
+     {
+      "pos": [
+       0,
+       0,
+       -0.027
+      ],
+      "size": [
+       0.033,
+       0.072
+      ],
+      "type": "cylinder"
+     },
+     {
+      "pos": [
+       0,
+       0,
+       0.0535
+      ],
+      "size": [
+       0.0305,
+       0.0085
+      ],
+      "type": "cylinder"
+     },
+     {
+      "pos": [
+       0,
+       0,
+       0.068
+      ],
+      "size": [
+       0.025,
+       0.006
+      ],
+      "type": "cylinder"
+     },
+     {
+      "pos": [
+       0,
+       0,
+       0.0895
+      ],
+      "size": [
+       0.015,
+       0.0155
+      ],
+      "type": "cylinder"
+     }
+    ],
+    "inertia": [
+     7.77101e-05,
+     7.77101e-05,
+     1.52258e-05
+    ],
+    "mass": 0.015,
+    "name": "LITTER_bottle_0021",
+    "state": "intact",
+    "type": "bottle"
+   },
+   {
+    "com": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "geoms": [
+     {
+      "pos": [
+       0,
+       0,
+       -0.102
+      ],
+      "size": [
+       0.0285,
+       0.003
+      ],
+      "type": "cylinder"
+     },
+     {
+      "pos": [
+       0,
+       0,
+       -0.027
+      ],
+      "size": [
+       0.033,
+       0.072
+      ],
+      "type": "cylinder"
+     },
+     {
+      "pos": [
+       0,
+       0,
+       0.0535
+      ],
+      "size": [
+       0.0305,
+       0.0085
+      ],
+      "type": "cylinder"
+     },
+     {
+      "pos": [
+       0,
+       0,
+       0.068
+      ],
+      "size": [
+       0.025,
+       0.006
+      ],
+      "type": "cylinder"
+     },
+     {
+      "pos": [
+       0,
+       0,
+       0.0895
+      ],
+      "size": [
+       0.015,
+       0.0155
+      ],
+      "type": "cylinder"
+     }
+    ],
+    "inertia": [
+     7.77101e-05,
+     7.77101e-05,
+     1.52258e-05
+    ],
+    "mass": 0.015,
+    "name": "LITTER_bottle_0022",
+    "state": "intact",
+    "type": "bottle"
+   },
+   {
+    "com": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "geoms": [
+     {
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "size": [
+       0.033,
+       0.0575
+      ],
+      "type": "cylinder"
+     }
+    ],
+    "inertia": [
+     2.70055e-05,
+     2.70055e-05,
+     1.25787e-05
+    ],
+    "mass": 0.013,
+    "name": "LITTER_can_0023",
+    "state": "intact",
+    "type": "can"
+   },
+   {
+    "com": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "geoms": [
+     {
+      "pos": [
+       0,
+       0,
+       -0.102
+      ],
+      "size": [
+       0.0285,
+       0.003
+      ],
+      "type": "cylinder"
+     },
+     {
+      "pos": [
+       0,
+       0,
+       -0.027
+      ],
+      "size": [
+       0.033,
+       0.072
+      ],
+      "type": "cylinder"
+     },
+     {
+      "pos": [
+       0,
+       0,
+       0.0535
+      ],
+      "size": [
+       0.0305,
+       0.0085
+      ],
+      "type": "cylinder"
+     },
+     {
+      "pos": [
+       0,
+       0,
+       0.068
+      ],
+      "size": [
+       0.025,
+       0.006
+      ],
+      "type": "cylinder"
+     },
+     {
+      "pos": [
+       0,
+       0,
+       0.0895
+      ],
+      "size": [
+       0.015,
+       0.0155
+      ],
+      "type": "cylinder"
+     }
+    ],
+    "inertia": [
+     7.77101e-05,
+     7.77101e-05,
+     1.52258e-05
+    ],
+    "mass": 0.015,
+    "name": "LITTER_bottle_0024",
+    "state": "intact",
+    "type": "bottle"
+   },
+   {
+    "com": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "geoms": [
+     {
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "size": [
+       0.033,
+       0.0575
+      ],
+      "type": "cylinder"
+     }
+    ],
+    "inertia": [
+     2.70055e-05,
+     2.70055e-05,
+     1.25787e-05
+    ],
+    "mass": 0.013,
+    "name": "LITTER_can_0025",
+    "state": "intact",
+    "type": "can"
+   },
+   {
+    "com": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "geoms": [
+     {
+      "pos": [
+       0,
+       0,
+       -0.102
+      ],
+      "size": [
+       0.0285,
+       0.003
+      ],
+      "type": "cylinder"
+     },
+     {
+      "pos": [
+       0,
+       0,
+       -0.027
+      ],
+      "size": [
+       0.033,
+       0.072
+      ],
+      "type": "cylinder"
+     },
+     {
+      "pos": [
+       0,
+       0,
+       0.0535
+      ],
+      "size": [
+       0.0305,
+       0.0085
+      ],
+      "type": "cylinder"
+     },
+     {
+      "pos": [
+       0,
+       0,
+       0.068
+      ],
+      "size": [
+       0.025,
+       0.006
+      ],
+      "type": "cylinder"
+     },
+     {
+      "pos": [
+       0,
+       0,
+       0.0895
+      ],
+      "size": [
+       0.015,
+       0.0155
+      ],
+      "type": "cylinder"
+     }
+    ],
+    "inertia": [
+     7.77101e-05,
+     7.77101e-05,
+     1.52258e-05
+    ],
+    "mass": 0.015,
+    "name": "LITTER_bottle_0026",
+    "state": "intact",
+    "type": "bottle"
+   },
+   {
+    "com": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "geoms": [
+     {
+      "pos": [
+       0,
+       0,
+       -0.102
+      ],
+      "size": [
+       0.0285,
+       0.003
+      ],
+      "type": "cylinder"
+     },
+     {
+      "pos": [
+       0,
+       0,
+       -0.027
+      ],
+      "size": [
+       0.033,
+       0.072
+      ],
+      "type": "cylinder"
+     },
+     {
+      "pos": [
+       0,
+       0,
+       0.0535
+      ],
+      "size": [
+       0.0305,
+       0.0085
+      ],
+      "type": "cylinder"
+     },
+     {
+      "pos": [
+       0,
+       0,
+       0.068
+      ],
+      "size": [
+       0.025,
+       0.006
+      ],
+      "type": "cylinder"
+     },
+     {
+      "pos": [
+       0,
+       0,
+       0.0895
+      ],
+      "size": [
+       0.015,
+       0.0155
+      ],
+      "type": "cylinder"
+     }
+    ],
+    "inertia": [
+     7.77101e-05,
+     7.77101e-05,
+     1.52258e-05
+    ],
+    "mass": 0.015,
+    "name": "LITTER_bottle_0027",
+    "state": "intact",
+    "type": "bottle"
+   },
+   {
+    "com": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "geoms": [
+     {
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "size": [
+       0.033,
+       0.0575
+      ],
+      "type": "cylinder"
+     }
+    ],
+    "inertia": [
+     2.70055e-05,
+     2.70055e-05,
+     1.25787e-05
+    ],
+    "mass": 0.013,
+    "name": "LITTER_can_0028",
+    "state": "dented",
+    "type": "can"
+   },
+   {
+    "com": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "geoms": [
+     {
+      "pos": [
+       0,
+       0,
+       -0.102
+      ],
+      "size": [
+       0.0285,
+       0.003
+      ],
+      "type": "cylinder"
+     },
+     {
+      "pos": [
+       0,
+       0,
+       -0.027
+      ],
+      "size": [
+       0.033,
+       0.072
+      ],
+      "type": "cylinder"
+     },
+     {
+      "pos": [
+       0,
+       0,
+       0.0535
+      ],
+      "size": [
+       0.0305,
+       0.0085
+      ],
+      "type": "cylinder"
+     },
+     {
+      "pos": [
+       0,
+       0,
+       0.068
+      ],
+      "size": [
+       0.025,
+       0.006
+      ],
+      "type": "cylinder"
+     },
+     {
+      "pos": [
+       0,
+       0,
+       0.0895
+      ],
+      "size": [
+       0.015,
+       0.0155
+      ],
+      "type": "cylinder"
+     }
+    ],
+    "inertia": [
+     7.77101e-05,
+     7.77101e-05,
+     1.52258e-05
+    ],
+    "mass": 0.015,
+    "name": "LITTER_bottle_0029",
+    "state": "intact",
+    "type": "bottle"
+   },
+   {
+    "com": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "geoms": [
+     {
+      "pos": [
+       0,
+       0,
+       -0.102
+      ],
+      "size": [
+       0.0285,
+       0.003
+      ],
+      "type": "cylinder"
+     },
+     {
+      "pos": [
+       0,
+       0,
+       -0.027
+      ],
+      "size": [
+       0.033,
+       0.072
+      ],
+      "type": "cylinder"
+     },
+     {
+      "pos": [
+       0,
+       0,
+       0.0535
+      ],
+      "size": [
+       0.0305,
+       0.0085
+      ],
+      "type": "cylinder"
+     },
+     {
+      "pos": [
+       0,
+       0,
+       0.068
+      ],
+      "size": [
+       0.025,
+       0.006
+      ],
+      "type": "cylinder"
+     },
+     {
+      "pos": [
+       0,
+       0,
+       0.0895
+      ],
+      "size": [
+       0.015,
+       0.0155
+      ],
+      "type": "cylinder"
+     }
+    ],
+    "inertia": [
+     7.77101e-05,
+     7.77101e-05,
+     1.52258e-05
+    ],
+    "mass": 0.015,
+    "name": "LITTER_bottle_0030",
+    "state": "intact",
+    "type": "bottle"
+   },
+   {
+    "com": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "geoms": [
+     {
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "size": [
+       0.0355,
+       0.0175
+      ],
+      "type": "cylinder"
+     }
+    ],
+    "inertia": [
+     8.7928e-06,
+     8.7928e-06,
+     1.22584e-05
+    ],
+    "mass": 0.013,
+    "name": "LITTER_can_0031",
+    "state": "crushed",
+    "type": "can"
+   },
+   {
+    "com": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "geoms": [
+     {
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "size": [
+       0.0355,
+       0.0175
+      ],
+      "type": "cylinder"
+     }
+    ],
+    "inertia": [
+     8.7928e-06,
+     8.7928e-06,
+     1.22584e-05
+    ],
+    "mass": 0.013,
+    "name": "LITTER_can_0032",
+    "state": "crushed",
+    "type": "can"
+   },
+   {
+    "com": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "geoms": [
+     {
+      "pos": [
+       0,
+       0,
+       -0.102
+      ],
+      "size": [
+       0.0285,
+       0.003
+      ],
+      "type": "cylinder"
+     },
+     {
+      "pos": [
+       0,
+       0,
+       -0.027
+      ],
+      "size": [
+       0.033,
+       0.072
+      ],
+      "type": "cylinder"
+     },
+     {
+      "pos": [
+       0,
+       0,
+       0.0535
+      ],
+      "size": [
+       0.0305,
+       0.0085
+      ],
+      "type": "cylinder"
+     },
+     {
+      "pos": [
+       0,
+       0,
+       0.068
+      ],
+      "size": [
+       0.025,
+       0.006
+      ],
+      "type": "cylinder"
+     },
+     {
+      "pos": [
+       0,
+       0,
+       0.0895
+      ],
+      "size": [
+       0.015,
+       0.0155
+      ],
+      "type": "cylinder"
+     }
+    ],
+    "inertia": [
+     7.77101e-05,
+     7.77101e-05,
+     1.52258e-05
+    ],
+    "mass": 0.015,
+    "name": "LITTER_bottle_0033",
+    "state": "intact",
+    "type": "bottle"
+   },
+   {
+    "com": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "geoms": [
+     {
+      "pos": [
+       0,
+       0,
+       -0.102
+      ],
+      "size": [
+       0.0285,
+       0.003
+      ],
+      "type": "cylinder"
+     },
+     {
+      "pos": [
+       0,
+       0,
+       -0.027
+      ],
+      "size": [
+       0.033,
+       0.072
+      ],
+      "type": "cylinder"
+     },
+     {
+      "pos": [
+       0,
+       0,
+       0.0535
+      ],
+      "size": [
+       0.0305,
+       0.0085
+      ],
+      "type": "cylinder"
+     },
+     {
+      "pos": [
+       0,
+       0,
+       0.068
+      ],
+      "size": [
+       0.025,
+       0.006
+      ],
+      "type": "cylinder"
+     },
+     {
+      "pos": [
+       0,
+       0,
+       0.0895
+      ],
+      "size": [
+       0.015,
+       0.0155
+      ],
+      "type": "cylinder"
+     }
+    ],
+    "inertia": [
+     7.77101e-05,
+     7.77101e-05,
+     1.52258e-05
+    ],
+    "mass": 0.015,
+    "name": "LITTER_bottle_0034",
+    "state": "intact",
+    "type": "bottle"
+   },
+   {
+    "com": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "geoms": [
+     {
+      "pos": [
+       0,
+       0,
+       -0.102
+      ],
+      "size": [
+       0.0285,
+       0.003
+      ],
+      "type": "cylinder"
+     },
+     {
+      "pos": [
+       0,
+       0,
+       -0.027
+      ],
+      "size": [
+       0.033,
+       0.072
+      ],
+      "type": "cylinder"
+     },
+     {
+      "pos": [
+       0,
+       0,
+       0.0535
+      ],
+      "size": [
+       0.0305,
+       0.0085
+      ],
+      "type": "cylinder"
+     },
+     {
+      "pos": [
+       0,
+       0,
+       0.068
+      ],
+      "size": [
+       0.025,
+       0.006
+      ],
+      "type": "cylinder"
+     },
+     {
+      "pos": [
+       0,
+       0,
+       0.0895
+      ],
+      "size": [
+       0.015,
+       0.0155
+      ],
+      "type": "cylinder"
+     }
+    ],
+    "inertia": [
+     7.77101e-05,
+     7.77101e-05,
+     1.52258e-05
+    ],
+    "mass": 0.015,
+    "name": "LITTER_bottle_0035",
+    "state": "intact",
+    "type": "bottle"
+   },
+   {
+    "com": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "geoms": [
+     {
+      "pos": [
+       0,
+       0,
+       -0.102
+      ],
+      "size": [
+       0.0285,
+       0.003
+      ],
+      "type": "cylinder"
+     },
+     {
+      "pos": [
+       0,
+       0,
+       -0.027
+      ],
+      "size": [
+       0.033,
+       0.072
+      ],
+      "type": "cylinder"
+     },
+     {
+      "pos": [
+       0,
+       0,
+       0.0535
+      ],
+      "size": [
+       0.0305,
+       0.0085
+      ],
+      "type": "cylinder"
+     },
+     {
+      "pos": [
+       0,
+       0,
+       0.068
+      ],
+      "size": [
+       0.025,
+       0.006
+      ],
+      "type": "cylinder"
+     },
+     {
+      "pos": [
+       0,
+       0,
+       0.0895
+      ],
+      "size": [
+       0.015,
+       0.0155
+      ],
+      "type": "cylinder"
+     }
+    ],
+    "inertia": [
+     7.77101e-05,
+     7.77101e-05,
+     1.52258e-05
+    ],
+    "mass": 0.015,
+    "name": "LITTER_bottle_0036",
+    "state": "intact",
+    "type": "bottle"
+   },
+   {
+    "com": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "geoms": [
+     {
+      "pos": [
+       0,
+       0,
+       -0.102
+      ],
+      "size": [
+       0.0285,
+       0.003
+      ],
+      "type": "cylinder"
+     },
+     {
+      "pos": [
+       0,
+       0,
+       -0.027
+      ],
+      "size": [
+       0.033,
+       0.072
+      ],
+      "type": "cylinder"
+     },
+     {
+      "pos": [
+       0,
+       0,
+       0.0535
+      ],
+      "size": [
+       0.0305,
+       0.0085
+      ],
+      "type": "cylinder"
+     },
+     {
+      "pos": [
+       0,
+       0,
+       0.068
+      ],
+      "size": [
+       0.025,
+       0.006
+      ],
+      "type": "cylinder"
+     },
+     {
+      "pos": [
+       0,
+       0,
+       0.0895
+      ],
+      "size": [
+       0.015,
+       0.0155
+      ],
+      "type": "cylinder"
+     }
+    ],
+    "inertia": [
+     7.77101e-05,
+     7.77101e-05,
+     1.52258e-05
+    ],
+    "mass": 0.015,
+    "name": "LITTER_bottle_0037",
+    "state": "intact",
+    "type": "bottle"
+   },
+   {
+    "com": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "geoms": [
+     {
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "size": [
+       0.033,
+       0.0575
+      ],
+      "type": "cylinder"
+     }
+    ],
+    "inertia": [
+     2.70055e-05,
+     2.70055e-05,
+     1.25787e-05
+    ],
+    "mass": 0.013,
+    "name": "LITTER_can_0038",
+    "state": "dented",
+    "type": "can"
+   },
+   {
+    "com": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "geoms": [
+     {
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "size": [
+       0.0355,
+       0.0175
+      ],
+      "type": "cylinder"
+     }
+    ],
+    "inertia": [
+     8.7928e-06,
+     8.7928e-06,
+     1.22584e-05
+    ],
+    "mass": 0.013,
+    "name": "LITTER_can_0039",
+    "state": "crushed",
+    "type": "can"
+   },
+   {
+    "com": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "geoms": [
+     {
+      "pos": [
+       0,
+       0,
+       -0.102
+      ],
+      "size": [
+       0.0285,
+       0.003
+      ],
+      "type": "cylinder"
+     },
+     {
+      "pos": [
+       0,
+       0,
+       -0.027
+      ],
+      "size": [
+       0.033,
+       0.072
+      ],
+      "type": "cylinder"
+     },
+     {
+      "pos": [
+       0,
+       0,
+       0.0535
+      ],
+      "size": [
+       0.0305,
+       0.0085
+      ],
+      "type": "cylinder"
+     },
+     {
+      "pos": [
+       0,
+       0,
+       0.068
+      ],
+      "size": [
+       0.025,
+       0.006
+      ],
+      "type": "cylinder"
+     },
+     {
+      "pos": [
+       0,
+       0,
+       0.0895
+      ],
+      "size": [
+       0.015,
+       0.0155
+      ],
+      "type": "cylinder"
+     }
+    ],
+    "inertia": [
+     7.77101e-05,
+     7.77101e-05,
+     1.52258e-05
+    ],
+    "mass": 0.015,
+    "name": "LITTER_bottle_0040",
+    "state": "intact",
+    "type": "bottle"
+   }
+  ],
+  "total_mass_kg": 0.572
+ },
+ "model": {
+  "contacts_at_t0": 202,
+  "nbody": 41,
+  "ngeom": 3113,
+  "nmesh": 61,
+  "nq": 280,
+  "nv": 240
+ },
+ "mujoco_version": "4.0.1",
+ "outputs": {
+  "hfield_copy": "d7db39e065861be5b5d386302c0de463ad9f97d54c33d398850142e9e834ca10",
+  "hfield_used": "terrain_hfield_x4.bin",
+  "hfield_used_sha256": "7bde90d9604582e05d7dbcb1a320af5feb0d4a656ba272d8ed99c98ff6a0ec39",
+  "xml": "7002dd81c6306e0f70a0597021e889928f241dca790a8c172176408f56be3086"
+ },
+ "parameters": {
+  "boundary": {
+   "depth_below_zero_m": 1.0,
+   "height_above_max_terrain_m": 3.0,
+   "thickness_m": 0.5
+  },
+  "contact": {
+   "restitution": "none (critically damped soft contact; MuJoCo has no restitution coefficient)",
+   "solimp": [
+    0.9,
+    0.95,
+    0.001,
+    0.5,
+    2.0
+   ],
+   "solref": [
+    0.02,
+    1.0
+   ]
+  },
+  "friction": {
+   "boundary": [
+    0.5,
+    0.005,
+    0.0001
+   ],
+   "cabin_concrete": [
+    0.8,
+    0.005,
+    0.0001
+   ],
+   "cabin_deck": [
+    0.7,
+    0.005,
+    0.0001
+   ],
+   "cabin_plastic": [
+    0.5,
+    0.005,
+    0.0001
+   ],
+   "cabin_steel": [
+    0.4,
+    0.005,
+    0.0001
+   ],
+   "cabin_stone": [
+    0.7,
+    0.005,
+    0.0001
+   ],
+   "cabin_wood": [
+    0.6,
+    0.005,
+    0.0001
+   ],
+   "obstacle": [
+    0.9,
+    0.005,
+    0.0001
+   ],
+   "terrain": [
+    1.0,
+    0.005,
+    0.0001
+   ],
+   "tree": [
+    0.9,
+    0.005,
+    0.0001
+   ]
+  },
+  "groups": {
+   "boundary": 2,
+   "litter": 3,
+   "static": 1,
+   "terrain": 0
+  },
+  "litter": {
+   "collider": "compound",
+   "condim": 6,
+   "crushed_radius_m": 0.0355,
+   "friction": [
+    0.6,
+    0.005,
+    0.005
+   ],
+   "priority": 1
+  },
+  "physics": {
+   "cone": "elliptic",
+   "gravity": [
+    0.0,
+    0.0,
+    -9.81
+   ],
+   "impratio": 10,
+   "integrator": "implicitfast",
+   "iterations": 100,
+   "solver": "Newton",
+   "timestep": 0.002,
+   "tolerance": 1e-10,
+   "version": "1.0"
+  },
+  "terrain": {
+   "hfield_refinement": 4
+  }
+ },
+ "physics_config_sha256": "179f59818d6d881ee25eb9458f58ea3f4a00984673214720ddf40bd4af49ecf5",
+ "schema": "saving_forest.physics/1",
+ "scope": "the forest without a robot",
+ "version": "1.0"
+}

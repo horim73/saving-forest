@@ -1,0 +1,60 @@
+# Physics settings of the exported MuJoCo world.
+# Every value is either inherited from an accepted step (source given) or an explicit simulation estimate
+# ("estimate": physically plausible, not a measured material property). Simulation-only, not a hardware digital twin.
+[physics]
+version = "1.0"                   # goes into the header of the exported scene
+timestep = 0.002                   # terrain (validated: sphere / box / can drops)
+integrator = "implicitfast"        # terrain
+cone = "elliptic"                  # terrain
+impratio = 10                      # terrain (stiffer friction vs. normal; reduces slip creep)
+solver = "Newton"
+iterations = 100
+tolerance = 1e-10
+gravity = [0.0, 0.0, -9.81]
+
+[terrain]                           # collision resolution of the layout surface (geometry unchanged)
+hfield_refinement = 4               # MuJoCo prisms 0.05 m instead of 0.2 m. The refined grid samples the identical
+                                    # piecewise-planar SW->NE surface (coarse nodes bit-identical, fine nodes exact triangle
+                                    # interpolation). Evidence (creep_study.json, hfield_resolution_study.json): on the 0.2 m
+                                    # prisms, litter rims touching triangle seams get prism-side contact normals (up to 90 deg)
+                                    # and creep 6.5-11.9 mm / 4 s; on a flat plane of the same slope they rest; at x4 all 34
+                                    # gentle-slope items rest and resting penetration drops 3.64 -> 0.26 mm.
+
+[contact]
+solref = [0.02, 1.0]               # MuJoCo default (critically damped: no rebound). Estimate: forest floor absorbs impacts
+solimp = [0.9, 0.95, 0.001, 0.5, 2.0]   # MuJoCo default
+restitution = "none (critically damped soft contact; MuJoCo has no restitution coefficient)"
+
+[friction]                          # MuJoCo [slide, torsional, rolling]; a contact uses the max of both geoms unless priority
+terrain = [1.0, 0.005, 0.0001]     # terrain (soil / leaf litter); estimate
+tree = [0.9, 0.005, 0.0001]        # placements.json (bark); estimate
+obstacle = [0.9, 0.005, 0.0001]    # obstacle placements.json (rock / log / stump); estimate
+cabin_wood = [0.6, 0.005, 0.0001]  # estimate: planed / weathered wood
+cabin_deck = [0.7, 0.005, 0.0001]  # estimate: grooved deck boards (porch, steps, ramp); ramp needs >= tan 8 deg = 0.14
+cabin_stone = [0.7, 0.005, 0.0001] # estimate
+cabin_concrete = [0.8, 0.005, 0.0001]   # estimate: broom-finished concrete (annex floor)
+cabin_steel = [0.4, 0.005, 0.0001]      # estimate
+cabin_plastic = [0.5, 0.005, 0.0001]    # estimate: sorting bins
+boundary = [0.5, 0.005, 0.0001]    # invisible walls (value irrelevant for containment)
+
+[litter]                            # litter litter_manifest.json identities / poses are used verbatim
+priority = 1                        # litter friction / condim win over the static geom's (else max(1.0, mu) = terrain)
+friction = [0.6, 0.005, 0.005]      # slide 0.6 (estimate, PET / aluminium on soil); torsional 0.005 m;
+                                    # ROLLING 0.005 m = c_rr 0.15 x r 0.033 (estimate: soft leaf-litter rolling resistance).
+                                    # Items rest where tan(slope) < 0.15 (8.6 deg) and roll on steeper ground.
+condim = 6                          # condim 3 lets 18-19 of 40 items
+                                    # roll freely downhill (up to 9.4 m in 5 s); condim 6 with c_rr 0.15 keeps the gentle-slope
+                                    # items in place
+collider = "compound"               # "compound" (bottle body + shoulder + neck) or "cylinder"
+crushed_radius_m = 0.0355           # measured visual bound of the crushed-can mesh
+
+[boundary]                          # invisible containment walls on the world edge (roadmap physics)
+thickness_m = 0.5                   # inner faces exactly at +-L/2
+height_above_max_terrain_m = 3.0
+depth_below_zero_m = 1.0
+
+[groups]                            # MuJoCo geom groups (viewer toggles; rays use them)
+terrain = 0
+static = 1
+boundary = 2
+litter = 3

@@ -1,0 +1,356 @@
+# Saving Forest — procedural tree parameters.
+#
+# Asset-level parameters for the tree generator (forest/treegen/). World layout values
+# (densities, placement, spacing) stay in world.toml and are NOT read from here; this file is not
+# part of the layout config hash. Units: meters, degrees. Coordinates: tree-local, Z up, origin on the
+# trunk axis at nominal ground contact (z = 0); the trunk continues below z = 0 by base_sink_m.
+#
+# Ranges [lo, hi] are drawn deterministically per variant (PCG64 seeded from sha256 of
+# species/variant/generator version). Dimension ranges are targets for forest-grown trees and are
+# re-measured on the generated skeleton and on the actual Blender mesh.
+
+[generator]
+version = "c3a-1"
+obstruction_band_m = [0.0, 1.5]     # height band where woody branches can obstruct the robot/arm
+substantial_branch_radius_m = 0.015 # woody branch radius that counts as a potential hard obstacle
+recorded_branch_radius_m = 0.008    # thinner woody parts in the band are recorded as soft only
+max_slope_deg = 20.0                # base_sink_m = r_flare * tan(max_slope) + sink_margin
+sink_margin_m = 0.05
+voxel_m = 0.4                       # shade-competition grid
+
+[render]
+default_season = "late_summer"      # D2
+# c3a-2: dense conifer sprays need more than Cycles' default 16 transparent bounces. Measured (spruce_v01,
+# 16 vs 64 / 32 vs 64): d15 0.54 -> 0.05 %, d05_up 2.57 -> 0.24 %, crown_backlit 2.84 -> 0.47 % of pixels
+# differing > 2 % (threshold 0.5 %). Applied by the tree look-dev; placement/vegetation world renders must adopt it too.
+transparent_max_bounces = 32
+[render.seasons]                    # season_t drives the foliage shader only (never geometry)
+late_summer = 0.12
+early_autumn = 0.45
+peak_autumn = 0.8
+
+[lod]                               # distance bands from the camera (m); asset-library budgets below
+bands_m = [20.0, 45.0, 100.0]       # LOD0 < 20 m <= LOD1 < 45 m <= LOD2 < 100 m <= LOD3 (impostor)
+card_area_factor = [0.95, 0.85]     # LODn cards = nested 1/k subset scaled by sqrt(k) * factor (LOD1, LOD2)
+inward_pull = [0.0, 0.5]            # c3a-3: LOD2 outer cards pulled toward the crown centroid by their growth
+broadleaf_card_shape = ["hex", "quad"]  # c3a-3: LOD2 quads (2 tris) -> twice the cards for the same budget
+[lod.lod2_species]                  # c3a-3: per-species LOD2 tuning (outline preservation at 45 m)
+birch = { card_area_factor = 0.95, inward_pull = 0.35, silhouette_gamma = 2.0 }
+beech = { card_area_factor = 0.85, inward_pull = 0.5, silhouette_gamma = 2.0 }
+spruce = { card_area_factor = 0.85, inward_pull = 0.5, wood_max_level = 0, silhouette_gamma = 2.0 }   # trunk only; cards carry the branches
+[lod.impostor]                      # c3a-3: LOD3 card fade window and alpha gain
+fade = [0.88, 0.98]
+alpha_gain = 1.1
+[lod.gain]                          # albedo gain per LOD1, LOD2, LOD3 (calibrated on the v01 trees, validated on all)
+# chained luminance ratios L(k-1)/L(k) measured at the switch distances with gain 1:
+# birch 0.955 / 1.017 / 1.049, beech 1.030 / 1.081 / 0.841, spruce 0.996 / 1.112 / 0.919
+# c3a-3 recalibration of LOD2/LOD3 against LOD0 references at 45 / 100 m (shading where both cover the pixel).
+# Display luminance responds ~ albedo^(1/2.2) through the view transform, so gain *= ratio^-2.2:
+# L2/L0 birch 1.032, beech 1.068, spruce 1.044; L3/L0 birch 0.871, beech 0.993, spruce 0.923 (LOD1 unchanged)
+birch = [0.955, 0.906, 2.8]          # birch/spruce LOD3: empirical sweep (impostor brightness responds weakly)
+beech = [1.030, 0.963, 0.951]
+spruce = [0.996, 1.008, 1.6]
+[lod.gain_top]                      # c3a-3: LOD3 top (aerial) card gain, separate from the side cards
+birch = 1.0
+beech = 0.95
+spruce = 0.85
+[lod.reduction]                     # k for LOD1, LOD2 per species
+birch = [3.0, 6.0]                  # c3a-3: LOD2 k halved with quad cards (was 12)
+beech = [5.0, 14.0]                 # (was 28)
+spruce = [3.4, 14.0]                # c3a-3: LOD2 k 18 -> 14 (branch tubes dropped at LOD2, see below)
+
+# --------------------------------------------------------------------------- leaf atlases (ambientCG CC0)
+# petiole_side = where the petioles point in the atlas image (orients each fitted card base -> tip).
+# Selection after inspecting the downloads: LeafSet006 (pointed, serrate, birch-like shape; colour
+# corrected to fresh green in the shader) for birch; LeafSet024 (oval, straight parallel veins) for
+# beech. LeafSet004 turned out to be lilac (cordate) and is not used.
+[atlases.LeafSet006]
+petiole_side = "left"
+[atlases.LeafSet024]
+petiole_side = "down"
+
+# --------------------------------------------------------------------------- budgets (asset library)
+[budgets.library]                   # per variant, LOD0 triangles (wood + foliage)
+lod0_tris = { birch = 180000, beech = 250000, spruce = 220000 }
+lod1_tris = 50000
+lod2_tris = 10000
+lod3_tris = 64
+all_unique_tree_tris = 3000000
+texture_memory_mb = 700
+stage_a_s_per_variant = 20.0
+stage_b_total_s = 600.0
+stage_b_peak_rss_gb = 6.0
+lookdev_render_s_per_view = 60.0    # single tree LOD0, 960x540 @ 128 spp
+lookdev_cycles_peak_gb = 2.5
+
+[budgets.scene_projection]          # future populated scene (placement/vegetation): only an estimate
+canopy_instances = 450
+young_instances = 250
+cycles_peak_gb = 8.0
+
+# --------------------------------------------------------------------------- species
+# Level semantics: 0 trunk, 1 scaffold branches, 2 secondary branches, 3 twigs / shoots.
+# angle_deg = angle between child and parent direction at the attachment.
+# tropism: per-level [start, end] along the stem; +up / -down (gravity), applied per meter.
+
+[species.birch]
+latin = "Betula pendula"
+semantic_id = 20
+height_m = [16.0, 22.0]
+dbh_m = [0.18, 0.30]
+crown_base_frac = [0.40, 0.50]
+crown_radius_m = [2.7, 3.6]
+crown_shape = { center = 0.45, half = 0.62, floor = 0.15 }   # ellipsoid-like profile over the crown
+lean_deg = [0.5, 4.0]
+sweep_m = [0.10, 0.28]             # low-frequency trunk sinuosity amplitude
+asymmetry = [0.10, 0.30]           # phototropic crown asymmetry
+flare = { amp = 0.30, height_m = 0.30, lobes = 4, lobe_amp = 0.10 }
+leaf_atlas = "LeafSet006"
+leaf_length_m = [0.050, 0.070]     # blade + petiole (used to scale leaves inside the spray atlas)
+foliage = { spray_length_m = [0.17, 0.23], spray_spacing_m = 0.10, spray_target = 19000 }
+pipe_exponent = 2.05
+twig_min_radius_m = 0.0030         # thinner twigs are not meshed (foliage carries them)
+stubs = { per_m = 1.2, length_m = [0.06, 0.30], radius_m = [0.008, 0.020] }
+shade = { lo = 0.10, hi = 0.50, l2_floor = 0.70, l3_floor = 0.55, leaf_floor = 0.50 }   # crown-exposure thinning
+[species.birch.l1]
+per_m = 2.3                        # fewer, more distinct ascending limbs -> irregular, airy crown
+angle_deg = [34.0, 64.0]
+reach = [0.70, 1.30]           # [crown top, crown base]
+tropism = [0.30, -0.05]
+wobble_deg_per_m = 9.0
+seg_m = 0.20
+[species.birch.l2]
+per_m = 6.5
+start = 0.10
+angle_deg = [35.0, 55.0]
+length_ratio = [0.40, 0.65]
+tropism = [0.05, -0.45]
+wobble_deg_per_m = 18.0
+seg_m = 0.10
+mode = "spiral"
+[species.birch.l3]
+per_m = 12.0
+start = 0.05
+angle_deg = [30.0, 60.0]
+length_m = [0.30, 0.90]
+tropism = [-0.6, -1.6]             # pendulous twig curtains
+wobble_deg_per_m = 25.0
+seg_m = 0.06
+mode = "spiral"
+voxel_cap = 18
+
+[species.beech]
+latin = "Fagus sylvatica"
+semantic_id = 21
+height_m = [22.0, 28.0]
+dbh_m = [0.35, 0.55]
+crown_base_frac = [0.34, 0.42]
+crown_radius_m = [4.8, 6.2]
+crown_shape = { center = 0.32, half = 0.72, floor = 0.22 }
+lean_deg = [0.0, 2.0]
+sweep_m = [0.03, 0.10]
+asymmetry = [0.10, 0.25]
+flare = { amp = 0.50, height_m = 0.50, lobes = 5, lobe_amp = 0.16 }
+leaf_atlas = "LeafSet024"
+leaf_length_m = [0.075, 0.100]
+foliage = { spray_length_m = [0.24, 0.32], spray_spacing_m = 0.075, spray_target = 46000 }
+pipe_exponent = 2.05
+twig_min_radius_m = 0.0060   # thinner twigs are carried by the spray-card twigs
+stubs = { per_m = 0.5, length_m = [0.05, 0.25], radius_m = [0.012, 0.035] }
+shade = { lo = 0.10, hi = 0.50, l2_floor = 0.70, l3_floor = 0.55, leaf_floor = 0.45 }
+[species.beech.l1]
+per_m = 2.1
+angle_deg = [34.0, 62.0]
+reach = [0.95, 1.20]
+tropism = [0.16, -0.30]           # ascend, then arch out into the dome
+wobble_deg_per_m = 7.0
+seg_m = 0.22
+[species.beech.l2]
+per_m = 4.5
+start = 0.10
+angle_deg = [40.0, 62.0]
+length_ratio = [0.30, 0.50]
+tropism = [0.10, -0.10]
+wobble_deg_per_m = 14.0
+seg_m = 0.12
+mode = "planar"
+[species.beech.l3]
+per_m = 13.0
+start = 0.06
+angle_deg = [40.0, 65.0]
+length_m = [0.18, 0.50]
+tropism = [0.0, -0.05]
+flatten = 0.75                     # pulls twigs (and their leaf sprays) into horizontal layers
+wobble_deg_per_m = 20.0
+seg_m = 0.06
+mode = "planar"
+voxel_cap = 28
+
+[species.spruce]
+latin = "Picea abies"
+semantic_id = 22
+height_m = [24.0, 30.0]
+dbh_m = [0.30, 0.45]
+crown_base_frac = [0.24, 0.32]   # live crown; drooping whorls carry foliage ~1-2 m lower
+crown_radius_m = [1.9, 2.5]
+crown_shape = { cone = 1.05, floor = 0.04 }
+lean_deg = [0.0, 1.0]
+sweep_m = [0.0, 0.03]
+asymmetry = [0.05, 0.15]
+flare = { amp = 0.30, height_m = 0.35, lobes = 5, lobe_amp = 0.18 }
+pipe_exponent = 2.2
+twig_min_radius_m = 0.0045
+stubs = { per_m = 3.0, length_m = [0.08, 0.60], radius_m = [0.008, 0.025] }
+shade = { lo = 0.22, hi = 0.55, l2_floor = 0.85, l3_floor = 0.70, leaf_floor = 0.10 }   # c3a-2: bare interior (fewer hidden alpha layers)
+whorl_spacing_m = [0.45, 0.70]
+whorl_count = [4, 6]
+interwhorl_per_m = 1.5
+shoot_card_m = 0.26                # needle spray card length (atlas row = main shoot + side shoots)
+shoot_width_m = 0.12
+shoot_target = 40000
+shoot_overlap = 0.62               # card step = overlap * card length
+shoot_card_scale = 1.2             # c3a-2: sprays drawn 20 % larger than their segment (more cover per alpha layer)
+# natural branch-length variation, fuller upper crown
+reach_variation = { whorl = [0.85, 1.15], branch = [0.78, 1.25], short_p = 0.10, short_f = 0.55 }
+top_l2_boost = 1.0                 # up to 2x secondary branches on the upper whorls
+leader_shoot_m = 3.2               # shoot cards along the top of the leader
+top_interwhorl_boost = 3.0         # extra short interwhorl branches in the top 30 % of the crown
+[species.spruce.l1]
+angle_deg = [62.0, 100.0]          # [top, base]: drooping toward the base
+reach = [1.05, 1.30]
+tropism = [-0.30, 0.45]            # sag, then upturned tips
+wobble_deg_per_m = 6.0
+seg_m = 0.20
+[species.spruce.l2]
+per_m = 26.0
+start = 0.10
+angle_deg = [45.0, 65.0]
+length_ratio = [0.18, 0.38]
+tropism = [-0.05, 0.10]
+wobble_deg_per_m = 12.0
+seg_m = 0.08
+mode = "planar"
+[species.spruce.l3]                # hanging "comb" shoots
+per_m = 7.0
+start = 0.15
+angle_deg = [70.0, 100.0]
+length_m = [0.20, 0.55]
+tropism = [-1.4, -1.8]
+wobble_deg_per_m = 15.0
+seg_m = 0.07
+mode = "hanging"
+voxel_cap = 14
+
+# --------------------------------------------------------------------------- variants
+# seed_tag feeds the PCG64 seed. Variant-specific overrides are optional.
+[[variants]]
+id = "birch_v01"
+species = "birch"
+seed_tag = 1
+[[variants]]
+id = "birch_v02"
+species = "birch"
+seed_tag = 2
+[[variants]]
+id = "birch_v03"                   # twin stem from 0.7-1.2 m (common in birch)
+species = "birch"
+seed_tag = 3
+[variants.overrides]
+form = "twin stem"
+fork = { z_m = [0.7, 1.2], angle_deg = [6.0, 10.0], length_frac = 0.88, crown_scale = 1.0 }
+dbh_m = [0.18, 0.24]
+crown_radius_m = [1.9, 2.3]
+[[variants]]
+id = "birch_v04"
+species = "birch"
+seed_tag = 4
+[variants.overrides]
+crown_radius_m = [2.6, 3.2]
+sweep_m = [0.04, 0.10]             # c3a-3: the default 0.10-0.28 m sweep drew an unnatural S-shaped trunk
+[[variants]]
+id = "beech_v01"
+species = "beech"
+seed_tag = 1
+[[variants]]
+id = "beech_v02"                   # forked leader at 6-9 m
+species = "beech"
+seed_tag = 2
+[variants.overrides]
+form = "forked leader"
+fork = { z_m = [6.0, 9.0], angle_deg = [14.0, 20.0], length_frac = 0.85, crown_scale = 1.0 }
+crown_radius_m = [4.3, 5.2]
+[[variants]]
+id = "beech_v03"
+species = "beech"
+seed_tag = 3
+[variants.overrides]
+crown_radius_m = [4.4, 5.4]
+[[variants]]
+id = "spruce_v01"
+species = "spruce"
+seed_tag = 1
+[[variants]]
+id = "spruce_v02"
+species = "spruce"
+seed_tag = 2
+[[variants]]
+id = "spruce_v03"                  # suppressed: narrower, higher live crown
+species = "spruce"
+seed_tag = 3
+[variants.overrides]
+form = "suppressed"
+height_m = [24.0, 26.5]
+crown_base_frac = [0.30, 0.34]
+crown_radius_m = [1.55, 1.9]
+shoot_target = 30000
+
+# ---- young age class (D3): one scaling check per species, same generator, scaled parameters
+[[variants]]
+id = "birch_v11"
+species = "birch"
+seed_tag = 11
+[variants.overrides]
+age_class = "young"
+height_m = [5.0, 8.0]
+dbh_m = [0.05, 0.09]
+crown_base_frac = [0.25, 0.35]
+crown_radius_m = [1.0, 1.5]
+sweep_m = [0.04, 0.12]
+stubs = { per_m = 1.5, length_m = [0.04, 0.15], radius_m = [0.004, 0.008] }
+foliage = { spray_target = 4500 }
+l1 = { per_m = 3.2 }
+l2 = { per_m = 7.0, length_ratio = [0.35, 0.6] }
+l3 = { length_m = [0.20, 0.55] }
+[[variants]]
+id = "beech_v11"
+species = "beech"
+seed_tag = 11
+[variants.overrides]
+age_class = "young"
+height_m = [6.0, 10.0]
+dbh_m = [0.06, 0.12]
+crown_base_frac = [0.20, 0.30]
+crown_radius_m = [1.6, 2.4]
+flare = { amp = 0.25, lobe_amp = 0.08 }
+stubs = { per_m = 0.8, length_m = [0.04, 0.12], radius_m = [0.005, 0.012] }
+foliage = { spray_target = 9000 }
+l1 = { per_m = 2.8 }
+l3 = { length_m = [0.12, 0.35] }
+[[variants]]
+id = "spruce_v11"
+species = "spruce"
+seed_tag = 11
+[variants.overrides]
+age_class = "young"
+height_m = [4.0, 8.0]
+dbh_m = [0.06, 0.12]
+crown_base_frac = [0.0, 0.05]      # live crown to the ground (open-grown regeneration)
+crown_radius_m = [1.1, 1.6]
+whorl_spacing_m = [0.28, 0.45]
+min_whorl_z_m = 0.15
+flare = { amp = 0.15, lobe_amp = 0.08 }
+stubs = { per_m = 0.0, length_m = [0.05, 0.1], radius_m = [0.004, 0.006] }
+shoot_target = 9000
+leader_shoot_m = 1.2
+l2 = { length_ratio = [0.25, 0.45] }
+l3 = { length_m = [0.10, 0.30] }

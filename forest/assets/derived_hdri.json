@@ -1,0 +1,33 @@
+{
+  "kloofendal_48d_partly_cloudy_puresky": {
+    "derived": "forest/assets/downloads/derived/kloofendal_48d_partly_cloudy_puresky_nosun_4k.hdr",
+    "derived_sha256": "c87af42e333d3487735b953233ec76391709dcbd8b7d5f2f25ae9b0d82364bd1",
+    "fill_color_linear": [
+      7.650884761626206,
+      7.056216181632056,
+      6.898375804328751
+    ],
+    "method": "pixels within 3.0 deg of the sun centroid replaced by the mean of the (3.0, 4.5) deg annulus; removed energy -> sun lamp",
+    "script": "forest/blender/derive_hdri.py",
+    "sky_irradiance_upper_hemisphere_after": 1.4842362296927,
+    "sky_max_luminance_outside_sun": 37.58555,
+    "source": "forest/assets/downloads/poly_haven/kloofendal_48d_partly_cloudy_puresky/kloofendal_48d_partly_cloudy_puresky_4k.hdr",
+    "source_sha256": "3061c00a16ecae748e84fd6c44c04804f539c118bb66325db858bad87b11bf88",
+    "sun_azimuth_deg_ccw_from_east": -34.26047505651282,
+    "sun_color_linear": [
+      0.9903089736556683,
+      1.0,
+      0.9127781816230001
+    ],
+    "sun_direction_world": [
+      0.5544053290160328,
+      -0.37762951872785405,
+      0.7416405313519437
+    ],
+    "sun_elevation_deg": 47.871351804358866,
+    "sun_irradiance_strength": 4.452238102448129,
+    "sun_pixels": 5456,
+    "sun_radius_deg": 3.0,
+    "sun_threshold_luminance": 50.0
+  }
+}
