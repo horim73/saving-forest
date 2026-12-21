@@ -6,11 +6,15 @@ Every file here is an unchanged copy:
 
 | Here | In BinWalker | What it is |
 |---|---|---|
-| `aliengo/*.stl` | `deploy/mujoco/models/aliengo/assets/` | body and legs of the Unitree AlienGo |
+| `aliengo/*.stl` | `deploy/mujoco/models/aliengo/assets/` | body and legs of the Unitree AlienGo; made by Unitree Robotics (BSD-3-Clause), see below and [aliengo/LICENSE](aliengo/LICENSE) |
 | `z1/*.stl` | `deploy/mujoco/models/z1/assets/` | the Unitree Z1 arm and its gripper; own license from Unitree Robotics (BSD-3-Clause), see [z1/LICENSE](z1/LICENSE) |
 | `trash_box.stl` | `deploy/mujoco/models/trash_box.stl` | the bin |
 | `policy/exported/policy.onnx`, `policy/env.yaml` | `tested_policies/locomotion/rough/` | the trained walking policy and its settings |
 | `locomotion_policy_wrapper.py` | `deploy/locomotion_policy_wrapper.py` | turns the robot's state into the policy's input |
+
+## Where the AlienGo body comes from
+
+The five files in `aliengo/` were made by Unitree Robotics. They are byte for byte the files in `data/aliengo/meshes/` of [unitreerobotics/unitree_mujoco](https://github.com/unitreerobotics/unitree_mujoco/tree/f3300ff1bf0ab9efbea0162717353480d9b05d73/data/aliengo/meshes) at commit `f3300ff`, which Unitree published there under BSD-3-Clause. Later versions of that repository no longer contain the AlienGo. BinWalker and [gym-quadruped](https://github.com/iit-DLSLab/gym-quadruped) carry the same files.
 
 ## What I changed, outside this folder
 

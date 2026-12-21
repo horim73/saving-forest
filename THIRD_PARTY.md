@@ -7,11 +7,10 @@ The code in this repository is under the [MIT License](LICENSE). The docs, pictu
 | What | Where | Source | License |
 |---|---|---|---|
 | Robot model, bin, walking policy and its wrapper | [`robot/third_party/binwalker/`](robot/third_party/binwalker/) | [BinWalker](https://github.com/iit-DLSLab/trash-collection-isaaclab), commit `76c51c4`, © 2025 DLS Lab, Istituto Italiano di Tecnologia | [BSD-3-Clause](robot/third_party/binwalker/LICENSE) |
+| Unitree AlienGo body meshes | [`robot/third_party/binwalker/aliengo/`](robot/third_party/binwalker/aliengo/) | Unitree Robotics, [unitree_mujoco](https://github.com/unitreerobotics/unitree_mujoco/tree/f3300ff1bf0ab9efbea0162717353480d9b05d73/data/aliengo/meshes) commit `f3300ff`, through BinWalker | [BSD-3-Clause](robot/third_party/binwalker/aliengo/LICENSE) |
 | Unitree Z1 arm meshes | [`robot/third_party/binwalker/z1/`](robot/third_party/binwalker/z1/) | Unitree Robotics, through BinWalker | [BSD-3-Clause](robot/third_party/binwalker/z1/LICENSE) |
 | Robot description | [`robot/models/robot_with_bin.xml`](robot/models/robot_with_bin.xml) | based on BinWalker's model files, changed | BSD-3-Clause for the original parts |
 | Tuned gait | [`walking/models/tuned_gait.npz`](walking/models/tuned_gait.npz) | BinWalker's walking policy, trained further | BSD-3-Clause for the original weights |
-
-The five AlienGo meshes are also part of the lab's [gym-quadruped](https://github.com/iit-DLSLab/gym-quadruped) repository, which has no license file at its root. They are used here as part of BinWalker, under BinWalker's license.
 
 If you use the robot, please cite the BinWalker paper. The entry is in [`robot/third_party/binwalker/README.md`](robot/third_party/binwalker/README.md) and in [`CITATION.cff`](CITATION.cff).
 
