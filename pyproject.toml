@@ -40,6 +40,7 @@ exclude-dependencies = [
 [tool.pytest.ini_options]
 testpaths = ["tests"]
 pythonpath = ["."]
+markers = ["slow: a short mission, takes several minutes; leave it out with -m 'not slow'"]
 
 [tool.ruff]
 line-length = 140
@@ -47,4 +48,3 @@ extend-exclude = ["robot/third_party"]
 
 [tool.ruff.lint]
 select = ["E9", "F", "I"]
-ignore = ["F841"]

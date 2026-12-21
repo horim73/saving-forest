@@ -1,16 +1,11 @@
-"""One can from the decision to the station: the whole chain of cameras, map, routes, grasp plan and unloading, without physics.
+"""One can from the decision to the station without physics: cameras, map, routes, grasp plan and unloading work together.
 
-The expected calls and times come from the research code this repository was made from, run on the same layout.
+The robot is moved along its commands and the can sticks to the gripper, so this shows nothing about walking, grip or falling cans.
+tests/test_physics_mission.py does that. The expected calls and times come from the research code this repository was made from.
 """
-
-import json
-import shutil
 
 import mujoco
 import pytest
-
-import deciding.run as mission_run
-from robot.paths import GRAPH, ROOT
 
 EXPECTED = [
     ("options", None, 0.0),
@@ -28,22 +23,14 @@ EXPECTED = [
 ]
 
 
-def test_one_can_from_start_to_end(tmp_path, monkeypatch):
+@pytest.mark.slow
+def test_one_can_from_start_to_end(short_mission, monkeypatch):
     def no_physics(*args, **kw):
         raise AssertionError("a dry run must not simulate")
 
     for name in ("mj_step", "mj_step1", "mj_step2"):
         monkeypatch.setattr(mujoco, name, no_physics)
-    graph = tmp_path / "graph"
-    shutil.copytree(GRAPH, graph)
-    workflow = json.loads((graph / "workflow.json").read_text())
-    workflow["subgraphs"]["decide_sg"]["nodes"]["choose"]["inputs"]["policy"]["max_decisions"] = 3  # go home after the first can
-    (graph / "workflow.json").write_text(json.dumps(workflow))
-    monkeypatch.setattr(mission_run, "GRAPH", graph)
-
-    summary = mission_run.run_mission(ROOT / "deciding/layouts/seven_cans.json", tmp_path / "run", dry=True)
-
-    calls = [json.loads(line) for line in (tmp_path / "run/decisions.jsonl").read_text().splitlines()]
+    calls, summary = short_mission(dry=True)
     assert [(c["tool"].removeprefix("forest."), c["answer"].get("outcome")) for c in calls] == [e[:2] for e in EXPECTED]
     # every platform renders the depth images a little differently, so the times get some room
     assert [c["t"][1] for c in calls] == pytest.approx([e[2] for e in EXPECTED], abs=3.0)
