@@ -834,7 +834,7 @@ def main() -> int:
            "checks": results}
     VAL.mkdir(parents=True, exist_ok=True)
     (VAL / "physics_report.json").write_text(json.dumps(rep, indent=1, sort_keys=True, default=lambda o: o.tolist() if hasattr(o, "tolist") else str(o)) + "\n")
-    md = [f"# physics standalone physics validation (MuJoCo {mujoco.__version__}, {rep['runtime_s']} s)", "",
+    md = [f"# Check of the physics world (MuJoCo {mujoco.__version__}, {rep['runtime_s']} s)", "",
           "| layer | check | status | detail |", "|---|---|---|---|"]
     md += [f"| {r['layer']} | {r['name']} | {r['status']} | {r['detail'].replace('|', '/')} |" for r in results]
     (VAL / "physics_report.md").write_text("\n".join(md) + "\n")
