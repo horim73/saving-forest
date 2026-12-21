@@ -99,7 +99,6 @@ def static_checks():
     m = mujoco.MjModel.from_xml_path(str(OUT / XML_NAME))  # compiled from the files on disk (refined hfield next to it)
     d = mujoco.MjData(m)
     mujoco.mj_forward(m, d)
-    man = json.loads((OUT / "physics_manifest.json").read_text())
     _, info = build(PC)
     c = info["counts"]
     expected = 1 + c["tree_geoms"] + c["obstacle_geoms"] + c["cabin_geoms"] + 4 + sum(len(b["geoms"]) for b in info["litter_bodies"])
@@ -168,7 +167,7 @@ def static_checks():
           "compiled geom poses == accepted source records (placements.json, cabin parts, litter_manifest.json): max errors "
           + ", ".join(f"{k} {v:.1e}" for k, v in err.items()) + " (m; quaternion 1-|dot|; XML written with 5-8 decimals)", errors=err)
 
-    # ---- the refined MuJoCo heightfield is the identical frozen surface
+    # ---- the refined MuJoCo heightfield is the identical surface
     from physics.world_model import read_hfield, refine_hfield
 
     k = int(PC.get("terrain", {}).get("hfield_refinement", 1))
@@ -179,7 +178,7 @@ def static_checks():
     node_eq = bool(np.array_equal(used[::k, ::k], coarse))
     rng2 = np.random.default_rng(5)
     q = rng2.uniform(-49.9, 49.9, size=(20000, 2))
-    zs = ground_v = np.array([ground(x, y) for x, y in q])
+    zs = np.array([ground(x, y) for x, y in q])
     zr = float(H.max() - H.min())
     zmin = float(H.min())
     # evaluate the refined grid's own SW->NE interpolation at the same points
@@ -193,8 +192,8 @@ def static_checks():
                   z[i, j] + v * (z[i + 1, j] - z[i, j]) + u * (z[i + 1, j + 1] - z[i + 1, j]))
     surf_err = float(np.abs(zmin + zz * zr - zs).max())
     check("S", "terrain_refinement_exact", "PASS" if node_eq and surf_err < 1e-5 and np.array_equal(used, fine) else "FAIL",
-          f"MuJoCo heightfield x{k} ({m.hfield_nrow[hid]} x {m.hfield_ncol[hid]}, 0.2 / {k} m prisms): coarse nodes bit-identical to the frozen "
-          f"terrain terrain_hfield.bin {node_eq}; refined surface vs the frozen numpy SW->NE surface at 20,000 random points max |dz| "
+          f"MuJoCo heightfield x{k} ({m.hfield_nrow[hid]} x {m.hfield_ncol[hid]}, 0.2 / {k} m prisms): coarse nodes bit-identical to the "
+          f"terrain terrain_hfield.bin {node_eq}; refined surface vs the numpy SW->NE surface at 20,000 random points max |dz| "
           f"{surf_err * 1000:.4f} mm (float32 storage). Collision resolution only: the terrain geometry is unchanged",
           refinement=k, node_identical=node_eq, max_surface_err_m=surf_err)
 
@@ -247,7 +246,7 @@ def static_checks():
     # ---- floating / intersecting colliders
     cab = [mujoco.mj_name2id(m, mujoco.mjtObj.mjOBJ_GEOM, s["name"]) for s in info["cabin_shapes"] if s["type"] != "degenerate"]
     fromto = np.zeros(6)
-    floating, deep, pen = [], [], []
+    floating, deep = [], []
     for g in cab:
         lo = geom_aabb_min_z(m, d, g)
         if lo < PAD - 0.06:
@@ -308,7 +307,11 @@ def litter_collider_vs_visual():
     for zc, hh, rr in BOTTLE_COMPOUND:
         rc = np.where((zs >= zc - hh - 1e-9) & (zs <= zc + hh + 1e-9), np.maximum(rc, rr), rc)
     dev = rc - rv
-    lib = json.loads((VAL / "litter_litter_report.json").read_text())["library"]["variants"]
+    report = VAL / "litter_report.json"
+    if not report.exists():
+        print("  [NOT CHECKED] litter_collider_vs_visual: run forest/blender/build_litter.py in Blender first")
+        return
+    lib = json.loads(report.read_text())["library"]["variants"]
     crushed_r = max(max(abs(v) for v in rec["bounds_m"][0][:2] + rec["bounds_m"][1][:2]) for k, rec in lib.items() if "crushed" in k)
     can_r = max(max(abs(v) for v in rec["bounds_m"][0][:2] + rec["bounds_m"][1][:2]) for k, rec in lib.items() if "intact" in k)
     ok = dev.max() <= 0.003 and dev.min() >= -0.010 and abs(PC["litter"]["crushed_radius_m"] - crushed_r) <= 0.001
@@ -642,7 +645,6 @@ def obstacle_collisions():
     m0, d0, _ = model_with([])
     grp = np.array([0, 1, 0, 0, 0, 0], dtype=np.uint8)
     for kind, gn, c in targets:
-        tg0 = mujoco.mj_name2id(m0, mujoco.mjtObj.mjOBJ_GEOM, gn)
         cabin = kind.startswith(("cabin", "annex", "porch"))
         fixed = {"cabin_wall_W": [0.0], "cabin_wall_N": [-90.0], "annex_wall_N": [-90.0], "porch_post": [0.0]}
         cand = fixed.get(kind, list(np.arange(0.0, 360.0, 22.5) + rng.uniform(0, 22.5)))
@@ -721,7 +723,7 @@ def cabin_surfaces():
     ramp = CABIN_WEDGE
     tan8 = (ramp["z_hi"] - ramp["z_lo"]) / (ramp["x1"] - ramp["x0"])
     spots = [("main_floor", (0.3, -1.4), ZF), ("porch_deck", (1.0, -3.5), ZF), ("annex_floor", (5.2, -0.2), ZF),
-             ("step_1_tread", (0.6, -5.45), PAD + (ZF - PAD) / 3 * 2 if False else None), ("pad_ground", (8.0, 3.5), PAD)]
+             ("step_1_tread", (0.6, -5.45), None), ("pad_ground", (8.0, 3.5), PAD)]
     st = next(p for p in CABIN["parts"] if p["name"] == "CABIN_step_01")
     spots[3] = ("step_1_tread", (0.6, st["center"][1] - st["size"][1] / 2 + 0.17), st["center"][2] + st["size"][2] / 2)
     pr = [probe(f"S{k}", [x, y, z + 0.075 + 0.01], '<geom type="box" size="0.15 0.15 0.075" mass="5" friction="0.8 0.005 0.0001" priority="2" contype="2" conaffinity="3"/>')
@@ -788,7 +790,7 @@ def envelope_sweep():
             pitch = math.atan(tan8) if on_ramp else 0.0
             zb = max(surf(xs[0]), surf(x), surf(xs[1])) if not on_ramp else surf(x)
             d.qpos[adr: adr + 3] = [x, y, zb + 0.02 + hz / math.cos(pitch)]
-            d.qpos[adr + 3: adr + 7] = yaw_pitch_quat(180.0, -math.degrees(pitch)) if False else yaw_pitch_quat(0.0, math.degrees(pitch))
+            d.qpos[adr + 3: adr + 7] = yaw_pitch_quat(0.0, math.degrees(pitch))
             mujoco.mj_forward(m, d)
             for i in range(d.ncon):
                 con = d.contact[i]
@@ -829,7 +831,6 @@ def main() -> int:
     envelope_sweep()
     rep = {"step": "physics", "mujoco_version": mujoco.__version__, "physics_config": PC["physics"]["version"],
            "xml_sha256": hashlib.sha256((OUT / XML_NAME).read_bytes()).hexdigest(), "runtime_s": round(time.perf_counter() - t0, 1),
-           # exact status counts (physics erratum: the earlier summary used startswith("PASS"), counting PASS-NOTE as PASS)
            "summary": {s: sum(r["status"] == s for r in results) for s in ("PASS", "PASS-NOTE", "FAIL")} | {"checks": len(results)},
            "checks": results}
     VAL.mkdir(parents=True, exist_ok=True)
@@ -839,7 +840,7 @@ def main() -> int:
     md += [f"| {r['layer']} | {r['name']} | {r['status']} | {r['detail'].replace('|', '/')} |" for r in results]
     (VAL / "physics_report.md").write_text("\n".join(md) + "\n")
     print(f"physics validation: {rep['summary']} in {rep['runtime_s']} s")
-    return 0
+    return 1 if rep["summary"]["FAIL"] else 0
 
 
 if __name__ == "__main__":
