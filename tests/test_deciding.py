@@ -57,13 +57,32 @@ def test_very_steep_ground_only_with_an_empty_bin():
     assert choose(can(1, 2.0, 5.0), stored=1)["action"] == "home"
 
 
-def test_the_load_goes_home_before_a_long_walk():
-    assert choose(can(1, 31.0, 1.0), stored=1)["action"] == "home"
-    assert choose(can(1, 31.0, 1.0), stored=0)["action"] == "collect"
+def test_the_load_goes_home_before_a_walk_of_more_than_30_m():
+    for far in (can(1, 30.001, 1.0), can(1, 30.001, 1.0, kind="verify"), can(1, 30.001, 3.0), viewpoint("a", 30.001, 9.0)):
+        d = choose(far, stored=1)
+        assert (d["action"], d["why"]) == ("home", "too_far_with_a_load")
+        assert choose(far, stored=0)["action"] != "home"  # an empty robot goes there
+    for near in (can(1, 30.0, 1.0), viewpoint("a", 30.0, 9.0)):
+        assert choose(near, stored=1)["action"] != "home"
 
 
-def test_too_late_is_not_an_option():
-    assert choose(can(1, 2.0, 1.0, ok=False))["action"] == "home"
+def test_a_far_can_does_not_hide_a_near_one():
+    assert choose(can(1, 30.001, 1.0), can(2, 29.0, 3.0), stored=3)["can"] == 2
+
+
+def test_the_reason_says_what_was_left_behind():
+    def why(*options, stored=1):
+        d = choose(*options, stored=stored)
+        assert d["action"] == "home"
+        return d["why"]
+
+    assert why() == "nothing_left_to_do"
+    assert why(viewpoint("a", 40.0, 0.5)) == "nothing_left_to_do"  # far away, but nothing new to see there either
+    assert why(can(1, 2.0, 5.0)) == "too_steep_with_a_load"
+    assert why(can(1, 2.0, 5.0), can(2, 40.0, 1.0)) == "too_steep_with_a_load"
+    assert why(can(1, 40.0, 1.0), can(2, 2.0, 1.0, ok=False)) == "too_far_with_a_load"
+    assert why(can(1, 2.0, 1.0, ok=False)) == "not_enough_time"
+    assert why(can(1, 2.0, 1.0, ok=False), stored=0) == "not_enough_time"
 
 
 def test_the_mission_ends_at_home():

@@ -8,7 +8,10 @@ left and the load on board. In order of preference, among the options that fit t
   3  the nearest can on steeper ground  -> collect it. These come later in a trip, so that few cans are on board when a grasp is risky.
   4  the nearest unexplored viewpoint that would show new ground -> look around
   5  a can on very steep ground, only with an empty bin
-  6  nothing left                       -> go home and unload; if already at home, finish
+  6  nothing of that                    -> go home and unload; if already at home, finish
+
+With cans on board, places more than 30 m away are left for the next trip. That is a simple rule of thumb. It does not plan the trips
+as a whole, so it does not find the shortest way to collect everything. The reason of every decision goes into the log.
 
 A mapped can that has not been seen three times at the same spot is looked at twice before the robot walks up to it.
 """
@@ -52,9 +55,10 @@ def decide(r: dict, policy: dict) -> Output:
     if r["full"]:
         return home("bin_full")
 
-    possible = [o for o in r["options"] if o["ok"] and o["kind"] != "home"]
-    if loaded:  # what is on board goes home first if the next can is far away
-        possible = [o for o in possible if o["route_m"] <= policy["loaded_leg_max_m"]]
+    known = [o for o in r["options"] if o["kind"] != "home"]
+    in_time = [o for o in known if o["ok"]]
+    # What is on board goes home first if the next place is far away.
+    possible = [o for o in in_time if not loaded or o["route_m"] <= policy["loaded_leg_max_m"]]
     cans = [o for o in possible if o["kind"] in ("collect", "verify")]
 
     def nearness(o):
@@ -67,14 +71,24 @@ def decide(r: dict, policy: dict) -> Output:
             if some:
                 return _go("collect", high, f"nearest_{name}_{kind}", can=min(some, key=nearness)["can"], looks=looks)
 
-    unexplored = [o for o in possible if o["kind"] == "explore" and o["gain_m2"] >= policy["explore_min_gain_m2"]]
+    def worth_it(o):
+        return o["kind"] != "explore" or o["gain_m2"] >= policy["explore_min_gain_m2"]
+
+    unexplored = [o for o in possible if o["kind"] == "explore" and worth_it(o)]
     if unexplored:
         v = min(unexplored, key=lambda o: o["route_m"])
         return _go("explore", gentle, "nearest_viewpoint", viewpoint=v["viewpoint"], looks=0)
     if cans and not loaded:
         c = min(cans, key=lambda o: (o["slope_deg"], o["route_m"]))
         return _go("collect", steep, "last_resort", can=c["can"], looks=1 if c["kind"] == "collect" else policy["verify_looks"])
-    return home("bring_the_load_home" if loaded and cans else "nothing_left_to_do")
+    # Nothing can be done now. Say why, so that the log does not call the forest clean while something is left.
+    if cans:
+        return home("too_steep_with_a_load")
+    if any(worth_it(o) for o in in_time):
+        return home("too_far_with_a_load")
+    if any(worth_it(o) for o in known):
+        return home("not_enough_time")
+    return home("nothing_left_to_do")
 
 
 def run(ctx, policy: dict) -> Output:
