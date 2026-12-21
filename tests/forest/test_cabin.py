@@ -96,7 +96,7 @@ def test_cabin_assets_pinned_and_licensed():
     lic = (ASSETS / "LICENSES.md").read_text()
     chk = json.loads((ASSETS / "asset_checksums.json").read_text())
     for a in src:
-        assert f"| {a['slug']} |" in lic, a["slug"]
+        assert f"| [{a['slug']}](" in lic, a["slug"]
         assert f"poly_haven/{a['slug']}" in chk, a["slug"]
 
 

@@ -73,8 +73,11 @@ def test_asset_sources_all_have_required_fields():
         assert a["source"] in ("poly_haven", "ambientcg"), f"Unknown source {a['source']!r}"
 
 
-def test_licenses_md_exists():
-    assert (ASSETS / "LICENSES.md").exists(), "forest/assets/LICENSES.md is missing"
+def test_every_downloaded_asset_is_credited():
+    sources = tomllib.loads((ASSETS / "asset_sources.toml").read_text())
+    rows = {line.split("](")[0].removeprefix("| ["): line for line in (ASSETS / "LICENSES.md").read_text().splitlines() if "](" in line}
+    for a in sources["assets"]:  # everyone whose work is downloaded is named
+        assert a["slug"] in rows and (a["source"] != "poly_haven" or f"| {a['author']} |" in rows[a["slug"]]), a["slug"]
 
 
 # ---------------------------------------------------------------------------

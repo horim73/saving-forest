@@ -24,7 +24,7 @@ maps        = ["diff", "nor_gl", "arm", "rough", "disp"]  # disp = visual bump o
 group  = "ground"
 use         = "ground base"
 license     = "CC0"
-author      = "Rob Tuytel"
+author      = "eye-candy.xyz"
 
 [[assets]]
 source      = "poly_haven"
@@ -48,7 +48,7 @@ maps        = ["diff", "nor_gl", "arm", "rough", "disp"]  # disp = visual bump o
 group  = "ground"
 use         = "leaf-litter layer 2"
 license     = "CC0"
-author      = "Rob Tuytel"
+author      = "Dario Barresi (processing), Dimitrios Savva (photography)"
 
 [[assets]]
 source      = "poly_haven"
@@ -72,7 +72,7 @@ maps        = ["diff", "nor_gl", "arm", "rough", "disp"]  # disp = visual bump o
 group  = "ground"
 use         = "moss/moisture zone"
 license     = "CC0"
-author      = "Joost Vanhoutte"
+author      = "Rob Tuytel"
 
 [[assets]]
 source      = "poly_haven"
@@ -84,7 +84,7 @@ maps        = ["diff", "nor_gl", "arm", "rough", "disp"]  # disp = visual bump o
 group  = "ground"
 use         = "trail core gravel"
 license     = "CC0"
-author      = "Rob Tuytel"
+author      = "Jenelle van Heerden (processing), Matterfield (photography)"
 
 [[assets]]
 source      = "poly_haven"
@@ -96,7 +96,7 @@ maps        = ["diff", "nor_gl", "arm", "rough", "disp"]  # disp = visual bump o
 group  = "ground"
 use         = "gravel/leaf blend"
 license     = "CC0"
-author      = "Rob Tuytel"
+author      = "Dimitrios Savva"
 
 [[assets]]
 source      = "poly_haven"
@@ -108,7 +108,7 @@ maps        = ["diff", "nor_gl", "arm", "rough", "disp"]  # disp = visual bump o
 group  = "ground"
 use         = "trail tread fallback"
 license     = "CC0"
-author      = "Rob Tuytel"
+author      = "eye-candy.xyz"
 
 [[assets]]
 source      = "poly_haven"
@@ -120,7 +120,7 @@ maps        = ["diff", "nor_gl", "arm", "rough", "disp"]  # disp = visual bump o
 group  = "ground"
 use         = "diorama soil-cut skirt"
 license     = "CC0"
-author      = "Rob Tuytel"
+author      = "Amal Kumar"
 
 [[assets]]
 source      = "poly_haven"
@@ -130,7 +130,7 @@ resolution  = "4k"
 group  = "ground"
 use         = "sunny late-morning sky"
 license     = "CC0"
-author      = "Greg Zaal"
+author      = "Greg Zaal (original), Jarod Guest (sky edits)"
 
 [[assets]]
 source      = "poly_haven"
@@ -663,5 +663,5 @@ resolution  = "2k"
 group  = "cabin"
 use         = "yard: chopping stump hatchet"
 license     = "CC0"
-author      = "James Ray Cock, Ulan Cabanilla"
+author      = "James Ray Cock (texturing), Ulan Cabanilla (modeling)"
 url         = "https://polyhaven.com/a/hatchet"
