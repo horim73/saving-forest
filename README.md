@@ -1,8 +1,10 @@
 # Saving Forest
 
-I'm a college student studying math, and I like forests. They absorb carbon dioxide, help protect our water and soil, and provide a home for countless living things. And on top of all that, they're beautiful.
+I’m a college student studying math, and I’ve always been curious about what robots are capable of and how we can use them to make the world a little better.
 
-One day, I watched a news story about how much trash people leave behind in forests. It got me wondering, what if I made a robot that could help clean them up?
+One day, I came across a news story about how much trash people leave behind in forests. It was sad to see, especially considering how much forests give us. They absorb carbon dioxide, help protect our water and soil, and provide a home for countless living things. And on top of all that, they’re beautiful.
+
+So I thought, what if I built a robot that could help clean them up?
 
 This was my first simulation-based robotics project, and I wanted to use it as an opportunity to learn how different parts of robotics work together, from walking and perception to manipulation and decision-making.
 
