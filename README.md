@@ -1,6 +1,8 @@
 # Saving Forest
 
-I'm a college student studying math. Forests give us so much, and I think they're beautiful. After watching a news story about how much trash people leave behind in forests, I started wondering, what if I made a robot that could help clean them up?
+I'm a college student studying math, and I love forests. They absorb carbon dioxide, help protect our water and soil, and provide a home for countless living things. And on top of all that, they're beautiful.
+
+One day, I watched a news story about how much trash people leave behind in forests. It got me wondering, what if I made a robot that could help clean them up?
 
 This was my first simulation-based robotics project, and I wanted to use it as an opportunity to learn how different parts of robotics work together, from walking and perception to manipulation and decision-making.
 
@@ -18,17 +20,18 @@ This was my first simulation-based robotics project, and I wanted to use it as a
 
 ## Quick start
 
-You need [uv](https://docs.astral.sh/uv/) on macOS or Linux. A GPU isn’t needed.
+You need Git and [uv](https://docs.astral.sh/uv/) on macOS or Linux. [First-time setup](docs/running.md#first-time-setup) includes installation commands. `uv` installs Python 3.11 and the project dependencies. The mission needs working OpenGL for its depth cameras, but no dedicated GPU or Blender installation.
 
 ```bash
 git clone https://github.com/horim73/saving-forest.git
 cd saving-forest
-uv sync --locked                         # install the Python packages
-uv run python scripts/build_physics.py   # compute the forest, about a minute
-uv run python scripts/run_mission.py     # run the whole mission with physics
+uv sync --locked
+uv run python scripts/build_physics.py
+SF_RUN="runs/inspection_$(date +%Y%m%d_%H%M%S)"
+uv run python scripts/run_mission.py --out "$SF_RUN"
 ```
 
-The recorded rerun took about 12 minutes on an Apple M5 laptop. [Running it](docs/running.md) explains shorter runs, the output files, the tests and how to play a run back.
+The physics build takes about a minute. The recorded full mission took about 12 minutes on an Apple M5 laptop, covering about eighteen minutes in simulation. Keep this terminal open: `SF_RUN` holds the output folder for [replaying and inspecting your run](#9-see-it-yourself).
 
 ## The mission
 
@@ -40,9 +43,13 @@ Our robot leaves the cabin, looks around for cans, picks them up one by one and 
 
 ## The pieces, in one picture
 
-Let’s say our robot sees a can right next to a tree. Where should it stand so it can reach the can without walking into the tree? And once it picks it up, should it look for another one or head back to the cabin?
+Picking up a can sounds simple. But once I started thinking about everything our robot would have to do on its own, there were a surprising number of problems to solve. Getting the parts to work together was a challenge of its own.
 
-Those are the kinds of questions I had to answer to get the whole thing working. Here’s how the seven pieces fit together.
+Take just one example: a can lying next to a tree. The robot first has to recognize it and estimate how far away it is. Then it needs a place to stand where the arm can reach without hitting the tree, even if the ground is uneven. After the pickup, it still has to move the can into the bin on its back without dropping it.
+
+And once the can is in the bin, should it look for another one or head back to the cabin?
+
+That one pickup depends on perception, walking, manipulation and decisions working together. These are the seven parts of the project and how they pass work to each other.
 
 ![The seven parts of the project and how they hand work to each other](docs/images/pieces.jpg)
 
@@ -50,19 +57,27 @@ Those are the kinds of questions I had to answer to get the whole thing working.
 
 ## 1. Building the forest
 
-At first, I thought the more realistic I made the forest look, the better our robot would do in a real one. Then I started thinking about what would happen if the ground were a little more slippery, a can were heavier or the camera were slightly off. I’d want to vary those things and test them before making any claims about a real robot. (Randomizing how the forest looks is something I still want to study, too.)
+At first, I hoped to eventually take what I built into a real forest. I thought that if the simulated forest looked realistic enough, with detailed trees and high-resolution textures, the robot's visual experience would be closer to reality and it would transfer more easily.
 
-I still wanted a good looking forest, though. I love forests, so why not? I also wanted to learn how to go from making individual trees to building a whole place our robot could walk through.
+As I learned more about sim-to-real transfer, I realized that this was too simple. A forest can look convincing to me while leaving out things that matter to the robot. A depth camera might return noisy distances, or a small calibration error might put a can a few millimeters away from where the robot thinks it is. For a system that uses color images, lighting, shadows and visual appearance matter too. Visual realism can be useful, but its value depends on what the perception system actually sees and uses.
+
+Then there is what happens when the robot touches something. A small change in a slope or the ground's friction can change how a foot lands. A heavier can, a more slippery surface or a different contact response can change whether a grasp holds. Physical motors also have delays, friction and limits that may differ from the actuator model. Better textures alone cannot account for those differences.
+
+One approach I became interested in is [domain randomization](https://openai.com/index/generalizing-from-simulation/): varying conditions during training so a controller does not depend on one exact simulated world. That could mean changing terrain, friction, object mass, camera noise or lighting, depending on the task. I would also want to test across different environments. Those are directions for further work here, not techniques I implemented and validated as a sim-to-real pipeline.
+
+For this project, the distinction between the two forests matters. Blender builds the detailed forest shown in the pictures. Our robot actually sees depth images rendered by MuJoCo from the physics scene; it does not see Blender's textures, lighting or decorative vegetation.
 
 ![The plan of the forest seen from above: trails, cabin and the eight litter zones](docs/images/world_plan.jpg)
 
-Python lays out the hills, trails, cabin, trees, rocks, logs and cans. Blender uses that plan to build the forest you see. MuJoCo, the physics simulator, uses the same plan to put solid ground under the robot’s feet and obstacles in its way.
+Python lays out the hills, trails, cabin, trees, rocks, logs and cans. Blender and MuJoCo use that shared layout, so the visible forest and its solid ground and obstacles line up.
+
+I eventually kept the project in simulation, but I still wanted the robot's actions to have physical consequences: a foot could slip on a slope, a can could fall from the gripper, and carrying several cans would add a load. And honestly, I still wanted to make a beautiful forest because I thought it would be cool to build one.
 
 ![The finished forest from above, with the cabin in the middle](docs/images/forest_aerial.jpg)
 
 ## 2. Making it physical
 
-I wanted to understand what happened when the robot actually touched things. What if our robot barely caught the edge of a can? Would it still be able to lift it? Would the can slip out halfway to the bin?
+Grasping gave me a concrete way to think about those physical consequences. If our robot barely caught the edge of a can, could it lift it and hold on all the way to the bin?
 
 ![The same spot in Blender on the left and in MuJoCo on the right](docs/images/looks_vs_physics.jpg)
 
@@ -194,12 +209,31 @@ Both runs use the same forest with the cans in the same places. The rerun shows 
 
 ## 9. See it yourself
 
-Run the mission with the commands under [Quick start](#quick-start). It writes a folder with every decision and the reason for it (`decisions.jsonl`), a summary and the recorded motion. Replace `your-run-folder` below with the folder printed at the end of the run, then play it back:
+Start with [Quick start](#quick-start) to install the dependencies, build the physics environment and run the full mission. It runs without an interactive window and saves the result. In the same terminal, check where your files went:
 
 ```bash
-uv run python scripts/replay_mission.py runs/your-run-folder     # Linux
-uv run mjpython scripts/replay_mission.py runs/your-run-folder   # macOS
+printf '%s\n' "$SF_RUN"
+ls "$SF_RUN"
+uv run python -m json.tool "$SF_RUN/summary.json"
 ```
+
+The summary lists the delivered cans, number of trips, simulated time and reason the mission ended. `decisions.jsonl` records the decisions and their reasons; `ledger.json` records task outcomes. The script also prints the output path after `Records:` when it finishes.
+
+Open the recorded motion on **macOS**:
+
+```bash
+uv run mjpython scripts/replay_mission.py "$SF_RUN"
+```
+
+On **Linux with a graphical desktop**:
+
+```bash
+uv run python scripts/replay_mission.py "$SF_RUN"
+```
+
+Drag in the viewer to rotate the camera and scroll to zoom. To start at 600 seconds and play four times faster, close the viewer and rerun the command with `--start 600 --speed 4`. [Running it](docs/running.md#play-it-back) has complete examples and explains how to reopen a run from a new terminal.
+
+This viewer shows the MuJoCo physics scene. The cinematic forest in the pictures and film uses the detailed Blender environment and a separate browser viewer that is not included here. The replay lets you inspect the recorded motion; it does not run the mission again.
 
 Keep an eye on the last trip. Even with room for one more can, our robot takes another look around, finds nothing new and heads home.
 

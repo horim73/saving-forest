@@ -1,23 +1,61 @@
 # Running it
 
-You need [uv](https://docs.astral.sh/uv/), which also installs the right Python (3.11). The mission runs on a laptop processor without a GPU. MuJoCo renders the robot’s camera images, so it still needs working OpenGL. On a Linux machine without a screen, set `MUJOCO_GL=egl` or `MUJOCO_GL=osmesa`.
+## First-time setup
+
+Use a terminal on macOS or Linux. You need Git, `curl` and [uv](https://docs.astral.sh/uv/getting-started/installation/). `uv` installs Python 3.11 and the Python dependencies for this project. Blender is optional; the mission does not need it.
+
+On **macOS**, check whether Git is available:
 
 ```bash
+git --version
+```
+
+If it is missing, install Apple's Command Line Tools, which include Git, and finish the installer before continuing:
+
+```bash
+xcode-select --install
+```
+
+On **Ubuntu or Debian Linux**, install Git and `curl` if needed. On other distributions, use their package manager:
+
+```bash
+sudo apt-get update
+sudo apt-get install git curl
+```
+
+Install `uv` on either platform if you do not already have it:
+
+```bash
+curl -LsSf https://astral.sh/uv/install.sh | sh
+```
+
+Open a new terminal after installation so `uv` is on your path. Then clone the repository and build the physics environment:
+
+```bash
+git clone https://github.com/horim73/saving-forest.git
+cd saving-forest
 uv sync --locked
 uv run python scripts/build_physics.py
 ```
 
-`uv sync` installs the exact versions from `uv.lock`, including the Graph-as-Policy runner at a fixed commit. `build_physics.py` computes the layout, the trees and every solid object, and writes the MuJoCo forest to `physics/exports/world/`. The build takes one to two minutes. Repeated builds on the same platform were reported to produce identical files; on a different processor, the last digits can differ.
+Cloning requires authorized GitHub access while the repository is private. If you already have a checkout, open a terminal in that folder and start at `uv sync --locked`.
+
+The locked install uses the versions in `uv.lock`, including the Graph-as-Policy runner at a fixed commit. `build_physics.py` generates the layout and solid objects and writes the MuJoCo forest to `physics/exports/world/`. The build takes one to two minutes. Repeated builds on the same platform were reported to produce identical files; another processor can differ in the last digits.
+
+MuJoCo needs working OpenGL to render the robot's depth cameras, even when no window is open. A dedicated GPU is not required. For an interactive replay on Linux, use a graphical desktop with working OpenGL drivers. On a headless Linux machine, the mission can use `MUJOCO_GL=egl` with a compatible driver or `MUJOCO_GL=osmesa` with OSMesa installed. Neither creates an interactive desktop; copy the completed run folder to a machine with a display to use the viewer.
 
 ## Run a mission
 
 ```bash
-uv run python scripts/run_mission.py
+SF_RUN="runs/inspection_$(date +%Y%m%d_%H%M%S)"
+uv run python scripts/run_mission.py --out "$SF_RUN"
 ```
 
 This is the mission in the pictures: seven cans, full physics, both walking networks and the simulated cameras. It covers about 18 minutes of simulated time and took 12 minutes on an Apple M5 laptop and 50 minutes on a cluster node with x86 processors.
 
-Every run writes a new folder in `runs/`:
+The command runs without an interactive window and writes to the new folder stored in `SF_RUN`. Keep the same terminal open for the replay commands. The output path is also printed after `Records:` at the end. Without `--out`, the script chooses a timestamped folder in `runs/`. Use a new folder for each run; an existing output directory is rejected.
+
+The output files are:
 
 | File | What is in it |
 |---|---|
@@ -30,20 +68,72 @@ Every run writes a new folder in `runs/`:
 
 The time limits in `deciding/config/mission.json` include real elapsed time: 99 minutes for the whole mission, 60 for one walk, about 20 for one grasp and 15 for one unloading. These limits stop a stalled run, but on a slow computer they can also end a mission that is still making progress.
 
-## Play it back
+## Inspect the results
+
+In the same terminal where you ran the mission:
 
 ```bash
-uv run python scripts/replay_mission.py runs/your-run-folder        # Linux
-uv run mjpython scripts/replay_mission.py runs/your-run-folder      # macOS
+printf '%s\n' "$SF_RUN"
+ls "$SF_RUN"
+uv run python -m json.tool "$SF_RUN/summary.json"
+head -n 5 "$SF_RUN/decisions.jsonl"
 ```
 
-Replace `your-run-folder` with the output folder printed by the mission command. Dry runs do not write `motion.npz` and cannot be replayed this way.
+In `summary.json`, `delivered` lists the cans that reached the box, `cans` gives the total, `trips` counts the trips and `time_s` is simulated time. `wall_s` is elapsed real time, and `end` explains why the mission finished. Check those together: a completed process does not necessarily mean every can was delivered. The mission command returns exit code 1 if fewer than all cans were delivered.
 
-This opens MuJoCo’s viewer and plays the recorded motion. `--start 600` starts at 600 seconds of simulated time, and `--speed 4` plays at four times the normal speed. With `--picture 170 can.png`, it saves an image at 170 seconds instead of opening a window.
+Read `decisions.jsonl` for the decision sequence and `ledger.json` for individual task outcomes, including refused pickups and measured errors. Compare the results with [the recorded runs](#the-same-mission-again), allowing for differences in timing or an extra pickup attempt.
+
+## Play it back
+
+On **macOS**, use the `mjpython` launcher installed with MuJoCo:
+
+```bash
+uv run mjpython scripts/replay_mission.py "$SF_RUN"
+```
+
+On **Linux with a graphical desktop**:
+
+```bash
+uv run python scripts/replay_mission.py "$SF_RUN"
+```
+
+Drag to rotate the camera and scroll to zoom. The camera follows the robot. The viewer plays recorded positions; it does not simulate a new mission. Dry runs do not write `motion.npz` and cannot be replayed this way.
+
+To jump to 600 seconds of simulated time and play at four times normal speed, close the viewer and use the command for your platform:
+
+```bash
+# macOS
+uv run mjpython scripts/replay_mission.py "$SF_RUN" --start 600 --speed 4
+```
+
+```bash
+# Linux
+uv run python scripts/replay_mission.py "$SF_RUN" --start 600 --speed 4
+```
+
+Choose a starting time within your recording and a positive playback speed. Leave out the options to replay from the beginning at normal speed. To save an image at 170 seconds instead of opening the viewer, use this on either platform:
+
+```bash
+uv run python scripts/replay_mission.py "$SF_RUN" --picture 170 can.png
+```
+
+`SF_RUN` is a shell variable, so a new terminal will not remember it. From the repository root, list the saved runs and set it to the folder you want to inspect:
+
+```bash
+ls -dt runs/*/
+printf 'Paste the run folder path: '
+read -r SF_RUN
+```
+
+Paste the folder path printed by the mission, without surrounding quotes. Then use the replay command for your platform. A copied run needs both `motion.npz` and `layout.json`; keep the whole output folder together.
 
 ![Three moments of a replay: holding the first can, back at the cabin, emptying the bin for the second time](images/replay.jpg)
 
 *Seconds 130, 555 and 1127 of the run from this repository.*
+
+### Physics replay and the cinematic forest
+
+MuJoCo's viewer shows the robot, cans and collision geometry used by the simulation. It does not show the detailed Blender trees, textures or decorative plants seen in the cinematic forest. Those pictures and the film used recorded motion in a separate browser viewer, which is not included in this repository. You can [build the Blender forest](forest.md#how-the-picture-is-made), but that alone does not reproduce the cinematic replay.
 
 ## Run the decisions without physics
 
