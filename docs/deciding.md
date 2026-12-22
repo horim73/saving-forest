@@ -34,7 +34,7 @@ Only options that fit the remaining time are considered. Within each slope band,
 
 These are rules of thumb. They pick one next step at a time and never plan all the trips together. Finding the shortest set of trips with limited carrying capacity leads to the capacitated vehicle routing problem. The code here uses the rules above rather than solving that problem.
 
-If the robot goes home with work still on its list, the log says why: `bin_full`, `too_far_with_a_load`, `too_steep_with_a_load` or `not_enough_time`. `nothing_left_to_do` means that the list was empty.
+If the robot goes home with work still on its list, the rule that sends it home is `bin_full`, `too_far_with_a_load`, `too_steep_with_a_load` or `not_enough_time`. `nothing_left_to_do` means that the list was empty.
 
 ## Who is in charge
 
@@ -42,7 +42,7 @@ The graph chooses tasks; the walking, grasping and unloading tools control the m
 
 ## Why a graph
 
-Each decision is logged with the rule behind it. If the robot heads home with three cans, `decisions.jsonl` shows why it returned without filling the bin. You can check the rule directly instead of guessing from the route it took.
+`decisions.jsonl` records the sequence of tool calls the graph made, with their arguments and outcomes. The call before each choice returns what the graph saw: the cans on board, whether the bin was full, whether the robot was at the cabin and the time left. Read these records alongside the rules above to follow what the robot did. The graph’s own trace keeps the name of the rule behind each choice: in the run’s `graph/node_data/decide_sg.choose/iters/` folder, each `output.json` has it under `why`, for example `bin_full` when the robot went home with four cans. If the robot heads home with three cans, you can check which rule sent it home instead of guessing from the route it took.
 
 ## Learning the decisions
 

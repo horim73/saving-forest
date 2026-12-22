@@ -60,11 +60,11 @@ The output files are:
 | File | What is in it |
 |---|---|
 | `summary.json` | cans delivered, trips, time, how the mission ended, software versions |
-| `decisions.jsonl` | every call of the decision graph: what it could see, what it chose and why |
+| `decisions.jsonl` | every tool call of the decision graph, in order, with its arguments and outcome |
 | `ledger.json` | each task’s outcome, with measured errors and slips |
 | `motion.npz` (physics runs only) | position of every joint and every can, 25 times per second |
 | `layout.json` | where the cans lay |
-| `graph/` | the trace that Graph-as-Policy writes itself |
+| `graph/` | the trace that Graph-as-Policy writes itself, including the rule behind each choice |
 
 The time limits in `deciding/config/mission.json` include real elapsed time: 99 minutes for the whole mission, 60 for one walk, about 20 for one grasp and 15 for one unloading. These limits stop a stalled run, but on a slow computer they can also end a mission that is still making progress.
 
@@ -95,7 +95,7 @@ The window opens close to the robot and follows it. The corner shows the simulat
 | `=` and `-` | faster and slower: 0.25, 0.5, 1, 2, 4, 8 or 16 times real time, or as fast as the computer can |
 | Tab, Shift+Tab | MuJoCo's side panels |
 
-The mission starts at real time (`--speed 1`). `--speed 4` starts four times faster, and `--speed 0` starts as fast as the computer can. When the computer can't keep the chosen pace, the mission runs as fast as it can, and the corner shows the pace it reaches, for example `1x real time, now 0.5x`.
+The mission starts with real time as its target pace (`--speed 1`); how closely it keeps that pace depends on the computer. `--speed 4` starts four times faster, and `--speed 0` starts as fast as the computer can. When the computer can't keep the chosen pace, the mission runs as fast as it can, and the corner shows the pace it reaches, for example `1x real time, now 0.5x`.
 
 The window shows a copy of the simulation. Dragging a body or changing a setting in MuJoCo's side panels changes only what you see, not the mission. The physics, walking networks, decisions, safety checks and records are the same with and without the window. A short mission run both ways on the same Mac recorded identical motion, decisions and task outcomes.
 

@@ -8,13 +8,14 @@ This was my first simulation-based robotics project, and I wanted to use it as a
 
 ![The Saving Forest poster: the robot with its arm and bin in the simulated forest, near the cabin](docs/images/poster.jpg)
 
-| In short | |
-|---|---|
-| **What the robot does** | It walks through a simulated forest, finds cans with its depth cameras, picks them up with its arm, carries up to four at a time and empties its bin at a cabin. In the mission shown here it brought home seven of seven cans in two trips. |
-| **Built for this project** | The forest and its physics, finding the cans, the map and the routes, picking up, storing and unloading, the decision rules and the safety checks. |
-| **Adapted from others** | The robot model and its walking controller come from [BinWalker](https://github.com/iit-DLSLab/trash-collection-isaaclab) (IIT). A second walking controller is included for faster travel; [Walking](docs/walking.md) explains what the records say about its training and what remains unverified. [Graph-as-Policy](https://github.com/graph-robots/graph-as-policy) (UC Berkeley) runs the decision graph. |
-| **What it shows, and what it doesn't** | A complete mission in [MuJoCo](https://mujoco.org/) without a restart or human intervention, followed by a rerun from this repository. These two runs do not give a success rate. Everything happened in simulation, which supplies the robot’s position and other information. More under [Limitations](#11-limitations). |
-| **How it was made** | I stayed involved throughout the project, with substantial help from AI assistants in writing code and running experiments. More in [How AI was used](docs/ai_assistance.md). |
+<table>
+<tr><th colspan="2">In short</th></tr>
+<tr><td><strong>What the robot does</strong></td><td>It walks through a simulated forest, finds cans with its depth cameras, picks them up with its arm, carries up to four at a time and empties its bin at a cabin. In the mission shown here it brought home seven of seven cans in two trips.</td></tr>
+<tr><td><strong>Built for this project</strong></td><td>The forest and its physics, finding the cans, the map and the routes, picking up, storing and unloading, the decision rules and the safety checks.</td></tr>
+<tr><td><strong>Adapted from others</strong></td><td>The robot model and its walking controller come from <a href="https://github.com/iit-DLSLab/trash-collection-isaaclab">BinWalker</a> (IIT). A second walking controller is included for faster travel; <a href="docs/walking.md">Walking</a> explains what the records say about its training and what remains unverified. <a href="https://github.com/graph-robots/graph-as-policy">Graph-as-Policy</a> (UC Berkeley) runs the decision graph.</td></tr>
+<tr><td><strong>What it shows, and what it doesn't</strong></td><td>A complete mission in <a href="https://mujoco.org/">MuJoCo</a> without a restart or human intervention, followed by a rerun from this repository. These two runs do not give a success rate. Everything happened in simulation, which supplies the robot’s position and other information. More under <a href="#11-limitations">Limitations</a>.</td></tr>
+<tr><td><strong>How it was made</strong></td><td>I stayed involved throughout the project, with substantial help from AI assistants in writing code and running experiments. More in <a href="docs/ai_assistance.md">How AI was used</a>.</td></tr>
+</table>
 
 [Run it](#quick-start) · [How the systems fit together](#the-pieces-in-one-picture) · [Results](#8-how-it-ended) · [Limitations](#11-limitations) · [Technical documentation](docs/README.md)
 
@@ -101,7 +102,7 @@ At first, I wanted to use a humanoid. Then I pictured trying to get it to walk u
 
 I used the robot model and trained walking controller from [BinWalker](https://github.com/iit-DLSLab/trash-collection-isaaclab), a project by the Dynamic Legged Systems lab at the Italian Institute of Technology. The Unitree AlienGo carries a six-joint Unitree Z1 arm, a gripper and a bin. For this project the bin got a hinge and a motor, so it can tip and empty itself. Two simulated depth cameras sit at the front.
 
-The bin rides on its back, since walking all the way back to the cabin every time you picked up one can sounded horrible for our robot.
+The bin rides on our robot’s back because I thought it would be pretty inconvenient for it to walk all the way back to the cabin every time it picked up a single can.
 
 ![The robot from three sides](docs/images/robot_views.jpg)
 
@@ -217,7 +218,7 @@ ls "$SF_RUN"
 uv run python -m json.tool "$SF_RUN/summary.json"
 ```
 
-The summary lists the delivered cans, number of trips, simulated time and reason the mission ended. `decisions.jsonl` records the decisions and their reasons; `ledger.json` records task outcomes. The script also prints the output path after `Records:` when it finishes.
+The summary lists the delivered cans, number of trips, simulated time and reason the mission ended. `decisions.jsonl` records the graph’s tool calls in order, with their arguments and outcomes; `ledger.json` records task outcomes. The script also prints the output path after `Records:` when it finishes.
 
 To watch the robot while the physics runs, add `--live`. On **macOS**:
 
@@ -226,7 +227,7 @@ SF_RUN="runs/live_$(date +%Y%m%d_%H%M%S)"
 uv run mjpython scripts/run_mission.py --live --out "$SF_RUN"
 ```
 
-On **Linux with a graphical desktop**, use `uv run python` instead of `uv run mjpython`. MuJoCo's window follows the robot and shows the simulated time, the current task, and how many cans have been collected and delivered. It starts at real time. While the window is open, the robot's camera renders more slowly, so the mission falls behind real time in places; the window then shows the pace it reaches. Press `=` to speed up and `-` to slow down; Enter switches between the follow camera and a free camera. Drag to rotate and scroll to zoom. Closing the window doesn't stop the mission. It continues without the window and saves the same records as a run without `--live`. [Running it](docs/running.md#watch-it-live) has the details.
+On **Linux with a graphical desktop**, use `uv run python` instead of `uv run mjpython`. MuJoCo's window follows the robot and shows the simulated time, the current task, and how many cans have been collected and delivered. Real time is its target pace; how closely it keeps that pace depends on the computer. Closing the window doesn't stop the mission, and the records are the same as without `--live`. [Running it](docs/running.md#watch-it-live) explains the controls and the speed.
 
 Open the recorded motion on **macOS**:
 
