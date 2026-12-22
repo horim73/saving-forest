@@ -30,11 +30,11 @@ GaP is the framework. It defines what a graph looks like, checks it and runs it.
 5. Try a can on very steep ground, only with an empty bin.
 6. Nothing left: go home, unload, finish.
 
-Only options that fit the remaining time are considered. Within each slope band, confirmed cans are preferred over cans that need another look. With cans on board, routes longer than 30 m wait for the next trip; this also applies to exploration viewpoints.
+Only options that fit the remaining time are considered. Within each slope band, confirmed cans are preferred over cans that need another look. With cans on board, routes longer than about 30 m wait for the next trip (route lengths are rounded to 0.1 m before the comparison); this also applies to exploration viewpoints.
 
 These are rules of thumb. They pick one next step at a time and never plan all the trips together. Finding the shortest set of trips with limited carrying capacity leads to the capacitated vehicle routing problem. The code here uses the rules above rather than solving that problem.
 
-If the robot goes home with work still on its list, the rule that sends it home is `bin_full`, `too_far_with_a_load`, `too_steep_with_a_load` or `not_enough_time`. `nothing_left_to_do` means that the list was empty.
+If the robot goes home with work still on its list, the rule that sends it home is `bin_full`, `too_far_with_a_load`, `too_steep_with_a_load` or `not_enough_time`. `nothing_left_to_do` means that no can was left on the list and no remaining viewpoint would show enough new ground (at least 1 m²) to be worth a visit.
 
 ## Who is in charge
 

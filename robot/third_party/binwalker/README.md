@@ -20,7 +20,7 @@ The five files in `aliengo/` were made by Unitree Robotics. They are byte for by
 
 - [`robot/models/robot_with_bin.xml`](../../models/robot_with_bin.xml) combines BinWalker's `aliengo_z1.xml`, `aliengo.xml` and `z1.xml` in one file. New in it: a hinge and a motor that tip the bin, and walls that a can can touch.
 - [`robot/binwalker_policy.py`](../../binwalker_policy.py) loads the wrapper unchanged, but computes the direction of gravity with numpy and reads `env.yaml` without Isaac Lab.
-- [`walking/models/tuned_gait.npz`](../../../walking/models/tuned_gait.npz) is a version of the walking policy that I trained further for faster walking. It started from `policy.onnx`, so BinWalker's license applies to it too.
+- [`walking/models/tuned_gait.npz`](../../../walking/models/tuned_gait.npz) is the second walking policy. It is described in the development records as a version of BinWalker's policy trained further for faster walking, starting from `policy.onnx`. The complete training history is not included in this repository. Because it derives from BinWalker's policy, BinWalker's license applies to it too.
 
 ## Cite
 

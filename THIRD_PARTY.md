@@ -10,7 +10,7 @@ The code in this repository is under the [MIT License](LICENSE). The docs and pi
 | Unitree AlienGo body meshes | [`robot/third_party/binwalker/aliengo/`](robot/third_party/binwalker/aliengo/) | Unitree Robotics, [unitree_mujoco](https://github.com/unitreerobotics/unitree_mujoco/tree/f3300ff1bf0ab9efbea0162717353480d9b05d73/data/aliengo/meshes) commit `f3300ff`, through BinWalker | [BSD-3-Clause](robot/third_party/binwalker/aliengo/LICENSE) |
 | Unitree Z1 arm meshes | [`robot/third_party/binwalker/z1/`](robot/third_party/binwalker/z1/) | Unitree Robotics, as published in [MuJoCo Menagerie](https://github.com/google-deepmind/mujoco_menagerie/tree/main/unitree_z1), through BinWalker | [BSD-3-Clause](robot/third_party/binwalker/z1/LICENSE) |
 | Robot description | [`robot/models/robot_with_bin.xml`](robot/models/robot_with_bin.xml) | based on BinWalker's model files, changed | BSD-3-Clause for the original parts |
-| Tuned gait | [`walking/models/tuned_gait.npz`](walking/models/tuned_gait.npz) | BinWalker's walking policy, trained further | BSD-3-Clause for the original weights |
+| Tuned gait | [`walking/models/tuned_gait.npz`](walking/models/tuned_gait.npz) | BinWalker's walking policy, described in the development records as trained further | BSD-3-Clause for the original weights |
 
 The mesh files were compared byte by byte with the sources named above and are identical.
 

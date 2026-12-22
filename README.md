@@ -171,7 +171,7 @@ At first, I thought it would make sense to always fill up the bin before returni
 
 Once I started thinking about distance, energy, carrying capacity and the risk of failure, choosing the next can became an optimization problem. When I looked into it, I found that it is close to the **Capacitated Vehicle Routing Problem (CVRP)**.
 
-Our robot does not solve that problem. It follows a rule of thumb: with cans on its back, anything more than 30 m away waits for the next trip. That limits long detours while carrying cans, but it only looks at the next step. It can miss a better plan for the whole mission.
+Our robot does not solve that problem. It follows a rule of thumb: with cans on its back, anything more than about 30 m away waits for the next trip. That limits long detours while carrying cans, but it only looks at the next step. It can miss a better plan for the whole mission.
 
 I chose Graph-as-Policy (GaP), developed at UC Berkeley, because I wanted to follow how our robot made a decision. If it went home with three cans and room for another, I wanted to see which rule sent it home and whether that made sense.
 
@@ -229,7 +229,7 @@ SF_RUN="runs/live_$(date +%Y%m%d_%H%M%S)"
 uv run mjpython scripts/run_mission.py --live --out "$SF_RUN"
 ```
 
-On **Linux with a graphical desktop**, use `uv run python` instead of `uv run mjpython`. MuJoCo's window follows the robot and shows the simulated time, the current task, and how many cans have been collected and delivered. Real time is its target pace; how closely it keeps that pace depends on the computer. Closing the window doesn't stop the mission, and the records are the same as without `--live`. [Running it](docs/running.md#watch-it-live) explains the controls and the speed.
+On **Linux with a graphical desktop**, use `uv run python` instead of `uv run mjpython`. MuJoCo's window follows the robot and shows the simulated time, the current task, and how many cans have been collected and delivered. Real time is its target pace; how closely it keeps that pace depends on the computer. Closing the window doesn't stop the mission. In the runs compared on the same Mac, the records matched runs without `--live`; the window does slow the computer, and the real-time limits still apply. [Running it](docs/running.md#watch-it-live) explains the controls and the speed.
 
 Open the recorded motion on **macOS**:
 
