@@ -219,6 +219,15 @@ uv run python -m json.tool "$SF_RUN/summary.json"
 
 The summary lists the delivered cans, number of trips, simulated time and reason the mission ended. `decisions.jsonl` records the decisions and their reasons; `ledger.json` records task outcomes. The script also prints the output path after `Records:` when it finishes.
 
+To watch the robot while the physics runs, add `--live`. On **macOS**:
+
+```bash
+SF_RUN="runs/live_$(date +%Y%m%d_%H%M%S)"
+uv run mjpython scripts/run_mission.py --live --out "$SF_RUN"
+```
+
+On **Linux with a graphical desktop**, use `uv run python` instead of `uv run mjpython`. MuJoCo's window follows the robot and shows the simulated time, the current task, and how many cans have been collected and delivered. It starts at real time. While the window is open, the robot's camera renders more slowly, so the mission falls behind real time in places; the window then shows the pace it reaches. Press `=` to speed up and `-` to slow down; Enter switches between the follow camera and a free camera. Drag to rotate and scroll to zoom. Closing the window doesn't stop the mission. It continues without the window and saves the same records as a run without `--live`. [Running it](docs/running.md#watch-it-live) has the details.
+
 Open the recorded motion on **macOS**:
 
 ```bash
@@ -233,7 +242,7 @@ uv run python scripts/replay_mission.py "$SF_RUN"
 
 Drag in the viewer to rotate the camera and scroll to zoom. To start at 600 seconds and play four times faster, close the viewer and rerun the command with `--start 600 --speed 4`. [Running it](docs/running.md#play-it-back) has complete examples and explains how to reopen a run from a new terminal.
 
-This viewer shows the MuJoCo physics scene. The cinematic forest in the pictures and film uses the detailed Blender environment and a separate browser viewer that is not included here. The replay lets you inspect the recorded motion; it does not run the mission again.
+Both windows show the MuJoCo physics scene. The cinematic forest in the pictures and film uses the detailed Blender environment and a separate browser viewer that is not included here. The replay lets you inspect the recorded motion; it does not run the mission again.
 
 Keep an eye on the last trip. Even with room for one more can, our robot takes another look around, finds nothing new and heads home.
 

@@ -53,7 +53,7 @@ uv run python scripts/run_mission.py --out "$SF_RUN"
 
 This is the mission in the pictures: seven cans, full physics, both walking networks and the simulated cameras. It covers about 18 minutes of simulated time and took 12 minutes on an Apple M5 laptop and 50 minutes on a cluster node with x86 processors.
 
-The command runs without an interactive window and writes to the new folder stored in `SF_RUN`. Keep the same terminal open for the replay commands. The output path is also printed after `Records:` at the end. Without `--out`, the script chooses a timestamped folder in `runs/`. Use a new folder for each run; an existing output directory is rejected.
+The command runs without an interactive window and writes to the new folder stored in `SF_RUN`. To watch the robot while it runs, see [Watch it live](#watch-it-live). Keep the same terminal open for the replay commands. The output path is also printed after `Records:` at the end. Without `--out`, the script chooses a timestamped folder in `runs/`. Use a new folder for each run; an existing output directory is rejected.
 
 The output files are:
 
@@ -67,6 +67,41 @@ The output files are:
 | `graph/` | the trace that Graph-as-Policy writes itself |
 
 The time limits in `deciding/config/mission.json` include real elapsed time: 99 minutes for the whole mission, 60 for one walk, about 20 for one grasp and 15 for one unloading. These limits stop a stalled run, but on a slow computer they can also end a mission that is still making progress.
+
+## Watch it live
+
+`--live` opens MuJoCo's viewer while the mission runs. On **macOS**, start it with the `mjpython` launcher installed with MuJoCo:
+
+```bash
+SF_RUN="runs/live_$(date +%Y%m%d_%H%M%S)"
+uv run mjpython scripts/run_mission.py --live --out "$SF_RUN"
+```
+
+On **Linux with a graphical desktop**:
+
+```bash
+SF_RUN="runs/live_$(date +%Y%m%d_%H%M%S)"
+uv run python scripts/run_mission.py --live --out "$SF_RUN"
+```
+
+With plain `python` on macOS, the script stops before the mission starts and prints the `mjpython` command. A computer without a desktop can't open the window; run the mission without `--live` and replay it later on a computer with a display.
+
+The window opens close to the robot and follows it. The corner shows the simulated time, the current task, the cans collected so far (in the bin or already delivered), the cans delivered and the pace.
+
+| Key or mouse | What it does |
+|---|---|
+| drag, scroll | rotate the camera, zoom |
+| Enter | switch between following the robot and a free camera (Esc also frees it) |
+| `=` and `-` | faster and slower: 0.25, 0.5, 1, 2, 4, 8 or 16 times real time, or as fast as the computer can |
+| Tab, Shift+Tab | MuJoCo's side panels |
+
+The mission starts at real time (`--speed 1`). `--speed 4` starts four times faster, and `--speed 0` starts as fast as the computer can. When the computer can't keep the chosen pace, the mission runs as fast as it can, and the corner shows the pace it reaches, for example `1x real time, now 0.5x`.
+
+The window shows a copy of the simulation. Dragging a body or changing a setting in MuJoCo's side panels changes only what you see, not the mission. The physics, walking networks, decisions, safety checks and records are the same with and without the window. A short mission run both ways on the same Mac recorded identical motion, decisions and task outcomes.
+
+The window does cost speed. MuJoCo redraws it at every screen refresh, detailed ground included, and it shares the graphics chip with the robot's depth camera, which renders about half as fast while the window is open. On an Apple M5 laptop, a short mission at full speed took 503 seconds with the window and 205 seconds without it. With the window open, expect the mission to fall behind real time while the robot walks and looks for cans, and to take longer than the 19 minutes it covers in simulation. For the quickest result, run without `--live` and replay the run afterwards.
+
+Closing the window doesn't stop the mission. The terminal prints that the mission goes on, and it finishes and saves its records as usual. When the mission ends with the window still open, the window keeps the last picture and the terminal waits until you close it. To stop a mission, press Ctrl+C in the terminal.
 
 ## Inspect the results
 

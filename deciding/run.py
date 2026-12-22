@@ -19,8 +19,11 @@ from robot.paths import GRAPH
 from robot.settings import mission_settings
 
 
-def run_mission(layout: Path, out: Path, dry: bool, settings=None) -> dict:
-    """layout: where the cans lie. out: new folder for the records. dry: no physics, see deciding/dry_run.py. -> summary"""
+def run_mission(layout: Path, out: Path, dry: bool, settings=None, view=None) -> dict:
+    """layout: where the cans lie. out: new folder for the records. dry: no physics, see deciding/dry_run.py.
+    view: a LiveView that shows the physics while it runs (deciding/live_view.py), or None. -> summary"""
+    if dry and view is not None:
+        raise ValueError("a dry run has no physics to watch")
     import gap  # Graph-as-Policy: runs the decision graph
 
     out = Path(out)
@@ -35,6 +38,15 @@ def run_mission(layout: Path, out: Path, dry: bool, settings=None) -> dict:
     simulator.forward(model, data)
     mission = Mission(model, data, settings, simulator, out)
     tools = ForestTools(mission, out / "decisions.jsonl")
+    if view is not None:
+
+        def status():
+            done = len(tools.delivered)
+            collected = len(set(tools.delivered) | set(mission.stored))
+            return dict(tool=tools.doing, collected=collected, delivered=done, cans=len(mission.cans))
+
+        view.attach(model, data, status)
+        simulator.watch = view
     try:
         result = gap.execute(GRAPH, tools, inputs={}, trace_dir=out / "graph", checkpoints="off", max_node_workers=1)
     finally:

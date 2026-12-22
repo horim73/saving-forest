@@ -11,6 +11,7 @@ RECORD_EVERY_S = 0.04
 class Physics:
     kinematic = False  # True for the stand-in without physics, see deciding/dry_run.py
     forward = staticmethod(mujoco.mj_forward)
+    watch = None  # called after every step with the data, only to look: the live viewer, see deciding/live_view.py
 
     def __init__(self):
         self.times, self.positions = [], []
@@ -20,6 +21,8 @@ class Physics:
         if not self.times or d.time - self.times[-1] >= RECORD_EVERY_S - 1e-6:
             self.times.append(float(d.time))
             self.positions.append(d.qpos.astype(np.float32))
+        if self.watch is not None:
+            self.watch(d)
 
     walk_step = unload_step = step
 

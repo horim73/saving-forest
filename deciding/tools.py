@@ -37,6 +37,7 @@ class ForestTools:
         self.mission, self.log_path = mission, Path(log_path)
         self.trip, self.calls = 0, 0
         self.delivered, self.end = [], None
+        self.doing = None  # the tool that is running, for the live viewer
         self.target = None  # map entry of the can in front of the robot, and where the cameras saw it last
         self.stopped = None  # reason of a safety stop
         self.error = None  # an unexpected exception
@@ -67,12 +68,15 @@ class ForestTools:
             start, wall = self._now(), time.monotonic()
             self.calls += 1
             row = dict(call=self.calls, tool=name, args=args)
+            self.doing = name
             try:
                 answer = fn(**args)
             except BaseException as error:
                 self.error = error
                 self._log(row, t=[start, self._now()], error=repr(error))
                 raise
+            finally:
+                self.doing = None
             shown = {k: v for k, v in answer.items() if k != "options"}
             self._log(row, t=[start, self._now()], wall_s=round(time.monotonic() - wall, 2), answer=shown)
             return answer
