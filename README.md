@@ -1,6 +1,6 @@
 # Saving Forest
 
-I'm a college student studying math, and I love forests. They absorb carbon dioxide, help protect our water and soil, and provide a home for countless living things. And on top of all that, they're beautiful.
+I'm a college student studying math, and I like forests. They absorb carbon dioxide, help protect our water and soil, and provide a home for countless living things. And on top of all that, they're beautiful.
 
 One day, I watched a news story about how much trash people leave behind in forests. It got me wondering, what if I made a robot that could help clean them up?
 
