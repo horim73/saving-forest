@@ -38,7 +38,7 @@ uv sync --locked
 uv run python scripts/build_physics.py
 ```
 
-Cloning requires authorized GitHub access while the repository is private. If you already have a checkout, open a terminal in that folder and start at `uv sync --locked`.
+If you already have a checkout, open a terminal in that folder and start at `uv sync --locked`.
 
 The locked install uses the versions in `uv.lock`, including the Graph-as-Policy runner at a fixed commit. `build_physics.py` generates the layout and solid objects and writes the MuJoCo forest to `physics/exports/world/`. The build takes one to two minutes. Repeated builds on the same platform were reported to produce identical files; another processor can differ in the last digits.
 
@@ -114,7 +114,7 @@ uv run python -m json.tool "$SF_RUN/summary.json"
 head -n 5 "$SF_RUN/decisions.jsonl"
 ```
 
-In `summary.json`, `delivered` lists the cans that reached the box, `cans` gives the total, `trips` counts the trips and `time_s` is simulated time. `wall_s` is elapsed real time, and `end` explains why the mission finished. Check those together: a completed process does not necessarily mean every can was delivered. The mission command returns exit code 1 if fewer than all cans were delivered.
+In `summary.json`, `delivered` lists the cans that reached the box, `cans` gives the total, `trips` counts the trips and `time_s` is simulated time. `wall_s` is elapsed real time, and `end` explains why the mission finished. `decisions` counts the times the graph chose what to do next. `decisions.jsonl` has one line for each of those choices and one for each task the robot then carried out, so the full mission has 12 decisions and 33 lines. Check those together: a completed process does not necessarily mean every can was delivered. The mission command returns exit code 1 if fewer than all cans were delivered.
 
 Read `decisions.jsonl` for the decision sequence and `ledger.json` for individual task outcomes, including refused pickups and measured errors. Compare the results with [the recorded runs](#the-same-mission-again), allowing for differences in timing or an extra pickup attempt.
 

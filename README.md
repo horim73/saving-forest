@@ -6,7 +6,7 @@ One day, I watched a news story about how much trash people leave behind in fore
 
 This was my first simulation-based robotics project, and I wanted to use it as an opportunity to learn how different parts of robotics work together, from walking and perception to manipulation and decision-making.
 
-![The robot in the forest after delivering seven of seven cans](docs/images/poster.jpg)
+![The Saving Forest poster: the robot with its arm and bin in the simulated forest, near the cabin](docs/images/poster.jpg)
 
 | In short | |
 |---|---|
